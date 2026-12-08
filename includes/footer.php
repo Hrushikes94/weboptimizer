@@ -969,6 +969,16 @@ $base_path = $base_path ?? './';
       }
 
       try { sessionStorage.setItem('wo_enquiry_submitted', '1'); } catch (e) {}
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'generate_lead', {
+            event_category: 'enquiry_form',
+            event_label: service,
+            service_name: service,
+            lead_ref: refId
+          });
+        }
+      } catch (e) {}
 
       woRenderFormAlert(feedbackEl, 'success', `
         <div class="d-flex align-items-start gap-3">

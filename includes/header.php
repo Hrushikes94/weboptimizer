@@ -69,6 +69,14 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) - Google Analytics 4 (G-T7GG63SZGN) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T7GG63SZGN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T7GG63SZGN');
+  </script>
   <title><?php echo htmlspecialchars($page_title); ?></title>
   <meta name="description" content="<?php echo htmlspecialchars($meta_desc); ?>">
   <meta name="theme-color" content="#04070e">
