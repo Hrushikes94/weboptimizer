@@ -955,7 +955,7 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
     // WEB OPTIMIZER LEAD CRM ENGINE (MYSQL SERVER + CLOUD SHEETS + LOCAL)
     // =========================================================================
     const BASE_URL = <?php echo json_encode($home_url); ?>;
-    const DEFAULT_SERVER_API_BASE = ''; // Optional: e.g. 'https://api.weboptimizer.in' if PHP+MySQL runs on a separate server
+    const DEFAULT_SERVER_API_BASE = 'https://api.weboptimizer.in'; // Live Hostinger PHP + MySQL API Server
     const DEFAULT_CLOUD_API_URL = '';
     const LOCAL_LEADS_KEY = 'wo_leads_local_v1';
     const SERVER_API_KEY = 'wo_server_api_base';

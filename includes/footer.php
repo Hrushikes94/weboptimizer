@@ -784,8 +784,8 @@ $base_path = $base_path ?? './';
 
     // Google reCAPTCHA v2 Explicit Multi-Widget Controller (Supports Modal + Page Forms on Same Page)
     window.WO_RECAPTCHA_SITE_KEY = '6Lezl0IuAAAAANKV7DKrswsp7Du1_xXCqdpRUl51';
-    // Optional PHP + MySQL Server API Base URL (Leave '' if hosted directly on PHP/cPanel/XAMPP, or set e.g. 'https://api.weboptimizer.in/')
-    window.WO_SERVER_API_BASE_URL = '';
+    // Live Hostinger PHP + MySQL Server API Base URL
+    window.WO_SERVER_API_BASE_URL = 'https://api.weboptimizer.in';
     // Optional Google Sheets Apps Script URL (Alternative serverless cloud sync if no PHP+MySQL server is used)
     window.WO_LEADS_CLOUD_API_URL = '';
     window.woRecaptchaWidgetIds = window.woRecaptchaWidgetIds || {};
