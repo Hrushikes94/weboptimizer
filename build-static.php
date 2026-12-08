@@ -18,10 +18,13 @@ require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
 require_once __DIR__ . '/includes/portfolio-data.php';
+require_once __DIR__ . '/includes/bangalore-data.php';
+require_once __DIR__ . '/includes/bangalore-blogs-data.php';
 require_once __DIR__ . '/includes/security-and-seo.php';
 
 function renderPhpPage(string $scriptFile, array $getParams = [], string $basePath = '/'): string {
     global $services_catalog, $service_parents, $odisha_locations, $blogs_catalog, $portfolio_categories, $portfolio_cases;
+    global $bangalore_office, $bangalore_service_pillars, $bangalore_services_meta, $bangalore_locations, $bangalore_blogs_catalog;
 
     $_SERVER['REQUEST_METHOD'] = 'GET';
     $_SERVER['SCRIPT_NAME'] = $basePath . 'index.php';
@@ -38,7 +41,7 @@ function renderPhpPage(string $scriptFile, array $getParams = [], string $basePa
     // Rewrite internal .php links to clean static URLs for GitHub Pages
     $html = preg_replace('/href="([^"]*?)index\.php#contact"/i', 'href="$1contact"', $html);
     $html = preg_replace('/href="([^"]*?)index\.php(#[^"]*)?"/i', 'href="$1$2"', $html);
-    $html = preg_replace('/href="([^"]*?)(services|locations|blog|contact)\.php(#[^"]*)?"/i', 'href="$1$2$3"', $html);
+    $html = preg_replace('/href="([^"]*?)(services|locations|blog|contact|bangalore)\.php(#[^"]*)?"/i', 'href="$1$2$3"', $html);
     $html = preg_replace('/href="([^"]*?)([a-z0-9\-]+)\.php(#[^"]*)?"/i', 'href="$1service/$2$3"', $html);
 
     if (function_exists('weboptimizer_enforce_img_attributes') && !in_array($scriptFile, ['sitemap.php', 'llms.php'], true)) {
@@ -87,7 +90,7 @@ foreach ($services_catalog as $slug => $svc) {
     writeStaticFile("{$slug}/index.html", $html);
 }
 
-echo "Building " . count($odisha_locations) . " location hub pages...\n";
+echo "Building " . count($odisha_locations) . " Odisha location hub pages...\n";
 foreach ($odisha_locations as $citySlug => $loc) {
     $html = renderPhpPage('location.php', ['city' => $citySlug], $basePath);
     writeStaticFile("location/{$citySlug}/index.html", $html);
@@ -106,13 +109,48 @@ $priorityServices = [
     'technical-seo', 'performance-marketing', 'social-media-marketing',
     'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo', 'whatsapp-automation'
 ];
-echo "Building priority service + location landing pages...\n";
+echo "Building Odisha priority service + location landing pages...\n";
 foreach ($priorityServices as $pSlug) {
     if (isset($services_catalog[$pSlug])) {
         foreach ($odisha_locations as $cSlug => $locItem) {
             $html = renderPhpPage('service-location.php', ['service' => $pSlug, 'city' => $cSlug], $basePath);
             writeStaticFile("service/{$pSlug}/{$cSlug}/index.html", $html);
         }
+    }
+}
+
+// =========================================================================
+// BANGALORE (KARNATAKA) DEDICATED /bangalore/... SILO BUILD (1,632 PAGES)
+// =========================================================================
+echo "Building Bangalore core hub pages (/bangalore, /bangalore/services, /bangalore/blog, /bangalore/contact)...\n";
+writeStaticFile('bangalore/index.html', renderPhpPage('bangalore.php', [], $basePath));
+writeStaticFile('bangalore/services/index.html', renderPhpPage('bangalore-services.php', [], $basePath));
+writeStaticFile('bangalore/blog/index.html', renderPhpPage('bangalore-blog.php', [], $basePath));
+writeStaticFile('bangalore/contact/index.html', renderPhpPage('bangalore-contact.php', [], $basePath));
+
+echo "Building " . count($bangalore_services_meta) . " Bangalore service hub pages...\n";
+foreach ($bangalore_services_meta as $bSvcSlug => $bSvcMeta) {
+    if (isset($services_catalog[$bSvcSlug])) {
+        writeStaticFile("bangalore/service/{$bSvcSlug}/index.html", renderPhpPage('bangalore-service-detail.php', ['slug' => $bSvcSlug], $basePath));
+    }
+}
+
+echo "Building " . count($bangalore_locations) . " Bangalore area hub pages (40 km radius)...\n";
+foreach ($bangalore_locations as $bLocSlug => $bLocItem) {
+    writeStaticFile("bangalore/location/{$bLocSlug}/index.html", renderPhpPage('bangalore-location.php', ['city' => $bLocSlug], $basePath));
+}
+
+echo "Building " . count($bangalore_blogs_catalog) . " Bangalore blog articles...\n";
+foreach ($bangalore_blogs_catalog as $bBlogSlug => $bPost) {
+    writeStaticFile("bangalore/blog/{$bBlogSlug}/index.html", renderPhpPage('bangalore-blog-post.php', ['slug' => $bBlogSlug], $basePath));
+}
+
+echo "Building " . (count($bangalore_services_meta) * count($bangalore_locations)) . " Bangalore service + area landing pages...\n";
+foreach ($bangalore_services_meta as $bSvcSlug => $bSvcMeta) {
+    if (!isset($services_catalog[$bSvcSlug])) continue;
+    foreach ($bangalore_locations as $bLocSlug => $bLocItem) {
+        $html = renderPhpPage('bangalore-service-location.php', ['service' => $bSvcSlug, 'city' => $bLocSlug], $basePath);
+        writeStaticFile("bangalore/service/{$bSvcSlug}/{$bLocSlug}/index.html", $html);
     }
 }
 

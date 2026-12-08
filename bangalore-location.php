@@ -1,0 +1,150 @@
+<?php
+/**
+ * Web Optimizer - Bangalore Area Hub Page (50 Bangalore Areas Within ~40 km)
+ * Clean URL: https://www.weboptimizer.in/bangalore/location/{area-slug}
+ */
+require_once __DIR__ . '/includes/services-data.php';
+require_once __DIR__ . '/includes/bangalore-data.php';
+require_once __DIR__ . '/includes/bangalore-blogs-data.php';
+
+$city_slug = preg_replace('/[^a-z0-9\-]/i', '', strtolower($_GET['city'] ?? $_GET['area'] ?? 'bengaluru'));
+if (!isset($bangalore_locations[$city_slug])) {
+    $city_slug = 'bengaluru';
+}
+$loc = $bangalore_locations[$city_slug];
+$area_name = $loc['name'];
+
+$region_state     = 'karnataka';
+$canonical_url    = "https://www.weboptimizer.in/bangalore/location/{$city_slug}";
+$page_title       = "Web Design, SEO & Digital Marketing in {$area_name}, Bangalore";
+if (strlen($page_title) > 60) {
+    $page_title = "Web Design & SEO in {$area_name} | Web Optimizer";
+}
+$meta_desc        = "Website & UI/UX, AI SEO, Social Media & Google Ads in {$area_name} ({$loc['pincode']}), Bangalore by Web Optimizer KR Puram Office. Call +91 7735973818.";
+if (strlen($meta_desc) > 158) {
+    $meta_desc = substr($meta_desc, 0, 155) . '...';
+}
+$active_nav       = 'bangalore';
+$blore_sub_active = 'locations';
+
+// Adjacent Bangalore areas in the same zone
+$nearby_areas = [];
+foreach ($bangalore_locations as $k => $other) {
+    if ($k !== $city_slug && $other['region'] === $loc['region']) {
+        $nearby_areas[] = $other;
+        if (count($nearby_areas) >= 6) break;
+    }
+}
+
+require __DIR__ . '/includes/header.php';
+require __DIR__ . '/includes/bangalore-subnav.php';
+?>
+
+<main>
+  <!-- AREA HERO -->
+  <section class="page-banner-section" style="padding-bottom: 40px;">
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 mx-auto text-center">
+          <nav class="banner-breadcrumb justify-content-center" aria-label="breadcrumb">
+            <a href="<?php echo $base_path; ?>"><i class="fa-solid fa-house"></i> Home</a>
+            <span class="sep">/</span>
+            <a href="<?php echo $base_path; ?>bangalore">Bangalore</a>
+            <span class="sep">/</span>
+            <span class="current"><?php echo htmlspecialchars($area_name); ?></span>
+          </nav>
+
+          <div class="banner-pill-badge mb-3">
+            <span class="gold-dot"></span>
+            <span><?php echo htmlspecialchars(strtoupper($loc['region'])); ?> &bull; PIN <?php echo htmlspecialchars($loc['pincode']); ?> &bull; <?php echo htmlspecialchars($loc['distance_km']); ?> FROM CBD</span>
+          </div>
+
+          <h1 class="banner-title">
+            Website Design, AI SEO &amp; Digital Marketing <br>
+            <span class="gold-gradient-text">in <?php echo htmlspecialchars($area_name); ?>, Bangalore</span>
+          </h1>
+
+          <p class="banner-lead mx-auto" style="max-width: 800px;">
+            <?php echo htmlspecialchars($loc['profile']); ?> Serving businesses around <strong><?php echo htmlspecialchars($loc['landmarks']); ?></strong> with all 30 custom Website, SEO, Social Media, and Performance Marketing services.
+          </p>
+
+          <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+            <button type="button" class="btn-gold" data-bs-toggle="modal" data-bs-target="#inquiryModal" style="padding:12px 26px; font-size:14px;">
+              <i class="fa-solid fa-file-signature"></i> Request Free Quote for <?php echo htmlspecialchars($area_name); ?>
+            </button>
+            <a href="https://wa.me/917735973818?text=<?php echo rawurlencode('Hello Web Optimizer Bangalore, I am looking for Website Design / SEO / Digital Marketing in ' . $area_name . ', Bengaluru.'); ?>" target="_blank" rel="noopener noreferrer" class="btn-luxury-outline" style="border-color:#25d366; color:#25d366; padding:12px 24px; font-size:14px;">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp (+91 7735973818)
+            </a>
+          </div>
+
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <span class="banner-stat-chip"><i class="fa-solid fa-location-dot text-gold"></i> <?php echo htmlspecialchars($loc['tier']); ?></span>
+            <span class="banner-stat-chip"><i class="fa-solid fa-envelopes-bulk text-gold"></i> Pincode: <?php echo htmlspecialchars($loc['pincode']); ?></span>
+            <span class="banner-stat-chip"><i class="fa-solid fa-cubes text-gold"></i> 30 Custom Services Active</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL 30 SERVICES IN THIS BANGALORE AREA (ORDERED: WEBSITE -> SEO -> SOCIAL MEDIA -> PERFORMANCE & GROWTH) -->
+  <section class="section-wrap" style="padding-top: 15px;">
+    <div class="container">
+      <div class="deliverable-card p-4 mb-5" style="background: rgba(14,21,38,0.86); border: 1px solid var(--border-gold);">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-8">
+            <h2 style="font-family:var(--font-display); font-size:1.25rem; color:#fff; margin-bottom:6px;">Local Business Landscape in <?php echo htmlspecialchars($area_name); ?>, Bengaluru</h2>
+            <p style="font-size:13.5px; color:#cbd5e1; margin-bottom:6px;"><strong style="color:var(--gold-light);">Key Landmarks:</strong> <?php echo htmlspecialchars($loc['landmarks']); ?></p>
+            <p style="font-size:13.5px; color:#cbd5e1; margin-bottom:0;"><strong style="color:var(--gold-light);">Key Industries Served:</strong> <?php echo htmlspecialchars($loc['industries']); ?></p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <div style="font-size:12px; color:var(--text-muted); margin-bottom:6px;"><i class="fa-solid fa-building text-gold me-1"></i> Served From Our Bangalore Office:</div>
+            <div style="font-size:12.5px; color:#fff; font-weight:600;"><?php echo htmlspecialchars($bangalore_office['short_address']); ?></div>
+          </div>
+        </div>
+      </div>
+
+      <?php foreach ($bangalore_service_pillars as $pKey => $pillar): ?>
+        <div class="mb-5">
+          <div class="section-header text-start mb-3">
+            <span class="section-tag"><i class="fa-solid <?php echo htmlspecialchars($pillar['icon']); ?>"></i> 0<?php echo (int)$pillar['order']; ?> &bull; <?php echo htmlspecialchars($pillar['short']); ?></span>
+            <h2 class="section-title-lg" style="text-align:left !important; font-size:1.55rem;"><?php echo htmlspecialchars($pillar['name']); ?> in <?php echo htmlspecialchars($area_name); ?></h2>
+          </div>
+          <div class="row g-3">
+            <?php foreach ($pillar['services'] as $sSlug):
+              $sMeta = $bangalore_services_meta[$sSlug] ?? null;
+              if (!$sMeta) continue;
+            ?>
+              <div class="col-lg-3 col-md-6">
+                <a href="<?php echo $base_path; ?>bangalore/service/<?php echo htmlspecialchars($sSlug); ?>/<?php echo htmlspecialchars($city_slug); ?>" class="deliverable-card h-100 d-flex flex-column justify-content-between p-3 text-decoration-none" style="background: rgba(14,21,38,0.8);">
+                  <div>
+                    <h3 style="font-size:14.5px; color:#fff; font-weight:700; margin-bottom:6px;"><?php echo htmlspecialchars($sMeta['label']); ?> in <?php echo htmlspecialchars($area_name); ?></h3>
+                    <p style="font-size:12px; color:var(--text-muted); margin-bottom:10px;"><?php echo htmlspecialchars($sMeta['keywords'][0]); ?></p>
+                  </div>
+                  <div style="font-size:12px; color:var(--gold-light); font-weight:700;">View Details &rarr;</div>
+                </a>
+              </div>
+            <?php endforeach; ?>
+          </div>
+        </div>
+      <?php endforeach; ?>
+
+      <!-- NEARBY BANGALORE AREAS -->
+      <?php if (!empty($nearby_areas)): ?>
+        <div class="pt-4 mt-4" style="border-top: 1px solid rgba(255,255,255,0.08);">
+          <h3 style="font-family:var(--font-display); font-size:1.15rem; color:#fff; margin-bottom:12px;">Nearby Bangalore Areas in <?php echo htmlspecialchars($loc['region']); ?></h3>
+          <div class="d-flex flex-wrap gap-2">
+            <?php foreach ($nearby_areas as $adj): ?>
+              <a href="<?php echo $base_path; ?>bangalore/location/<?php echo htmlspecialchars($adj['slug']); ?>" class="btn-luxury-outline" style="padding:7px 14px; font-size:12.5px;">
+                <i class="fa-solid fa-location-dot text-gold"></i> <?php echo htmlspecialchars($adj['name']); ?> (<?php echo htmlspecialchars($adj['pincode']); ?>)
+              </a>
+            <?php endforeach; ?>
+            <a href="<?php echo $base_path; ?>bangalore#bangalore-areas" class="btn-gold" style="padding:7px 14px; font-size:12.5px;">View All 50 Bangalore Areas &rarr;</a>
+          </div>
+        </div>
+      <?php endif; ?>
+    </div>
+  </section>
+</main>
+
+<?php require __DIR__ . '/includes/footer.php'; ?>

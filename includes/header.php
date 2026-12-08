@@ -94,7 +94,8 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
           'post'          => $post ?? null,
           'slug'          => $slug ?? '',
           'service_slug'  => $service_slug ?? '',
-          'city_slug'     => $city_slug ?? 'bhubaneswar'
+          'city_slug'     => $city_slug ?? 'bhubaneswar',
+          'region_state'  => $region_state ?? 'odisha'
       ]);
   }
 ?>
@@ -3809,6 +3810,22 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
             <a href="<?php echo $base_path; ?>service/marketing-collaterals" class="standard-drop-item"><i class="fa-solid fa-folder-open"></i> Marketing Collaterals Design</a>
             <a href="<?php echo $base_path; ?>service/creative-advertising" class="standard-drop-item"><i class="fa-solid fa-lightbulb"></i> Creative Advertising</a>
             <a href="<?php echo $base_path; ?>service/brand-consulting" class="standard-drop-item"><i class="fa-solid fa-comments"></i> Brand Consulting</a>
+          </div>
+        </li>
+
+        <!-- 6. BANGALORE (KARNATAKA) HUB DROPDOWN -->
+        <li class="nav-dropdown">
+          <a href="<?php echo $base_path; ?>bangalore" class="js-dropdown-trigger <?php echo ($active_nav === 'bangalore') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false" style="color: var(--gold-light) !important;">
+            Bangalore <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
+          </a>
+          <div class="nav-dropdown-menu-standard" role="menu">
+            <a href="<?php echo $base_path; ?>bangalore" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-city"></i> Bangalore Hub (50 Areas)</a>
+            <a href="<?php echo $base_path; ?>bangalore/services" class="standard-drop-item"><i class="fa-solid fa-layer-group"></i> Bangalore Services (30)</a>
+            <a href="<?php echo $base_path; ?>bangalore/blog" class="standard-drop-item"><i class="fa-solid fa-book-open"></i> Bangalore Blogs (48)</a>
+            <a href="<?php echo $base_path; ?>bangalore/contact" class="standard-drop-item"><i class="fa-solid fa-building"></i> Bangalore Office (KR Puram)</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Whitefield &amp; ITPL</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Koramangala &amp; HSR</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/electronic-city" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Electronic City</a>
           </div>
         </li>
       </ul>

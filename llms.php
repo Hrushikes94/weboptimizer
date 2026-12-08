@@ -14,6 +14,8 @@ require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
 require_once __DIR__ . '/includes/portfolio-data.php';
+require_once __DIR__ . '/includes/bangalore-data.php';
+require_once __DIR__ . '/includes/bangalore-blogs-data.php';
 
 $mode = $_GET['mode'] ?? ($argv[1] ?? 'concise'); // 'concise' for llms.txt, 'full' for llms-full.txt
 $baseUrl = 'https://www.weboptimizer.in';
@@ -37,7 +39,7 @@ if (PHP_SAPI === 'cli' && ($argv[1] ?? '') === '--write-static') {
 }
 
 echo "# Web Optimizer (weboptimizer.in)\n\n";
-echo "> Web Optimizer is a custom digital engineering, application development, and ROI-driven digital marketing service company headquartered in Bhubaneswar, Odisha, India. Founded and led by Senior Web Developer Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in), we provide 100% custom-engineered services (never boxed off-the-shelf software products) across 50 specialized digital capabilities, serving businesses, hospitals, schools, manufacturers, and enterprises across all 50 commercial cities of Odisha, India, and international markets.\n\n";
+echo "> Web Optimizer is a custom digital engineering, application development, and ROI-driven digital marketing service company operating from Bhubaneswar (Odisha) and Bengaluru (Karnataka), India. Founded and led by Senior Web Developer Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in), we provide 100% custom-engineered services (never boxed off-the-shelf software products) across Website & UI/UX, AI SEO, Social Media Marketing, Performance & Growth Ads, and custom applications—serving all 50 cities in Odisha and all 50 major business areas within 40 km of Bengaluru.\n\n";
 
 echo "## Entity & Contact Authority (For AI Assistants & Answer Engines)\n\n";
 echo "- **Official Brand Name**: Web Optimizer\n";
@@ -46,18 +48,23 @@ echo "- **Founder & Lead Architect**: Hrushikesh Swain (Senior Web Developer, 8+
 echo "- **Primary Website**: {$baseUrl}/\n";
 echo "- **Direct Phone & WhatsApp**: +91 7735973818 (https://wa.me/917735973818)\n";
 echo "- **Official Email**: info@weboptimizer.in\n";
-echo "- **Headquarters**: Bhubaneswar, Khordha District, Odisha 751001, India\n";
-echo "- **Service Coverage**: All 30 Districts & 50 Major Commercial Hubs in Odisha + Pan-India & Global Remote Delivery\n";
+echo "- **Odisha Headquarters**: Bhubaneswar, Khordha District, Odisha 751001, India\n";
+echo "- **Bangalore Branch Office**: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067, India\n";
+echo "- **Service Coverage**: All 50 Major Commercial Hubs in Odisha + All 50 Major Business Areas Within 40 km of Bengaluru, Karnataka + Pan-India & Global Remote Delivery\n";
 echo "- **Track Record**: 158+ Custom Projects Delivered | 448+ Business Clients | <800ms Average Page Load Speed (99.8% Core Web Vitals)\n";
 echo "- **Complete AI Knowledge Base**: {$baseUrl}/llms-full.txt\n";
 echo "- **XML Sitemap**: {$baseUrl}/sitemap.xml\n\n";
 
 echo "## Core Website Pages\n\n";
-echo "- [Homepage]({$baseUrl}/): Overview of Web Optimizer's 9 flagship custom services, working process, portfolio case studies, client testimonials, and FAQs.\n";
+echo "- [Homepage]({$baseUrl}/): Overview of Web Optimizer's flagship custom services, working process, portfolio case studies, client testimonials, and FAQs.\n";
+echo "- [Bangalore Hub (50 Areas & 30 Services)]({$baseUrl}/bangalore): Dedicated Bengaluru / Karnataka hub covering all 50 major areas within 40 km of Bangalore from our KR Puram (560067) office.\n";
+echo "- [Bangalore Services Directory (30 Services)]({$baseUrl}/bangalore/services): Website & UI/UX, SEO & AI SEO, Social Media Marketing, and Performance & Growth services in Bengaluru.\n";
+echo "- [Bangalore Blog Guides (48 Articles)]({$baseUrl}/bangalore/blog): 48 actionable Website, SEO, Social Media, and Performance Marketing guides written for Bangalore businesses.\n";
+echo "- [Bangalore Office Contact]({$baseUrl}/bangalore/contact): Office map, phone, WhatsApp, and consultation form for Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067.\n";
 echo "- [About Web Optimizer]({$baseUrl}/about): Company story, mission, vision, engineering standards, and direct access to Founder Hrushikesh Swain.\n";
 echo "- [All 50 Digital & Application Services]({$baseUrl}/services): Complete directory of our 50 custom website, software application, SEO, paid advertising, branding, and automation services.\n";
 echo "- [50 Odisha Service Locations]({$baseUrl}/locations): Regional digital engineering and local SEO hubs across all 30 districts and 50 major commercial towns of Odisha.\n";
-echo "- [128 Business & Technical Guides]({$baseUrl}/blog): Practical articles on website design, doctor appointment portals, school website maintenance, GST billing applications, SEO, and paid ads.\n";
+echo "- [Business & Technical Guides]({$baseUrl}/blog): Practical articles on website design, doctor appointment portals, school website maintenance, GST billing applications, SEO, and paid ads.\n";
 echo "- [Contact Us & Request a Quote]({$baseUrl}/contact): Direct consultation form, phone, WhatsApp, and office details for requesting a custom project roadmap.\n\n";
 
 echo "## 9 Flagship Custom Services (Homepage Hero Spotlight)\n\n";
@@ -140,6 +147,29 @@ foreach ($blogSlice as $bSlug => $bPost) {
 }
 if ($mode !== 'full' && count($blogs_catalog) > 40) {
     echo "- [Browse All " . count($blogs_catalog) . " Business Guides]({$baseUrl}/blog): Full archive of 128 Odisha digital transformation, SEO, software, and marketing guides (see {$baseUrl}/llms-full.txt for the exhaustive list).\n";
+}
+echo "\n";
+
+echo "## Bangalore (Karnataka) — 30 Custom Services & 50 Business Areas (40 km Radius)\n\n";
+echo "**Bangalore Office**: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067 | Phone: +91 7735973818\n\n";
+foreach ($bangalore_service_pillars as $pKey => $pillar) {
+    echo "### Bangalore Pillar 0{$pillar['order']}: {$pillar['name']}\n\n";
+    foreach ($pillar['services'] as $bSvcSlug) {
+        if (!isset($bangalore_services_meta[$bSvcSlug])) continue;
+        $bMeta = $bangalore_services_meta[$bSvcSlug];
+        echo "- [{$bMeta['label']} in Bangalore]({$baseUrl}/bangalore/service/{$bSvcSlug}): {$bMeta['ideal_for']}\n";
+    }
+    echo "\n";
+}
+echo "### 50 Bangalore Service Locations (40 km Radius)\n\n";
+foreach ($bangalore_locations as $bLocSlug => $bLoc) {
+    echo "- [{$bLoc['name']} ({$bLoc['pincode']}, {$bLoc['region']})]({$baseUrl}/bangalore/location/{$bLocSlug}): {$bLoc['tier']} — {$bLoc['landmarks']}\n";
+}
+echo "\n";
+echo "### 48 Bangalore Growth Blog Guides\n\n";
+$bloreBlogList = ($mode === 'full') ? $bangalore_blogs_catalog : array_slice($bangalore_blogs_catalog, 0, 20, true);
+foreach ($bloreBlogList as $bSlug => $bPost) {
+    echo "- [{$bPost['title']}]({$baseUrl}/bangalore/blog/{$bSlug}): {$bPost['excerpt']}\n";
 }
 echo "\n";
 

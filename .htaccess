@@ -87,7 +87,7 @@ ServerSignature Off
 
   # Redirect direct standalone service .php files (except core system files) -> /service/{slug}
   RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?([a-z0-9\-]+)\.php[\s?] [NC]
-  RewriteCond %{REQUEST_URI} !/(index|services|locations|location|service-detail|service-location|blog|blog-post|contact|contact-submit|about|resume|leads-dashboard|api-leads|llms|sitemap|build-static)\.php$ [NC]
+  RewriteCond %{REQUEST_URI} !/(index|services|locations|location|service-detail|service-location|blog|blog-post|contact|contact-submit|about|resume|leads-dashboard|api-leads|llms|sitemap|build-static|bangalore|bangalore-services|bangalore-service-detail|bangalore-location|bangalore-service-location|bangalore-blog|bangalore-blog-post|bangalore-contact)\.php$ [NC]
   RewriteRule ^([a-z0-9\-]+)\.php$ service/$1? [R=301,L]
 
   # ----------------------------------------------------------------------------
@@ -101,6 +101,18 @@ ServerSignature Off
   RewriteRule ^sitemap\.xml$ sitemap.php [L]
   RewriteRule ^llms\.txt$ llms.php?mode=concise [L,QSA]
   RewriteRule ^llms-full\.txt$ llms.php?mode=full [L,QSA]
+
+  # ----------------------------------------------------------------------------
+  # 2B. Dedicated Bangalore (Karnataka) /bangalore/... Silo Routes
+  # ----------------------------------------------------------------------------
+  RewriteRule ^bangalore/?$ bangalore.php [L,QSA]
+  RewriteRule ^bangalore/services/?$ bangalore-services.php [L,QSA]
+  RewriteRule ^bangalore/blog/?$ bangalore-blog.php [L,QSA]
+  RewriteRule ^bangalore/blog/([a-z0-9\-]+)/?$ bangalore-blog-post.php?slug=$1 [L,QSA]
+  RewriteRule ^bangalore/contact/?$ bangalore-contact.php [L,QSA]
+  RewriteRule ^bangalore/location/([a-z0-9\-]+)/?$ bangalore-location.php?city=$1 [L,QSA]
+  RewriteRule ^bangalore/service/([a-z0-9\-]+)/([a-z0-9\-]+)/?$ bangalore-service-location.php?service=$1&city=$2 [L,QSA]
+  RewriteRule ^bangalore/service/([a-z0-9\-]+)/?$ bangalore-service-detail.php?slug=$1 [L,QSA]
 
   # ----------------------------------------------------------------------------
   # 3. Clean Master Directories, About Us, Contact Us, Unlisted Resume, Lead CRM & Blog Hub

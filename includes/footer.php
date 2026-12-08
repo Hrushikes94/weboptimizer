@@ -313,7 +313,11 @@ $base_path = $base_path ?? './';
             </li>
             <li style="color:var(--text-muted); font-size:12.5px; display:flex; align-items:flex-start; gap:8px; margin-top:4px;">
               <i class="fa-solid fa-location-dot" style="color:var(--gold-primary); width:16px; margin-top:4px;"></i>
-              <span>Bhubaneswar, Khordha District, Odisha 751001, India</span>
+              <span><strong>Odisha HQ:</strong> Bhubaneswar, Khordha District, Odisha 751001, India</span>
+            </li>
+            <li style="color:var(--text-muted); font-size:12.5px; display:flex; align-items:flex-start; gap:8px; margin-top:4px;">
+              <i class="fa-solid fa-building" style="color:var(--gold-primary); width:16px; margin-top:4px;"></i>
+              <span><strong>Bangalore Office:</strong> Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067</span>
             </li>
             <li style="color:var(--text-dim); font-size:12px; display:flex; align-items:center; gap:8px;">
               <i class="fa-regular fa-clock" style="color:var(--gold-primary); width:16px;"></i>
@@ -321,7 +325,19 @@ $base_path = $base_path ?? './';
             </li>
           </ul>
 
-          <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(148,163,184,0.12);">
+          <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(148,163,184,0.12);">
+            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-primary); font-weight: 700; margin-bottom: 6px;">
+              Bangalore Hubs (50 Areas &bull; 40 km)
+            </div>
+            <div class="wo-city-pills mb-3">
+              <a href="<?php echo $base_path; ?>bangalore/location/kr-puram" class="wo-city-pill">KR Puram (Office)</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="wo-city-pill">Whitefield</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="wo-city-pill">Koramangala</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/indiranagar" class="wo-city-pill">Indiranagar</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/hsr-layout" class="wo-city-pill">HSR Layout</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/electronic-city" class="wo-city-pill">Electronic City</a>
+              <a href="<?php echo $base_path; ?>bangalore" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">All 50 Bangalore Areas &rarr;</a>
+            </div>
             <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-primary); font-weight: 700; margin-bottom: 6px;">
               Major Odisha Service Hubs
             </div>
@@ -332,9 +348,7 @@ $base_path = $base_path ?? './';
               <a href="<?php echo $base_path; ?>location/berhampur" class="wo-city-pill">Berhampur</a>
               <a href="<?php echo $base_path; ?>location/sambalpur" class="wo-city-pill">Sambalpur</a>
               <a href="<?php echo $base_path; ?>location/puri" class="wo-city-pill">Puri</a>
-              <a href="<?php echo $base_path; ?>location/balasore" class="wo-city-pill">Balasore</a>
-              <a href="<?php echo $base_path; ?>location/angul" class="wo-city-pill">Angul</a>
-              <a href="<?php echo $base_path; ?>locations" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">All 50 Cities &rarr;</a>
+              <a href="<?php echo $base_path; ?>locations" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">All 50 Odisha Cities &rarr;</a>
             </div>
           </div>
         </div>
@@ -346,8 +360,10 @@ $base_path = $base_path ?? './';
           &copy; 2017 &ndash; <?php echo date('Y'); ?> <strong>Web Optimizer</strong> (weboptimizer.in). All Rights Reserved. Engineered by <strong>Hrushikesh Swain</strong>.
         </div>
         <div class="wo-footer-bottom-links">
+          <a href="<?php echo $base_path; ?>bangalore" style="color:var(--gold-light); font-weight:700;">Bangalore (50 Areas)</a>
+          <a href="<?php echo $base_path; ?>bangalore/blog">Bangalore Blogs (48)</a>
           <a href="<?php echo $base_path; ?>services">Services (50)</a>
-          <a href="<?php echo $base_path; ?>locations">Locations (50)</a>
+          <a href="<?php echo $base_path; ?>locations">Odisha (50)</a>
           <a href="<?php echo $base_path; ?>blog">Guides (128)</a>
           <a href="<?php echo $base_path; ?>contact">Contact Us</a>
           <a href="<?php echo $base_path; ?>sitemap.xml">XML Sitemap</a>
@@ -511,6 +527,29 @@ $base_path = $base_path ?? './';
                 <a href="<?php echo $base_path; ?>service/analytics-reporting" class="offcanvas-sub-link">Analytics &amp; Reporting</a>
                 <a href="<?php echo $base_path; ?>service/online-reputation" class="offcanvas-sub-link">Reputation Management (ORM)</a>
                 <a href="<?php echo $base_path; ?>service/strategy-consulting" class="offcanvas-sub-link">Strategy &amp; Consulting</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bangalore Locations (50 Areas - 40 km Radius) -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingMobileBlore">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileBlore" aria-expanded="false" aria-controls="collapseMobileBlore">
+                <i class="fa-solid fa-city me-2" style="color:var(--gold-primary);"></i> Bangalore (50 Areas &bull; 40 km)
+              </button>
+            </h2>
+            <div id="collapseMobileBlore" class="accordion-collapse collapse" aria-labelledby="headingMobileBlore" data-bs-parent="#mobileMenuAccordion">
+              <div class="accordion-body">
+                <a href="<?php echo $base_path; ?>bangalore" class="offcanvas-sub-link fw-bold" style="color:var(--gold-light);">Bangalore Hub (50 Areas)</a>
+                <a href="<?php echo $base_path; ?>bangalore/services" class="offcanvas-sub-link">Bangalore Services (30)</a>
+                <a href="<?php echo $base_path; ?>bangalore/blog" class="offcanvas-sub-link">Bangalore Blogs (48)</a>
+                <a href="<?php echo $base_path; ?>bangalore/contact" class="offcanvas-sub-link">Bangalore Office (KR Puram)</a>
+                <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="offcanvas-sub-link">Whitefield &amp; ITPL</a>
+                <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="offcanvas-sub-link">Koramangala</a>
+                <a href="<?php echo $base_path; ?>bangalore/location/indiranagar" class="offcanvas-sub-link">Indiranagar</a>
+                <a href="<?php echo $base_path; ?>bangalore/location/hsr-layout" class="offcanvas-sub-link">HSR Layout</a>
+                <a href="<?php echo $base_path; ?>bangalore/location/electronic-city" class="offcanvas-sub-link">Electronic City</a>
+                <a href="<?php echo $base_path; ?>bangalore/location/hebbal" class="offcanvas-sub-link">Hebbal &amp; Manyata</a>
               </div>
             </div>
           </div>

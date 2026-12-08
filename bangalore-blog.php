@@ -1,0 +1,126 @@
+<?php
+/**
+ * Web Optimizer - Dedicated Bangalore Blog Hub (48 Distinct Growth Guides)
+ * Clean URL: https://www.weboptimizer.in/bangalore/blog
+ * 12 Website + 12 SEO + 12 Social Media + 12 Performance & Growth
+ */
+require_once __DIR__ . '/includes/services-data.php';
+require_once __DIR__ . '/includes/bangalore-data.php';
+require_once __DIR__ . '/includes/bangalore-blogs-data.php';
+
+$region_state     = 'karnataka';
+$canonical_url    = 'https://www.weboptimizer.in/bangalore/blog';
+$page_title       = '48 Bangalore Website, SEO & Marketing Guides | Web Optimizer';
+$meta_desc        = 'Read 48 in-depth Bangalore digital growth guides covering Website UI/UX, AI SEO, Social Media Marketing, and Google Ads PPC for Bengaluru businesses.';
+$active_nav       = 'bangalore';
+$blore_sub_active = 'blog';
+
+require __DIR__ . '/includes/header.php';
+require __DIR__ . '/includes/bangalore-subnav.php';
+?>
+
+<main>
+  <section class="page-banner-section" style="padding-bottom: 40px;">
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 mx-auto text-center">
+          <nav class="banner-breadcrumb justify-content-center" aria-label="breadcrumb">
+            <a href="<?php echo $base_path; ?>"><i class="fa-solid fa-house"></i> Home</a>
+            <span class="sep">/</span>
+            <a href="<?php echo $base_path; ?>bangalore">Bangalore</a>
+            <span class="sep">/</span>
+            <span class="current">Blog Guides</span>
+          </nav>
+
+          <div class="banner-pill-badge mb-3">
+            <span class="gold-dot"></span>
+            <span>48 BANGALORE GROWTH GUIDES &bull; 12 PER MAIN SERVICE PILLAR</span>
+          </div>
+
+          <h1 class="banner-title">
+            Website, SEO, Social &amp; Performance <br>
+            <span class="gold-gradient-text">Knowledge Hub for Bangalore</span>
+          </h1>
+
+          <p class="banner-lead mx-auto" style="max-width: 780px;">
+            Actionable playbooks, pricing breakdowns, and local strategies written specifically for Bengaluru founders, clinics, builders, D2C brands, and B2B enterprises.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-wrap" style="padding-top: 10px; padding-bottom: 70px;">
+    <div class="container">
+      <div class="row align-items-center justify-content-between g-3 mb-4">
+        <div class="col-lg-4">
+          <div class="position-relative">
+            <input type="text" id="bloreBlogSearch" class="luxury-form-input w-100" placeholder="Search Bangalore blog topics (e.g. Shopify, AI SEO, Reels, Google Ads...)" style="padding-left:42px;">
+            <i class="fa-solid fa-magnifying-glass position-absolute" style="left:15px; top:50%; transform:translateY(-50%); color:var(--gold-primary);"></i>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="portfolio-filter-nav justify-content-lg-end justify-content-start m-0">
+            <button class="port-filter-btn active blore-blog-tab" data-pillar="all">All (<?php echo count($bangalore_blogs_catalog); ?>)</button>
+            <button class="port-filter-btn blore-blog-tab" data-pillar="website">Website (12)</button>
+            <button class="port-filter-btn blore-blog-tab" data-pillar="seo">SEO (12)</button>
+            <button class="port-filter-btn blore-blog-tab" data-pillar="social-media">Social Media (12)</button>
+            <button class="port-filter-btn blore-blog-tab" data-pillar="performance-growth">Performance &amp; Growth (12)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="bloreBlogGrid">
+        <?php foreach ($bangalore_blogs_catalog as $bPost): ?>
+          <div class="col-lg-4 col-md-6 blore-blog-card" data-pillar="<?php echo htmlspecialchars($bPost['pillar']); ?>" data-search="<?php echo htmlspecialchars(strtolower($bPost['title'] . ' ' . $bPost['keyword'] . ' ' . $bPost['focus_area'] . ' ' . $bPost['excerpt'])); ?>">
+            <a href="<?php echo $base_path; ?>bangalore/blog/<?php echo htmlspecialchars($bPost['slug']); ?>" class="deliverable-card h-100 d-flex flex-column justify-content-between p-4 text-decoration-none" style="background: rgba(14,21,38,0.84);">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge" style="background:rgba(212,175,55,0.14); color:var(--gold-light); border:1px solid var(--border-gold); font-size:10px;"><?php echo htmlspecialchars($bPost['category']); ?></span>
+                  <span style="font-size:11px; color:var(--text-muted);"><?php echo htmlspecialchars($bPost['read_time']); ?></span>
+                </div>
+                <h2 style="font-size:16px; color:#fff; font-weight:700; line-height:1.45; margin-bottom:8px;"><?php echo htmlspecialchars($bPost['title']); ?></h2>
+                <p style="font-size:13px; color:var(--text-muted); margin-bottom:12px;"><?php echo htmlspecialchars($bPost['excerpt']); ?></p>
+              </div>
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span style="font-size:11px; color:#94a3b8;"><i class="fa-solid fa-location-dot text-gold me-1"></i><?php echo htmlspecialchars($bPost['focus_area']); ?></span>
+                <span style="font-size:12px; color:var(--gold-light); font-weight:700;">Read Guide &rarr;</span>
+              </div>
+            </a>
+          </div>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const input = document.getElementById('bloreBlogSearch');
+  const tabs = document.querySelectorAll('.blore-blog-tab');
+  const cards = document.querySelectorAll('.blore-blog-card');
+  let activePillar = 'all';
+
+  function filterBlogs() {
+    const q = (input ? input.value : '').toLowerCase().trim();
+    cards.forEach(function(c) {
+      const p = c.getAttribute('data-pillar') || '';
+      const s = c.getAttribute('data-search') || '';
+      const ok = (activePillar === 'all' || p === activePillar) && (!q || s.indexOf(q) !== -1);
+      c.style.display = ok ? '' : 'none';
+    });
+  }
+
+  tabs.forEach(function(t) {
+    t.addEventListener('click', function() {
+      tabs.forEach(b => b.classList.remove('active'));
+      t.classList.add('active');
+      activePillar = t.getAttribute('data-pillar') || 'all';
+      filterBlogs();
+    });
+  });
+  if (input) input.addEventListener('input', filterBlogs);
+});
+</script>
+
+<?php require __DIR__ . '/includes/footer.php'; ?>

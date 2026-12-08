@@ -12,6 +12,8 @@ if (!headers_sent()) {
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
+require_once __DIR__ . '/includes/bangalore-data.php';
+require_once __DIR__ . '/includes/bangalore-blogs-data.php';
 
 $baseUrl = 'https://www.weboptimizer.in';
 
@@ -50,6 +52,28 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     <changefreq>monthly</changefreq>
   </url>
 
+  <!-- Dedicated Bangalore (Karnataka) Core Hub Pages -->
+  <url>
+    <loc><?php echo $baseUrl; ?>/bangalore</loc>
+    <priority>0.95</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc><?php echo $baseUrl; ?>/bangalore/services</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc><?php echo $baseUrl; ?>/bangalore/blog</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc><?php echo $baseUrl; ?>/bangalore/contact</loc>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
   <!-- All Services & Practice Area Clean URLs -->
   <?php foreach ($services_catalog as $s): ?>
     <url>
@@ -68,7 +92,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     </url>
   <?php endforeach; ?>
 
-  <!-- Top Hyper-Local Service + Location Clean Programmatic Landing Pages -->
+  <!-- Top Hyper-Local Service + Location Clean Programmatic Landing Pages (Odisha) -->
   <?php 
   $priority_services = [
     'website-development', 'digital-marketing', 'hospital-doctor-appointment-booking',
@@ -92,7 +116,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
   endforeach; 
   ?>
 
-  <!-- All 25 Practical Client Guides for Odisha Businesses -->
+  <!-- All Practical Client Guides for Odisha Businesses -->
   <?php foreach ($blogs_catalog as $bSlug => $bPost): ?>
     <url>
       <loc><?php echo $baseUrl . '/blog/' . $bSlug; ?></loc>
@@ -100,4 +124,45 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
       <changefreq>monthly</changefreq>
     </url>
   <?php endforeach; ?>
+
+  <!-- Bangalore: All 30 Custom Services -->
+  <?php foreach ($bangalore_services_meta as $bSvcSlug => $bSvcMeta): ?>
+    <url>
+      <loc><?php echo $baseUrl . '/bangalore/service/' . $bSvcSlug; ?></loc>
+      <priority>0.85</priority>
+      <changefreq>monthly</changefreq>
+    </url>
+  <?php endforeach; ?>
+
+  <!-- Bangalore: All 50 Service Areas (40 km Radius) -->
+  <?php foreach ($bangalore_locations as $bLocSlug => $bLocItem): ?>
+    <url>
+      <loc><?php echo $baseUrl . '/bangalore/location/' . $bLocSlug; ?></loc>
+      <priority>0.85</priority>
+      <changefreq>monthly</changefreq>
+    </url>
+  <?php endforeach; ?>
+
+  <!-- Bangalore: All 48 Dedicated Blog Guides -->
+  <?php foreach ($bangalore_blogs_catalog as $bBlogSlug => $bPost): ?>
+    <url>
+      <loc><?php echo $baseUrl . '/bangalore/blog/' . $bBlogSlug; ?></loc>
+      <priority>0.8</priority>
+      <changefreq>monthly</changefreq>
+    </url>
+  <?php endforeach; ?>
+
+  <!-- Bangalore: All 1,500 Hyper-Local Service + Area Landing Pages (30 Services x 50 Areas) -->
+  <?php foreach ($bangalore_services_meta as $bSvcSlug => $bSvcMeta):
+    foreach ($bangalore_locations as $bLocSlug => $bLocItem):
+  ?>
+    <url>
+      <loc><?php echo $baseUrl . '/bangalore/service/' . $bSvcSlug . '/' . $bLocSlug; ?></loc>
+      <priority>0.75</priority>
+      <changefreq>monthly</changefreq>
+    </url>
+  <?php
+    endforeach;
+  endforeach;
+  ?>
 </urlset>

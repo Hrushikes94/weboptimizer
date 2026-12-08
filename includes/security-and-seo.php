@@ -140,48 +140,100 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
         $slug          = $ctx['slug'] ?? '';
         $service_slug  = $ctx['service_slug'] ?? '';
         $city_slug     = $ctx['city_slug'] ?? 'bhubaneswar';
+        $is_bangalore  = (($ctx['region_state'] ?? '') === 'karnataka') || (strpos($canonical_url, '/bangalore') !== false);
 
-        // Determine GEO context
-        $city_name = $loc['name'] ?? 'Bhubaneswar';
-        $district  = $loc['district'] ?? 'Khordha';
-        $region    = $loc['region'] ?? 'Coastal Odisha';
-        $coords    = weboptimizer_get_city_coords($loc['slug'] ?? $city_slug ?: 'bhubaneswar');
-        $geo_placename = "{$city_name}, {$district}, Odisha, India";
+        // Determine GEO context (Odisha vs Bangalore / Karnataka)
+        if ($is_bangalore) {
+            $city_name       = $loc['name'] ?? 'Bengaluru';
+            $district        = $loc['district'] ?? 'Bengaluru Urban';
+            $region          = $loc['region'] ?? 'Bengaluru Metropolitan Area';
+            $coords          = [
+                'lat' => !empty($loc['lat']) ? (string)$loc['lat'] : '13.0098',
+                'lng' => !empty($loc['lng']) ? (string)$loc['lng'] : '77.7075'
+            ];
+            $geo_region_code = 'IN-KA';
+            $geo_placename   = "{$city_name}, Bengaluru, Karnataka, India";
+            $state_label     = 'Karnataka';
+            $postal_code     = !empty($loc['pincode']) ? (string)$loc['pincode'] : '560067';
+            $street_addr     = 'Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram';
+            $entity_auth     = 'Web Optimizer Bangalore | Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067 | Phone: +91 7735973818 | 100% Custom Services';
+        } else {
+            $city_name       = $loc['name'] ?? 'Bhubaneswar';
+            $district        = $loc['district'] ?? 'Khordha';
+            $region          = $loc['region'] ?? 'Coastal Odisha';
+            $coords          = weboptimizer_get_city_coords($loc['slug'] ?? $city_slug ?: 'bhubaneswar');
+            $geo_region_code = 'IN-OR';
+            $geo_placename   = "{$city_name}, {$district}, Odisha, India";
+            $state_label     = 'Odisha';
+            $postal_code     = '751001';
+            $street_addr     = 'Bhubaneswar, Odisha';
+            $entity_auth     = 'Web Optimizer | Founder: Hrushikesh Swain | Phone: +91 7735973818 | Bhubaneswar, Odisha, India | 100% Custom Services';
+        }
 
         // Determine Dynamic OG / Twitter Banner Image
-        $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-home.webp';
-        if ($post && !empty($post['image'])) {
-            $og_image = 'https://www.weboptimizer.in/' . ltrim($post['image'], '/');
-        } elseif ($service && !empty($service['slug'])) {
-            $og_image = 'https://www.weboptimizer.in/assets/images/banners/services/banner-' . $service['slug'] . '.webp';
-        } elseif ($loc && !empty($loc['slug'])) {
-            $og_image = 'https://www.weboptimizer.in/assets/images/banners/locations/banner-' . $loc['slug'] . '.webp';
-        } elseif ($active_nav === 'services') {
-            $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-services.webp';
-        } elseif ($active_nav === 'locations') {
-            $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-locations.webp';
-        } elseif ($active_nav === 'blog') {
-            $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-blog.webp';
-        } elseif ($active_nav === 'contact') {
-            $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-contact.webp';
+        if ($is_bangalore) {
+            $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-bangalore.webp';
+            if ($post && !empty($post['image'])) {
+                $og_image = 'https://www.weboptimizer.in/' . ltrim($post['image'], '/');
+            }
+        } else {
+            $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-home.webp';
+            if ($post && !empty($post['image'])) {
+                $og_image = 'https://www.weboptimizer.in/' . ltrim($post['image'], '/');
+            } elseif ($service && !empty($service['slug'])) {
+                $og_image = 'https://www.weboptimizer.in/assets/images/banners/services/banner-' . $service['slug'] . '.webp';
+            } elseif ($loc && !empty($loc['slug'])) {
+                $og_image = 'https://www.weboptimizer.in/assets/images/banners/locations/banner-' . $loc['slug'] . '.webp';
+            } elseif ($active_nav === 'services') {
+                $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-services.webp';
+            } elseif ($active_nav === 'locations') {
+                $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-locations.webp';
+            } elseif ($active_nav === 'blog') {
+                $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-blog.webp';
+            } elseif ($active_nav === 'contact') {
+                $og_image = 'https://www.weboptimizer.in/assets/images/banners/banner-contact.webp';
+            }
         }
 
         // Dynamic SEO + GEO Keywords
-        $kw_parts = [
-            'Web Optimizer',
-            'Hrushikesh Swain',
-            'Website Design in ' . $city_name,
-            'Digital Marketing Agency in ' . $city_name,
-            'Custom Quotation Billing GST Invoice Software Odisha',
-            'AI SEO & Google Maps Ranking ' . $city_name,
-            'WordPress & WooCommerce Developer Odisha',
-            $district . ' Digital Engineering'
-        ];
-        if ($service && !empty($service['title'])) {
-            array_unshift($kw_parts, $service['title'] . ' in ' . $city_name, 'Best ' . ($service['short_title'] ?? $service['title']) . ' Odisha');
-        }
-        if ($post && !empty($post['title'])) {
-            array_unshift($kw_parts, $post['title'], ($post['category'] ?? 'Business Guide') . ' Odisha');
+        if ($is_bangalore) {
+            $kw_parts = [
+                'Web Optimizer Bangalore',
+                'Website Design Company in ' . $city_name . ' Bangalore',
+                'Digital Marketing Agency in ' . $city_name . ' Bengaluru',
+                'AI SEO Agency in ' . $city_name . ' Bangalore',
+                'Social Media Marketing in ' . $city_name,
+                'Performance Marketing & Google Ads ' . $city_name . ' Bengaluru',
+                'WordPress & Shopify Developers KR Puram Bengaluru 560067'
+            ];
+            if ($service && !empty($service['blore_keywords']) && is_array($service['blore_keywords'])) {
+                foreach ($service['blore_keywords'] as $bk) {
+                    array_unshift($kw_parts, $bk);
+                }
+            }
+            if ($service && !empty($service['blore_label'])) {
+                array_unshift($kw_parts, $service['blore_label'] . ' in ' . $city_name . ', Bangalore', 'Best ' . $service['blore_label'] . ' Agency Bengaluru');
+            }
+            if ($post && !empty($post['keyword'])) {
+                array_unshift($kw_parts, $post['keyword'], $post['title']);
+            }
+        } else {
+            $kw_parts = [
+                'Web Optimizer',
+                'Hrushikesh Swain',
+                'Website Design in ' . $city_name,
+                'Digital Marketing Agency in ' . $city_name,
+                'Custom Quotation Billing GST Invoice Software Odisha',
+                'AI SEO & Google Maps Ranking ' . $city_name,
+                'WordPress & WooCommerce Developer Odisha',
+                $district . ' Digital Engineering'
+            ];
+            if ($service && !empty($service['title'])) {
+                array_unshift($kw_parts, $service['title'] . ' in ' . $city_name, 'Best ' . ($service['short_title'] ?? $service['title']) . ' Odisha');
+            }
+            if ($post && !empty($post['title'])) {
+                array_unshift($kw_parts, $post['title'], ($post['category'] ?? 'Business Guide') . ' Odisha');
+            }
         }
         $meta_keywords = implode(', ', array_unique($kw_parts));
 
@@ -194,7 +246,28 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'item' => 'https://www.weboptimizer.in/'
             ]
         ];
-        if ($service && $loc) {
+        if ($is_bangalore) {
+            $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'Bangalore', 'item' => 'https://www.weboptimizer.in/bangalore'];
+            if ($service && $loc) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => 'Bangalore Services', 'item' => 'https://www.weboptimizer.in/bangalore/services'];
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 4, 'name' => $service['blore_label'] ?? $service['short_title'] ?? $service['title'], 'item' => 'https://www.weboptimizer.in/bangalore/service/' . $service['slug']];
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 5, 'name' => $city_name . ', Bengaluru', 'item' => $canonical_url];
+            } elseif ($service) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => 'Bangalore Services', 'item' => 'https://www.weboptimizer.in/bangalore/services'];
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 4, 'name' => $service['blore_label'] ?? $service['title'], 'item' => $canonical_url];
+            } elseif ($loc) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => $city_name . ', Bengaluru', 'item' => $canonical_url];
+            } elseif ($post) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => 'Bangalore Blog', 'item' => 'https://www.weboptimizer.in/bangalore/blog'];
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 4, 'name' => $post['title'], 'item' => $canonical_url];
+            } elseif (strpos($canonical_url, '/bangalore/services') !== false) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => 'Bangalore Services', 'item' => $canonical_url];
+            } elseif (strpos($canonical_url, '/bangalore/blog') !== false) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => 'Bangalore Blog Guides', 'item' => $canonical_url];
+            } elseif (strpos($canonical_url, '/bangalore/contact') !== false) {
+                $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => 'Bangalore Office Contact', 'item' => $canonical_url];
+            }
+        } elseif ($service && $loc) {
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'Services', 'item' => 'https://www.weboptimizer.in/services'];
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => $service['short_title'] ?? $service['title'], 'item' => 'https://www.weboptimizer.in/service/' . $service['slug']];
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 4, 'name' => $city_name . ', Odisha', 'item' => $canonical_url];
@@ -208,18 +281,76 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'Business Guides', 'item' => 'https://www.weboptimizer.in/blog'];
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 3, 'name' => $post['title'], 'item' => $canonical_url];
         } elseif ($active_nav === 'services') {
-            $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'All 47 Digital Services', 'item' => $canonical_url];
+            $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'All Services', 'item' => $canonical_url];
         } elseif ($active_nav === 'locations') {
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'All 50 Odisha Service Locations', 'item' => $canonical_url];
         } elseif ($active_nav === 'blog') {
-            $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => '125 Odisha Business Guides', 'item' => $canonical_url];
+            $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'Business Guides', 'item' => $canonical_url];
         } elseif ($active_nav === 'contact') {
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'Contact Us', 'item' => $canonical_url];
         }
 
         // Build AEO FAQPage Entities for Every Page
         $faq_entities = [];
-        if ($service && !empty($service['faqs']) && is_array($service['faqs'])) {
+        if ($is_bangalore && $post && !empty($post['faqs']) && is_array($post['faqs'])) {
+            foreach ($post['faqs'] as $f) {
+                if (!empty($f['q']) && !empty($f['a'])) {
+                    $faq_entities[] = [
+                        '@type' => 'Question',
+                        'name' => $f['q'],
+                        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']]
+                    ];
+                }
+            }
+        } elseif ($is_bangalore && $service) {
+            $svc_lbl = $service['blore_label'] ?? $service['title'];
+            $area_lbl = $loc ? ($city_name . ', Bangalore') : 'Bengaluru, Karnataka';
+            $faq_entities = [
+                [
+                    '@type' => 'Question',
+                    'name' => "Which is the best {$svc_lbl} company in {$area_lbl}?",
+                    'acceptedAnswer' => [
+                        '@type' => 'Answer',
+                        'text' => "Web Optimizer delivers custom {$svc_lbl} in {$area_lbl} from our Bangalore office at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067. Call or WhatsApp +91 7735973818 for a tailored proposal."
+                    ]
+                ],
+                [
+                    '@type' => 'Question',
+                    'name' => "Where is Web Optimizer's Bangalore office located?",
+                    'acceptedAnswer' => [
+                        '@type' => 'Answer',
+                        'text' => 'Our Bangalore office is located at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram (KR Puram), Bengaluru, Karnataka 560067, serving all 50 major business areas within a 40 km radius of Bengaluru.'
+                    ]
+                ],
+                [
+                    '@type' => 'Question',
+                    'name' => "How much does {$svc_lbl} cost in {$area_lbl}?",
+                    'acceptedAnswer' => [
+                        '@type' => 'Answer',
+                        'text' => "Every engagement is 100% custom-scoped based on your deliverables, target audience, and growth timeline—with transparent milestone billing, full ownership, and zero hidden lock-in. Request a free quote via /bangalore/contact or +91 7735973818."
+                    ]
+                ]
+            ];
+        } elseif ($is_bangalore) {
+            $faq_entities = [
+                [
+                    '@type' => 'Question',
+                    'name' => "What digital services does Web Optimizer provide in {$city_name}, Bangalore?",
+                    'acceptedAnswer' => [
+                        '@type' => 'Answer',
+                        'text' => "Web Optimizer provides 30 specialized custom services across 4 main pillars in {$city_name} and all 50 Bangalore areas (40 km radius): (1) Website & UI/UX Engineering (WordPress, Shopify, E-Commerce, Custom Web Apps, API Integrations, Maintenance), (2) SEO & AI SEO (Local SEO, Technical SEO, Audits, Link Building, Content Writing), (3) Social Media Marketing (Facebook, Instagram, LinkedIn, YouTube, Influencers), and (4) Performance & Growth Marketing (Google Ads PPC, Paid Social, Lead Gen, SEM, Affiliate & Email Marketing)."
+                    ]
+                ],
+                [
+                    '@type' => 'Question',
+                    'name' => 'Where is Web Optimizer located in Bengaluru?',
+                    'acceptedAnswer' => [
+                        '@type' => 'Answer',
+                        'text' => 'Visit or consult our Bangalore office at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067, or call/WhatsApp +91 7735973818.'
+                    ]
+                ]
+            ];
+        } elseif ($service && !empty($service['faqs']) && is_array($service['faqs'])) {
             foreach ($service['faqs'] as $f) {
                 $q = $f['q'] ?? '';
                 $a = $f['a'] ?? '';
@@ -276,10 +407,10 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             $faq_entities = [
                 [
                     '@type' => 'Question',
-                    'name' => 'What services does Web Optimizer provide in Bhubaneswar and across Odisha?',
+                    'name' => 'What services does Web Optimizer provide in Bhubaneswar, Odisha and Bengaluru, Karnataka?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'Web Optimizer delivers 47 specialized digital capabilities across all 50 cities in Odisha, including Custom Quotation, Billing & GST Invoice Software, Custom Web & Mobile Applications, WordPress & WooCommerce Engineering, Shopify Stores, AI SEO, Google Maps Ranking, Google & Meta Ads, Brand Identity, and Official WhatsApp Automation.'
+                        'text' => 'Web Optimizer delivers custom website design & UI/UX, WordPress, Shopify, E-Commerce, Custom Web & Mobile Applications, Quotation & GST Billing Apps, AI SEO, Local SEO, Social Media Marketing, and Google & Meta Performance Marketing across all 50 cities in Odisha and all 50 areas within 40 km of Bengaluru.'
                     ]
                 ],
                 [
@@ -294,13 +425,16 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
         }
 
         // Build Complete @graph JSON-LD (SEO + GEO + AEO)
+        $org_id = $is_bangalore ? 'https://www.weboptimizer.in/bangalore#organization' : 'https://www.weboptimizer.in/#organization';
         $graph = [
             [
                 '@type' => ['ProfessionalService', 'LocalBusiness', 'SoftwareCompany'],
-                '@id' => 'https://www.weboptimizer.in/#organization',
-                'name' => 'Web Optimizer',
-                'alternateName' => 'Web Optimizer Digital Engineering & Software Agency Odisha',
-                'url' => 'https://www.weboptimizer.in/',
+                '@id' => $org_id,
+                'name' => $is_bangalore ? 'Web Optimizer — Bangalore' : 'Web Optimizer',
+                'alternateName' => $is_bangalore
+                    ? 'Web Optimizer Website Design, AI SEO & Digital Marketing Agency Bengaluru'
+                    : 'Web Optimizer Digital Engineering & Software Agency Odisha',
+                'url' => $is_bangalore ? 'https://www.weboptimizer.in/bangalore' : 'https://www.weboptimizer.in/',
                 'logo' => 'https://www.weboptimizer.in/assets/images/weboptimizer-logo.webp',
                 'image' => $og_image,
                 'description' => $meta_desc,
@@ -309,9 +443,10 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'priceRange' => '$$',
                 'address' => [
                     '@type' => 'PostalAddress',
-                    'addressLocality' => $city_name,
-                    'addressRegion' => 'Odisha',
-                    'postalCode' => '751001',
+                    'streetAddress' => $street_addr,
+                    'addressLocality' => $is_bangalore ? 'Bengaluru' : $city_name,
+                    'addressRegion' => $state_label,
+                    'postalCode' => $postal_code,
                     'addressCountry' => 'IN'
                 ],
                 'geo' => [
@@ -340,11 +475,17 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'jobTitle' => 'Founder & Senior Web Developer',
                     'url' => 'https://www.linkedin.com/in/hrushikesh-swain-a34503211/'
                 ],
-                'areaServed' => [
-                    '@type' => 'State',
-                    'name' => 'Odisha, India'
-                ],
-                'knowsAbout' => [
+                'areaServed' => $is_bangalore
+                    ? ['@type' => 'City', 'name' => 'Bengaluru, Karnataka, India']
+                    : ['@type' => 'State', 'name' => 'Odisha, India'],
+                'knowsAbout' => $is_bangalore ? [
+                    'Website – UI/UX & Custom Web Application Development in Bangalore',
+                    'WordPress, E-Commerce & Shopify Website Development in Bengaluru',
+                    'API Integrations & Website Maintenance AMC Service',
+                    'AI SEO, Local SEO, Technical SEO, SEO Audit, On-Page, Off-Page & Link Building in Bangalore',
+                    'Social Media Marketing (Facebook, Instagram, LinkedIn, YouTube & Influencer Marketing)',
+                    'Performance Marketing, Google Ads PPC, Paid Social Media, Lead Generation, SEM, Content, Affiliate & Email Marketing'
+                ] : [
                     'Custom Website Design & UI/UX Engineering Service',
                     'Full-Funnel Digital Marketing Service',
                     'Hospital & Doctor Appointment Booking with Online Payment Service',
@@ -365,7 +506,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'url' => 'https://www.weboptimizer.in/',
                 'name' => 'Web Optimizer',
                 'inLanguage' => 'en-IN',
-                'publisher' => ['@id' => 'https://www.weboptimizer.in/#organization']
+                'publisher' => ['@id' => $org_id]
             ],
             [
                 '@type' => 'WebPage',
@@ -375,7 +516,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'description' => $meta_desc,
                 'inLanguage' => 'en-IN',
                 'isPartOf' => ['@id' => 'https://www.weboptimizer.in/#website'],
-                'about' => ['@id' => 'https://www.weboptimizer.in/#organization'],
+                'about' => ['@id' => $org_id],
                 'primaryImageOfPage' => [
                     '@type' => 'ImageObject',
                     'url' => $og_image
@@ -399,16 +540,19 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
 
         // Add Service + HowTo Schema on Service & Service+Location pages
         if ($service) {
+            $svc_title_display = $is_bangalore ? ($service['blore_label'] ?? $service['title']) : $service['title'];
             $service_node = [
                 '@type' => 'Service',
                 '@id' => $canonical_url . '#service-entity',
-                'name' => $service['title'] . ($loc ? ' in ' . $city_name . ', Odisha' : ''),
-                'serviceType' => $service['short_title'] ?? $service['title'],
+                'name' => $svc_title_display . ($loc ? (' in ' . $city_name . ', ' . ($is_bangalore ? 'Bangalore' : 'Odisha')) : ($is_bangalore ? ' in Bangalore' : '')),
+                'serviceType' => $svc_title_display,
                 'description' => $meta_desc,
-                'provider' => ['@id' => 'https://www.weboptimizer.in/#organization'],
+                'provider' => ['@id' => $org_id],
                 'areaServed' => [
-                    '@type' => $loc ? 'City' : 'State',
-                    'name' => $loc ? ($city_name . ', Odisha, India') : 'Odisha, India'
+                    '@type' => ($loc || $is_bangalore) ? 'City' : 'State',
+                    'name' => $loc
+                        ? ($city_name . ', ' . ($is_bangalore ? 'Bengaluru, Karnataka, India' : 'Odisha, India'))
+                        : ($is_bangalore ? 'Bengaluru, Karnataka, India' : 'Odisha, India')
                 ]
             ];
             $graph[] = $service_node;
@@ -427,11 +571,30 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 $graph[] = [
                     '@type' => 'HowTo',
                     '@id' => $canonical_url . '#howto',
-                    'name' => 'How Web Optimizer Delivers ' . ($service['short_title'] ?? $service['title']),
+                    'name' => 'How Web Optimizer Delivers ' . $svc_title_display . ($is_bangalore ? ' in Bangalore' : ''),
                     'description' => $service['tagline'] ?? $meta_desc,
                     'step' => $steps
                 ];
             }
+        }
+
+        // Add BlogPosting Schema on Blog Article Pages
+        if ($post) {
+            $graph[] = [
+                '@type' => 'BlogPosting',
+                '@id' => $canonical_url . '#article',
+                'headline' => $post['title'] ?? $page_title,
+                'description' => $meta_desc,
+                'image' => $og_image,
+                'datePublished' => $post['date'] ?? date('Y-m-d'),
+                'dateModified' => $post['date'] ?? date('Y-m-d'),
+                'author' => [
+                    '@type' => 'Person',
+                    'name' => 'Hrushikesh Swain'
+                ],
+                'publisher' => ['@id' => $org_id],
+                'mainEntityOfPage' => ['@id' => $canonical_url . '#webpage']
+            ];
         }
 
         $json_ld = json_encode([
@@ -459,7 +622,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
   <meta name="language" content="en-IN">
 
   <!-- GEO (Geo-Targeting & Local Search Precision) Meta Directives -->
-  <meta name="geo.region" content="IN-OR">
+  <meta name="geo.region" content="<?php echo htmlspecialchars($geo_region_code); ?>">
   <meta name="geo.placename" content="<?php echo htmlspecialchars($geo_placename); ?>">
   <meta name="geo.position" content="<?php echo htmlspecialchars($coords['lat'] . ';' . $coords['lng']); ?>">
   <meta name="ICBM" content="<?php echo htmlspecialchars($coords['lat'] . ', ' . $coords['lng']); ?>">
@@ -468,7 +631,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
 
   <!-- AEO (Answer Engine Optimization & AI Search Summary) Meta Directives -->
   <meta name="ai-content-summary" content="<?php echo htmlspecialchars($meta_desc); ?>">
-  <meta name="entity-authority" content="Web Optimizer | Founder: Hrushikesh Swain | Phone: +91 7735973818 | Bhubaneswar, Odisha, India | 100% Custom Services">
+  <meta name="entity-authority" content="<?php echo htmlspecialchars($entity_auth); ?>">
   <meta name="llms-txt" content="https://www.weboptimizer.in/llms.txt">
   <meta name="llms-full-txt" content="https://www.weboptimizer.in/llms-full.txt">
   <link rel="llms" href="https://www.weboptimizer.in/llms.txt" type="text/plain" title="Web Optimizer LLMs.txt AI Index">
