@@ -235,12 +235,11 @@ $base_path = $base_path ?? './';
             <span style="font-size:11px; background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:3px 10px; border-radius:999px; font-weight:600;">99.8% CWV Speed</span>
             <span style="font-size:11px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); color:#38bdf8; padding:3px 10px; border-radius:999px; font-weight:600;">50 Odisha Cities</span>
           </div>
-          <div class="wo-social-row" aria-label="Social Media Links">
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Connect on LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <div class="wo-social-row" aria-label="Official Web Optimizer Social Media Links">
+            <a href="https://www.instagram.com/weboptimizer.in/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow Web Optimizer on Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=100065147613556" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow Web Optimizer on Facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/@weboptimizer-in" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Subscribe to Web Optimizer on YouTube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
             <a href="https://wa.me/917735973818" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Chat on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow on Facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow on Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Subscribe on YouTube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
             <a href="mailto:info@weboptimizer.in" class="wo-social-btn" title="Email Web Optimizer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
           </div>
         </div>

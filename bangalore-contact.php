@@ -96,6 +96,15 @@ require __DIR__ . '/includes/bangalore-subnav.php';
               </a>
             </div>
 
+            <div class="mt-3 pt-3 border-top border-secondary border-opacity-25">
+              <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.8px; color:var(--gold-primary); font-weight:700; margin-bottom:8px;">Follow Web Optimizer</div>
+              <div class="wo-social-row" style="margin-top:0;">
+                <a href="https://www.instagram.com/weboptimizer.in/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Instagram @weboptimizer.in" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100065147613556" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Facebook Page" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@weboptimizer-in" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="YouTube @weboptimizer-in" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+
             <div class="mt-4">
               <iframe title="Web Optimizer Bangalore Office Google Map - Lemon Leaf Layout, Kodigehalli, KR Puram, Bengaluru 560067"
                       src="<?php echo htmlspecialchars($bangalore_office['maps_embed_url']); ?>"

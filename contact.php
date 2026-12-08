@@ -222,6 +222,15 @@ require __DIR__ . '/includes/header.php';
               </div>
             </div>
 
+            <div class="mt-3 pt-3 border-top border-secondary border-opacity-25">
+              <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.8px; color:var(--gold-primary); font-weight:700; margin-bottom:8px;">Follow Web Optimizer</div>
+              <div class="wo-social-row" style="margin-top:0;">
+                <a href="https://www.instagram.com/weboptimizer.in/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Instagram @weboptimizer.in" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100065147613556" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Facebook Page" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@weboptimizer-in" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="YouTube @weboptimizer-in" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+
             <div class="mt-4 p-3 rounded-3" style="background: rgba(212, 175, 55, 0.07); border: 1px solid var(--border-gold);">
               <div style="font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-primary); font-weight: 700; margin-bottom: 8px;">
                 <i class="fa-solid fa-certificate me-1"></i> Executive Engagement Standards

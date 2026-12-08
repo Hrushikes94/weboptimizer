@@ -474,6 +474,11 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'name' => 'Web Optimizer',
                     'url' => 'https://www.weboptimizer.in/'
                 ],
+                'sameAs' => [
+                    'https://www.instagram.com/weboptimizer.in/',
+                    'https://www.facebook.com/profile.php?id=100065147613556',
+                    'https://www.youtube.com/@weboptimizer-in'
+                ],
                 'areaServed' => $is_bangalore
                     ? ['@type' => 'City', 'name' => 'Bengaluru, Karnataka, India']
                     : ['@type' => 'State', 'name' => 'Odisha, India'],

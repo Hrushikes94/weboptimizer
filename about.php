@@ -47,6 +47,11 @@ require __DIR__ . '/includes/header.php';
       "@type": "Brand",
       "name": "Web Optimizer"
     },
+    "sameAs": [
+      "https://www.instagram.com/weboptimizer.in/",
+      "https://www.facebook.com/profile.php?id=100065147613556",
+      "https://www.youtube.com/@weboptimizer-in"
+    ],
     "telephone": "+91 7735973818",
     "email": "info@weboptimizer.in",
     "address": {
