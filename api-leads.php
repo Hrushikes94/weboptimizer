@@ -74,8 +74,194 @@ if (!is_array($json_in)) {
 
 $action = $_GET['action'] ?? $_POST['action'] ?? ($json_in['action'] ?? 'list');
 $pin    = $_SERVER['HTTP_X_ADMIN_PIN'] ?? $_GET['pin'] ?? $_POST['pin'] ?? ($json_in['pin'] ?? '');
+$pdo    = wo_get_pdo();
 
-if (!hash_equals($expected_pin, (string)$pin)) {
+// =========================================================================
+// PUBLIC AUTH RECOVERY ENDPOINTS: FORGOT PASSCODE WITH 6-DIGIT EMAIL OTP
+// Strictly restricted to authorized owner emails (weboptimizer.in@gmail.com / info@weboptimizer.in)
+// =========================================================================
+$authorized_admin_emails = ['weboptimizer.in@gmail.com', 'info@weboptimizer.in'];
+
+if ($action === 'request_otp') {
+    if ($method !== 'POST') {
+        http_response_code(405);
+        echo json_encode(['status' => 'error', 'message' => 'POST method required.']);
+        exit;
+    }
+    if ($pdo === null) {
+        http_response_code(503);
+        echo json_encode(['status' => 'error', 'message' => 'MySQL database is required for OTP password reset.']);
+        exit;
+    }
+
+    $req_email = strtolower(trim((string)($json_in['email'] ?? '')));
+    if (!in_array($req_email, $authorized_admin_emails, true)) {
+        http_response_code(403);
+        echo json_encode([
+            'status'  => 'error',
+            'message' => 'This email is not registered as an Admin email for Web Optimizer CRM.'
+        ]);
+        exit;
+    }
+
+    try {
+        $row = wo_ensure_admin_auth_row($pdo);
+
+        // Enforce 60-second cooldown between OTP emails
+        if (!empty($row['last_otp_sent_at'])) {
+            $stmtWait = $pdo->query('SELECT TIMESTAMPDIFF(SECOND, `last_otp_sent_at`, NOW()) AS elapsed FROM `wo_admin_auth` WHERE `id` = 1 LIMIT 1');
+            $elapsed = (int)($stmtWait->fetchColumn() ?? 999);
+            if ($elapsed >= 0 && $elapsed < 60) {
+                $remaining = 60 - $elapsed;
+                http_response_code(429);
+                echo json_encode([
+                    'status'  => 'error',
+                    'message' => "Please wait {$remaining} seconds before requesting a new OTP."
+                ]);
+                exit;
+            }
+        }
+
+        $otp = str_pad((string)random_int(0, 999999), 6, '0', STR_PAD_LEFT);
+        $otp_hash = hash('sha256', $otp);
+
+        $upd = $pdo->prepare("
+            UPDATE `wo_admin_auth`
+            SET `otp_hash` = :otp_hash,
+                `otp_expires_at` = DATE_ADD(NOW(), INTERVAL 10 MINUTE),
+                `otp_attempts` = 0,
+                `last_otp_sent_at` = NOW()
+            WHERE `id` = 1
+        ");
+        $upd->execute([':otp_hash' => $otp_hash]);
+
+        $subject = "[Web Optimizer CRM] Passcode Reset OTP: {$otp}";
+        $headers  = "From: Web Optimizer Security <noreply@api.weboptimizer.in>\r\n";
+        $headers .= "Reply-To: info@weboptimizer.in\r\n";
+        $headers .= "MIME-Version: 1.0\r\n";
+        $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
+
+        $body  = "==========================================================\n";
+        $body .= "WEB OPTIMIZER LEAD CRM - PASSCODE RESET OTP\n";
+        $body .= "==========================================================\n\n";
+        $body .= "Your 6-Digit Verification OTP is:  {$otp}\n\n";
+        $body .= "This OTP is valid for 10 minutes.\n";
+        $body .= "Requested Email : {$req_email}\n";
+        $body .= "Request IP      : " . ($_SERVER['REMOTE_ADDR'] ?? 'Unknown') . "\n";
+        $body .= "Timestamp       : " . date('Y-m-d H:i:s P') . "\n\n";
+        $body .= "If you did not request a passcode reset, you can safely ignore this email.\n";
+        $body .= "==========================================================\n";
+
+        $sent1 = @mail('weboptimizer.in@gmail.com', $subject, $body, $headers);
+        $sent2 = @mail('info@weboptimizer.in', $subject, $body, $headers);
+
+        if (!$sent1 && !$sent2) {
+            http_response_code(500);
+            echo json_encode([
+                'status'  => 'error',
+                'message' => 'Could not send OTP email from server right now. Please try again.'
+            ]);
+            exit;
+        }
+
+        echo json_encode([
+            'status'  => 'success',
+            'message' => 'A 6-digit OTP has been sent to weboptimizer.in@gmail.com & info@weboptimizer.in (valid for 10 minutes). Please check Inbox & Spam.'
+        ]);
+        exit;
+    } catch (Throwable $e) {
+        http_response_code(500);
+        echo json_encode(['status' => 'error', 'message' => 'Unable to generate OTP right now.']);
+        exit;
+    }
+}
+
+if ($action === 'reset_pin_with_otp') {
+    if ($method !== 'POST') {
+        http_response_code(405);
+        echo json_encode(['status' => 'error', 'message' => 'POST method required.']);
+        exit;
+    }
+    if ($pdo === null) {
+        http_response_code(503);
+        echo json_encode(['status' => 'error', 'message' => 'MySQL database is required for OTP password reset.']);
+        exit;
+    }
+
+    $otp_in  = preg_replace('/\D+/', '', (string)($json_in['otp'] ?? ''));
+    $new_pin = trim((string)($json_in['new_pin'] ?? ''));
+
+    if (strlen($otp_in) !== 6) {
+        http_response_code(400);
+        echo json_encode(['status' => 'error', 'message' => 'Please enter the 6-digit OTP sent to your email.']);
+        exit;
+    }
+    if (strlen($new_pin) < 6 || strlen($new_pin) > 64) {
+        http_response_code(400);
+        echo json_encode(['status' => 'error', 'message' => 'New passcode must be between 6 and 64 characters.']);
+        exit;
+    }
+
+    try {
+        $stmt = $pdo->query("
+            SELECT `otp_hash`, `otp_attempts`,
+                   (`otp_expires_at` IS NOT NULL AND `otp_expires_at` >= NOW()) AS otp_valid_time
+            FROM `wo_admin_auth`
+            WHERE `id` = 1
+            LIMIT 1
+        ");
+        $row = $stmt->fetch();
+
+        if (!$row || empty($row['otp_hash']) || empty($row['otp_valid_time'])) {
+            http_response_code(400);
+            echo json_encode(['status' => 'error', 'message' => 'OTP has expired or was not requested. Please request a new OTP.']);
+            exit;
+        }
+
+        if ((int)$row['otp_attempts'] >= 5) {
+            $pdo->exec('UPDATE `wo_admin_auth` SET `otp_hash` = NULL, `otp_expires_at` = NULL WHERE `id` = 1');
+            http_response_code(429);
+            echo json_encode(['status' => 'error', 'message' => 'Too many invalid OTP attempts. Please request a fresh OTP.']);
+            exit;
+        }
+
+        $input_hash = hash('sha256', $otp_in);
+        if (!hash_equals((string)$row['otp_hash'], $input_hash)) {
+            $pdo->exec('UPDATE `wo_admin_auth` SET `otp_attempts` = `otp_attempts` + 1 WHERE `id` = 1');
+            $left = max(0, 4 - (int)$row['otp_attempts']);
+            http_response_code(400);
+            echo json_encode(['status' => 'error', 'message' => "Incorrect OTP. {$left} attempt(s) remaining."]);
+            exit;
+        }
+
+        $new_hash = password_hash($new_pin, PASSWORD_DEFAULT);
+        $upd = $pdo->prepare("
+            UPDATE `wo_admin_auth`
+            SET `pin_hash` = :pin_hash,
+                `otp_hash` = NULL,
+                `otp_expires_at` = NULL,
+                `otp_attempts` = 0,
+                `updated_at` = NOW()
+            WHERE `id` = 1
+        ");
+        $upd->execute([':pin_hash' => $new_hash]);
+
+        echo json_encode([
+            'status'  => 'success',
+            'message' => 'Passcode updated successfully! You can now sign in with your new passcode.'
+        ]);
+        exit;
+    } catch (Throwable $e) {
+        http_response_code(500);
+        echo json_encode(['status' => 'error', 'message' => 'Failed to reset passcode. Please try again.']);
+        exit;
+    }
+}
+
+// =========================================================================
+// AUTHENTICATION GUARD FOR ALL DASHBOARD DATA ENDPOINTS
+// =========================================================================
+if (!wo_verify_dashboard_pin($pdo, (string)$pin)) {
     http_response_code(401);
     echo json_encode([
         'status'  => 'error',
@@ -85,13 +271,31 @@ if (!hash_equals($expected_pin, (string)$pin)) {
 }
 
 $allowed_statuses = ['New', 'Contacted', 'Proposal Sent', 'Negotiation', 'Won', 'Lost'];
-$pdo = wo_get_pdo();
 
 // =========================================================================
-// MODE A: MYSQL / MARIADB SERVER DATABASE (`wo_leads` table)
+// MODE A: MYSQL / MARIADB SERVER DATABASE (`wo_leads` & `wo_admin_auth`)
 // =========================================================================
 if ($pdo !== null) {
     try {
+        if ($action === 'change_pin') {
+            if ($method !== 'POST') {
+                http_response_code(405);
+                echo json_encode(['status' => 'error', 'message' => 'POST method required.']);
+                exit;
+            }
+            $new_pin = trim((string)($json_in['new_pin'] ?? ''));
+            if (strlen($new_pin) < 6 || strlen($new_pin) > 64) {
+                http_response_code(400);
+                echo json_encode(['status' => 'error', 'message' => 'New passcode must be between 6 and 64 characters.']);
+                exit;
+            }
+            wo_ensure_admin_auth_row($pdo);
+            $upd = $pdo->prepare('UPDATE `wo_admin_auth` SET `pin_hash` = :pin_hash, `updated_at` = NOW() WHERE `id` = 1');
+            $upd->execute([':pin_hash' => password_hash($new_pin, PASSWORD_DEFAULT)]);
+            echo json_encode(['status' => 'success', 'mode' => 'mysql', 'message' => 'Passcode changed successfully!']);
+            exit;
+        }
+
         if ($action === 'list') {
             $stmt = $pdo->query("
                 SELECT `ref_id`, `created_at`, `updated_at`, `name`, `phone`, `email`,

@@ -5,3 +5,4 @@ Thumbs.db
 .env
 includes/db-config.local.php
 data/leads.json
+hostinger-api-upload.zip

@@ -626,20 +626,71 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
       <p class="lock-sub">Private executive dashboard to view incoming enquiries, track follow-ups, and upgrade lead statuses.</p>
 
       <div id="lockError" style="display:none; background:rgba(244,63,94,0.14); border:1px solid #f43f5e; color:#fda4af; border-radius:10px; padding:10px 12px; font-size:12.5px; margin-bottom:14px;"></div>
+      <div id="lockSuccess" style="display:none; background:rgba(16,185,129,0.14); border:1px solid #10b981; color:#6ee7b7; border-radius:10px; padding:10px 12px; font-size:12.5px; margin-bottom:14px;"></div>
 
+      <!-- LOGIN PANEL -->
       <form id="unlockForm" onsubmit="unlockDashboard(event)">
         <div style="margin-bottom: 14px;">
           <label for="dashPinInput" class="field-label">Admin Passcode *</label>
-          <input type="password" id="dashPinInput" class="ctrl-input" placeholder="Enter dashboard passcode (Default: WO2026)" required autocomplete="current-password">
+          <input type="password" id="dashPinInput" class="ctrl-input" placeholder="Enter your dashboard passcode" required autocomplete="current-password">
         </div>
         <div style="margin-bottom: 18px;">
-          <label for="lockServerApiInput" class="field-label">PHP + MySQL Server URL (Leave blank if on same server)</label>
-          <input type="url" id="lockServerApiInput" class="ctrl-input" placeholder="e.g. https://api.weboptimizer.in (optional)">
+          <label for="lockServerApiInput" class="field-label">PHP + MySQL Server URL</label>
+          <input type="url" id="lockServerApiInput" class="ctrl-input" placeholder="https://api.weboptimizer.in">
         </div>
         <button type="submit" id="unlockBtn" class="btn-gold" style="width:100%;">
           <i class="fa-solid fa-unlock-keyhole"></i> Open Lead Dashboard
         </button>
+        <div style="text-align:center; margin-top:12px;">
+          <button type="button" onclick="showForgotPinPanel()" style="background:none; border:none; color:var(--gold-light); font-size:12.5px; font-weight:600; cursor:pointer; text-decoration:underline;">
+            <i class="fa-solid fa-key"></i> Forgot Passcode? Reset via Email OTP
+          </button>
+        </div>
       </form>
+
+      <!-- FORGOT PASSCODE (2-STEP EMAIL OTP VERIFICATION PANEL) -->
+      <div id="forgotPinPanel" style="display:none;">
+        <div id="otpStep1Box">
+          <p style="font-size:12.5px; color:#cbd5e1; margin-bottom:12px;">
+            Enter your registered Admin Email to receive a <strong>6-digit verification OTP</strong> (valid for 10 minutes).
+          </p>
+          <form onsubmit="requestResetOtp(event)">
+            <div style="margin-bottom:14px;">
+              <label for="otpAdminEmail" class="field-label">Registered Admin Email *</label>
+              <input type="email" id="otpAdminEmail" class="ctrl-input" placeholder="weboptimizer.in@gmail.com" value="weboptimizer.in@gmail.com" required>
+            </div>
+            <button type="submit" id="sendOtpBtn" class="btn-gold" style="width:100%;">
+              <i class="fa-solid fa-paper-plane"></i> Send 6-Digit OTP to Email
+            </button>
+          </form>
+        </div>
+
+        <div id="otpStep2Box" style="display:none; margin-top:14px; padding-top:14px; border-top:1px solid var(--border-subtle);">
+          <form onsubmit="verifyOtpAndResetPin(event)">
+            <div style="margin-bottom:12px;">
+              <label for="otpCodeInput" class="field-label">Enter 6-Digit Email OTP *</label>
+              <input type="text" id="otpCodeInput" class="ctrl-input" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="e.g. 482910" required style="letter-spacing:4px; font-weight:700; font-family:'JetBrains Mono', monospace; text-align:center; font-size:16px;">
+            </div>
+            <div style="margin-bottom:12px;">
+              <label for="otpNewPinInput" class="field-label">New Passcode (Min 6 characters) *</label>
+              <input type="password" id="otpNewPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Enter new strong passcode" required>
+            </div>
+            <div style="margin-bottom:14px;">
+              <label for="otpConfirmPinInput" class="field-label">Confirm New Passcode *</label>
+              <input type="password" id="otpConfirmPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Re-enter new passcode" required>
+            </div>
+            <button type="submit" id="verifyOtpBtn" class="btn-gold" style="width:100%;">
+              <i class="fa-solid fa-circle-check"></i> Verify OTP &amp; Update Passcode
+            </button>
+          </form>
+        </div>
+
+        <div style="text-align:center; margin-top:12px;">
+          <button type="button" onclick="showLoginPanel()" style="background:none; border:none; color:var(--text-muted); font-size:12.5px; font-weight:600; cursor:pointer;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Sign In
+          </button>
+        </div>
+      </div>
 
       <div style="margin-top: 16px; display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--text-muted);">
         <a href="<?php echo htmlspecialchars($home_url); ?>" style="color:var(--gold-light); text-decoration:none;"><i class="fa-solid fa-arrow-left"></i> Back to Website</a>
@@ -669,6 +720,9 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
         </button>
         <button type="button" class="btn-ghost" onclick="exportLeadsCsv()">
           <i class="fa-solid fa-file-csv"></i> Export CSV
+        </button>
+        <button type="button" class="btn-ghost" onclick="openChangePinModal()">
+          <i class="fa-solid fa-key"></i> Passcode
         </button>
         <button type="button" class="btn-ghost" onclick="openSetupModal()">
           <i class="fa-solid fa-database"></i> Server DB Setup
@@ -944,6 +998,30 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
         </div>
         <pre id="sqlSchemaBlock" class="code-pre"></pre>
       </details>
+    </div>
+  </div>
+
+  <!-- MODAL 4: CHANGE DASHBOARD PASSCODE -->
+  <div id="changePinModal" class="modal-backdrop-wo" role="dialog" aria-modal="true" aria-labelledby="changePinTitle">
+    <div class="modal-box" style="max-width:440px;">
+      <div class="modal-head">
+        <h3 id="changePinTitle"><i class="fa-solid fa-key" style="color:var(--gold); margin-right:6px;"></i> Change Admin Passcode</h3>
+        <button type="button" class="icon-btn" onclick="closeModal('changePinModal')"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="changePinForm" onsubmit="submitChangePin(event)">
+        <div style="margin-bottom:12px;">
+          <label class="field-label" for="newPinInput">New Passcode (Min 6 characters) *</label>
+          <input type="password" id="newPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Enter new strong passcode" required>
+        </div>
+        <div style="margin-bottom:16px;">
+          <label class="field-label" for="confirmNewPinInput">Confirm New Passcode *</label>
+          <input type="password" id="confirmNewPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Re-enter new passcode" required>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn-ghost" onclick="closeModal('changePinModal')">Cancel</button>
+          <button type="submit" id="saveNewPinBtn" class="btn-gold"><i class="fa-solid fa-check"></i> Update Passcode</button>
+        </div>
+      </form>
     </div>
   </div>
 
@@ -1512,6 +1590,185 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
 
     function closeModal(id) {
       document.getElementById(id).classList.remove('open');
+    }
+
+    // =========================================================================
+    // FORGOT PASSCODE (6-DIGIT EMAIL OTP VERIFICATION) & CHANGE PASSCODE
+    // =========================================================================
+    let otpCooldownTimer = null;
+
+    function clearLockAlerts() {
+      const errEl = document.getElementById('lockError');
+      const okEl = document.getElementById('lockSuccess');
+      if (errEl) { errEl.style.display = 'none'; errEl.textContent = ''; }
+      if (okEl) { okEl.style.display = 'none'; okEl.textContent = ''; }
+    }
+
+    function showLockAlert(type, msg) {
+      clearLockAlerts();
+      const target = document.getElementById(type === 'success' ? 'lockSuccess' : 'lockError');
+      if (target) {
+        target.textContent = msg;
+        target.style.display = 'block';
+      }
+    }
+
+    function showForgotPinPanel() {
+      clearLockAlerts();
+      document.getElementById('unlockForm').style.display = 'none';
+      document.getElementById('forgotPinPanel').style.display = 'block';
+    }
+
+    function showLoginPanel(successMsg) {
+      clearLockAlerts();
+      document.getElementById('forgotPinPanel').style.display = 'none';
+      document.getElementById('unlockForm').style.display = 'block';
+      if (successMsg) showLockAlert('success', successMsg);
+    }
+
+    function startOtpCooldown(seconds) {
+      const btn = document.getElementById('sendOtpBtn');
+      if (!btn) return;
+      let left = seconds;
+      clearInterval(otpCooldownTimer);
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-clock"></i> Resend OTP in ' + left + 's';
+      otpCooldownTimer = setInterval(function() {
+        left--;
+        if (left <= 0) {
+          clearInterval(otpCooldownTimer);
+          btn.disabled = false;
+          btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Resend 6-Digit OTP';
+        } else {
+          btn.innerHTML = '<i class="fa-solid fa-clock"></i> Resend OTP in ' + left + 's';
+        }
+      }, 1000);
+    }
+
+    async function requestResetOtp(e) {
+      if (e) e.preventDefault();
+      clearLockAlerts();
+      const email = (document.getElementById('otpAdminEmail').value || '').trim().toLowerCase();
+      const serverVal = (document.getElementById('lockServerApiInput').value || '').trim();
+      if (serverVal) localStorage.setItem(SERVER_API_KEY, serverVal);
+
+      const btn = document.getElementById('sendOtpBtn');
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Sending OTP...';
+
+      try {
+        const res = await fetch(getPhpApiUrl(), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'request_otp', email: email })
+        });
+        const data = await res.json();
+        if (!res.ok || !data || data.status !== 'success') {
+          btn.disabled = false;
+          btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send 6-Digit OTP to Email';
+          showLockAlert('error', (data && data.message) || 'Could not send OTP. Please check your registered Admin email.');
+          return;
+        }
+        showLockAlert('success', data.message || '6-digit OTP sent to your Admin email!');
+        document.getElementById('otpStep2Box').style.display = 'block';
+        document.getElementById('otpCodeInput').focus();
+        startOtpCooldown(60);
+      } catch (err) {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send 6-Digit OTP to Email';
+        showLockAlert('error', 'Could not connect to server API (' + getPhpApiUrl() + ').');
+      }
+    }
+
+    async function verifyOtpAndResetPin(e) {
+      if (e) e.preventDefault();
+      clearLockAlerts();
+      const otp = (document.getElementById('otpCodeInput').value || '').replace(/\D+/g, '');
+      const newPin = (document.getElementById('otpNewPinInput').value || '').trim();
+      const confirmPin = (document.getElementById('otpConfirmPinInput').value || '').trim();
+
+      if (otp.length !== 6) {
+        showLockAlert('error', 'Please enter the exact 6-digit OTP from your email.');
+        return;
+      }
+      if (newPin.length < 6) {
+        showLockAlert('error', 'New passcode must be at least 6 characters.');
+        return;
+      }
+      if (newPin !== confirmPin) {
+        showLockAlert('error', 'New passcode and Confirm passcode do not match.');
+        return;
+      }
+
+      const btn = document.getElementById('verifyOtpBtn');
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Verifying OTP...';
+
+      try {
+        const res = await fetch(getPhpApiUrl(), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'reset_pin_with_otp', otp: otp, new_pin: newPin })
+        });
+        const data = await res.json();
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Verify OTP & Update Passcode';
+
+        if (!res.ok || !data || data.status !== 'success') {
+          showLockAlert('error', (data && data.message) || 'Invalid or expired OTP.');
+          return;
+        }
+
+        document.getElementById('otpCodeInput').value = '';
+        document.getElementById('otpNewPinInput').value = '';
+        document.getElementById('otpConfirmPinInput').value = '';
+        document.getElementById('otpStep2Box').style.display = 'none';
+        document.getElementById('dashPinInput').value = '';
+        showLoginPanel(data.message || 'Passcode updated! Sign in with your new passcode.');
+      } catch (err) {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Verify OTP & Update Passcode';
+        showLockAlert('error', 'Could not reach server to verify OTP.');
+      }
+    }
+
+    function openChangePinModal() {
+      document.getElementById('changePinForm').reset();
+      document.getElementById('changePinModal').classList.add('open');
+    }
+
+    async function submitChangePin(e) {
+      e.preventDefault();
+      const newPin = (document.getElementById('newPinInput').value || '').trim();
+      const confirmPin = (document.getElementById('confirmNewPinInput').value || '').trim();
+      if (newPin.length < 6) {
+        showToast('New passcode must be at least 6 characters.', true);
+        return;
+      }
+      if (newPin !== confirmPin) {
+        showToast('Passcodes do not match.', true);
+        return;
+      }
+      if (activeMode !== 'mysql') {
+        showToast('Passcode update requires live MySQL Server connection.', true);
+        return;
+      }
+
+      const btn = document.getElementById('saveNewPinBtn');
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Saving...';
+      try {
+        await persistMutation('change_pin', { new_pin: newPin });
+        currentPin = newPin;
+        try { sessionStorage.setItem(SESSION_PIN_KEY, newPin); } catch (ex) {}
+        closeModal('changePinModal');
+        showToast('Admin passcode updated in MySQL database!');
+      } catch (err) {
+        showToast('Failed to change passcode: ' + err.message, true);
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-check"></i> Update Passcode';
+      }
     }
 
     // Auto-restore active session on refresh

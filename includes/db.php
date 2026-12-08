@@ -128,11 +128,65 @@ if (!function_exists('wo_get_db_config')) {
                 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
             ");
 
+            $conn->exec("
+                CREATE TABLE IF NOT EXISTS `wo_admin_auth` (
+                  `id` TINYINT UNSIGNED NOT NULL PRIMARY KEY,
+                  `pin_hash` VARCHAR(255) NOT NULL,
+                  `admin_email` VARCHAR(160) NOT NULL DEFAULT 'weboptimizer.in@gmail.com',
+                  `otp_hash` VARCHAR(255) NULL DEFAULT NULL,
+                  `otp_expires_at` DATETIME NULL DEFAULT NULL,
+                  `otp_attempts` TINYINT UNSIGNED NOT NULL DEFAULT 0,
+                  `last_otp_sent_at` DATETIME NULL DEFAULT NULL,
+                  `updated_at` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+                ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+            ");
+
             $pdo = $conn;
             return $pdo;
         } catch (Throwable $e) {
             $pdo = null;
             return null;
         }
+    }
+
+    /**
+     * Ensures the single admin auth row (id = 1) exists in MySQL, seeded from config default PIN.
+     */
+    function wo_ensure_admin_auth_row(PDO $pdo): array {
+        $stmt = $pdo->query('SELECT * FROM `wo_admin_auth` WHERE `id` = 1 LIMIT 1');
+        $row = $stmt->fetch();
+        if ($row) {
+            return $row;
+        }
+        $default_pin = wo_get_dashboard_pin();
+        $hash = password_hash($default_pin, PASSWORD_DEFAULT);
+        $ins = $pdo->prepare('INSERT IGNORE INTO `wo_admin_auth` (`id`, `pin_hash`, `admin_email`) VALUES (1, :pin_hash, :email)');
+        $ins->execute([
+            ':pin_hash' => $hash,
+            ':email'    => 'weboptimizer.in@gmail.com'
+        ]);
+        $stmt = $pdo->query('SELECT * FROM `wo_admin_auth` WHERE `id` = 1 LIMIT 1');
+        return $stmt->fetch() ?: ['id' => 1, 'pin_hash' => $hash, 'admin_email' => 'weboptimizer.in@gmail.com'];
+    }
+
+    /**
+     * Verifies dashboard passcode against MySQL wo_admin_auth hash (or config fallback if DB unavailable).
+     */
+    function wo_verify_dashboard_pin(?PDO $pdo, string $pin): bool {
+        if ($pin === '') {
+            return false;
+        }
+        if ($pdo !== null) {
+            try {
+                $row = wo_ensure_admin_auth_row($pdo);
+                if (!empty($row['pin_hash']) && password_verify($pin, $row['pin_hash'])) {
+                    return true;
+                }
+                return false;
+            } catch (Throwable $e) {
+                // Fall back to config PIN check below
+            }
+        }
+        return hash_equals(wo_get_dashboard_pin(), $pin);
     }
 }

@@ -28,3 +28,14 @@ CREATE TABLE IF NOT EXISTS `wo_leads` (
   KEY `idx_phone` (`phone`),
   KEY `idx_email` (`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `wo_admin_auth` (
+  `id` TINYINT UNSIGNED NOT NULL PRIMARY KEY,
+  `pin_hash` VARCHAR(255) NOT NULL,
+  `admin_email` VARCHAR(160) NOT NULL DEFAULT 'weboptimizer.in@gmail.com',
+  `otp_hash` VARCHAR(255) NULL DEFAULT NULL,
+  `otp_expires_at` DATETIME NULL DEFAULT NULL,
+  `otp_attempts` TINYINT UNSIGNED NOT NULL DEFAULT 0,
+  `last_otp_sent_at` DATETIME NULL DEFAULT NULL,
+  `updated_at` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
