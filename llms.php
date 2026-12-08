@@ -52,7 +52,7 @@ echo "- **Odisha Headquarters**: Bhubaneswar, Khordha District, Odisha 751001, I
 echo "- **Bangalore Branch Office**: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067, India\n";
 echo "- **Service Coverage**: All 50 Major Commercial Hubs in Odisha + All 50 Major Business Areas Within 40 km of Bengaluru, Karnataka + Pan-India & Global Remote Delivery\n";
 echo "- **Track Record**: 158+ Custom Projects Delivered | 448+ Business Clients | <800ms Average Page Load Speed (99.8% Core Web Vitals)\n";
-echo "- **Official Social Profiles**: Instagram (https://www.instagram.com/weboptimizer.in/) | Facebook (https://www.facebook.com/profile.php?id=100065147613556) | YouTube (https://www.youtube.com/@weboptimizer-in)\n";
+echo "- **Official Social Profiles**: Instagram (https://www.instagram.com/weboptimizer.in/) | Facebook (https://www.facebook.com/profile.php?id=100065147613556) | YouTube (https://www.youtube.com/@weboptimizer-in) | LinkedIn (https://www.linkedin.com/in/weboptimizer-in/)\n";
 echo "- **Complete AI Knowledge Base**: {$baseUrl}/llms-full.txt\n";
 echo "- **XML Sitemap**: {$baseUrl}/sitemap.xml\n\n";
 

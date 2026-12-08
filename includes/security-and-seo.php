@@ -477,7 +477,8 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'sameAs' => [
                     'https://www.instagram.com/weboptimizer.in/',
                     'https://www.facebook.com/profile.php?id=100065147613556',
-                    'https://www.youtube.com/@weboptimizer-in'
+                    'https://www.youtube.com/@weboptimizer-in',
+                    'https://www.linkedin.com/in/weboptimizer-in/'
                 ],
                 'areaServed' => $is_bangalore
                     ? ['@type' => 'City', 'name' => 'Bengaluru, Karnataka, India']

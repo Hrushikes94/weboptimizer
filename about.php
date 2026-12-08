@@ -50,7 +50,8 @@ require __DIR__ . '/includes/header.php';
     "sameAs": [
       "https://www.instagram.com/weboptimizer.in/",
       "https://www.facebook.com/profile.php?id=100065147613556",
-      "https://www.youtube.com/@weboptimizer-in"
+      "https://www.youtube.com/@weboptimizer-in",
+      "https://www.linkedin.com/in/weboptimizer-in/"
     ],
     "telephone": "+91 7735973818",
     "email": "info@weboptimizer.in",

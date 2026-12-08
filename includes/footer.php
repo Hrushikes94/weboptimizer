@@ -239,6 +239,7 @@ $base_path = $base_path ?? './';
             <a href="https://www.instagram.com/weboptimizer.in/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow Web Optimizer on Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="https://www.facebook.com/profile.php?id=100065147613556" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow Web Optimizer on Facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="https://www.youtube.com/@weboptimizer-in" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Subscribe to Web Optimizer on YouTube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/in/weboptimizer-in/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Connect with Web Optimizer on LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             <a href="https://wa.me/917735973818" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Chat on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             <a href="mailto:info@weboptimizer.in" class="wo-social-btn" title="Email Web Optimizer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
           </div>
