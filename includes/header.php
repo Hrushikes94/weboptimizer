@@ -1889,37 +1889,30 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
       right: 28px;
       display: flex;
       flex-direction: column;
-      align-items: flex-end;
+      align-items: center;
       gap: 12px;
       z-index: 999;
       pointer-events: auto;
     }
     .floating-call-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      height: 48px;
-      padding: 0 18px;
-      border-radius: 999px;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
       background: linear-gradient(135deg, #f3d778 0%, #d4af37 55%, #b88b1e 100%);
       color: #04070e !important;
-      font-size: 13.5px;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.38);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+      box-shadow: 0 10px 25px rgba(212, 175, 55, 0.38);
       position: relative;
       transition: var(--transition-luxury);
       text-decoration: none !important;
-      white-space: nowrap;
       border: 1px solid rgba(255, 245, 200, 0.45);
     }
-    .floating-call-btn i {
-      font-size: 15px;
-    }
     .floating-call-btn:hover {
-      transform: translateY(-3px) scale(1.03);
-      box-shadow: 0 14px 32px rgba(212, 175, 55, 0.55);
+      transform: translateY(-4px) scale(1.06);
+      box-shadow: 0 14px 30px rgba(212, 175, 55, 0.55);
       color: #04070e !important;
     }
     .floating-whatsapp-btn {
@@ -2235,9 +2228,9 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
         right: 18px;
       }
       .floating-call-btn {
-        height: 44px;
-        padding: 0 14px;
-        font-size: 12.5px;
+        width: 48px;
+        height: 48px;
+        font-size: 19px;
       }
       .floating-whatsapp-btn {
         width: 48px;
