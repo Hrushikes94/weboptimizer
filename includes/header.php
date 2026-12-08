@@ -1889,9 +1889,38 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
       right: 28px;
       display: flex;
       flex-direction: column;
+      align-items: flex-end;
       gap: 12px;
       z-index: 999;
       pointer-events: auto;
+    }
+    .floating-call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f3d778 0%, #d4af37 55%, #b88b1e 100%);
+      color: #04070e !important;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.38);
+      position: relative;
+      transition: var(--transition-luxury);
+      text-decoration: none !important;
+      white-space: nowrap;
+      border: 1px solid rgba(255, 245, 200, 0.45);
+    }
+    .floating-call-btn i {
+      font-size: 15px;
+    }
+    .floating-call-btn:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 14px 32px rgba(212, 175, 55, 0.55);
+      color: #04070e !important;
     }
     .floating-whatsapp-btn {
       width: 54px;
@@ -1930,7 +1959,8 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
       transition: var(--transition-luxury);
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
     }
-    .floating-whatsapp-btn:hover .floating-tooltip {
+    .floating-whatsapp-btn:hover .floating-tooltip,
+    .floating-call-btn:hover .floating-tooltip {
       opacity: 1;
       transform: translateY(-50%) translateX(-4px);
     }
@@ -2203,6 +2233,11 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
       .floating-actions-bar {
         bottom: 20px;
         right: 18px;
+      }
+      .floating-call-btn {
+        height: 44px;
+        padding: 0 14px;
+        font-size: 12.5px;
       }
       .floating-whatsapp-btn {
         width: 48px;
@@ -3596,7 +3631,7 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
       <div class="top-bar-left">
         <a href="tel:+917735973818"><i class="fa-solid fa-phone"></i> +91 77359 73818</a>
         <a href="mailto:info@weboptimizer.in"><i class="fa-solid fa-envelope"></i> info@weboptimizer.in</a>
-        <span><i class="fa-solid fa-location-dot" style="color:var(--gold-primary);"></i> Bhubaneswar, Odisha, India</span>
+        <span><i class="fa-solid fa-location-dot" style="color:var(--gold-primary);"></i> <?php echo (($region_state ?? 'odisha') === 'karnataka') ? 'Kodigehalli, KR Puram, Bengaluru 560067' : 'Bhubaneswar, Odisha, India'; ?></span>
       </div>
       <div class="top-bar-right">
         <span class="top-bar-badge"><i class="fa-solid fa-crown"></i> High Performance Web Engineering &amp; Growth</span>
@@ -3834,9 +3869,6 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
         <button type="button" class="btn-proposal-nav" data-bs-toggle="modal" data-bs-target="#inquiryModal">
           <i class="fa-solid fa-file-signature text-gold"></i> Request Proposal
         </button>
-        <a href="tel:+917735973818" class="btn-call-nav">
-          <i class="fa-solid fa-phone"></i> <span class="call-label">Call </span>7735973818
-        </a>
         <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#luxuryMobileNav" aria-controls="luxuryMobileNav" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>

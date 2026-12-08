@@ -768,6 +768,12 @@ $base_path = $base_path ?? './';
 
   <!-- FLOATING ACTIONS BAR -->
   <aside class="floating-actions-bar" aria-label="Quick Actions">
+    <a href="tel:+917735973818"
+       class="floating-call-btn"
+       title="Call Web Optimizer Directly (+91 77359 73818)">
+      <i class="fa-solid fa-phone-volume"></i>
+      <span>+91 77359 73818</span>
+    </a>
     <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20am%20interested%20in%20your%20services." 
        target="_blank" 
        rel="noopener noreferrer" 
