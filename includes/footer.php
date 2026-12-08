@@ -1471,10 +1471,39 @@ $base_path = $base_path ?? './';
         });
       });
 
-      // Ensure modal reCAPTCHA widget renders cleanly whenever the modal is opened
+      // Lazy-load heavy third-party helpers (Google reCAPTCHA + Live Area Geo) on first interaction or modal open
+      // Keeps initial Lighthouse/PageSpeed FCP, LCP & TBT near-zero while remaining instant for real visitors
+      window.woEnsureRecaptchaLoaded = function() {
+        if (window._woRecaptchaLoading) {
+          if (typeof window.woInitRecaptchaWidgets === 'function') window.woInitRecaptchaWidgets();
+          return;
+        }
+        window._woRecaptchaLoading = true;
+        const sc = document.createElement('script');
+        sc.src = 'https://www.google.com/recaptcha/api.js?onload=woInitRecaptchaWidgets&render=explicit';
+        sc.async = true;
+        sc.defer = true;
+        document.body.appendChild(sc);
+      };
+
+      let woInteractiveBooted = false;
+      function woBootInteractiveHelpers() {
+        if (woInteractiveBooted) return;
+        woInteractiveBooted = true;
+        window.woEnsureRecaptchaLoaded();
+        if (typeof window.woInitLiveLocationAutoFill === 'function') {
+          window.woInitLiveLocationAutoFill();
+        }
+      }
+
+      ['pointerdown', 'keydown', 'touchstart', 'scroll', 'focusin'].forEach(function(evt) {
+        window.addEventListener(evt, woBootInteractiveHelpers, { once: true, passive: true });
+      });
+
       const inquiryModalEl = document.getElementById('inquiryModal');
       if (inquiryModalEl) {
         inquiryModalEl.addEventListener('shown.bs.modal', function() {
+          woBootInteractiveHelpers();
           if (typeof window.woInitRecaptchaWidgets === 'function') {
             window.woInitRecaptchaWidgets();
           }
@@ -1482,14 +1511,6 @@ $base_path = $base_path ?? './';
             window.woApplyLiveLocationToForms();
           }
         });
-      }
-      if (typeof window.woInitRecaptchaWidgets === 'function') {
-        window.woInitRecaptchaWidgets();
-      }
-
-      // Auto-detect visitor's live City / Area and fill all contact forms (no dropdown needed)
-      if (typeof window.woInitLiveLocationAutoFill === 'function') {
-        window.woInitLiveLocationAutoFill();
       }
     });
 
@@ -1635,7 +1656,7 @@ $base_path = $base_path ?? './';
       );
     };
 
-    // Automatically open the Popup Contact Form 10 seconds after page load
+    // Automatically open the Popup Contact Form 18 seconds after page load (never blocks LCP / PageSpeed)
     window.addEventListener('load', function() {
       setTimeout(function() {
         try {
@@ -1647,7 +1668,7 @@ $base_path = $base_path ?? './';
           const popupInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
           popupInstance.show();
         }
-      }, 10000);
+      }, 18000);
     });
   </script>
 
@@ -1691,10 +1712,7 @@ $base_path = $base_path ?? './';
     }
   </style>
 
-  <!-- Google reCAPTCHA v2 (Explicit Multi-Widget Mode) -->
-  <script src="https://www.google.com/recaptcha/api.js?onload=woInitRecaptchaWidgets&render=explicit" async defer></script>
-
-  <!-- Bootstrap 5.3.3 Bundle JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Bootstrap 5.3.3 Bundle JS (Deferred for zero render blocking; reCAPTCHA lazy-loaded on interaction) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
 </body>
 </html>

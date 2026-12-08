@@ -9,6 +9,7 @@ $meta_desc = 'Custom website design, GST billing software, technical SEO, and di
 $canonical_url = 'https://www.weboptimizer.in/';
 $active_nav = 'home';
 $base_path = './';
+$preload_lcp_image = 'assets/images/banners/services/banner-website-development.webp';
 
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
@@ -428,10 +429,13 @@ $homepage_faqs = [
       }
       .hero-slide-item {
         display: none;
-        animation: heroSlideFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
       }
       .hero-slide-item.active {
         display: block;
+        opacity: 1;
+      }
+      .hero-slide-item.active.is-animating {
+        animation: heroSlideFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
       }
       @keyframes heroSlideFadeIn {
         from {
@@ -607,19 +611,32 @@ $homepage_faqs = [
 
         var currentIndex = 0;
         var totalSlides = slides.length;
-        var intervalMs = 5500;
-        var stepMs = 55;
-        var elapsed = 0;
+        var intervalMs = 6500;
         var isPaused = false;
+        var autoTimer = null;
 
         function pad2(n) {
           return n < 10 ? '0' + n : '' + n;
         }
 
+        function resetProgressAnim() {
+          if (!progressFill) return;
+          progressFill.style.transition = 'none';
+          progressFill.style.width = '0%';
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              progressFill.style.transition = 'width ' + intervalMs + 'ms linear';
+              progressFill.style.width = '100%';
+            });
+          });
+        }
+
         function goToSlide(idx) {
           currentIndex = (idx + totalSlides) % totalSlides;
           slides.forEach(function (s, i) {
-            s.classList.toggle('active', i === currentIndex);
+            var isAct = i === currentIndex;
+            s.classList.toggle('active', isAct);
+            s.classList.toggle('is-animating', isAct);
           });
           tabs.forEach(function (t, i) {
             var active = i === currentIndex;
@@ -632,8 +649,7 @@ $homepage_faqs = [
           if (counterEl) {
             counterEl.textContent = 'Slide ' + pad2(currentIndex + 1) + ' of ' + pad2(totalSlides);
           }
-          elapsed = 0;
-          if (progressFill) progressFill.style.width = '0%';
+          if (autoTimer) resetProgressAnim();
         }
 
         tabs.forEach(function (tab) {
@@ -682,17 +698,15 @@ $homepage_faqs = [
           stage.addEventListener('mouseleave', function () { isPaused = false; });
         }
 
-        setInterval(function () {
-          if (isPaused) return;
-          elapsed += stepMs;
-          if (progressFill) {
-            var pct = Math.min(100, (elapsed / intervalMs) * 100);
-            progressFill.style.width = pct + '%';
-          }
-          if (elapsed >= intervalMs) {
-            goToSlide(currentIndex + 1);
-          }
-        }, stepMs);
+        // Start gentle auto-advance after initial LCP paint settles (zero 55ms polling churn, zero NO_LCP)
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            resetProgressAnim();
+            autoTimer = setInterval(function () {
+              if (!isPaused) goToSlide(currentIndex + 1);
+            }, intervalMs);
+          }, 12000);
+        });
       });
     </script>
 
