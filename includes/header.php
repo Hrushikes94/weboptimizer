@@ -83,6 +83,7 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
   <base href="<?php echo htmlspecialchars($base_path); ?>">
   <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url); ?>" />
 <?php
+  require_once __DIR__ . '/faq-renderer.php';
   if (function_exists('weboptimizer_render_seo_geo_aeo_head')) {
       weboptimizer_render_seo_geo_aeo_head([
           'page_title'    => $page_title,
@@ -95,7 +96,8 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
           'slug'          => $slug ?? '',
           'service_slug'  => $service_slug ?? '',
           'city_slug'     => $city_slug ?? 'bhubaneswar',
-          'region_state'  => $region_state ?? 'odisha'
+          'region_state'  => $region_state ?? 'odisha',
+          'page_faqs'     => $page_faqs ?? null
       ]);
   }
 ?>

@@ -15,6 +15,33 @@ $meta_desc        = 'Explore all 30 custom services in Bengaluru: Website & UI/U
 $active_nav       = 'bangalore';
 $blore_sub_active = 'services';
 
+$page_faqs = [
+    [
+        'q' => 'How are Web Optimizer’s 30 Bangalore services organized?',
+        'a' => 'Our 30 Bengaluru custom services are structured in 4 strategic growth pillars: (1) Website & UI/UX (8 services), (2) SEO & AI SEO (8 services), (3) Social Media Marketing (6 services), and (4) Performance & Growth Marketing (8 services)—so every website, search campaign, and paid ad funnel works together seamlessly.'
+    ],
+    [
+        'q' => 'Can we combine custom website development with AI SEO and Google Ads in Bangalore?',
+        'a' => 'Yes. Most high-growth Bengaluru clients pair a sub-second custom Website/Shopify/WordPress build with Technical & Local SEO plus Google Ads PPC or Meta Performance Ads to capture both instant leads and compounding organic rankings.'
+    ],
+    [
+        'q' => 'How much do web design, SEO, or performance marketing services cost in Bangalore?',
+        'a' => 'Pricing is 100% custom-scoped based on deliverables, competition level in your Bangalore micro-market, and ad scale—with milestone-based billing, full asset ownership, and zero hidden retainers. Request a free quote via /bangalore/contact or +91 77359 73818.'
+    ],
+    [
+        'q' => 'Do you build custom Shopify, WooCommerce, and Custom Web Applications with API Integrations?',
+        'a' => 'Yes. Our Website pillar covers Figma UI/UX design, custom WordPress, WooCommerce & Shopify e-commerce stores, Razorpay/UPI & CRM/ERP API integrations, custom PHP/Node/React web applications, and ongoing Website Maintenance AMC.'
+    ],
+    [
+        'q' => 'What makes your AI SEO and Local SEO in Bengaluru different from standard SEO agencies?',
+        'a' => 'We optimize simultaneously for Google Top 3 Organic, Google Maps Local Pack across all 50 Bangalore areas, and AI Answer Engines (Google AI Overviews, ChatGPT, Perplexity) using clean schema, topical authority clusters, and conversion-focused content.'
+    ],
+    [
+        'q' => 'Are all 30 services available across Whitefield, Koramangala, Indiranagar, Electronic City, and KR Puram?',
+        'a' => 'Yes. Every one of our 30 services is delivered across all 50 Bangalore areas within 40 km from our Krishnarajapuram (KR Puram 560067) office with dedicated WhatsApp and call support.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/bangalore-subnav.php';
 ?>
@@ -95,6 +122,12 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       <?php endforeach; ?>
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'bangaloreServicesFaqs',
+      'badge' => 'Bangalore 30 Services FAQs',
+      'title' => 'Bangalore <span class="gold-gradient-text">Website, SEO, Social &amp; Growth FAQs</span>',
+      'subtitle' => 'Clear answers on combining custom Website Engineering, AI SEO, Social Media Marketing, and Google/Meta Performance Ads in Bengaluru.'
+  ]); ?>
 </main>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>

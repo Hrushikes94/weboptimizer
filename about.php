@@ -26,6 +26,33 @@ if (strpos($req_uri, 'about.php') !== false) {
     exit;
 }
 
+$page_faqs = [
+    [
+        'q' => 'Who is Web Optimizer and what custom services do you provide?',
+        'a' => 'Web Optimizer is a full-service web engineering, custom application development, AI SEO, Social Media, and performance marketing agency established in 2017. We deliver 100% custom-built websites, Quotation & GST Billing web applications, Hospital Appointment Booking portals, School AMC systems, AI SEO, Local SEO, and ROI-focused Google & Meta Ads.'
+    ],
+    [
+        'q' => 'Where are Web Optimizer offices located in India?',
+        'a' => 'Web Optimizer operates from two dedicated hubs: our Odisha Headquarters in Bhubaneswar (serving all 50 cities across 30 districts of Odisha) and our Bangalore Office at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067 (serving all 50 major areas within a 40 km radius of Bangalore).'
+    ],
+    [
+        'q' => 'Do we get 100% ownership of our website source code, domain, and ad accounts?',
+        'a' => 'Yes. Every client receives 100% ownership of custom source code, hosting/domain credentials, Google Analytics, Google Business Profile, and ad accounts—with zero vendor lock-in or hidden recurring license traps.'
+    ],
+    [
+        'q' => 'Does Web Optimizer sell boxed off-the-shelf software products?',
+        'a' => 'No. Web Optimizer is a 100% custom digital & engineering service provider. Every website, quotation/billing web app, appointment portal, SEO roadmap, and paid marketing funnel is architected specifically around your business workflow and target audience.'
+    ],
+    [
+        'q' => 'How many projects and clients has Web Optimizer served since 2017?',
+        'a' => 'Over 8+ years, Web Optimizer has delivered 158+ verified custom deployments for 448+ businesses across healthcare, education, manufacturing, D2C e-commerce, SaaS, real estate, and local enterprises—maintaining sub-second load speeds and 99.8% Core Web Vitals.'
+    ],
+    [
+        'q' => 'How quickly can we start a project or get a quotation from Web Optimizer?',
+        'a' => 'Call or WhatsApp +91 77359 73818, email info@weboptimizer.in, or submit the online consultation form. Our senior engineering team responds within 2 business hours with a clear architectural roadmap, milestone timeline, and transparent GST-compliant proposal.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -357,6 +384,13 @@ require __DIR__ . '/includes/header.php';
 
     </div>
   </section>
+
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'aboutFaqs',
+      'badge' => 'About Web Optimizer FAQs',
+      'title' => 'Frequently Asked Questions About <span class="gold-gradient-text">Web Optimizer</span>',
+      'subtitle' => 'Everything business owners ask about our team, Odisha & Bangalore offices, source-code ownership, and project delivery.'
+  ]); ?>
 </main>
 
 <?php

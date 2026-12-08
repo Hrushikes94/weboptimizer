@@ -15,6 +15,29 @@ $meta_desc        = 'Read 48 in-depth Bangalore digital growth guides covering W
 $active_nav       = 'bangalore';
 $blore_sub_active = 'blog';
 
+$page_faqs = [
+    [
+        'q' => 'What topics are covered in the 48 Bangalore Digital Growth Guides?',
+        'a' => 'Our Bengaluru knowledge hub covers 48 actionable playbooks—12 dedicated guides for each of our 4 pillars: Website & UI/UX Engineering, SEO & AI SEO, Social Media Marketing, and Performance & Growth Marketing.'
+    ],
+    [
+        'q' => 'Are these SEO, Google Ads, and Website guides written specifically for the Bangalore market?',
+        'a' => 'Yes. Every guide addresses real Bengaluru benchmarks—such as high-CPC Google Ads niches in Koramangala & Whitefield, Local SEO across 50 Bangalore pincodes, LinkedIn B2B pipelines for ORR SaaS teams, and Shopify/D2C conversion optimization.'
+    ],
+    [
+        'q' => 'How can Bangalore startups and SMBs lower their Customer Acquisition Cost (CAC)?',
+        'a' => 'Combining sub-second landing pages (95+ Core Web Vitals), tightly targeted Google/Meta Performance Ads, and hyper-local Bangalore SEO clusters reduces blended CAC significantly over 3–6 months.'
+    ],
+    [
+        'q' => 'Do you publish guides on AI SEO, Technical SEO, and Instagram/YouTube marketing?',
+        'a' => 'Yes. You can filter our 48 Bangalore blogs by pillar—Website, SEO, Social Media, or Performance & Growth—to read step-by-step frameworks on AI Overviews, Technical SEO audits, Instagram Reels, YouTube ads, and LinkedIn B2B lead generation.'
+    ],
+    [
+        'q' => 'Can Web Optimizer’s Bangalore team implement these strategies for our business?',
+        'a' => 'Absolutely. Call or WhatsApp +91 77359 73818 or visit /bangalore/contact to get a free website, SEO, or paid ads audit from our KR Puram (560067) Bengaluru team.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/bangalore-subnav.php';
 ?>
@@ -92,6 +115,12 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       </div>
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'bangaloreBlogFaqs',
+      'badge' => 'Bangalore Growth Guides FAQs',
+      'title' => 'Frequently Asked Questions About <span class="gold-gradient-text">Bangalore SEO &amp; Marketing Guides</span>',
+      'subtitle' => 'How Bengaluru brands apply our 48 playbooks to win AI Overviews, Google Maps Top 3, and profitable ad scale.'
+  ]); ?>
 </main>
 
 <script>

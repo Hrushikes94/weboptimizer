@@ -290,9 +290,21 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             $breadcrumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => 'Contact Us', 'item' => $canonical_url];
         }
 
-        // Build AEO FAQPage Entities for Every Page
+        // Build AEO FAQPage Entities for Every Page (1:1 parity with visible page FAQs)
         $faq_entities = [];
-        if ($is_bangalore && $post && !empty($post['faqs']) && is_array($post['faqs'])) {
+        if (!empty($ctx['page_faqs']) && is_array($ctx['page_faqs'])) {
+            foreach ($ctx['page_faqs'] as $f) {
+                $q = trim((string)($f['q'] ?? ''));
+                $a = trim((string)($f['a'] ?? ''));
+                if ($q !== '' && $a !== '') {
+                    $faq_entities[] = [
+                        '@type' => 'Question',
+                        'name' => $q,
+                        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $a]
+                    ];
+                }
+            }
+        } elseif ($is_bangalore && $post && !empty($post['faqs']) && is_array($post['faqs'])) {
             foreach ($post['faqs'] as $f) {
                 if (!empty($f['q']) && !empty($f['a'])) {
                     $faq_entities[] = [
@@ -385,24 +397,36 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 ]
             ];
         } elseif ($post) {
-            $faq_entities = [
-                [
-                    '@type' => 'Question',
-                    'name' => $post['title'] . ' — What is the key takeaway for Odisha businesses?',
-                    'acceptedAnswer' => [
-                        '@type' => 'Answer',
-                        'text' => $post['takeaway'] ?? $post['excerpt'] ?? $meta_desc
+            if (!empty($post['faqs']) && is_array($post['faqs'])) {
+                foreach ($post['faqs'] as $f) {
+                    if (!empty($f['q']) && !empty($f['a'])) {
+                        $faq_entities[] = [
+                            '@type' => 'Question',
+                            'name' => $f['q'],
+                            'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']]
+                        ];
+                    }
+                }
+            } else {
+                $faq_entities = [
+                    [
+                        '@type' => 'Question',
+                        'name' => $post['title'] . ' — What is the key takeaway for Odisha businesses?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => $post['takeaway'] ?? $post['excerpt'] ?? $meta_desc
+                        ]
+                    ],
+                    [
+                        '@type' => 'Question',
+                        'name' => 'How can I consult Web Optimizer for implementing this in Odisha?',
+                        'acceptedAnswer' => [
+                            '@type' => 'Answer',
+                            'text' => 'Call or WhatsApp the Web Optimizer team directly at +91 7735973818 or email info@weboptimizer.in for a bespoke architecture roadmap within 2 hours.'
+                        ]
                     ]
-                ],
-                [
-                    '@type' => 'Question',
-                    'name' => 'How can I consult Web Optimizer for implementing this in Odisha?',
-                    'acceptedAnswer' => [
-                        '@type' => 'Answer',
-                        'text' => 'Call or WhatsApp the Web Optimizer team directly at +91 7735973818 or email info@weboptimizer.in for a bespoke architecture roadmap within 2 hours.'
-                    ]
-                ]
-            ];
+                ];
+            }
         } else {
             $faq_entities = [
                 [

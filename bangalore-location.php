@@ -36,6 +36,38 @@ foreach ($bangalore_locations as $k => $other) {
     }
 }
 
+$area_pin  = $loc['pincode'] ?? '560067';
+$area_zone = $loc['region'] ?? 'Bengaluru';
+$area_ind  = $loc['industries'] ?? 'startups, clinics, retail brands, and local businesses';
+$area_land = $loc['landmarks'] ?? ($area_name . ' commercial corridor');
+
+$page_faqs = [
+    [
+        'q' => "Which is the best website design and digital marketing agency in {$area_name}, Bangalore?",
+        'a' => "Web Optimizer is a full-service web engineering, AI SEO, Social Media, and performance marketing agency serving {$area_name} ({$area_pin}, {$area_zone}) from our Kodigehalli, Krishnarajapuram (KR Puram 560067) Bengaluru office."
+    ],
+    [
+        'q' => "What custom digital services does Web Optimizer provide in {$area_name} ({$area_pin})?",
+        'a' => "We deliver all 30 custom services in {$area_name} across 4 pillars: Website & UI/UX (WordPress, Shopify, E-Commerce, Custom Web Apps, APIs, AMC), SEO & AI SEO (Local SEO, Technical SEO, Audits, Link Building, Content), Social Media Marketing (Facebook, Instagram, LinkedIn, YouTube, Influencers), and Performance & Growth (Google Ads PPC, Paid Social, Lead Gen, SEM, Email & Affiliate Marketing)."
+    ],
+    [
+        'q' => "How does Web Optimizer help businesses near {$area_land} rank #1 on Google Maps?",
+        'a' => "We optimize your Google Business Profile for {$area_name} ({$area_pin}) buyer searches, build fast hyper-local landing pages with Karnataka (IN-KA) LocalBusiness schema, strengthen local citations, and deploy review-growth workflows that drive real phone calls and walk-ins."
+    ],
+    [
+        'q' => "Which industries in {$area_name}, Bengaluru do you specialize in?",
+        'a' => "In {$area_name} ({$area_zone}), Web Optimizer builds high-converting digital growth engines tailored for {$area_ind}—focusing on qualified leads, WhatsApp enquiries, and measurable revenue ROI."
+    ],
+    [
+        'q' => "How close is Web Optimizer’s Bangalore office to {$area_name}?",
+        'a' => "Our Bangalore office is located at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067—offering fast video consultations, WhatsApp priority support (+91 77359 73818), and in-person meetings for businesses across {$area_name} and the entire 40 km Bengaluru belt."
+    ],
+    [
+        'q' => "How quickly can I get a custom website or digital marketing quotation for {$area_name}?",
+        'a' => "Call or WhatsApp +91 77359 73818 or submit the enquiry form at /bangalore/contact. Our senior Bangalore team responds within 2 hours with a transparent scope, timeline, and GST-compliant quote."
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/bangalore-subnav.php';
 ?>
@@ -145,6 +177,12 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       <?php endif; ?>
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'blrAreaFaqs',
+      'badge' => $area_name . ' (' . $area_pin . ') FAQs',
+      'title' => 'Web Design, SEO &amp; Marketing in <span class="gold-gradient-text">' . htmlspecialchars($area_name) . ', Bangalore</span> — FAQs',
+      'subtitle' => 'Everything local businesses in ' . $area_name . ' (' . $area_zone . ') ask before starting with Web Optimizer.'
+  ]); ?>
 </main>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>

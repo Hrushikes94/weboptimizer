@@ -16,6 +16,33 @@ $meta_desc     = 'Web Optimizer Bangalore (KR Puram 560067): Website & UI/UX, AI
 $active_nav    = 'bangalore';
 $blore_sub_active = 'hub';
 
+$page_faqs = [
+    [
+        'q' => 'What services does Web Optimizer provide in Bangalore?',
+        'a' => 'Web Optimizer delivers 30 specialized custom services across 4 core pillars in Bengaluru: (1) Website & UI/UX Engineering (UI-UX Design, WordPress, E-Commerce, Shopify, API Integrations, Website Maintenance, Custom Web Applications), (2) SEO & AI SEO (SEO Audits, Local SEO, Link Building, On-Page, Off-Page, Technical SEO, Content Writing), (3) Social Media Marketing (SMM, Facebook, Instagram, LinkedIn, YouTube, Influencer Marketing), and (4) Performance & Growth Marketing (Paid Social, Google Ads PPC, Lead Generation, SEM, Content, Affiliate & Email Marketing).'
+    ],
+    [
+        'q' => 'Where is the Web Optimizer Bangalore office located?',
+        'a' => 'Our Bangalore office is located at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram (KR Puram), Bengaluru, Karnataka 560067—conveniently positioned to serve East Bengaluru, Whitefield, Outer Ring Road, North Bangalore, and CBD hubs.'
+    ],
+    [
+        'q' => 'Which Bangalore areas within a 40 km radius do you serve?',
+        'a' => 'We actively serve all 50 major business areas within 40 km of Bengaluru—including KR Puram, Whitefield, Koramangala, Indiranagar, HSR Layout, Electronic City, Marathahalli, Bellandur, Sarjapur Road, Hebbal, Yelahanka, Jayanagar, JP Nagar, BTM Layout, Mahadevapura, Malleswaram, Rajajinagar, Devanahalli, Hoskote, and Peenya.'
+    ],
+    [
+        'q' => 'How does Web Optimizer rank Bangalore businesses in AI Search and Google Maps Top 3?',
+        'a' => 'We combine sub-second Core Web Vitals web architecture, hyper-local Bengaluru area landing pages, clean Karnataka (IN-KA) LocalBusiness & FAQPage JSON-LD schema, Google Business Profile optimization, and authority content tailored to high-intent Bangalore search queries.'
+    ],
+    [
+        'q' => 'Does Web Optimizer work with Bangalore startups, SaaS companies, clinics, and D2C brands?',
+        'a' => 'Yes. From funded Koramangala & HSR Layout startups and Whitefield SaaS enterprises to Indiranagar D2C brands, multi-specialty clinics, real estate developers, and local service businesses, every engagement is 100% custom-engineered for measurable ROI.'
+    ],
+    [
+        'q' => 'How quickly can I get a custom quote or meet the Bangalore team?',
+        'a' => 'Call or WhatsApp +91 77359 73818, email info@weboptimizer.in, or book via /bangalore/contact. Our Bangalore specialists respond within 2 hours with a tailored scope, timeline, and transparent GST-compliant proposal.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/bangalore-subnav.php';
 ?>
@@ -271,6 +298,12 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       </div>
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'bangaloreHubFaqs',
+      'badge' => 'Bangalore Agency FAQs',
+      'title' => 'Frequently Asked Questions — <span class="gold-gradient-text">Web Optimizer Bangalore</span>',
+      'subtitle' => 'Everything Bengaluru startups, clinics, and enterprises ask about our 30 services, 50-area coverage, and KR Puram (560067) office.'
+  ]); ?>
 </main>
 
 <script>

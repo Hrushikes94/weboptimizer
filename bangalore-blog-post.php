@@ -92,16 +92,39 @@ require __DIR__ . '/includes/bangalore-subnav.php';
               <p style="font-size:14.5px; color:#cbd5e1; line-height:1.85; margin-bottom:14px;"><?php echo htmlspecialchars($sec['body']); ?></p>
             <?php endforeach; ?>
 
-            <!-- FAQs -->
+            <!-- Interactive SEO & AEO FAQ Accordion -->
             <?php if (!empty($post['faqs'])): ?>
               <div class="mt-4 pt-4" style="border-top:1px solid rgba(255,255,255,0.08);">
-                <h2 style="font-family:var(--font-display); font-size:1.25rem; color:var(--gold-light); margin-bottom:14px;">Frequently Asked Questions</h2>
-                <?php foreach ($post['faqs'] as $f): ?>
-                  <div class="mb-3 p-3 rounded-3" style="background: rgba(4,7,14,0.55); border: 1px solid var(--border-subtle);">
-                    <h3 style="font-size:14.5px; color:#fff; font-weight:700; margin-bottom:6px;"><?php echo htmlspecialchars($f['q']); ?></h3>
-                    <p style="font-size:13.5px; color:var(--text-muted); margin:0; line-height:1.7;"><?php echo htmlspecialchars($f['a']); ?></p>
-                  </div>
-                <?php endforeach; ?>
+                <h2 style="font-family:var(--font-display); font-size:1.3rem; color:var(--gold-light); margin-bottom:14px;">
+                  <i class="fa-solid fa-circle-question me-2"></i>Frequently Asked Questions
+                </h2>
+                <div class="accordion luxury-accordion" id="blrBlogFaqAcc">
+                  <?php foreach ($post['faqs'] as $fIdx => $f):
+                    $fItemId = 'blrBlogFaqItem_' . $fIdx;
+                    $fHeadId = 'blrBlogFaqHead_' . $fIdx;
+                    $isFirst = ($fIdx === 0);
+                  ?>
+                    <div class="accordion-item" style="background:rgba(4,7,14,0.65); border:1px solid rgba(212,175,55,0.22); border-radius:12px; margin-bottom:10px; overflow:hidden;">
+                      <h3 class="accordion-header" id="<?php echo $fHeadId; ?>">
+                        <button class="accordion-button <?php echo $isFirst ? '' : 'collapsed'; ?>"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#<?php echo $fItemId; ?>"
+                                aria-expanded="<?php echo $isFirst ? 'true' : 'false'; ?>"
+                                aria-controls="<?php echo $fItemId; ?>"
+                                style="background:rgba(15,22,41,0.9); color:#fff; font-weight:700; font-size:14.5px; padding:14px 18px; box-shadow:none;">
+                          <span style="color:var(--gold-primary); font-family:var(--font-mono); font-size:11.5px; margin-right:9px;">Q<?php echo $fIdx + 1; ?>.</span>
+                          <span><?php echo htmlspecialchars($f['q']); ?></span>
+                        </button>
+                      </h3>
+                      <div id="<?php echo $fItemId; ?>" class="accordion-collapse collapse <?php echo $isFirst ? 'show' : ''; ?>" aria-labelledby="<?php echo $fHeadId; ?>" data-bs-parent="#blrBlogFaqAcc">
+                        <div class="accordion-body" style="background:rgba(4,7,14,0.75); color:#cbd5e1; font-size:13.5px; line-height:1.75; padding:14px 18px;">
+                          <?php echo htmlspecialchars($f['a']); ?>
+                        </div>
+                      </div>
+                    </div>
+                  <?php endforeach; ?>
+                </div>
               </div>
             <?php endif; ?>
           </article>

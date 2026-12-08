@@ -13,6 +13,33 @@ $canonical_url = 'https://www.weboptimizer.in/services';
 $active_nav = 'services';
 $base_path = './';
 
+$page_faqs = [
+    [
+        'q' => 'What are the main digital and web development services offered by Web Optimizer?',
+        'a' => 'Web Optimizer offers 50 specialized custom services across 6 core pillars: Website & UI/UX Engineering (WordPress, Shopify, E-Commerce, Custom Web & Mobile Apps, Quotation & GST Billing Apps, Hospital Appointment Systems, School AMC), AI SEO & Local Google Maps SEO, Social Media Marketing, Performance Ads (Google PPC & Meta Ads), Branding & Creative Design, and WhatsApp Business API Automation.'
+    ],
+    [
+        'q' => 'How much do website design, custom software, or digital marketing services cost?',
+        'a' => 'Every engagement is custom-scoped based on features, integrations, and growth targets—with transparent milestone pricing and GST billing. Call or WhatsApp +91 77359 73818 or submit a proposal request to receive an itemized quote within 2 hours.'
+    ],
+    [
+        'q' => 'Should our business start with SEO, Google Ads, or a website redesign first?',
+        'a' => 'If your existing site loads slower than 2.5 seconds on mobile or lacks clear WhatsApp/call conversion funnels, we optimize or rebuild the landing experience first so paid traffic never leaks. We then pair Google/Meta Performance Ads for immediate enquiries with AI SEO & Local SEO for compounding long-term organic rankings.'
+    ],
+    [
+        'q' => 'Do you provide custom WordPress, WooCommerce, and Shopify development without bloated templates?',
+        'a' => 'Yes. We engineer lightweight, security-hardened WordPress, WooCommerce, Shopify, and custom PHP/Node web applications with clean semantic code, UPI/Razorpay checkout flows, and 95–99+ Core Web Vitals speed.'
+    ],
+    [
+        'q' => 'Do you offer ongoing Website Maintenance (AMC) and post-launch technical support?',
+        'a' => 'Yes. Our Annual Maintenance Contracts (AMC) cover automated backups, malware & WAF security monitoring, core/plugin updates, uptime monitoring, speed tuning, and priority content or feature updates.'
+    ],
+    [
+        'q' => 'Can Web Optimizer manage digital marketing and web projects in both Odisha and Bangalore?',
+        'a' => 'Yes. With teams operating from Bhubaneswar (Odisha) and Kodigehalli, Krishnarajapuram (Bengaluru 560067), we serve all 50 cities in Odisha, all 50 business hubs within 40 km of Bangalore, and pan-India/global remote clients.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -378,6 +405,12 @@ require __DIR__ . '/includes/header.php';
 
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'servicesFaqs',
+      'badge' => 'Services & Pricing FAQs',
+      'title' => 'Frequently Asked Questions About Our <span class="gold-gradient-text">50 Custom Services</span>',
+      'subtitle' => 'Clear answers on service scope, pricing transparency, website speed, AI SEO, paid ads, and ongoing AMC support.'
+  ]); ?>
 </main>
 
 <script>

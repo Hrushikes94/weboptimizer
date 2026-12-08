@@ -15,6 +15,33 @@ $meta_desc        = 'Contact Web Optimizer Bangalore at Ground Floor, Lemon Leaf
 $active_nav       = 'bangalore';
 $blore_sub_active = 'contact';
 
+$page_faqs = [
+    [
+        'q' => 'What is the exact address of Web Optimizer’s Bangalore office?',
+        'a' => 'Web Optimizer’s Bangalore office is located at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram (KR Puram), Bengaluru, Karnataka 560067.'
+    ],
+    [
+        'q' => 'What are your Bangalore office working hours and consultation timings?',
+        'a' => 'Our Bangalore consultation desk operates Monday to Sunday from 8:00 AM to 10:00 PM IST via phone (+91 77359 73818), WhatsApp, video calls, and pre-scheduled in-person meetings at our KR Puram office.'
+    ],
+    [
+        'q' => 'How quickly does Web Optimizer respond to Bangalore project enquiries?',
+        'a' => 'Every enquiry submitted through /bangalore/contact, phone, or WhatsApp receives a direct response from our senior engineering and digital growth team within 2 business hours.'
+    ],
+    [
+        'q' => 'Do you provide consultations and services for areas like Whitefield, Koramangala, Indiranagar, and Electronic City?',
+        'a' => 'Yes. From our Kodigehalli, KR Puram (560067) hub, we serve all 50 major business areas within a 40 km radius of Bengaluru—including Whitefield, ITPL, Mahadevapura, Marathahalli, Indiranagar, Koramangala, HSR Layout, Electronic City, Hebbal, and Yelahanka.'
+    ],
+    [
+        'q' => 'What should we share when requesting a Bangalore website or digital marketing quote?',
+        'a' => 'Simply share your name, phone/WhatsApp number, email, required service (Website, SEO, Social Media, or Performance Marketing), and a brief overview of your business goal or existing website URL.'
+    ],
+    [
+        'q' => 'Do you sign NDAs and provide GST invoices for Bangalore companies and startups?',
+        'a' => 'Yes. All engagements include written scope milestones, GST-compliant invoicing, full NDA confidentiality when required, and 100% client ownership of code, domains, and ad accounts.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/bangalore-subnav.php';
 ?>
@@ -200,6 +227,12 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       </div>
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'bangaloreContactFaqs',
+      'badge' => 'Bangalore Office FAQs',
+      'title' => 'Bangalore Office &amp; <span class="gold-gradient-text">Consultation FAQs</span>',
+      'subtitle' => 'Directions to our Kodigehalli, KR Puram (560067) office, consultation timings, 2-hour response SLA, and quotation process.'
+  ]); ?>
 </main>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>

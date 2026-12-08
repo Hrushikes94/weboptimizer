@@ -15,6 +15,33 @@ $page_title = '50 Odisha Service Locations | Web Optimizer';
 $meta_desc = "Website design, custom GST billing software, local SEO, and digital marketing across all 50 cities and industrial hubs in Odisha. Call +91 7735973818.";
 $active_nav = 'locations';
 
+$page_faqs = [
+    [
+        'q' => 'Which cities and districts in Odisha does Web Optimizer serve?',
+        'a' => 'Web Optimizer serves businesses across all 30 districts and 50 major commercial, industrial, and coastal hubs of Odisha—including Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, Puri, Balasore, Jharsuguda, Angul, Paradeep, Baripada, Bhadrak, Jajpur, Koraput, Jeypore, Rayagada, Dhenkanal, and Balangir.'
+    ],
+    [
+        'q' => 'How does Web Optimizer rank local Odisha businesses in the Google Maps Top 3?',
+        'a' => 'We combine verified Google Business Profile optimization, hyper-local Odisha city & neighborhood landing pages, LocalBusiness JSON-LD with exact district geo-coordinates, structured local citations, and high-trust customer review workflows.'
+    ],
+    [
+        'q' => 'Do we need to visit Bhubaneswar to work with Web Optimizer from Rourkela, Sambalpur, or Berhampur?',
+        'a' => 'Not at all. We conduct structured video discovery calls, live screen-shared sprint demos, and dedicated WhatsApp project coordination (+91 77359 73818) across every district in Odisha, with on-site executive consultations available for enterprise deployments.'
+    ],
+    [
+        'q' => 'What services are most popular among Odisha businesses across these 50 cities?',
+        'a' => 'Odisha businesses most frequently hire Web Optimizer for Custom Business Websites, Quotation & GST Billing Web Applications, Hospital & Doctor Appointment Booking Portals, School Website Design & Maintenance AMC, Google Maps Local SEO, and high-ROI Meta & Google Ads.'
+    ],
+    [
+        'q' => 'Can you run location-targeted Google Ads and Instagram/Facebook Ads for specific Odisha districts?',
+        'a' => 'Yes. We configure strict radius, pincode, and district-level ad targeting across Odisha—optimizing creatives for high-intent local buyers so your ad budget generates verified phone calls and WhatsApp enquiries rather than wasted clicks.'
+    ],
+    [
+        'q' => 'How fast can Web Optimizer launch a website or local SEO campaign for our Odisha city?',
+        'a' => 'Local SEO & Google Maps optimization begins delivering measurable visibility gains within 30–60 days, while custom business websites and landing funnels typically launch live within 2 to 4 weeks.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -245,6 +272,12 @@ require __DIR__ . '/includes/header.php';
 
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'locationsFaqs',
+      'badge' => 'Odisha Coverage FAQs',
+      'title' => 'Odisha 50 Cities <span class="gold-gradient-text">Local SEO &amp; Web Design FAQs</span>',
+      'subtitle' => 'How Web Optimizer delivers top Google Maps rankings, custom websites, and paid growth campaigns across all 30 Odisha districts.'
+  ]); ?>
 </main>
 
 <script>

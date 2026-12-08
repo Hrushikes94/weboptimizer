@@ -45,6 +45,34 @@ foreach ($bangalore_blogs_catalog as $bSlug => $bItem) {
     }
 }
 
+$kw_list = !empty($service['blore_keywords']) ? implode(', ', array_slice($service['blore_keywords'], 0, 4)) : ($svc_label . ' in Bangalore');
+$page_faqs = [
+    [
+        'q' => "Which is the best {$svc_label} agency in Bangalore?",
+        'a' => "Web Optimizer provides 100% custom {$svc_label} in Bangalore under our {$pillar['name']} pillar—engineered from our Krishnarajapuram (KR Puram 560067) office with sub-second performance, transparent reporting, and 158+ verified project deliveries."
+    ],
+    [
+        'q' => "What deliverables are included in {$svc_label} for Bengaluru businesses?",
+        'a' => "Our {$svc_label} engagements in Bangalore are tailored around high-intent customer keywords ({$kw_list}), custom strategy & architecture, clean conversion tracking, and dedicated senior specialist execution with weekly milestone reviews."
+    ],
+    [
+        'q' => "How much does {$svc_label} cost in Bangalore?",
+        'a' => "Pricing for {$svc_label} in Bengaluru is 100% custom-scoped based on project complexity, target areas, and growth goals—with transparent milestone billing, GST invoicing, and zero hidden lock-in. Call or WhatsApp +91 77359 73818 for a quote within 2 hours."
+    ],
+    [
+        'q' => "Which Bangalore areas do you serve for {$svc_label}?",
+        'a' => "We deliver {$svc_label} across all 50 major business areas within 40 km of Bangalore—including KR Puram, Whitefield, Koramangala, Indiranagar, HSR Layout, Electronic City, Marathahalli, Bellandur, Sarjapur Road, Hebbal, Yelahanka, Jayanagar, and JP Nagar."
+    ],
+    [
+        'q' => "How long does it take to launch or see measurable ROI from {$svc_label} in Bangalore?",
+        'a' => "Custom website & landing architectures typically launch within 2 to 4 weeks, paid performance campaigns start capturing qualified Bengaluru leads within days of launch, and SEO/organic authority compounds steadily within 60–90 days."
+    ],
+    [
+        'q' => "Where is Web Optimizer’s Bangalore office and how can we book a consultation?",
+        'a' => "Visit or consult our Bangalore office at Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067, call/WhatsApp +91 77359 73818, or submit a request via /bangalore/contact."
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/bangalore-subnav.php';
 ?>
@@ -197,6 +225,12 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       <?php endif; ?>
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'blrServiceFaqs',
+      'badge' => $svc_label . ' — Bangalore FAQs',
+      'title' => htmlspecialchars($svc_label) . ' in Bangalore — <span class="gold-gradient-text">Frequently Asked Questions</span>',
+      'subtitle' => 'Key answers on custom execution, pricing, timelines, and 50-area coverage across Bengaluru.'
+  ]); ?>
 </main>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>

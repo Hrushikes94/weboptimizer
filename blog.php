@@ -13,6 +13,29 @@ $meta_desc = 'Read 125 practical guides on website design, custom GST billing so
 $active_nav = 'blog';
 $canonical_url = 'https://www.weboptimizer.in/blog';
 
+$page_faqs = [
+    [
+        'q' => 'What topics are covered in the Web Optimizer Business Growth & SEO Blog?',
+        'a' => 'Our knowledge hub features 128 practical, jargon-free guides covering custom website design costs, mobile Core Web Vitals speed, WordPress vs custom code, Local SEO & Google Maps Top-3 ranking, AI SEO, Google & Meta Paid Ads, WhatsApp automation, and custom GST billing & appointment software.'
+    ],
+    [
+        'q' => 'Are these digital marketing and SEO guides tailored for Indian and Odisha businesses?',
+        'a' => 'Yes. Every playbook is built from real Indian market data—covering Airtel/Jio 4G mobile load performance, INR ad budget benchmarks, WhatsApp lead conversion flows, GST invoicing workflows, and local city search intent across Odisha and Bangalore.'
+    ],
+    [
+        'q' => 'Why do most local business websites fail to generate phone calls and WhatsApp leads?',
+        'a' => 'Most low-cost websites suffer from 5–8 second mobile load times, buried phone numbers, missing LocalBusiness schema, unoptimized Google Business Profiles, and zero conversion tracking. Fixing speed, local SEO architecture, and 1-click call/WhatsApp CTAs routinely multiplies enquiries.'
+    ],
+    [
+        'q' => 'Do you also publish dedicated digital marketing guides for Bangalore businesses?',
+        'a' => 'Yes! Visit our dedicated Bangalore Blog Hub (/bangalore/blog) for 48 in-depth Bengaluru playbooks covering Website UI/UX, AI SEO, Social Media Marketing, and Performance Marketing across all 50 Bangalore areas.'
+    ],
+    [
+        'q' => 'Can Web Optimizer audit our existing website or Google Maps listing for free?',
+        'a' => 'Yes. Request a free website speed, technical SEO, and Google Business Profile audit via our Contact page or WhatsApp +91 77359 73818 to receive an honest diagnostic roadmap within 2 business hours.'
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -212,6 +235,12 @@ require __DIR__ . '/includes/header.php';
 
     </div>
   </section>
+  <?php wo_render_faq_section($page_faqs, [
+      'id' => 'blogFaqs',
+      'badge' => 'Growth & SEO Guide FAQs',
+      'title' => 'Frequently Asked Questions About <span class="gold-gradient-text">Web Design &amp; SEO Guides</span>',
+      'subtitle' => 'Quick answers on website ROI, Google Maps dominance, mobile performance, and requesting a free diagnostic audit.'
+  ]); ?>
 </main>
 
 <script>
