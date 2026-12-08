@@ -70,6 +70,8 @@ writeStaticFile('contact/index.html', renderPhpPage('contact.php', [], $basePath
 writeStaticFile('contact-us/index.html', renderPhpPage('contact.php', [], $basePath));
 writeStaticFile('resume/index.html', renderPhpPage('resume.php', [], $basePath));
 writeStaticFile('resume.html', renderPhpPage('resume.php', [], $basePath));
+writeStaticFile('leads-dashboard/index.html', renderPhpPage('leads-dashboard.php', [], $basePath));
+writeStaticFile('leads-dashboard.html', renderPhpPage('leads-dashboard.php', [], $basePath));
 writeStaticFile('sitemap.xml', renderPhpPage('sitemap.php', [], $basePath));
 writeStaticFile('llms.txt', renderPhpPage('llms.php', ['mode' => 'concise'], $basePath));
 writeStaticFile('llms-full.txt', renderPhpPage('llms.php', ['mode' => 'full'], $basePath));

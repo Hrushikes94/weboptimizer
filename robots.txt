@@ -18,6 +18,12 @@ Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
 Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /data/
 Disallow: /includes/
 Disallow: /build-static.php
 

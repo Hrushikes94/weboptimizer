@@ -135,6 +135,41 @@ $body .= "==========================================================\n";
 @mail('info@weboptimizer.in', $subject, $body, $headers);
 @mail('weboptimizer.in@gmail.com', $subject, $body, $headers);
 
+// Persist lead locally for the Private Lead Dashboard (PHP/XAMPP/cPanel Mode)
+$data_dir = __DIR__ . '/data';
+$leads_file = $data_dir . '/leads.json';
+if (!is_dir($data_dir)) {
+    @mkdir($data_dir, 0755, true);
+}
+$fp = @fopen($leads_file, 'c+');
+if ($fp && flock($fp, LOCK_EX)) {
+    $raw_existing = stream_get_contents($fp);
+    $existing_leads = $raw_existing ? json_decode($raw_existing, true) : [];
+    if (!is_array($existing_leads)) {
+        $existing_leads = [];
+    }
+    array_unshift($existing_leads, [
+        'ref_id'      => $ref_id,
+        'created_at'  => date('c'),
+        'updated_at'  => date('c'),
+        'name'        => $name,
+        'phone'       => $phone,
+        'email'       => $email,
+        'service'     => $service,
+        'requirement' => $message !== '' ? $message : 'Requested direct consultation.',
+        'source_url'  => $page_url !== '' ? $page_url : 'Website Form',
+        'status'      => 'New',
+        'notes'       => '',
+        'deal_value'  => ''
+    ]);
+    ftruncate($fp, 0);
+    rewind($fp);
+    fwrite($fp, json_encode(array_values($existing_leads), JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+    fflush($fp);
+    flock($fp, LOCK_UN);
+    fclose($fp);
+}
+
 $wa_text = "Hello Web Optimizer (Ref: $ref_id),\n\nName: $name\nEmail: $email\nPhone: $phone\nService: $service\n\nProject Details:\n" . ($message !== '' ? $message : 'Requesting architecture proposal');
 $wa_url = 'https://wa.me/917735973818?text=' . rawurlencode($wa_text);
 

@@ -81,13 +81,13 @@ ServerSignature Off
   RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?index\.php[\s?] [NC]
   RewriteRule ^index\.php$ ./ [R=301,L]
 
-  # Redirect direct master pages (services.php, locations.php, blog.php, contact.php, about.php, resume.php) -> clean URLs
-  RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?(services|locations|blog|contact|about|resume)\.php[\s?] [NC]
-  RewriteRule ^(services|locations|blog|contact|about|resume)\.php$ $1? [R=301,L]
+  # Redirect direct master pages (services.php, locations.php, blog.php, contact.php, about.php, resume.php, leads-dashboard.php) -> clean URLs
+  RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?(services|locations|blog|contact|about|resume|leads-dashboard)\.php[\s?] [NC]
+  RewriteRule ^(services|locations|blog|contact|about|resume|leads-dashboard)\.php$ $1? [R=301,L]
 
-  # Redirect direct standalone service .php files (except contact-submit.php, about.php, resume.php, llms.php & sitemap.php) -> /service/{slug}
+  # Redirect direct standalone service .php files (except core system files) -> /service/{slug}
   RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?([a-z0-9\-]+)\.php[\s?] [NC]
-  RewriteCond %{REQUEST_URI} !/(index|services|locations|location|service-detail|service-location|blog|blog-post|contact|contact-submit|about|resume|llms|sitemap|build-static)\.php$ [NC]
+  RewriteCond %{REQUEST_URI} !/(index|services|locations|location|service-detail|service-location|blog|blog-post|contact|contact-submit|about|resume|leads-dashboard|api-leads|llms|sitemap|build-static)\.php$ [NC]
   RewriteRule ^([a-z0-9\-]+)\.php$ service/$1? [R=301,L]
 
   # ----------------------------------------------------------------------------
@@ -103,7 +103,7 @@ ServerSignature Off
   RewriteRule ^llms-full\.txt$ llms.php?mode=full [L,QSA]
 
   # ----------------------------------------------------------------------------
-  # 3. Clean Master Directories, About Us, Contact Us, Unlisted Resume & Blog Knowledge Hub
+  # 3. Clean Master Directories, About Us, Contact Us, Unlisted Resume, Lead CRM & Blog Hub
   # ----------------------------------------------------------------------------
   RewriteRule ^locations/?$ locations.php [L,QSA]
   RewriteRule ^services/?$ services.php [L,QSA]
@@ -112,6 +112,7 @@ ServerSignature Off
   RewriteRule ^contact/?$ contact.php [L,QSA]
   RewriteRule ^contact-us/?$ contact.php [L,QSA]
   RewriteRule ^resume/?$ resume.php [L,QSA]
+  RewriteRule ^leads-dashboard/?$ leads-dashboard.php [L,QSA]
   RewriteRule ^blog/?$ blog.php [L,QSA]
   RewriteRule ^blogs/?$ blog.php [L,QSA]
   RewriteRule ^blog/([a-z0-9\-]+)/?$ blog-post.php?slug=$1 [L,QSA]

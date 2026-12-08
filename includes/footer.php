@@ -784,6 +784,8 @@ $base_path = $base_path ?? './';
 
     // Google reCAPTCHA v2 Explicit Multi-Widget Controller (Supports Modal + Page Forms on Same Page)
     window.WO_RECAPTCHA_SITE_KEY = '6Lezl0IuAAAAANKV7DKrswsp7Du1_xXCqdpRUl51';
+    // Optional Global Live Lead Dashboard Endpoint (Paste your Google Apps Script Web App URL here to sync all website visitors' leads live to /leads-dashboard)
+    window.WO_LEADS_CLOUD_API_URL = '';
     window.woRecaptchaWidgetIds = window.woRecaptchaWidgetIds || {};
 
     window.woInitRecaptchaWidgets = function() {
@@ -915,6 +917,42 @@ $base_path = $base_path ?? './';
           }).catch(() => {});
         } catch (e) {}
       });
+
+      // Channel 3: Lead Dashboard Live Cloud Sync (Google Sheets Apps Script) + Local Browser Backup
+      const leadRecord = {
+        ref_id: refId,
+        created_at: new Date().toISOString(),
+        updated_at: new Date().toISOString(),
+        name: name,
+        phone: phone,
+        email: email || 'Not provided',
+        service: service,
+        requirement: message || 'Requested callback / consultation',
+        source_url: window.location.href,
+        status: 'New',
+        notes: '',
+        deal_value: ''
+      };
+      try {
+        const localRaw = localStorage.getItem('wo_leads_local_v1');
+        const localArr = localRaw ? JSON.parse(localRaw) : [];
+        if (Array.isArray(localArr)) {
+          localArr.unshift(leadRecord);
+          localStorage.setItem('wo_leads_local_v1', JSON.stringify(localArr.slice(0, 500)));
+        }
+      } catch (e) {}
+
+      try {
+        const cloudUrl = (window.WO_LEADS_CLOUD_API_URL || localStorage.getItem('wo_leads_cloud_url') || '').trim();
+        if (cloudUrl) {
+          fetch(cloudUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action: 'capture', lead: leadRecord })
+          }).catch(() => {});
+        }
+      } catch (e) {}
 
       if (submitBtn) {
         submitBtn.disabled = false;
