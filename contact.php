@@ -289,8 +289,13 @@ require __DIR__ . '/includes/header.php';
             </div>
 
             <div class="form-field">
-              <label for="leadLocation">Your City / Area (Optional)</label>
-              <input type="text" id="leadLocation" name="lead_location" list="woLocationSuggestions" class="form-input" placeholder="e.g. Bhubaneswar, Cuttack, Whitefield (Bangalore)..." maxlength="100">
+              <div class="d-flex align-items-center justify-content-between mb-1">
+                <label for="leadLocation" class="mb-0"><i class="fa-solid fa-location-dot me-1" style="color:var(--gold-primary);"></i>Your Live Area / City</label>
+                <button type="button" onclick="woDetectExactGpsArea('leadLocation', this)" class="wo-gps-detect-btn" title="Pinpoint your exact live locality">
+                  <i class="fa-solid fa-location-crosshairs"></i> Detect Exact Area
+                </button>
+              </div>
+              <input type="text" id="leadLocation" name="lead_location" autocomplete="address-level2" data-page-fallback="Bhubaneswar, Odisha" class="form-input js-auto-live-location" placeholder="Detecting your live area..." maxlength="100">
             </div>
 
             <div class="form-field">

@@ -697,8 +697,15 @@ $base_path = $base_path ?? './';
                 <input type="email" id="modalEmail" name="modal_email" autocomplete="email" inputmode="email" list="woGmailSuggestions" required maxlength="150" class="luxury-form-input w-100 js-smart-gmail-input" placeholder="yourname@gmail.com">
               </div>
               <div class="col-12">
-                <label for="modalLocation" class="form-label mb-1" style="font-size:12px; color:var(--gold-light); font-weight:600;">Your City / Area (Optional)</label>
-                <input type="text" id="modalLocation" name="modal_location" list="woLocationSuggestions" maxlength="100" value="<?php echo htmlspecialchars($preselected_location); ?>" class="luxury-form-input w-100" placeholder="e.g. Whitefield (Bangalore) or Bhubaneswar (Odisha)">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <label for="modalLocation" class="form-label mb-0" style="font-size:12px; color:var(--gold-light); font-weight:600;">
+                    <i class="fa-solid fa-location-dot me-1"></i>Your Live Area / City
+                  </label>
+                  <button type="button" onclick="woDetectExactGpsArea('modalLocation', this)" class="wo-gps-detect-btn" title="Pinpoint your exact live locality">
+                    <i class="fa-solid fa-location-crosshairs"></i> Detect Exact Area
+                  </button>
+                </div>
+                <input type="text" id="modalLocation" name="modal_location" autocomplete="address-level2" maxlength="100" data-page-fallback="<?php echo htmlspecialchars($preselected_location); ?>" value="<?php echo htmlspecialchars($preselected_location); ?>" class="luxury-form-input w-100 js-auto-live-location" placeholder="Detecting your live area...">
               </div>
               <div class="col-12">
                 <label for="modalService" class="form-label mb-1" style="font-size:12px; color:var(--gold-light); font-weight:600;">Select Service *</label>
@@ -737,34 +744,8 @@ $base_path = $base_path ?? './';
     </div>
   </div>
 
-  <!-- SHARED SMART GMAIL & LOCATION AUTO-COMPLETE DATALISTS -->
+  <!-- SHARED SMART GMAIL AUTO-COMPLETE DATALIST -->
   <datalist id="woGmailSuggestions"></datalist>
-  <datalist id="woLocationSuggestions">
-    <option value="KR Puram &amp; Kodigehalli, Bangalore"></option>
-    <option value="Whitefield, Bangalore"></option>
-    <option value="Koramangala, Bangalore"></option>
-    <option value="Indiranagar, Bangalore"></option>
-    <option value="HSR Layout, Bangalore"></option>
-    <option value="Electronic City, Bangalore"></option>
-    <option value="Marathahalli, Bangalore"></option>
-    <option value="Bellandur, Bangalore"></option>
-    <option value="Sarjapur Road, Bangalore"></option>
-    <option value="Hebbal, Bangalore"></option>
-    <option value="Yelahanka, Bangalore"></option>
-    <option value="Jayanagar, Bangalore"></option>
-    <option value="JP Nagar, Bangalore"></option>
-    <option value="BTM Layout, Bangalore"></option>
-    <option value="Mahadevapura, Bangalore"></option>
-    <option value="Bhubaneswar, Odisha"></option>
-    <option value="Cuttack, Odisha"></option>
-    <option value="Rourkela, Odisha"></option>
-    <option value="Puri, Odisha"></option>
-    <option value="Sambalpur, Odisha"></option>
-    <option value="Berhampur, Odisha"></option>
-    <option value="Balasore, Odisha"></option>
-    <option value="Jharsuguda, Odisha"></option>
-    <option value="Angul, Odisha"></option>
-  </datalist>
 
   <!-- FLOATING ACTIONS BAR -->
   <aside class="floating-actions-bar" aria-label="Quick Actions">
@@ -1093,7 +1074,12 @@ $base_path = $base_path ?? './';
         </div>
       `);
 
-      if (formEl) formEl.reset();
+      if (formEl) {
+        formEl.reset();
+        if (typeof window.woApplyLiveLocationToForms === 'function') {
+          window.woApplyLiveLocationToForms(true);
+        }
+      }
       if (recaptchaKey && typeof grecaptcha !== 'undefined' && typeof grecaptcha.reset === 'function') {
         const widgetId = window.woRecaptchaWidgetIds[recaptchaKey];
         if (widgetId !== undefined) {
@@ -1404,12 +1390,162 @@ $base_path = $base_path ?? './';
           if (typeof window.woInitRecaptchaWidgets === 'function') {
             window.woInitRecaptchaWidgets();
           }
+          if (typeof window.woApplyLiveLocationToForms === 'function') {
+            window.woApplyLiveLocationToForms();
+          }
         });
       }
       if (typeof window.woInitRecaptchaWidgets === 'function') {
         window.woInitRecaptchaWidgets();
       }
+
+      // Auto-detect visitor's live City / Area and fill all contact forms (no dropdown needed)
+      if (typeof window.woInitLiveLocationAutoFill === 'function') {
+        window.woInitLiveLocationAutoFill();
+      }
     });
+
+    // =========================================================================
+    // LIVE VISITOR AREA AUTO-FILL ENGINE (SILENT IP GEO + OPTIONAL EXACT GPS)
+    // =========================================================================
+    window.WO_DETECTED_LIVE_AREA = '';
+
+    window.woApplyLiveLocationToForms = function(force) {
+      const area = (window.WO_DETECTED_LIVE_AREA || '').trim();
+      const inputs = document.querySelectorAll('.js-auto-live-location, #modalLocation, #leadLocation');
+      inputs.forEach(function(inp) {
+        if (!force && inp.dataset.woUserEdited === '1') return;
+        if (area) {
+          inp.value = area;
+        } else if (!inp.value && inp.dataset.pageFallback) {
+          inp.value = inp.dataset.pageFallback;
+        }
+        inp.placeholder = 'Enter your area / city';
+      });
+    };
+
+    window.woInitLiveLocationAutoFill = async function() {
+      const inputs = document.querySelectorAll('.js-auto-live-location, #modalLocation, #leadLocation');
+      inputs.forEach(function(inp) {
+        if (inp.dataset.woBoundLoc === '1') return;
+        inp.dataset.woBoundLoc = '1';
+        inp.addEventListener('input', function() {
+          inp.dataset.woUserEdited = '1';
+        });
+      });
+
+      // 1. Check sessionStorage cache first for instant zero-latency fill
+      try {
+        const cached = sessionStorage.getItem('wo_live_visitor_area');
+        if (cached && cached.length >= 3) {
+          window.WO_DETECTED_LIVE_AREA = cached;
+          window.woApplyLiveLocationToForms(false);
+          return;
+        }
+      } catch (e) {}
+
+      // 2. Fast, free HTTPS IP-Geolocation cascade (no intrusive browser prompt)
+      const providers = [
+        async function() {
+          const r = await fetch('https://ipwho.is/', { cache: 'no-store' });
+          if (!r.ok) return '';
+          const d = await r.json();
+          if (!d || d.success === false) return '';
+          const parts = [d.city, d.region].filter(Boolean);
+          if (!parts.length) return '';
+          return parts.join(', ') + (d.postal ? ' ' + d.postal : '');
+        },
+        async function() {
+          const r = await fetch('https://get.geojs.io/v1/ip/geo.json', { cache: 'no-store' });
+          if (!r.ok) return '';
+          const d = await r.json();
+          const parts = [d.city, d.region].filter(Boolean);
+          return parts.join(', ');
+        },
+        async function() {
+          const r = await fetch('https://ipapi.co/json/', { cache: 'no-store' });
+          if (!r.ok) return '';
+          const d = await r.json();
+          const parts = [d.city, d.region].filter(Boolean);
+          if (!parts.length) return '';
+          return parts.join(', ') + (d.postal ? ' ' + d.postal : '');
+        }
+      ];
+
+      for (let i = 0; i < providers.length; i++) {
+        try {
+          const detected = woSanitizeText(await providers[i]()).slice(0, 80);
+          if (detected && detected.length >= 3) {
+            window.WO_DETECTED_LIVE_AREA = detected;
+            try { sessionStorage.setItem('wo_live_visitor_area', detected); } catch (ex) {}
+            window.woApplyLiveLocationToForms(false);
+            return;
+          }
+        } catch (err) {}
+      }
+
+      // Fallback cleanly to page area if IP lookup was blocked
+      window.woApplyLiveLocationToForms(false);
+    };
+
+    // Optional One-Click Exact Neighborhood/Locality Pinpoint via Browser GPS + Reverse Geocode
+    window.woDetectExactGpsArea = function(inputId, btnEl) {
+      const inp = document.getElementById(inputId);
+      if (!inp) return;
+      if (!navigator.geolocation) {
+        if (btnEl) btnEl.innerHTML = '<i class="fa-solid fa-circle-info"></i> GPS unavailable';
+        return;
+      }
+      const origHtml = btnEl ? btnEl.innerHTML : '';
+      if (btnEl) {
+        btnEl.disabled = true;
+        btnEl.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Locating...';
+      }
+      navigator.geolocation.getCurrentPosition(
+        async function(pos) {
+          try {
+            const lat = pos.coords.latitude;
+            const lon = pos.coords.longitude;
+            const res = await fetch('https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=' + encodeURIComponent(lat) + '&lon=' + encodeURIComponent(lon) + '&zoom=15&addressdetails=1', {
+              headers: { 'Accept': 'application/json' }
+            });
+            const data = await res.json();
+            const addr = (data && data.address) || {};
+            const locality = addr.suburb || addr.neighbourhood || addr.city_district || addr.town || addr.village || '';
+            const city = addr.city || addr.state_district || addr.county || '';
+            const state = addr.state || '';
+            const pin = addr.postcode || '';
+            const uniqueParts = [];
+            [locality, city, state].forEach(function(p) {
+              const clean = (p || '').trim();
+              if (clean && !uniqueParts.some(u => u.toLowerCase() === clean.toLowerCase())) {
+                uniqueParts.push(clean);
+              }
+            });
+            const fullArea = woSanitizeText(uniqueParts.join(', ') + (pin ? ' ' + pin : '')).slice(0, 80);
+            if (fullArea) {
+              window.WO_DETECTED_LIVE_AREA = fullArea;
+              try { sessionStorage.setItem('wo_live_visitor_area', fullArea); } catch (e) {}
+              inp.dataset.woUserEdited = '1';
+              inp.value = fullArea;
+              window.woApplyLiveLocationToForms(false);
+            }
+          } catch (e) {}
+          if (btnEl) {
+            btnEl.disabled = false;
+            btnEl.innerHTML = '<i class="fa-solid fa-check" style="color:#10b981;"></i> Area Updated';
+            setTimeout(function() { btnEl.innerHTML = origHtml; }, 3000);
+          }
+        },
+        function() {
+          if (btnEl) {
+            btnEl.disabled = false;
+            btnEl.innerHTML = origHtml;
+          }
+        },
+        { enableHighAccuracy: true, timeout: 8000, maximumAge: 60000 }
+      );
+    };
 
     // Automatically open the Popup Contact Form 10 seconds after page load
     window.addEventListener('load', function() {
@@ -1428,6 +1564,26 @@ $base_path = $base_path ?? './';
   </script>
 
   <style>
+    .wo-gps-detect-btn {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+      line-height: 1.4;
+    }
+    .wo-gps-detect-btn:hover {
+      background: rgba(212, 175, 55, 0.22);
+      border-color: var(--gold-primary);
+      color: #fff;
+    }
     .wo-recaptcha-wrap {
       margin: 6px 0 4px;
       min-height: 78px;
