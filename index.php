@@ -1738,6 +1738,12 @@ $homepage_faqs = [
                 <textarea id="leadMessage" name="lead_message" rows="3" class="form-input" maxlength="1000" placeholder="Briefly tell us how we can help your business..."></textarea>
               </div>
 
+              <div class="form-field">
+                <div class="wo-recaptcha-wrap">
+                  <div id="leadRecaptchaWidget" class="wo-recaptcha-slot" aria-label="Google reCAPTCHA verification"></div>
+                </div>
+              </div>
+
               <button type="submit" id="leadSubmitBtn" name="lead_submit" class="btn-gold w-100 justify-content-center" style="padding:14px; font-size:14.5px; font-weight:700;">
                 <i class="fa-solid fa-paper-plane me-1"></i> Submit Enquiry
               </button>

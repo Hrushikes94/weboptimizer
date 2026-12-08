@@ -664,6 +664,11 @@ $base_path = $base_path ?? './';
                 <label for="modalMessage" class="form-label mb-1" style="font-size:12px; color:var(--gold-light); font-weight:600;">Your Requirement (Optional)</label>
                 <textarea id="modalMessage" name="modal_message" rows="2" maxlength="1000" class="luxury-form-input w-100" placeholder="Briefly tell us how we can help your business..."></textarea>
               </div>
+              <div class="col-12">
+                <div class="wo-recaptcha-wrap">
+                  <div id="modalRecaptchaWidget" class="wo-recaptcha-slot" aria-label="Google reCAPTCHA verification"></div>
+                </div>
+              </div>
             </div>
             <div class="mt-3 pt-2">
               <button type="submit" id="modalSubmitBtn" class="btn-gold w-100 justify-content-center" style="padding:12px 22px; font-size:14px; font-weight:700;">
@@ -777,6 +782,31 @@ $base_path = $base_path ?? './';
       return digits.substring(0, 10);
     }
 
+    // Google reCAPTCHA v2 Explicit Multi-Widget Controller (Supports Modal + Page Forms on Same Page)
+    window.WO_RECAPTCHA_SITE_KEY = '6Lezl0IuAAAAANKV7DKrswsp7Du1_xXCqdpRUl51';
+    window.woRecaptchaWidgetIds = window.woRecaptchaWidgetIds || {};
+
+    window.woInitRecaptchaWidgets = function() {
+      if (typeof grecaptcha === 'undefined' || typeof grecaptcha.render !== 'function') return;
+      const slots = [
+        { key: 'modal', id: 'modalRecaptchaWidget' },
+        { key: 'lead', id: 'leadRecaptchaWidget' }
+      ];
+      slots.forEach(function(slot) {
+        const el = document.getElementById(slot.id);
+        if (!el || el.dataset.woRendered === '1') return;
+        try {
+          window.woRecaptchaWidgetIds[slot.key] = grecaptcha.render(el, {
+            sitekey: window.WO_RECAPTCHA_SITE_KEY,
+            theme: 'dark'
+          });
+          el.dataset.woRendered = '1';
+        } catch (err) {
+          // Ignore if already rendered
+        }
+      });
+    };
+
     // Unified Multi-Channel Submission (Works on PHP Servers AND Static GitHub Pages)
     async function woProcessFormSubmission(opts) {
       const name = woSanitizeText(opts.name);
@@ -787,6 +817,7 @@ $base_path = $base_path ?? './';
       const service = woSanitizeText(opts.service || 'General Digital Consultation');
       const message = woSanitizeText(opts.message || '');
       const honeypot = opts.honeypot || '';
+      const recaptchaKey = opts.recaptchaKey || '';
       const feedbackEl = opts.feedbackEl;
       const submitBtn = opts.submitBtn;
       const formEl = opts.formEl;
@@ -805,6 +836,22 @@ $base_path = $base_path ?? './';
       if (!email || !emailRegex.test(email)) {
         woRenderFormAlert(feedbackEl, 'error', 'Please enter your Email ID (e.g. yourname@gmail.com).');
         return;
+      }
+
+      // Verify Google reCAPTCHA v2 Checkbox
+      let recaptchaToken = '';
+      if (recaptchaKey) {
+        if (typeof grecaptcha === 'undefined' || typeof grecaptcha.getResponse !== 'function') {
+          woRenderFormAlert(feedbackEl, 'error', 'Security verification (reCAPTCHA) is loading. Please wait a second and check "I\'m not a robot".');
+          return;
+        }
+        window.woInitRecaptchaWidgets();
+        const widgetId = window.woRecaptchaWidgetIds[recaptchaKey];
+        recaptchaToken = (widgetId !== undefined) ? grecaptcha.getResponse(widgetId) : '';
+        if (!recaptchaToken) {
+          woRenderFormAlert(feedbackEl, 'error', 'Please complete the "I\'m not a robot" verification before submitting.');
+          return;
+        }
       }
 
       const origBtnHtml = submitBtn ? submitBtn.innerHTML : '';
@@ -829,6 +876,9 @@ $base_path = $base_path ?? './';
         fd.append('lead_message', message);
         fd.append('page_url', window.location.href);
         fd.append('website_url_hp', honeypot);
+        if (recaptchaToken) {
+          fd.append('g-recaptcha-response', recaptchaToken);
+        }
 
         const res = await fetch('<?php echo $base_path; ?>contact-submit.php', {
           method: 'POST',
@@ -892,6 +942,12 @@ $base_path = $base_path ?? './';
       `);
 
       if (formEl) formEl.reset();
+      if (recaptchaKey && typeof grecaptcha !== 'undefined' && typeof grecaptcha.reset === 'function') {
+        const widgetId = window.woRecaptchaWidgetIds[recaptchaKey];
+        if (widgetId !== undefined) {
+          try { grecaptcha.reset(widgetId); } catch (e) {}
+        }
+      }
     }
 
     // Homepage Lead Form Submit Handler
@@ -905,6 +961,7 @@ $base_path = $base_path ?? './';
         service: (document.getElementById('leadService') || {}).value || '',
         message: (document.getElementById('leadMessage') || {}).value || '',
         honeypot: (document.getElementById('leadWebsiteHp') || {}).value || '',
+        recaptchaKey: 'lead',
         feedbackEl: document.getElementById('leadFormFeedback'),
         submitBtn: document.getElementById('leadSubmitBtn'),
         formEl: document.getElementById('leadContactForm')
@@ -935,6 +992,7 @@ $base_path = $base_path ?? './';
         service: (document.getElementById('modalService') || {}).value || '',
         message: (document.getElementById('modalMessage') || {}).value || '',
         honeypot: (document.getElementById('modalWebsiteHp') || {}).value || '',
+        recaptchaKey: 'modal',
         feedbackEl: document.getElementById('modalFormFeedback'),
         submitBtn: document.getElementById('modalSubmitBtn'),
         formEl: document.getElementById('modalInquiryForm')
@@ -1182,6 +1240,19 @@ $base_path = $base_path ?? './';
           pInput.value = woExtractTenDigitPhone(pInput.value);
         });
       });
+
+      // Ensure modal reCAPTCHA widget renders cleanly whenever the modal is opened
+      const inquiryModalEl = document.getElementById('inquiryModal');
+      if (inquiryModalEl) {
+        inquiryModalEl.addEventListener('shown.bs.modal', function() {
+          if (typeof window.woInitRecaptchaWidgets === 'function') {
+            window.woInitRecaptchaWidgets();
+          }
+        });
+      }
+      if (typeof window.woInitRecaptchaWidgets === 'function') {
+        window.woInitRecaptchaWidgets();
+      }
     });
 
     // Automatically open the Popup Contact Form 10 seconds after page load
@@ -1199,6 +1270,29 @@ $base_path = $base_path ?? './';
       }, 10000);
     });
   </script>
+
+  <style>
+    .wo-recaptcha-wrap {
+      margin: 6px 0 4px;
+      min-height: 78px;
+      overflow: hidden;
+    }
+    .wo-recaptcha-slot {
+      display: inline-block;
+      transform-origin: 0 0;
+    }
+    @media (max-width: 390px) {
+      .wo-recaptcha-slot {
+        transform: scale(0.86);
+      }
+      .wo-recaptcha-wrap {
+        min-height: 68px;
+      }
+    }
+  </style>
+
+  <!-- Google reCAPTCHA v2 (Explicit Multi-Widget Mode) -->
+  <script src="https://www.google.com/recaptcha/api.js?onload=woInitRecaptchaWidgets&render=explicit" async defer></script>
 
   <!-- Bootstrap 5.3.3 Bundle JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>

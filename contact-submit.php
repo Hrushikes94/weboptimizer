@@ -67,6 +67,43 @@ if ($name === '' || $phone === '') {
     exit;
 }
 
+// Optional Server-Side Google reCAPTCHA v2 Verification (enabled when RECAPTCHA_SECRET_KEY env var is set on PHP hosting)
+$recaptcha_secret = getenv('RECAPTCHA_SECRET_KEY') ?: '';
+if ($recaptcha_secret !== '') {
+    $recaptcha_response = trim($_POST['g-recaptcha-response'] ?? '');
+    if ($recaptcha_response === '') {
+        http_response_code(400);
+        echo json_encode([
+            'status' => 'error',
+            'message' => 'Please complete the "I\'m not a robot" verification.'
+        ]);
+        exit;
+    }
+    $verify_payload = http_build_query([
+        'secret'   => $recaptcha_secret,
+        'response' => $recaptcha_response,
+        'remoteip' => $_SERVER['REMOTE_ADDR'] ?? ''
+    ]);
+    $verify_ctx = stream_context_create([
+        'http' => [
+            'method'  => 'POST',
+            'header'  => "Content-Type: application/x-www-form-urlencoded\r\n",
+            'content' => $verify_payload,
+            'timeout' => 5
+        ]
+    ]);
+    $verify_json = @file_get_contents('https://www.google.com/recaptcha/api/siteverify', false, $verify_ctx);
+    $verify_data = $verify_json ? json_decode($verify_json, true) : null;
+    if (empty($verify_data['success'])) {
+        http_response_code(400);
+        echo json_encode([
+            'status' => 'error',
+            'message' => 'reCAPTCHA verification failed. Please try again.'
+        ]);
+        exit;
+    }
+}
+
 $ref_id = 'WO-' . date('Ymd') . '-' . strtoupper(substr(md5($name . $phone . microtime()), 0, 5));
 
 $to = 'info@weboptimizer.in, weboptimizer.in@gmail.com';
