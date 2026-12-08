@@ -1,13 +1,10 @@
 -- ==============================================================================
--- Web Optimizer - MySQL / MariaDB Leads Database Schema
--- Import this file into phpMyAdmin / cPanel MySQL Databases / MySQL CLI
+-- Web Optimizer - Hostinger / cPanel / XAMPP MySQL Leads Schema
+-- Instructions:
+--   1. Create your MySQL Database in Hostinger hPanel (Databases -> Management)
+--   2. Open phpMyAdmin -> select your newly created database on the left
+--   3. Click "Import" -> upload this schema.sql file -> click "Go"
 -- ==============================================================================
-
-CREATE DATABASE IF NOT EXISTS `weboptimizer_leads`
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE `weboptimizer_leads`;
 
 CREATE TABLE IF NOT EXISTS `wo_leads` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
