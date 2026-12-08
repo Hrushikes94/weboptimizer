@@ -629,6 +629,16 @@ $base_path = $base_path ?? './';
   if (!empty($service['title'])) {
       $preselected_service = $service['title'];
   }
+  $preselected_location = '';
+  if (($region_state ?? '') === 'karnataka') {
+      if (!empty($loc['name'])) {
+          $preselected_location = $loc['name'] . ', Bangalore';
+      } else {
+          $preselected_location = 'Bengaluru, Karnataka';
+      }
+  } elseif (!empty($location['name'])) {
+      $preselected_location = $location['name'] . ', Odisha';
+  }
   ?>
 
   <!-- SIMPLE CUSTOMER-FRIENDLY POPUP ENQUIRY MODAL (AUTO-OPENS AFTER 10 SECONDS) -->
@@ -687,6 +697,10 @@ $base_path = $base_path ?? './';
                 <input type="email" id="modalEmail" name="modal_email" autocomplete="email" inputmode="email" list="woGmailSuggestions" required maxlength="150" class="luxury-form-input w-100 js-smart-gmail-input" placeholder="yourname@gmail.com">
               </div>
               <div class="col-12">
+                <label for="modalLocation" class="form-label mb-1" style="font-size:12px; color:var(--gold-light); font-weight:600;">Your City / Area (Optional)</label>
+                <input type="text" id="modalLocation" name="modal_location" list="woLocationSuggestions" maxlength="100" value="<?php echo htmlspecialchars($preselected_location); ?>" class="luxury-form-input w-100" placeholder="e.g. Whitefield (Bangalore) or Bhubaneswar (Odisha)">
+              </div>
+              <div class="col-12">
                 <label for="modalService" class="form-label mb-1" style="font-size:12px; color:var(--gold-light); font-weight:600;">Select Service *</label>
                 <select id="modalService" name="modal_service" class="luxury-form-input w-100">
                   <?php if ($preselected_service !== '' && !in_array($preselected_service, $simple_enquiry_services, true)): ?>
@@ -723,8 +737,34 @@ $base_path = $base_path ?? './';
     </div>
   </div>
 
-  <!-- SHARED SMART GMAIL AUTO-COMPLETE DATALIST -->
+  <!-- SHARED SMART GMAIL & LOCATION AUTO-COMPLETE DATALISTS -->
   <datalist id="woGmailSuggestions"></datalist>
+  <datalist id="woLocationSuggestions">
+    <option value="KR Puram &amp; Kodigehalli, Bangalore"></option>
+    <option value="Whitefield, Bangalore"></option>
+    <option value="Koramangala, Bangalore"></option>
+    <option value="Indiranagar, Bangalore"></option>
+    <option value="HSR Layout, Bangalore"></option>
+    <option value="Electronic City, Bangalore"></option>
+    <option value="Marathahalli, Bangalore"></option>
+    <option value="Bellandur, Bangalore"></option>
+    <option value="Sarjapur Road, Bangalore"></option>
+    <option value="Hebbal, Bangalore"></option>
+    <option value="Yelahanka, Bangalore"></option>
+    <option value="Jayanagar, Bangalore"></option>
+    <option value="JP Nagar, Bangalore"></option>
+    <option value="BTM Layout, Bangalore"></option>
+    <option value="Mahadevapura, Bangalore"></option>
+    <option value="Bhubaneswar, Odisha"></option>
+    <option value="Cuttack, Odisha"></option>
+    <option value="Rourkela, Odisha"></option>
+    <option value="Puri, Odisha"></option>
+    <option value="Sambalpur, Odisha"></option>
+    <option value="Berhampur, Odisha"></option>
+    <option value="Balasore, Odisha"></option>
+    <option value="Jharsuguda, Odisha"></option>
+    <option value="Angul, Odisha"></option>
+  </datalist>
 
   <!-- FLOATING ACTIONS BAR -->
   <aside class="floating-actions-bar" aria-label="Quick Actions">
@@ -857,6 +897,7 @@ $base_path = $base_path ?? './';
       const phoneCode = woSanitizeText(opts.phoneCode || '+91');
       const phone10 = woExtractTenDigitPhone(opts.phone);
       const phone = phone10 ? (phoneCode + ' ' + phone10) : '';
+      const location = woSanitizeText(opts.location || '').slice(0, 80);
       const service = woSanitizeText(opts.service || 'General Digital Consultation');
       const message = woSanitizeText(opts.message || '');
       const honeypot = opts.honeypot || '';
@@ -903,10 +944,16 @@ $base_path = $base_path ?? './';
         submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Sending Enquiry...';
       }
 
+      // Pack clean source URL + optional user-entered Area so Hostinger MySQL stores exact location (<= 245 chars)
+      const cleanPageHref = window.location.origin + window.location.pathname;
+      const sourceWithArea = location
+        ? (cleanPageHref.slice(0, 236 - location.length) + ' | Area: ' + location)
+        : window.location.href.slice(0, 245);
+
       let refId = woGenerateRefId();
-      const waText = `Hello Web Optimizer (Ref: ${refId}),\n\nName: ${name}\nPhone: ${phone}${email ? '\nEmail: ' + email : ''}\nService: ${service}\n\nRequirement:\n${message || 'Please call or WhatsApp me regarding this service.'}`;
+      const waText = `Hello Web Optimizer (Ref: ${refId}),\n\nName: ${name}\nPhone: ${phone}${email ? '\nEmail: ' + email : ''}${location ? '\nLocation / Area: ' + location : ''}\nService: ${service}\n\nRequirement:\n${message || 'Please call or WhatsApp me regarding this service.'}`;
       let waUrl = `https://wa.me/917735973818?text=${encodeURIComponent(waText)}`;
-      const mailSubject = `[${refId}] New Service Enquiry - ${service} (${name})`;
+      const mailSubject = `[${refId}] New Service Enquiry - ${service}${location ? ' (' + location + ')' : ''} - ${name}`;
       const mailUrl = `mailto:info@weboptimizer.in,weboptimizer.in@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(waText)}`;
 
       // Channel 1: PHP + MySQL Server Backend (contact-submit.php -> saves into MySQL wo_leads + sends dual emails)
@@ -916,9 +963,10 @@ $base_path = $base_path ?? './';
         fd.append('lead_email', email);
         fd.append('lead_phone_code', phoneCode);
         fd.append('lead_phone', phone10);
+        fd.append('lead_location', location);
         fd.append('lead_service', service);
         fd.append('lead_message', message);
-        fd.append('page_url', window.location.href);
+        fd.append('page_url', sourceWithArea);
         fd.append('website_url_hp', honeypot);
         if (recaptchaToken) {
           fd.append('g-recaptcha-response', recaptchaToken);
@@ -951,9 +999,10 @@ $base_path = $base_path ?? './';
         Name: name,
         Phone: phone,
         Email: email || 'Not provided',
+        Area_Location: location || 'Auto-detected from Source URL',
         Service: service,
         Requirement: message || 'Requested callback / consultation',
-        Source_URL: window.location.href
+        Source_URL: sourceWithArea
       };
       ['https://formsubmit.co/ajax/info@weboptimizer.in', 'https://formsubmit.co/ajax/weboptimizer.in@gmail.com'].forEach(function(endpoint) {
         try {
@@ -975,7 +1024,7 @@ $base_path = $base_path ?? './';
         email: email || 'Not provided',
         service: service,
         requirement: message || 'Requested callback / consultation',
-        source_url: window.location.href,
+        source_url: sourceWithArea,
         status: 'New',
         notes: '',
         deal_value: ''
@@ -1014,6 +1063,7 @@ $base_path = $base_path ?? './';
             event_category: 'enquiry_form',
             event_label: service,
             service_name: service,
+            lead_location: location || window.location.pathname,
             lead_ref: refId
           });
         }
@@ -1045,7 +1095,7 @@ $base_path = $base_path ?? './';
       }
     }
 
-    // Homepage Lead Form Submit Handler
+    // Homepage / Contact Lead Form Submit Handler
     function handleLeadSubmit(e) {
       if (e) e.preventDefault();
       woProcessFormSubmission({
@@ -1053,6 +1103,7 @@ $base_path = $base_path ?? './';
         email: (document.getElementById('leadEmail') || {}).value || '',
         phoneCode: (document.getElementById('leadPhoneCode') || {}).value || '+91',
         phone: (document.getElementById('leadPhone') || {}).value || '',
+        location: (document.getElementById('leadLocation') || {}).value || '',
         service: (document.getElementById('leadService') || {}).value || '',
         message: (document.getElementById('leadMessage') || {}).value || '',
         honeypot: (document.getElementById('leadWebsiteHp') || {}).value || '',
@@ -1069,10 +1120,11 @@ $base_path = $base_path ?? './';
       const email = woSanitizeText((document.getElementById('leadEmail') || {}).value) || 'Not specified';
       const phoneCode = woSanitizeText((document.getElementById('leadPhoneCode') || {}).value || '+91');
       const phone = phoneCode + ' ' + woExtractTenDigitPhone((document.getElementById('leadPhone') || {}).value || '');
+      const location = woSanitizeText((document.getElementById('leadLocation') || {}).value);
       const service = woSanitizeText((document.getElementById('leadService') || {}).value) || 'Digital Engineering';
       const message = woSanitizeText((document.getElementById('leadMessage') || {}).value);
 
-      const text = `Hello Web Optimizer,\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nProject Details:\n${message || 'Requesting architecture proposal'}`;
+      const text = `Hello Web Optimizer,\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}${location ? '\nLocation / Area: ' + location : ''}\nService: ${service}\n\nProject Details:\n${message || 'Requesting architecture proposal'}`;
       window.open(`https://wa.me/917735973818?text=${encodeURIComponent(text)}`, '_blank');
     }
 
@@ -1084,6 +1136,7 @@ $base_path = $base_path ?? './';
         email: (document.getElementById('modalEmail') || {}).value || '',
         phoneCode: (document.getElementById('modalPhoneCode') || {}).value || '+91',
         phone: (document.getElementById('modalPhone') || {}).value || '',
+        location: (document.getElementById('modalLocation') || {}).value || '',
         service: (document.getElementById('modalService') || {}).value || '',
         message: (document.getElementById('modalMessage') || {}).value || '',
         honeypot: (document.getElementById('modalWebsiteHp') || {}).value || '',
@@ -1100,10 +1153,11 @@ $base_path = $base_path ?? './';
       const email = woSanitizeText((document.getElementById('modalEmail') || {}).value) || 'Not specified';
       const phoneCode = woSanitizeText((document.getElementById('modalPhoneCode') || {}).value || '+91');
       const phone = phoneCode + ' ' + woExtractTenDigitPhone((document.getElementById('modalPhone') || {}).value || '');
+      const location = woSanitizeText((document.getElementById('modalLocation') || {}).value);
       const service = woSanitizeText((document.getElementById('modalService') || {}).value) || 'Digital Proposal';
       const message = woSanitizeText((document.getElementById('modalMessage') || {}).value);
 
-      const text = `Hello Web Optimizer,\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nProject Scope:\n${message || 'Requesting architecture proposal'}`;
+      const text = `Hello Web Optimizer,\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}${location ? '\nLocation / Area: ' + location : ''}\nService: ${service}\n\nProject Scope:\n${message || 'Requesting architecture proposal'}`;
       window.open(`https://wa.me/917735973818?text=${encodeURIComponent(text)}`, '_blank');
     }
 

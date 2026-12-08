@@ -289,6 +289,11 @@ require __DIR__ . '/includes/header.php';
             </div>
 
             <div class="form-field">
+              <label for="leadLocation">Your City / Area (Optional)</label>
+              <input type="text" id="leadLocation" name="lead_location" list="woLocationSuggestions" class="form-input" placeholder="e.g. Bhubaneswar, Cuttack, Whitefield (Bangalore)..." maxlength="100">
+            </div>
+
+            <div class="form-field">
               <label for="leadService">Select Service *</label>
               <select id="leadService" name="lead_service" class="form-input" style="background:#080d1a;">
                 <option value="Website Design Service">Website Design Service</option>

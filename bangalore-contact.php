@@ -146,6 +146,11 @@ require __DIR__ . '/includes/bangalore-subnav.php';
             </div>
 
             <div class="form-field">
+              <label for="leadLocation">Your Bangalore Area / Locality (Optional)</label>
+              <input type="text" id="leadLocation" name="lead_location" list="woLocationSuggestions" class="form-input" placeholder="e.g. Whitefield, KR Puram, Koramangala, Indiranagar..." maxlength="100">
+            </div>
+
+            <div class="form-field">
               <label for="leadService">Select Bangalore Service *</label>
               <select id="leadService" name="lead_service" class="form-input" style="background:#080d1a;">
                 <?php foreach ($bangalore_service_pillars as $pillar): ?>
