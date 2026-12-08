@@ -3,7 +3,7 @@
  * Web Optimizer - Modular Header Component with Multi-Level Mega Menu & Sub-Menus
  * Modeled after enterprise agency standards (analyzed from dcstudio.in)
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  * Official Phone: +91 7735973818 | Email: info@weboptimizer.in | Location: Bhubaneswar, Odisha
  */
 require_once __DIR__ . '/services-data.php';
@@ -1560,7 +1560,7 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
     }
 
     /* ==========================================================================
-       REAL BLOG INSIGHTS (AUTHORED BY HRUSHIKESH ON WEBOPTIMIZER.IN)
+       REAL BLOG INSIGHTS (AUTHORED BY WEB OPTIMIZER ON WEBOPTIMIZER.IN)
        ========================================================================== */
     .insights-grid {
       display: grid;

@@ -3,7 +3,7 @@
  * Web Optimizer - Dynamic Clean XML Sitemap Engine
  * Generates valid XML for 2,500+ Programmatic Clean SEO / AEO / GEO URLs
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818)
+ * Brand: Web Optimizer (+91 7735973818)
  */
 if (!headers_sent()) {
     header('Content-Type: application/xml; charset=utf-8');

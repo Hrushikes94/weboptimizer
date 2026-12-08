@@ -1,6 +1,6 @@
 # ==============================================================================
 # Web Optimizer (https://www.weboptimizer.in) — Official robots.txt & AI SEO Policy
-# Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+# Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
 # Headquarters: Bhubaneswar, Odisha, India
 # ==============================================================================
 # AI & LLM Knowledge Base Files:

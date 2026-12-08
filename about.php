@@ -3,14 +3,14 @@
  * Web Optimizer - Dedicated About Us Page (/about)
  * Explains Who We Are, What We Do, Our Expertise, Our Approach, Mission & Vision, Commitment & Trust
  * https://www.weboptimizer.in/about
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+ * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/portfolio-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 
 $page_title = 'About Us | Web Design & Digital Agency | Web Optimizer';
-$meta_desc = 'Learn about Web Optimizer, a Bhubaneswar-based website design, custom software, and digital marketing company led by Hrushikesh Swain. 158+ projects delivered.';
+$meta_desc = 'Learn about Web Optimizer, a Bhubaneswar-based website design, custom software, and digital marketing agency delivering high-performance digital growth. 158+ projects delivered.';
 $canonical_url = 'https://www.weboptimizer.in/about';
 $active_nav = 'about';
 $base_path = './';
@@ -43,10 +43,9 @@ require __DIR__ . '/includes/header.php';
     "name": "Web Optimizer",
     "url": "https://www.weboptimizer.in/",
     "foundingDate": "2017",
-    "founder": {
-      "@type": "Person",
-      "name": "Hrushikesh Swain",
-      "jobTitle": "Founder & Senior Web Developer"
+    "brand": {
+      "@type": "Brand",
+      "name": "Web Optimizer"
     },
     "telephone": "+91 7735973818",
     "email": "info@weboptimizer.in",
@@ -117,7 +116,7 @@ require __DIR__ . '/includes/header.php';
               A Senior-Led Digital &amp; Technology Partner for Growing Businesses
             </h2>
             <p style="font-size: 14.5px; color: var(--text-cream); line-height: 1.8; margin-bottom: 14px;">
-              Founded and led by Senior Web Developer <strong>Hrushikesh Swain</strong> in Bhubaneswar, Odisha, <strong>Web Optimizer</strong> was built to solve a common frustration faced by business owners: hiring agencies that overpromise with flashy buzzwords but deliver slow websites, generic social media posts, and zero real business enquiries.
+              Established in 2017, <strong>Web Optimizer</strong> was built by senior web engineers and digital growth strategists to solve a common frustration faced by business owners: hiring agencies that overpromise with flashy buzzwords but deliver slow websites, generic social media posts, and zero real business enquiries.
             </p>
             <p style="font-size: 14.5px; color: var(--text-muted); line-height: 1.8; margin: 0;">
               Over the past 8+ years, we have partnered with more than 448 businesses—ranging from local healthcare clinics, schools, hotels, and manufacturing units across Odisha to e-commerce and corporate brands across India and international markets. When you work with Web Optimizer, you work directly with experienced engineers and digital strategists who understand both technology and business operations.
@@ -269,7 +268,7 @@ require __DIR__ . '/includes/header.php';
             <div class="benefit-icon"><i class="fa-solid fa-user-tie"></i></div>
             <h3 style="font-size:1.1rem; color:#fff; font-weight:700; margin-bottom:8px;">Direct Senior Developer Access</h3>
             <p style="font-size:13.5px; color:var(--text-muted); line-height:1.65; margin:0;">
-              You communicate directly with Founder &amp; Senior Web Developer Hrushikesh Swain. Your requirements are understood accurately the first time without middleman delays.
+              You communicate directly with Web Optimizer. Your requirements are understood accurately the first time without middleman delays.
             </p>
           </div>
         </div>

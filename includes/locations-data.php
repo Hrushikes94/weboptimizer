@@ -3,7 +3,7 @@
  * Web Optimizer - Master Odisha Locations Registry (50 Service Locations)
  * Programmatic SEO, AEO & GEO Architecture
  * Web Optimizer (https://www.weboptimizer.in)
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  * Official Contact: +91 7735973818 | Email: info@weboptimizer.in | Location: Bhubaneswar, Odisha
  */
 

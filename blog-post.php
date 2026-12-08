@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Single Client Guide & Knowledge Article Template
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818)
+ * Brand: Web Optimizer (+91 7735973818)
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
@@ -50,10 +50,9 @@ require __DIR__ . '/includes/header.php';
   "description": "<?php echo htmlspecialchars($post['excerpt']); ?>",
   "image": "<?php echo htmlspecialchars($post['image']); ?>",
   "author": {
-    "@type": "Person",
-    "name": "Hrushikesh Swain",
-    "jobTitle": "Founder & Senior Web Developer",
-    "url": "https://www.linkedin.com/in/hrushikesh-swain-a34503211/"
+    "@type": "Organization",
+    "name": "Web Optimizer",
+    "url": "https://www.weboptimizer.in/"
   },
   "publisher": {
     "@type": "Organization",
@@ -183,7 +182,7 @@ require __DIR__ . '/includes/header.php';
               <i class="fa-solid fa-user-check text-gold"></i>
               <span style="font-size:12.5px; color:#fff; font-weight:600;"><?php echo htmlspecialchars($post['author']); ?> &bull; Senior Developer</span>
             </div>
-            <a href="https://wa.me/917735973818?text=<?php echo urlencode('Hi Hrushikesh, I read your article "' . $post['title'] . '" and would like to discuss this for my business.'); ?>" 
+            <a href="https://wa.me/917735973818?text=<?php echo urlencode('Hi Web Optimizer, I read your article "' . $post['title'] . '" and would like to discuss this for my business.'); ?>" 
                target="_blank" 
                rel="noopener noreferrer" 
                class="btn-luxury-outline"
@@ -278,23 +277,23 @@ require __DIR__ . '/includes/header.php';
         <div class="row align-items-center g-4">
           <div class="col-md-3 text-center">
             <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark)); color: #04070e; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; font-family: var(--font-display); box-shadow: 0 4px 20px var(--gold-glow);">
-              HS
+              WO
             </div>
-            <h5 style="color: #fff; margin: 10px 0 2px 0; font-size: 15px; font-weight: 700;">Hrushikesh Swain</h5>
-            <p style="font-size: 11px; color: var(--gold-primary); margin: 0; text-transform: uppercase;">Founder & Senior Web Developer</p>
+            <h5 style="color: #fff; margin: 10px 0 2px 0; font-size: 15px; font-weight: 700;">Web Optimizer</h5>
+            <p style="font-size: 11px; color: var(--gold-primary); margin: 0; text-transform: uppercase;">Web Engineering &amp; Growth Team</p>
           </div>
           <div class="col-md-9">
             <h4 style="font-family: var(--font-display); font-size: 1.25rem; color: #fff; margin-bottom: 8px;">
               Direct Engineering Consultation
             </h4>
             <p style="font-size: 13.5px; color: var(--text-cream); line-height: 1.65; margin-bottom: 16px;">
-              Have questions about your website, Google ranking, or marketing in Odisha? Talk directly with Founder Hrushikesh Swain. We provide honest feedback and clear architectural roadmaps within 2 hours.
+              Have questions about your website, Google ranking, or digital marketing? Talk directly with the <strong>Web Optimizer</strong> senior engineering team. We provide honest feedback and clear architectural roadmaps within 2 hours.
             </p>
             <div class="d-flex flex-wrap gap-2">
               <a href="tel:+917735973818" class="btn-gold" style="padding: 8px 18px; font-size: 12.5px; text-decoration: none;">
                 <i class="fa-solid fa-phone"></i> Call +91 7735973818
               </a>
-              <a href="https://wa.me/917735973818?text=<?php echo urlencode('Hello Hrushikesh, I read your article "' . $post['title'] . '" and have a question for my business.'); ?>" 
+              <a href="https://wa.me/917735973818?text=<?php echo urlencode('Hello Web Optimizer, I read your article "' . $post['title'] . '" and have a question for my business.'); ?>" 
                  target="_blank" 
                  rel="noopener noreferrer" 
                  class="btn-luxury-outline" 

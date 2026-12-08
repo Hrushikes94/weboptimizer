@@ -3,7 +3,7 @@
  * Web Optimizer - Service Detail Dynamic Template (All 47 Services)
  * Supports all 12 Mandatory Content & SEO Sections per Individual Service Page
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+ * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
@@ -596,7 +596,7 @@ require __DIR__ . '/includes/header.php';
               Ready to Grow Your Business With <?php echo htmlspecialchars($service['short_title']); ?>?
             </h2>
             <p style="font-size:14.5px; color:var(--text-cream); line-height:1.7; margin-bottom:28px;">
-              Speak directly with Senior Developer Hrushikesh Swain and our specialist team. Receive a clear project scope, timeline, and transparent quotation tailored to your business goals.
+              Speak directly with the Web Optimizer specialist team. Receive a clear project scope, timeline, and transparent quotation tailored to your business goals.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
               <button type="button" class="btn-gold" data-bs-toggle="modal" data-bs-target="#inquiryModal" style="padding:14px 28px; font-size:15px;">

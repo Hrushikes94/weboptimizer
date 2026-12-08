@@ -3,7 +3,7 @@
  * Web Optimizer - Master Case Studies & Portfolio Catalog (50+ Deployments)
  * Comprehensive Digital Architecture, Web Engineering, Local SEO, and Growth Deployments across Odisha and India.
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  * Official Phone: +91 7735973818 | Email: info@weboptimizer.in | Location: Bhubaneswar, Odisha
  */
 

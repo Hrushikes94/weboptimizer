@@ -3,7 +3,7 @@
  * Web Optimizer - Complete Business Knowledge Hub & Blog Catalog (128 Guides)
  * Rewritten & Optimized for SEO, GEO, AEO & Customer Readability
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+ * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
  */
 
 $blogs_catalog = array (
@@ -16,7 +16,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/why-business-websites-fail-in-odisha.webp',
     'excerpt' => 'Most businesses in Odisha spend ₹5,000 to ₹15,000 on a website that looks okay on desktop but loads slowly on mobile, has no working call button, and.',
@@ -68,7 +68,7 @@ $blogs_catalog = array (
     'service_slug' => 'wordpress-development',
     'read_time' => '5 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/wordpress-vs-custom-website-odisha-guide.webp',
     'excerpt' => 'Should your company build on WordPress or invest in custom PHP/Node code? Here is the honest, unconfusing breakdown for business owners in Odisha.',
@@ -128,7 +128,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '3 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/5-must-haves-on-your-website-homepage.webp',
     'excerpt' => 'Do not overwhelm your visitors. Here are the 5 exact elements that turn casual website visitors in Odisha into paying phone calls.',
@@ -175,7 +175,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/realistic-cost-of-website-design-in-odisha.webp',
     'excerpt' => 'Why ₹5,000 websites end up costing Odisha business owners lakhs in lost clients, and what a realistic, honest website investment looks like.',
@@ -195,7 +195,7 @@ $blogs_catalog = array (
   <li><strong>Handcrafted Clean Code:</strong> Zero bloated themes, guaranteed sub-second loading speed, and 99+ Core Web Vitals score.</li>
   <li><strong>Enterprise Cloud Hosting & SSL Security:</strong> Fast local Indian data servers so your site opens in the blink of an eye.</li>
   <li><strong>Local SEO Architecture:</strong> Google Schema markup so your business appears in local search results across Odisha.</li>
-  <li><strong>Direct Founder Oversight:</strong> Senior Web Developer Hrushikesh Swain manages your project directly, with direct WhatsApp access for ongoing updates.</li>
+  <li><strong>Direct Founder Oversight:</strong> the Web Optimizer team manages your project directly, with direct WhatsApp access for ongoing updates.</li>
 </ol>
 <p>To learn how our team can implement this for your organization, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Website Design Cost Odisha Guide | Web Optimizer',
@@ -228,7 +228,7 @@ $blogs_catalog = array (
     'service_slug' => 'technical-seo',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/mobile-speed-ranking-factor-odisha.webp',
     'excerpt' => 'Google now ranks websites based 100% on their mobile performance. If your website is sluggish on mobile networks, Google pushes you down and customers leave.',
@@ -274,7 +274,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '5 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/how-to-rank-number-1-google-odisha.webp',
     'excerpt' => 'When customers in Odisha search for your service on their phones, they call the top 3 businesses shown on the Google Map pack. Here is how you get there.',
@@ -319,7 +319,7 @@ $blogs_catalog = array (
     'service_slug' => 'ai-seo',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/the-truth-about-seo-timelines-in-odisha.webp',
     'excerpt' => 'Anyone who promises you "#1 ranking on Google in 7 days" is lying to you. Here is the realistic, proven timeline for organic search growth in Odisha.',
@@ -363,7 +363,7 @@ $blogs_catalog = array (
     'service_slug' => 'google-my-business',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/google-business-profile-mastery-odisha.webp',
     'excerpt' => 'Your Google Business Profile (formerly Google My Business) is often more valuable than your website for local foot traffic. Here is how to optimize it.',
@@ -408,7 +408,7 @@ $blogs_catalog = array (
     'service_slug' => 'ai-seo',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/optimizing-for-ai-and-voice-search-2026.webp',
     'excerpt' => 'More customers in Odisha are asking ChatGPT, Google Gemini, and voice assistants for recommendations. Here is how your business gets cited as the trusted.',
@@ -419,7 +419,7 @@ $blogs_catalog = array (
 
 <ul>
   <li><strong>Direct Answer FAQ Blocks:</strong> We format your key services with question-and-answer pairs that AI search engines can easily extract and quote directly.</li>
-  <li><strong>Schema.org Entity Architecture:</strong> We explicitly define your company, founder name (Hrushikesh Swain), phone number, and service credentials in structured JSON-LD code.</li>
+  <li><strong>Schema.org Entity Architecture:</strong> We explicitly define your company, brand entity (Web Optimizer), phone number, and service credentials in structured JSON-LD code.</li>
   <li><strong>Factual Proof & Statistics:</strong> Concrete details like <em>"158+ projects delivered, 99+ Core Web Vitals"</em> give AI engines the confidence to cite your business as the market leader.</li>
 </ul>
 <p>To learn how our team can implement this for your organization, explore our <a href="service/ai-seo" style="color:var(--gold-light); text-decoration:underline;">Search Engine Optimization (SEO) & AI Search Growth</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
@@ -453,7 +453,7 @@ $blogs_catalog = array (
     'service_slug' => 'seo-audit',
     'read_time' => '3 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/5-minute-website-seo-audit-checklist.webp',
     'excerpt' => 'Test your website right now with these 5 simple checks without needing any technical knowledge or software installation.',
@@ -498,7 +498,7 @@ $blogs_catalog = array (
     'service_slug' => 'google-ads',
     'read_time' => '5 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/google-ads-vs-meta-ads-odisha-comparison.webp',
     'excerpt' => 'Do not burn money on ads without knowing the difference. Google Ads captures people looking right now; Meta Ads creates visual interest. Here is how to.',
@@ -547,7 +547,7 @@ $blogs_catalog = array (
     'service_slug' => 'facebook-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/why-facebook-boost-post-wastes-money.webp',
     'excerpt' => 'The blue "Boost Post" button is designed to make Meta rich by giving you useless vanity likes. Here is how professional agencies set up real lead funnels.',
@@ -593,7 +593,7 @@ $blogs_catalog = array (
     'service_slug' => 'lead-generation',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/how-to-generate-100-leads-monthly-odisha.webp',
     'excerpt' => 'A step-by-step roadmap for turning paid advertising into a predictable, measurable customer acquisition engine for Odisha enterprises.',
@@ -637,7 +637,7 @@ $blogs_catalog = array (
     'service_slug' => 'performance-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/realistic-ad-budget-for-odisha-business.webp',
     'excerpt' => 'You do not need lakhs to start advertising. Here is how a realistic ₹15,000 to ₹35,000 monthly ad spend should be budgeted for maximum return in Odisha.',
@@ -681,7 +681,7 @@ $blogs_catalog = array (
     'service_slug' => 'performance-marketing',
     'read_time' => '3 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/retargeting-bring-back-lost-visitors.webp',
     'excerpt' => 'Over 90% of visitors do not contact you on their very first visit. Retargeting reminds them of your business while they browse Instagram and news sites.',
@@ -725,7 +725,7 @@ $blogs_catalog = array (
     'service_slug' => 'social-media-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/social-media-for-local-business-odisha.webp',
     'excerpt' => 'Social media is not about becoming an influencer. It is about building enough local credibility that when clients need your service, you are the only one.',
@@ -769,7 +769,7 @@ $blogs_catalog = array (
     'service_slug' => 'instagram-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/instagram-reels-strategy-odisha-business.webp',
     'excerpt' => 'Reels are currently the fastest way to reach thousands of potential customers in Odisha for free. Here is the simple formula any business can follow.',
@@ -813,7 +813,7 @@ $blogs_catalog = array (
     'service_slug' => 'linkedin-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/linkedin-b2b-marketing-for-odisha-companies.webp',
     'excerpt' => 'If you sell to other businesses, manufacturers, mines, or government institutions in Odisha, Instagram is not enough. LinkedIn is where the real decision.',
@@ -857,7 +857,7 @@ $blogs_catalog = array (
     'service_slug' => 'brand-identity-logo',
     'read_time' => '3 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/why-cheap-logo-design-damages-reputation.webp',
     'excerpt' => 'When your logo is a generic internet clip-art icon, premium customers assume your service quality is equally cheap. Here is why bespoke identity design.',
@@ -901,7 +901,7 @@ $blogs_catalog = array (
     'service_slug' => 'corporate-branding',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/building-a-trusted-brand-in-odisha.webp',
     'excerpt' => 'How to maintain visual consistency across your website, WhatsApp, office stationery, and proposals to look like the established market leader in your city.',
@@ -946,7 +946,7 @@ $blogs_catalog = array (
     'service_slug' => 'whatsapp-automation',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/why-odisha-businesses-need-whatsapp-automation.webp',
     'excerpt' => 'Your customers are on WhatsApp 14 hours a day. If you take 3 hours to reply to an inquiry, they have already messaged your competitor. Here is the.',
@@ -992,7 +992,7 @@ $blogs_catalog = array (
     'service_slug' => 'whatsapp-automation',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/automate-customer-inquiries-without-hiring-staff.webp',
     'excerpt' => 'You do not need a 5-person call center. Official WhatsApp Business Cloud API tools handle lead collection, appointment reminders, and automated follow-ups.',
@@ -1036,7 +1036,7 @@ $blogs_catalog = array (
     'service_slug' => 'online-reputation',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/protect-online-reputation-google-reviews-odisha.webp',
     'excerpt' => 'A single fake 1-star review can drop your Google rating and cause prospective clients to hesitate. Here is how to handle negative feedback and boost your.',
@@ -1080,7 +1080,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '5 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/multi-location-seo-strategy-odisha-districts.webp',
     'excerpt' => 'If your enterprise serves clients beyond Bhubaneswar—like Cuttack, Rourkela, Angul, Sambalpur, and Balasore—here is how to build programmatic ranking.',
@@ -1125,16 +1125,16 @@ $blogs_catalog = array (
     'service_slug' => 'strategy-consulting',
     'read_time' => '4 min read',
     'date' => 'October 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/why-partner-with-web-optimizer-odisha.webp',
-    'excerpt' => 'Why traditional agency handoffs to junior interns or cheap freelancers fail, and how direct partnership with Founder Hrushikesh Swain delivers verified.',
-    'takeaway' => 'When you work with Web Optimizer, you don\'t speak to an inexperienced account manager. You collaborate directly with Founder & Senior Web Developer Hrushikesh Swain with direct WhatsApp and phone access.',
+    'excerpt' => 'Why traditional agency handoffs to junior interns or cheap freelancers fail, and how direct partnership with Web Optimizer delivers verified.',
+    'takeaway' => 'When you work with Web Optimizer, you don\'t speak to an inexperienced account manager. You collaborate directly with Web Optimizer with direct WhatsApp and phone access.',
     'content' => '<p class="lead">Most business owners in Odisha have been burned by digital agencies at least once: you meet a charismatic salesperson, sign a contract, and then your project is handed off to an unpaid college intern who takes 2 weeks to change a phone number.</p>
 
 <h2>The Web Optimizer Guarantee:</h2>
 <ul>
-  <li><strong>Direct Founder Access:</strong> All technical architecture and client engagements are directed personally by Founder & Senior Associate Web Developer Hrushikesh Swain (+91 7735973818).</li>
+  <li><strong>Direct Founder Access:</strong> All technical architecture and client engagements are directed personally by Founder & Web Optimizer (+91 7735973818).</li>
   <li><strong>Zero Code Bloat:</strong> We do not rely on pre-bought, fragile templates. We write clean, high-performance PHP, SCSS, and semantic HTML5 engineered for 99+ Core Web Vitals.</li>
   <li><strong>2-Hour Direct SLA:</strong> Need an urgent change or consultation? We respond directly on WhatsApp within 2 hours during business hours.</li>
   <li><strong>100% Odisha Local Commitment:</strong> We understand the local commercial ecosystem across all 30 districts of Odisha and build digital platforms that win real market share.</li>
@@ -1142,17 +1142,17 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Ready to Upgrade Your Business Digital Presence?</h4>
-  <p>Speak directly with Founder & Senior Developer Hrushikesh Swain. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a> or chat on WhatsApp for a personalized 2-hour technical discovery roadmap.</p>
+  <p>Speak directly with Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a> or chat on WhatsApp for a personalized 2-hour technical discovery roadmap.</p>
 </div>
 <p>To learn how our team can implement this for your organization, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Why Partner With Web Optimizer | Web Optimizer',
-    'meta_description' => 'Why traditional agency handoffs to junior interns or cheap freelancers fail, and how direct partnership with Founder Hrushikesh Swain delivers verified.',
+    'meta_description' => 'Why traditional agency handoffs to junior interns or cheap freelancers fail, and how direct partnership with Web Optimizer delivers verified.',
     'faqs' => 
     array (
       0 => 
       array (
         'q' => 'What is the main takeaway from "Why Partner With Web Optimizer: Direct Senior Developer Oversight vs Freelancers"?',
-        'a' => 'When you work with Web Optimizer, you don\'t speak to an inexperienced account manager. You collaborate directly with Founder & Senior Web Developer Hrushikesh Swain with direct WhatsApp and phone access.',
+        'a' => 'When you work with Web Optimizer, you don\'t speak to an inexperienced account manager. You collaborate directly with Web Optimizer with direct WhatsApp and phone access.',
       ),
       1 => 
       array (
@@ -1175,7 +1175,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-quotation-billing-invoice-software-odisha.webp',
     'excerpt' => 'Typing quotations in MS Word or fighting rigid templates in off-the-shelf billing apps slows down your sales team. Discover how a custom Quotation.',
@@ -1199,7 +1199,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Odisha Businesses Are Replacing Excel & | Web Optimizer',
     'meta_description' => 'Typing quotations in MS Word or fighting rigid templates in off-the-shelf billing apps slows down your sales team. Discover how a custom Quotation.',
@@ -1231,7 +1231,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/1-click-quotation-to-gst-invoice-conversion-guide.webp',
     'excerpt' => 'Re-typing approved quotations into proforma invoices, delivery challans, and final GST tax bills causes costly calculation mistakes. Here is how 1-click.',
@@ -1255,7 +1255,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How 1-Click Quotation-to-GST Invoice | Web Optimizer',
     'meta_description' => 'Re-typing approved quotations into proforma invoices, delivery challans, and final GST tax bills causes costly calculation mistakes. Here is how 1-click.',
@@ -1287,7 +1287,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/whatsapp-pdf-invoice-upi-payment-link-automation.webp',
     'excerpt' => 'Paper bills get lost and emails go unread. Learn how Odisha businesses use custom billing software with 1-click WhatsApp PDF delivery and dynamic UPI QR.',
@@ -1311,7 +1311,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Sending GST Invoices & Quotations on | Web Optimizer',
     'meta_description' => 'Paper bills get lost and emails go unread. Learn how Odisha businesses use custom billing software with 1-click WhatsApp PDF delivery and dynamic UPI QR.',
@@ -1343,7 +1343,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-estimate-boq-quotation-software-interior-construction-odisha.webp',
     'excerpt' => 'Standard accounting software cannot calculate length × width × square-foot rates, room-wise BOQs, or material grade options. Here is how custom.',
@@ -1367,7 +1367,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Custom BOQ & Square-Foot Quotation Software | Web Optimizer',
     'meta_description' => 'Standard accounting software cannot calculate length × width × square-foot rates, room-wise BOQs, or material grade options. Here is how custom.',
@@ -1399,7 +1399,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/b2b-wholesale-dealer-billing-credit-ledger-software-odisha.webp',
     'excerpt' => 'For B2B distributors in Malgodown Cuttack, Bhubaneswar, and Berhampur, uncollected market credit is the #1 threat to cash flow. See how automated ledger.',
@@ -1423,7 +1423,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Managing Dealer Credit Limits, Part | Web Optimizer',
     'meta_description' => 'For B2B distributors in Malgodown Cuttack, Bhubaneswar, and Berhampur, uncollected market credit is the #1 threat to cash flow. See how automated ledger.',
@@ -1455,7 +1455,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/service-amc-recurring-billing-quotation-app-odisha.webp',
     'excerpt' => 'Missing Annual Maintenance Contract (AMC) renewal dates means losing guaranteed high-margin revenue. Learn how custom AMC billing software automates.',
@@ -1479,7 +1479,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Automated AMC Renewal & Service Billing | Web Optimizer',
     'meta_description' => 'Missing Annual Maintenance Contract (AMC) renewal dates means losing guaranteed high-margin revenue. Learn how custom AMC billing software automates.',
@@ -1511,7 +1511,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/multi-branch-gst-billing-inventory-sync-software-odisha.webp',
     'excerpt' => 'Operating showrooms in Bhubaneswar, Cuttack, and Rourkela with a central godown? Here is how cloud-based multi-branch billing keeps your stock and GST.',
@@ -1535,7 +1535,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Branch GST Billing & Real | Web Optimizer',
     'meta_description' => 'Operating showrooms in Bhubaneswar, Cuttack, and Rourkela with a central godown? Here is how cloud-based multi-branch billing keeps your stock and GST.',
@@ -1567,7 +1567,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/ca-ready-gstr1-gstr3b-hsn-billing-software-odisha.webp',
     'excerpt' => 'Scrambling on the 10th of every month to fix GSTIN typos and HSN codes wastes hours. Discover how built-in GSTIN validation and 1-click CA exports make.',
@@ -1591,7 +1591,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Custom GST Billing Software Eliminates | Web Optimizer',
     'meta_description' => 'Scrambling on the 10th of every month to fix GSTIN typos and HSN codes wastes hours. Discover how built-in GSTIN validation and 1-click CA exports make.',
@@ -1623,7 +1623,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/mobile-field-sales-quotation-app-odisha-manufacturers.webp',
     'excerpt' => 'When your field sales executive visits a factory or dealer, waiting 2 days for the head office to send a quote loses the order. Empower your team with a.',
@@ -1647,7 +1647,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Mobile Quotation & Order | Web Optimizer',
     'meta_description' => 'When your field sales executive visits a factory or dealer, waiting 2 days for the head office to send a quote loses the order. Empower your team with a.',
@@ -1679,7 +1679,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-billing-software-vs-tally-vyapar-zoho-odisha.webp',
     'excerpt' => 'An honest comparison of Tally Prime, Vyapar, Zoho Books, and Web Optimizer\'s Custom Quotation & Billing Application for Odisha SMEs and enterprises.',
@@ -1703,7 +1703,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Tally vs Vyapar vs Custom Cloud Billing | Web Optimizer',
     'meta_description' => 'An honest comparison of Tally Prime, Vyapar, Zoho Books, and Web Optimizer\'s Custom Quotation & Billing Application for Odisha SMEs and enterprises.',
@@ -1735,7 +1735,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-erp-software-development-for-odisha-manufacturers.webp',
     'excerpt' => 'Off-the-shelf enterprise ERPs cost ₹15–50 Lakhs and take a year to configure. Learn how modular custom ERP web applications give Odisha factories.',
@@ -1759,7 +1759,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Growing Manufacturers in Rourkela, | Web Optimizer',
     'meta_description' => 'Off-the-shelf enterprise ERPs cost ₹15–50 Lakhs and take a year to configure. Learn how modular custom ERP web applications give Odisha factories.',
@@ -1791,7 +1791,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/hospital-clinic-management-opd-billing-app-odisha.webp',
     'excerpt' => 'Long patient queues and manual lab report distribution hurt clinic reputation. Discover how a unified OPD, IPD, Pharmacy & Pathology web application.',
@@ -1815,7 +1815,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Complete OPD, Lab Report & Pharmacy Billing | Web Optimizer',
     'meta_description' => 'Long patient queues and manual lab report distribution hurt clinic reputation. Discover how a unified OPD, IPD, Pharmacy & Pathology web application.',
@@ -1847,7 +1847,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/hotel-resort-direct-booking-engine-puri-gopalpur.webp',
     'excerpt' => 'Paying 18% to 25% commission to MakeMyTrip and Goibibo on every room booking drains hotel profits. Here is how Odisha hotels build direct booking engines.',
@@ -1871,7 +1871,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Puri, Konark & Gopalpur Hotels Save 22% | Web Optimizer',
     'meta_description' => 'Paying 18% to 25% commission to MakeMyTrip and Goibibo on every room booking drains hotel profits. Here is how Odisha hotels build direct booking engines.',
@@ -1903,7 +1903,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/real-estate-crm-plot-booking-software-bhubaneswar.webp',
     'excerpt' => 'Double-booked plots, forgotten site-visit follow-ups, and manual payment demand letters slow down real estate developers. See how a custom Real Estate CRM.',
@@ -1927,7 +1927,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Real Estate CRM, Site | Web Optimizer',
     'meta_description' => 'Double-booked plots, forgotten site-visit follow-ups, and manual payment demand letters slow down real estate developers. See how a custom Real Estate CRM.',
@@ -1959,7 +1959,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/school-college-coaching-admission-fee-app-odisha.webp',
     'excerpt' => 'Managing thousands of student fee installments, admission forms, and attendance alerts manually overwhelms admin staff. Here is what modern Odisha.',
@@ -1983,7 +1983,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Automated Student Admission, Fee Receipt & | Web Optimizer',
     'meta_description' => 'Managing thousands of student fee installments, admission forms, and attendance alerts manually overwhelms admin staff. Here is what modern Odisha.',
@@ -2015,7 +2015,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/fleet-transport-consignment-tracking-software-paradeep-jajpur.webp',
     'excerpt' => 'For logistics and mineral transport companies in Odisha, diesel pilferage, tyre tracking, bilty/LR generation, and trip-wise profit calculation require a.',
@@ -2039,7 +2039,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Custom Fleet, Fuel & Consignment Billing Web | Web Optimizer',
     'meta_description' => 'For logistics and mineral transport companies in Odisha, diesel pilferage, tyre tracking, bilty/LR generation, and trip-wise profit calculation require a.',
@@ -2071,7 +2071,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/android-ios-mobile-app-development-cost-odisha.webp',
     'excerpt' => 'Transparent pricing guide for building business mobile apps, delivery apps, booking platforms, and field-force apps in Odisha without getting overcharged.',
@@ -2095,7 +2095,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Much Does It Actually Cost to Build an | Web Optimizer',
     'meta_description' => 'Transparent pricing guide for building business mobile apps, delivery apps, booking platforms, and field-force apps in Odisha without getting overcharged.',
@@ -2127,7 +2127,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/pwa-progressive-web-apps-vs-native-apps-odisha.webp',
     'excerpt' => 'Customers hesitate to download heavy 80MB apps from the Play Store just to place an order or check a bill. Learn how installable Progressive Web Apps.',
@@ -2151,7 +2151,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Progressive Web Apps Are the Smartest | Web Optimizer',
     'meta_description' => 'Customers hesitate to download heavy 80MB apps from the Play Store just to place an order or check a bill. Learn how installable Progressive Web Apps.',
@@ -2183,7 +2183,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/hr-payroll-biometric-attendance-software-odisha.webp',
     'excerpt' => 'Calculating monthly salaries, EPF, ESIC, overtime, staff advances, and field executive GPS attendance on spreadsheets leads to disputes. Automate your HR.',
@@ -2207,7 +2207,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Custom Staff Attendance, Geo | Web Optimizer',
     'meta_description' => 'Calculating monthly salaries, EPF, ESIC, overtime, staff advances, and field executive GPS attendance on spreadsheets leads to disputes. Automate your HR.',
@@ -2239,7 +2239,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/distributor-dealer-order-portal-b2b-app-odisha.webp',
     'excerpt' => 'Instead of taking messy dealer orders over phone calls and handwritten notes, give your retail dealers across Odisha a private B2B ordering app.',
@@ -2263,7 +2263,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Building a Self-Service B2B Dealer Ordering | Web Optimizer',
     'meta_description' => 'Instead of taking messy dealer orders over phone calls and handwritten notes, give your retail dealers across Odisha a private B2B ordering app.',
@@ -2295,7 +2295,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-gym-fitness-studio-membership-billing-app-odisha.webp',
     'excerpt' => 'Gym owners in Odisha lose 30% of their revenue because expired members are not followed up on time. See how a custom gym management & billing app plugs.',
@@ -2319,7 +2319,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Automated Membership Renewal, Diet Plan & | Web Optimizer',
     'meta_description' => 'Gym owners in Odisha lose 30% of their revenue because expired members are not followed up on time. See how a custom gym management & billing app plugs.',
@@ -2351,7 +2351,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/pathology-lab-home-collection-report-pdf-portal-odisha.webp',
     'excerpt' => 'Patients in Odisha prefer diagnostic labs that offer easy morning home blood collection booking and automatic WhatsApp PDF test reports without waiting at.',
@@ -2375,7 +2375,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Online Sample Booking & Instant WhatsApp PDF | Web Optimizer',
     'meta_description' => 'Patients in Odisha prefer diagnostic labs that offer easy morning home blood collection booking and automatic WhatsApp PDF test reports without waiting at.',
@@ -2407,7 +2407,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/travel-agency-tour-package-quotation-booking-system-odisha.webp',
     'excerpt' => 'Creating day-by-day Puri-Konark-Chilika-Bhubaneswar tour quotes with hotel categories and cab tariffs manually takes 45 minutes. Generate stunning PDF.',
@@ -2431,7 +2431,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Custom Tour Itinerary Quotation & Cab | Web Optimizer',
     'meta_description' => 'Creating day-by-day Puri-Konark-Chilika-Bhubaneswar tour quotes with hotel categories and cab tariffs manually takes 45 minutes. Generate stunning PDF.',
@@ -2463,7 +2463,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/cold-storage-warehouse-lot-billing-software-odisha.webp',
     'excerpt' => 'Managing chamber-wise storage lots, farmer/trader inward receipts, partial outward deliveries, and monthly storage rent billing requires specialized.',
@@ -2487,7 +2487,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Warehouse Lot Tracking, Inward/Outward Gate | Web Optimizer',
     'meta_description' => 'Managing chamber-wise storage lots, farmer/trader inward receipts, partial outward deliveries, and monthly storage rent billing requires specialized.',
@@ -2519,7 +2519,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/jewellery-showroom-gold-rate-billing-estimation-app-odisha.webp',
     'excerpt' => 'Jewellery billing requires daily 22K/24K/18K rate updates, HUID hallmark tracking, making-charge formulas, old-gold exchange deductions, and instant.',
@@ -2543,7 +2543,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Custom Gold/Silver Rate Estimation, Karigar | Web Optimizer',
     'meta_description' => 'Jewellery billing requires daily 22K/24K/18K rate updates, HUID hallmark tracking, making-charge formulas, old-gold exchange deductions, and instant.',
@@ -2575,7 +2575,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/restaurant-cloud-kitchen-pos-kot-direct-ordering-odisha.webp',
     'excerpt' => 'Swiggy and Zomato take up to 30% commission on food orders. Learn how Odisha restaurants combine fast table POS billing with their own QR table ordering.',
@@ -2599,7 +2599,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'POS, Kitchen Order Ticket (KOT) & Zero | Web Optimizer',
     'meta_description' => 'Swiggy and Zomato take up to 30% commission on food orders. Learn how Odisha restaurants combine fast table POS billing with their own QR table ordering.',
@@ -2631,7 +2631,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/contractor-tender-ra-bill-measurement-sheet-software-odisha.webp',
     'excerpt' => 'PWD, Rural Works, and industrial civil contractors in Odisha juggle EMD/ISD deposits, site material expenses, labour muster rolls, and Running Account.',
@@ -2655,7 +2655,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Managing Government Tenders, MB Measurement | Web Optimizer',
     'meta_description' => 'PWD, Rural Works, and industrial civil contractors in Odisha juggle EMD/ISD deposits, site material expenses, labour muster rolls, and Running Account.',
@@ -2687,7 +2687,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/automobile-workshop-job-card-spare-parts-billing-odisha.webp',
     'excerpt' => 'Multi-brand car and bike service centers in Odisha boost repeat servicing by 50% when they switch from paper job cards to digital WhatsApp estimates, GST.',
@@ -2711,7 +2711,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Wheeler and Car Garages in Odisha | Web Optimizer',
     'meta_description' => 'Multi-brand car and bike service centers in Odisha boost repeat servicing by 50% when they switch from paper job cards to digital WhatsApp estimates, GST.',
@@ -2743,7 +2743,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/cooperative-society-microfinance-emi-collection-app-odisha.webp',
     'excerpt' => 'Field collection agents and credit cooperative societies in Odisha need tamper-proof mobile receipt generation, instant SMS/WhatsApp confirmations, and.',
@@ -2767,7 +2767,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Daily Deposit, Loan EMI Collection & | Web Optimizer',
     'meta_description' => 'Field collection agents and credit cooperative societies in Odisha need tamper-proof mobile receipt generation, instant SMS/WhatsApp confirmations, and.',
@@ -2799,7 +2799,7 @@ $blogs_catalog = array (
     'service_slug' => 'api-integrations',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/api-webhook-integration-connecting-website-crm-tally-odisha.webp',
     'excerpt' => 'Stop copying and pasting data between your website, WhatsApp, Razorpay, and billing software. Learn how webhook and REST API integrations put your.',
@@ -2823,7 +2823,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/api-integrations" style="color:var(--gold-light); text-decoration:underline;">Custom API Integration & System Connectivity</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/api-integrations" style="color:var(--gold-light); text-decoration:underline;">Custom API Integration & System Connectivity</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Custom API Integrations Connect Your | Web Optimizer',
     'meta_description' => 'Stop copying and pasting data between your website, WhatsApp, Razorpay, and billing software. Learn how webhook and REST API integrations put your.',
@@ -2855,7 +2855,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/industrial-b2b-website-design-rourkela-angul-kalinganagar.webp',
     'excerpt' => 'Procurement officers at TATA Steel, SAIL, NALCO, JSPL, and Vedanta inspect your website before approving vendor registration. Here is what your industrial.',
@@ -2879,7 +2879,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How to Design a B2B Industrial & Engineering | Web Optimizer',
     'meta_description' => 'Procurement officers at TATA Steel, SAIL, NALCO, JSPL, and Vedanta inspect your website before approving vendor registration. Here is what your industrial.',
@@ -2911,7 +2911,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/healthcare-doctor-clinic-website-design-bhubaneswar-cuttack.webp',
     'excerpt' => 'Patients searching for specialists in Odisha judge clinical credibility by your website\'s speed, doctor credentials, treatment FAQs, and ease of WhatsApp.',
@@ -2935,7 +2935,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Medical Website Guide | Web Optimizer',
     'meta_description' => 'Patients searching for specialists in Odisha judge clinical credibility by your website\'s speed, doctor credentials, treatment FAQs, and ease of WhatsApp.',
@@ -2967,7 +2967,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/real-estate-builder-project-landing-page-odisha.webp',
     'excerpt' => 'Selling luxury apartments in Patia, Hanspal, or Trisulia? Discover why dedicated project landing pages convert 4x more property buyers than generic.',
@@ -2991,7 +2991,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'High-Converting Real Estate Project | Web Optimizer',
     'meta_description' => 'Selling luxury apartments in Patia, Hanspal, or Trisulia? Discover why dedicated project landing pages convert 4x more property buyers than generic.',
@@ -3023,7 +3023,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/exporter-seafood-agro-handicraft-website-odisha.webp',
     'excerpt' => 'Overseas buyers in the USA, Europe, Middle East, and Japan verify your export compliance, packaging standards, and container MOQ capabilities on your.',
@@ -3047,7 +3047,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Designing International Export Websites for | Web Optimizer',
     'meta_description' => 'Overseas buyers in the USA, Europe, Middle East, and Japan verify your export compliance, packaging standards, and container MOQ capabilities on your.',
@@ -3079,7 +3079,7 @@ $blogs_catalog = array (
     'service_slug' => 'wordpress-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/educational-university-iti-polytechnic-website-odisha.webp',
     'excerpt' => 'Educational institutions in Odisha need both mandatory regulatory disclosure pages (NAAC/AICTE/CBSE) and a high-converting admission inquiry funnel for.',
@@ -3103,7 +3103,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/wordpress-development" style="color:var(--gold-light); text-decoration:underline;">Custom WordPress Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/wordpress-development" style="color:var(--gold-light); text-decoration:underline;">Custom WordPress Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'NAAC & AICTE Compliant Website Architecture | Web Optimizer',
     'meta_description' => 'Educational institutions in Odisha need both mandatory regulatory disclosure pages (NAAC/AICTE/CBSE) and a high-converting admission inquiry funnel for.',
@@ -3135,7 +3135,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/hotel-homestay-eco-resort-website-design-odisha.webp',
     'excerpt' => 'Travelers visiting Puri, Daringbadi, Similipal, Chilika, or Bhitarkanika check your hotel\'s official website to see real room photos and get a better.',
@@ -3159,7 +3159,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Beautiful Photography + Instant WhatsApp | Web Optimizer',
     'meta_description' => 'Travelers visiting Puri, Daringbadi, Similipal, Chilika, or Bhitarkanika check your hotel\'s official website to see real room photos and get a better.',
@@ -3191,7 +3191,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/chartered-accountant-law-firm-consultancy-website-odisha.webp',
     'excerpt' => 'How Chartered Accountants, Company Secretaries, and Law Firms in Odisha build ICAI/BCI-compliant professional websites that attract corporate retains and.',
@@ -3215,7 +3215,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Building High-Authority Websites for CA | Web Optimizer',
     'meta_description' => 'How Chartered Accountants, Company Secretaries, and Law Firms in Odisha build ICAI/BCI-compliant professional websites that attract corporate retains and.',
@@ -3247,7 +3247,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/solar-epc-rooftop-calculator-website-design-odisha.webp',
     'excerpt' => 'With PM Surya Ghar Yojana and industrial solar adoption booming across Odisha, solar EPC companies that offer an instant monthly electricity bill.',
@@ -3271,7 +3271,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How an Interactive Solar Subsidy & ROI | Web Optimizer',
     'meta_description' => 'With PM Surya Ghar Yojana and industrial solar adoption booming across Odisha, solar EPC companies that offer an instant monthly electricity bill.',
@@ -3303,7 +3303,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/interior-design-modular-kitchen-portfolio-website-odisha.webp',
     'excerpt' => 'Stop wasting hours visiting sites for clients whose budget doesn\'t match your quality. Put an interactive 2BHK/3BHK/Modular Kitchen cost estimator right.',
@@ -3327,7 +3327,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Interior Designers in Bhubaneswar Use | Web Optimizer',
     'meta_description' => 'Stop wasting hours visiting sites for clients whose budget doesn\'t match your quality. Put an interactive 2BHK/3BHK/Modular Kitchen cost estimator right.',
@@ -3359,7 +3359,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/event-management-wedding-planner-website-odisha.webp',
     'excerpt' => 'NRIs and affluent families planning destination weddings in Puri, Bhubaneswar, or Gopalpur search online for verified wedding planners, decorators, and.',
@@ -3383,7 +3383,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Capturing Luxury Wedding & Corporate Event | Web Optimizer',
     'meta_description' => 'NRIs and affluent families planning destination weddings in Puri, Bhubaneswar, or Gopalpur search online for verified wedding planners, decorators, and.',
@@ -3415,7 +3415,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/ngo-trust-csr-donation-website-80g-receipt-odisha.webp',
     'excerpt' => 'Corporate CSR heads and individual donors require complete transparency—12A, 80G, CSR-1 certificates, annual audit reports, and instant automated.',
@@ -3439,7 +3439,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Designing Trustworthy NGO Websites Odisha | Web Optimizer',
     'meta_description' => 'Corporate CSR heads and individual donors require complete transparency—12A, 80G, CSR-1 certificates, annual audit reports, and instant automated.',
@@ -3471,7 +3471,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-maintenance',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/website-security-ssl-malware-protection-odisha.webp',
     'excerpt' => 'Using pirated \\"nulled\\" themes and outdated plugins is the #1 reason local business websites get redirected to spam sites or blacklisted by Google. Here.',
@@ -3495,7 +3495,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-maintenance" style="color:var(--gold-light); text-decoration:underline;">Website Maintenance, Security & Speed Support (AMC)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-maintenance" style="color:var(--gold-light); text-decoration:underline;">Website Maintenance, Security & Speed Support (AMC)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why WordPress Websites Get Hacked in Odisha | Web Optimizer',
     'meta_description' => 'Using pirated \\"nulled\\" themes and outdated plugins is the #1 reason local business websites get redirected to spam sites or blacklisted by Google. Here.',
@@ -3527,7 +3527,7 @@ $blogs_catalog = array (
     'service_slug' => 'technical-seo',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/core-web-vitals-sub-second-speed-optimization-odisha.webp',
     'excerpt' => 'If you run Google or Facebook Ads to a slow website, you are paying for clicks that bounce before the page even renders. See how sub-second speed.',
@@ -3551,7 +3551,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Cutting Website Load Time From 6 Seconds | Web Optimizer',
     'meta_description' => 'If you run Google or Facebook Ads to a slow website, you are paying for clicks that bounce before the page even renders. See how sub-second speed.',
@@ -3583,7 +3583,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-maintenance',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/website-amc-annual-maintenance-contract-guide-odisha.webp',
     'excerpt' => 'Many agencies charge hefty yearly AMC fees without touching your website all year. Here is our transparent checklist of what a genuine Website AMC must.',
@@ -3607,7 +3607,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-maintenance" style="color:var(--gold-light); text-decoration:underline;">Website Maintenance, Security & Speed Support (AMC)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-maintenance" style="color:var(--gold-light); text-decoration:underline;">Website Maintenance, Security & Speed Support (AMC)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'What Should Be Included in a Fair Website | Web Optimizer',
     'meta_description' => 'Many agencies charge hefty yearly AMC fees without touching your website all year. Here is our transparent checklist of what a genuine Website AMC must.',
@@ -3639,7 +3639,7 @@ $blogs_catalog = array (
     'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/multilingual-odia-english-website-design-guide.webp',
     'excerpt' => 'For agriculture, healthcare, microfinance, public welfare, and regional media brands in Odisha, offering a 1-click Odia/English language toggle unlocks.',
@@ -3663,7 +3663,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Business Website Design & Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'When and How to Build a Dual | Web Optimizer',
     'meta_description' => 'For agriculture, healthcare, microfinance, public welfare, and regional media brands in Odisha, offering a 1-click Odia/English language toggle unlocks.',
@@ -3695,7 +3695,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/sambalpuri-bomkai-handloom-saree-ecommerce-website-odisha.webp',
     'excerpt' => 'Authentic Sambalpuri, Bomkai, Kotpad, and Berhampuri Patta sarees command premium prices across India and among NRIs when presented on a luxury.',
@@ -3719,7 +3719,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Odisha Handloom Weavers & Boutiques Are | Web Optimizer',
     'meta_description' => 'Authentic Sambalpuri, Bomkai, Kotpad, and Berhampuri Patta sarees command premium prices across India and among NRIs when presented on a luxury.',
@@ -3751,7 +3751,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/cuttack-tarakasi-silver-filigree-jewellery-ecommerce-guide.webp',
     'excerpt' => 'With Cuttack Tarakasi holding official GI Tag status, jewellery brands in Odisha can capture national gifting and wedding demand through a secure.',
@@ -3775,7 +3775,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Value Silver Filigree & Jewellery Online | Web Optimizer',
     'meta_description' => 'With Cuttack Tarakasi holding official GI Tag status, jewellery brands in Odisha can capture national gifting and wedding demand through a secure.',
@@ -3807,7 +3807,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/hyperlocal-grocery-meat-fish-delivery-app-bhubaneswar.webp',
     'excerpt' => 'Selling fresh fish/meat, organic vegetables, bakery items, or daily groceries in Bhubaneswar requires pincode-wise delivery fees, morning/evening slot.',
@@ -3831,7 +3831,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Launching a Hyper-Local Delivery Store in | Web Optimizer',
     'meta_description' => 'Selling fresh fish/meat, organic vegetables, bakery items, or daily groceries in Bhubaneswar requires pincode-wise delivery fees, morning/evening slot.',
@@ -3863,7 +3863,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/b2b-wholesale-tiered-pricing-woocommerce-odisha.webp',
     'excerpt' => 'Want to sell both to retail customers at MRP and to wholesale dealers at carton rates on the same website? Here is how dual B2C + B2B WooCommerce.',
@@ -3887,7 +3887,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How to Build a B2B Wholesale Online Store | Web Optimizer',
     'meta_description' => 'Want to sell both to retail customers at MRP and to wholesale dealers at carton rates on the same website? Here is how dual B2C + B2B WooCommerce.',
@@ -3919,7 +3919,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/reducing-cod-rto-returns-for-odisha-ecommerce-brands.webp',
     'excerpt' => 'Return-to-Origin (RTO) on Cash-on-Delivery orders can wipe out e-commerce profits. Learn the 4 technical checkout tweaks that convert COD shoppers into.',
@@ -3943,7 +3943,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Odisha D2C Brands Slash Cash | Web Optimizer',
     'meta_description' => 'Return-to-Origin (RTO) on Cash-on-Delivery orders can wipe out e-commerce profits. Learn the 4 technical checkout tweaks that convert COD shoppers into.',
@@ -3975,7 +3975,7 @@ $blogs_catalog = array (
     'service_slug' => 'api-integrations',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/shiprocket-delhivery-india-post-integration-odisha.webp',
     'excerpt' => 'Manually booking parcels at courier offices doesn\'t scale past 5 orders a day. See how direct Shiprocket, Delhivery, BlueDart, and India Post API.',
@@ -3999,7 +3999,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/api-integrations" style="color:var(--gold-light); text-decoration:underline;">Custom API Integration & System Connectivity</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/api-integrations" style="color:var(--gold-light); text-decoration:underline;">Custom API Integration & System Connectivity</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Automating Courier Labels, Pincode | Web Optimizer',
     'meta_description' => 'Manually booking parcels at courier offices doesn\'t scale past 5 orders a day. See how direct Shiprocket, Delhivery, BlueDart, and India Post API.',
@@ -4031,7 +4031,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/organic-millet-spices-koraput-coffee-d2c-store-odisha.webp',
     'excerpt' => 'Odisha\'s Kandhamal Haldi, Koraput Coffee, Shree Anna Millets, and Mayurbhanj Honey have huge demand in metro cities. Here is how to build a high-AOV D2C.',
@@ -4055,7 +4055,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'From Koraput to Mumbai | Web Optimizer',
     'meta_description' => 'Odisha\'s Kandhamal Haldi, Koraput Coffee, Shree Anna Millets, and Mayurbhanj Honey have huge demand in metro cities. Here is how to build a high-AOV D2C.',
@@ -4087,7 +4087,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/pharmacy-medicine-prescription-upload-ecommerce-odisha.webp',
     'excerpt' => 'How established pharmacy stores in Bhubaneswar, Cuttack, and Rourkela launch their own medicine home-delivery portal with WhatsApp/camera prescription.',
@@ -4111,7 +4111,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Building an Online Pharmacy & Prescription | Web Optimizer',
     'meta_description' => 'How established pharmacy stores in Bhubaneswar, Cuttack, and Rourkela launch their own medicine home-delivery portal with WhatsApp/camera prescription.',
@@ -4143,7 +4143,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/building-materials-hardware-electrical-ecommerce-odisha.webp',
     'excerpt' => 'Contractors and house builders rarely buy ₹2 Lakhs of tiles, pipes, and wires with a credit card—they want an instant itemized quotation. Turn your.',
@@ -4167,7 +4167,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Hardware, Tiles & Sanitaryware Dealers | Web Optimizer',
     'meta_description' => 'Contractors and house builders rarely buy ₹2 Lakhs of tiles, pipes, and wires with a credit card—they want an instant itemized quotation. Turn your.',
@@ -4199,7 +4199,7 @@ $blogs_catalog = array (
     'service_slug' => 'custom-web-application',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/digital-products-online-course-test-series-portal-odisha.webp',
     'excerpt' => 'Educators and coaching academies in Odisha can scale across all 30 districts by selling mock tests, e-books, and video courses on their own branded LMS.',
@@ -4223,7 +4223,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/custom-web-application" style="color:var(--gold-light); text-decoration:underline;">Custom Web Application & Business Portal Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Selling Recorded Classes, PDF Notes & | Web Optimizer',
     'meta_description' => 'Educators and coaching academies in Odisha can scale across all 30 districts by selling mock tests, e-books, and video courses on their own branded LMS.',
@@ -4255,7 +4255,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-furniture-woodwork-ecommerce-store-odisha.webp',
     'excerpt' => 'Furniture buyers in Odisha browse sofa sets, teak beds, and office tables online before visiting a showroom. See how a hybrid catalog + custom quotation.',
@@ -4279,7 +4279,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Odisha Furniture Showrooms Combine Online | Web Optimizer',
     'meta_description' => 'Furniture buyers in Odisha browse sofa sets, teak beds, and office tables online before visiting a showroom. See how a hybrid catalog + custom quotation.',
@@ -4311,7 +4311,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/subscription-ecommerce-milk-tiffin-organic-box-odisha.webp',
     'excerpt' => 'A2 milk farms, healthy meal kitchens, and organic vegetable clubs in Bhubaneswar need a prepaid wallet, \\"Pause Tomorrow\'s Delivery\\" calendar, and.',
@@ -4335,7 +4335,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Building a Recurring Subscription & Wallet | Web Optimizer',
     'meta_description' => 'A2 milk farms, healthy meal kitchens, and organic vegetable clubs in Bhubaneswar need a prepaid wallet, \\"Pause Tomorrow\'s Delivery\\" calendar, and.',
@@ -4367,7 +4367,7 @@ $blogs_catalog = array (
     'service_slug' => 'ecommerce-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/multi-vendor-marketplace-development-odisha-guide.webp',
     'excerpt' => 'Planning to onboard multiple local sellers, artisans, or service providers onto a single platform? Understand vendor dashboards, commission splitting, and.',
@@ -4391,7 +4391,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/ecommerce-development" style="color:var(--gold-light); text-decoration:underline;">WooCommerce & E-Commerce Website Development</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'What It Actually Takes to Build a Multi | Web Optimizer',
     'meta_description' => 'Planning to onboard multiple local sellers, artisans, or service providers onto a single platform? Understand vendor dashboards, commission splitting, and.',
@@ -4423,7 +4423,7 @@ $blogs_catalog = array (
     'service_slug' => 'whatsapp-automation',
     'read_time' => '3 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/abandoned-cart-whatsapp-recovery-for-woocommerce.webp',
     'excerpt' => '7 out of 10 shoppers add items to their cart and get distracted before paying. Email reminders have a 5% open rate in India—WhatsApp reminders have a.',
@@ -4447,7 +4447,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Recovering 28% of Lost Online Sales Using | Web Optimizer',
     'meta_description' => '7 out of 10 shoppers add items to their cart and get distracted before paying. Email reminders have a 5% open rate in India—WhatsApp reminders have a.',
@@ -4479,7 +4479,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/gst-invoicing-hsn-tax-slabs-in-woocommerce-shopify.webp',
     'excerpt' => 'Default WooCommerce and Shopify setups do not split CGST + SGST for Odisha buyers vs IGST for out-of-state buyers. Here is how we engineer 100%.',
@@ -4503,7 +4503,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Configuring Accurate CGST, SGST & IGST Slabs | Web Optimizer',
     'meta_description' => 'Default WooCommerce and Shopify setups do not split CGST + SGST for Odisha buyers vs IGST for out-of-state buyers. Here is how we engineer 100%.',
@@ -4535,7 +4535,7 @@ $blogs_catalog = array (
     'service_slug' => 'technical-seo',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/how-to-rank-in-chatgpt-perplexity-google-ai-overviews-odisha.webp',
     'excerpt' => 'Buyers in 2026 are asking ChatGPT, Perplexity, and Google AI Overviews: \\"Who is the best website developer / hospital / supplier in Bhubaneswar?\\" Here.',
@@ -4559,7 +4559,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Answer Engine Optimization (AEO) | Web Optimizer',
     'meta_description' => 'Buyers in 2026 are asking ChatGPT, Perplexity, and Google AI Overviews: \\"Who is the best website developer / hospital / supplier in Bhubaneswar?\\" Here.',
@@ -4591,7 +4591,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/bhubaneswar-local-seo-patia-saheed-nagar-nayapalli-guide.webp',
     'excerpt' => 'Bhubaneswar is spread across distinct commercial zones—Infocity/Patia, Jaydev Vihar/Nayapalli, Saheed Nagar, Rasulgarh, and Khandagiri. Here is how to.',
@@ -4615,7 +4615,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Local SEO in Bhubaneswar | Web Optimizer',
     'meta_description' => 'Bhubaneswar is spread across distinct commercial zones—Infocity/Patia, Jaydev Vihar/Nayapalli, Saheed Nagar, Rasulgarh, and Khandagiri. Here is how to.',
@@ -4647,7 +4647,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/cuttack-business-seo-college-square-badambadi-jagatpur.webp',
     'excerpt' => 'From SCB Medical corridor clinics and Malgodown wholesalers to Jagatpur industrial units and CDA Sector businesses, Cuttack has massive high-intent local.',
@@ -4671,7 +4671,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Local Search Dominance in Cuttack | Web Optimizer',
     'meta_description' => 'From SCB Medical corridor clinics and Malgodown wholesalers to Jagatpur industrial units and CDA Sector businesses, Cuttack has massive high-intent local.',
@@ -4703,7 +4703,7 @@ $blogs_catalog = array (
     'service_slug' => 'technical-seo',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/rourkela-jharsuguda-industrial-b2b-seo-strategy.webp',
     'excerpt' => 'Refractory manufacturers, steel fabricators, mining equipment dealers, and industrial contractors in Western Odisha can attract pan-India B2B RFQs through.',
@@ -4727,7 +4727,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How B2B Suppliers in Rourkela, Jharsuguda & | Web Optimizer',
     'meta_description' => 'Refractory manufacturers, steel fabricators, mining equipment dealers, and industrial contractors in Western Odisha can attract pan-India B2B RFQs through.',
@@ -4759,7 +4759,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/puri-konark-hotel-travel-seo-rath-yatra-tourist-search.webp',
     'excerpt' => 'Every month, lakhs of families from West Bengal, Chhattisgarh, Jharkhand, and across India search Google for hotels near Jagannath Temple, Marine Drive.',
@@ -4783,7 +4783,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Tourism SEO in Puri & Konark | Web Optimizer',
     'meta_description' => 'Every month, lakhs of families from West Bengal, Chhattisgarh, Jharkhand, and across India search Google for hotels near Jagannath Temple, Marine Drive.',
@@ -4815,7 +4815,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/berhampur-ganjam-south-odisha-local-seo-playbook.webp',
     'excerpt' => 'Berhampur (Brahmapur) is the commercial, medical, jewellery, and silk trading capital of Southern Odisha—serving buyers across Ganjam, Gajapati.',
@@ -4839,7 +4839,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Capturing the South Odisha Market | Web Optimizer',
     'meta_description' => 'Berhampur (Brahmapur) is the commercial, medical, jewellery, and silk trading capital of Southern Odisha—serving buyers across Ganjam, Gajapati.',
@@ -4871,7 +4871,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/sambalpur-bargarh-western-odisha-search-ranking-guide.webp',
     'excerpt' => 'With rapid growth across Sambalpur, Burla educational/medical hub, and Bargarh agro-industrial belt, early movers in Local SEO capture dominant market.',
@@ -4895,7 +4895,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Businesses in Sambalpur, Bargarh & Burla | Web Optimizer',
     'meta_description' => 'With rapid growth across Sambalpur, Burla educational/medical hub, and Bargarh agro-industrial belt, early movers in Local SEO capture dominant market.',
@@ -4927,7 +4927,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/balasore-bhadrak-paradeep-coastal-industrial-seo.webp',
     'excerpt' => 'From Paradeep port stevedores and marine suppliers to Balasore industrial estates, seafood exporters, and healthcare centers, North & Coastal Odisha is.',
@@ -4951,7 +4951,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Industrial & Commercial SEO for Balasore, | Web Optimizer',
     'meta_description' => 'From Paradeep port stevedores and marine suppliers to Balasore industrial estates, seafood exporters, and healthcare centers, North & Coastal Odisha is.',
@@ -4983,7 +4983,7 @@ $blogs_catalog = array (
     'service_slug' => 'google-my-business',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/google-business-profile-suspension-recovery-odisha.webp',
     'excerpt' => 'Stuffing 20 keywords into your business name or changing your address repeatedly triggers automatic Google Business Profile suspension. Here is how to.',
@@ -5007,7 +5007,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-my-business" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-my-business" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Google Suspends Business Profiles Odisha | Web Optimizer',
     'meta_description' => 'Stuffing 20 keywords into your business name or changing your address repeatedly triggers automatic Google Business Profile suspension. Here is how to.',
@@ -5039,7 +5039,7 @@ $blogs_catalog = array (
     'service_slug' => 'on-page-seo',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/medical-seo-for-doctors-surgeons-ivf-dental-odisha.webp',
     'excerpt' => 'Patients don\'t just search for a clinic\'s name—they search for \\"best knee replacement surgeon in Bhubaneswar\\", \\"root canal cost Cuttack\\", or \\"IVF.',
@@ -5063,7 +5063,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/on-page-seo" style="color:var(--gold-light); text-decoration:underline;">On-Page SEO & Content Structure Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/on-page-seo" style="color:var(--gold-light); text-decoration:underline;">On-Page SEO & Content Structure Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Healthcare SEO in Odisha | Web Optimizer',
     'meta_description' => 'Patients don\'t just search for a clinic\'s name—they search for \\"best knee replacement surgeon in Bhubaneswar\\", \\"root canal cost Cuttack\\", or \\"IVF.',
@@ -5095,7 +5095,7 @@ $blogs_catalog = array (
     'service_slug' => 'technical-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/schema-markup-structured-data-for-odisha-websites.webp',
     'excerpt' => 'Ever wondered how some websites show star ratings, FAQ dropdowns, and service locations directly inside Google search results? The secret is JSON-LD.',
@@ -5119,7 +5119,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/technical-seo" style="color:var(--gold-light); text-decoration:underline;">Technical SEO & Core Web Vitals Optimization</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How JSON-LD Schema Markup Helps Google | Web Optimizer',
     'meta_description' => 'Ever wondered how some websites show star ratings, FAQ dropdowns, and service locations directly inside Google search results? The secret is JSON-LD.',
@@ -5151,7 +5151,7 @@ $blogs_catalog = array (
     'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/voice-search-hinglish-odia-queries-seo-guide.webp',
     'excerpt' => 'Millions of smartphone users in Odisha tap the Google microphone icon and speak conversational questions. Here is how to capture voice search traffic.',
@@ -5175,7 +5175,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO & Google Maps Ranking Services</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Optimizing for \\"Near Me\\" & Voice Search on | Web Optimizer',
     'meta_description' => 'Millions of smartphone users in Odisha tap the Google microphone icon and speak conversational questions. Here is how to capture voice search traffic.',
@@ -5207,7 +5207,7 @@ $blogs_catalog = array (
     'service_slug' => 'seo-audit',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/seo-audit-checklist-15-technical-errors-killing-rank.webp',
     'excerpt' => 'Missing canonical tags, accidental noindex settings, duplicate HTTP/HTTPS versions, unoptimized 5MB images, and broken mobile layouts silently block your.',
@@ -5231,7 +5231,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/seo-audit" style="color:var(--gold-light); text-decoration:underline;">Comprehensive Website SEO Audit & Action Plan</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/seo-audit" style="color:var(--gold-light); text-decoration:underline;">Comprehensive Website SEO Audit & Action Plan</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => '15 Hidden Technical Errors That Stop Odisha | Web Optimizer',
     'meta_description' => 'Missing canonical tags, accidental noindex settings, duplicate HTTP/HTTPS versions, unoptimized 5MB images, and broken mobile layouts silently block your.',
@@ -5263,7 +5263,7 @@ $blogs_catalog = array (
     'service_slug' => 'content-writing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/topic-clusters-content-marketing-for-b2b-odisha.webp',
     'excerpt' => 'Cheap ₹3,000 SEO packages create thousands of toxic comment backlinks that trigger Google spam penalties. Topical authority through genuine buyer guides.',
@@ -5287,7 +5287,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/content-writing" style="color:var(--gold-light); text-decoration:underline;">SEO Content Writing & Website Copywriting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/content-writing" style="color:var(--gold-light); text-decoration:underline;">SEO Content Writing & Website Copywriting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Publishing Helpful Buyer Guides Beats | Web Optimizer',
     'meta_description' => 'Cheap ₹3,000 SEO packages create thousands of toxic comment backlinks that trigger Google spam penalties. Topical authority through genuine buyer guides.',
@@ -5319,7 +5319,7 @@ $blogs_catalog = array (
     'service_slug' => 'analytics-reporting',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/tracking-seo-roi-phone-calls-whatsapp-clicks-ga4.webp',
     'excerpt' => 'Traffic numbers and keyword charts mean nothing if your phone isn\'t ringing. See how event-based GA4 and Google Tag Manager tracking proves exact revenue ROI.',
@@ -5343,7 +5343,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How We Track Every Phone Call and WhatsApp | Web Optimizer',
     'meta_description' => 'Traffic numbers and keyword charts mean nothing if your phone isn\'t ringing. See how event-based GA4 and Google Tag Manager tracking proves exact revenue ROI.',
@@ -5375,7 +5375,7 @@ $blogs_catalog = array (
     'service_slug' => 'lead-generation',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/real-estate-lead-generation-ads-bhubaneswar-cuttack.webp',
     'excerpt' => 'Real estate ads often attract accidental clicks or brokers. Learn our 3-step qualification funnel that delivers high-budget homebuyers and NRI investors.',
@@ -5399,7 +5399,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Visit Leads Using Google Search & Meta Ads | Web Optimizer',
     'meta_description' => 'Real estate ads often attract accidental clicks or brokers. Learn our 3-step qualification funnel that delivers high-budget homebuyers and NRI investors.',
@@ -5431,7 +5431,7 @@ $blogs_catalog = array (
     'service_slug' => 'google-ads',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/hospital-ivf-ortho-dental-patient-lead-ads-odisha.webp',
     'excerpt' => 'When someone in Odisha needs urgent knee replacement consultation, dental implants, laser surgery, or fertility treatment, they search Google immediately.',
@@ -5455,7 +5455,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-ads" style="color:var(--gold-light); text-decoration:underline;">Google Ads (PPC) & Search Campaign Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-ads" style="color:var(--gold-light); text-decoration:underline;">Google Ads (PPC) & Search Campaign Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Running Ethical, High | Web Optimizer',
     'meta_description' => 'When someone in Odisha needs urgent knee replacement consultation, dental implants, laser surgery, or fertility treatment, they search Google immediately.',
@@ -5487,7 +5487,7 @@ $blogs_catalog = array (
     'service_slug' => 'lead-generation',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/coaching-institute-engineering-medical-college-admission-ads.webp',
     'excerpt' => 'From March to August every year, admission competition in Bhubaneswar, Cuttack, Rourkela, and Berhampur peaks. Here is the omnichannel admission ad.',
@@ -5511,7 +5511,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Student Admission Marketing in Odisha | Web Optimizer',
     'meta_description' => 'From March to August every year, admission competition in Bhubaneswar, Cuttack, Rourkela, and Berhampur peaks. Here is the omnichannel admission ad.',
@@ -5543,7 +5543,7 @@ $blogs_catalog = array (
     'service_slug' => 'lead-generation',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/solar-rooftop-pm-surya-ghar-lead-generation-ads-odisha.webp',
     'excerpt' => 'Solar EPC vendors in Odisha can scale installations rapidly by targeting independent house owners and factory proprietors with subsidy-calculation ad funnels.',
@@ -5567,7 +5567,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Generating 200+ Monthly Residential & | Web Optimizer',
     'meta_description' => 'Solar EPC vendors in Odisha can scale installations rapidly by targeting independent house owners and factory proprietors with subsidy-calculation ad funnels.',
@@ -5599,7 +5599,7 @@ $blogs_catalog = array (
     'service_slug' => 'paid-social-media',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/interior-design-modular-kitchen-lead-ads-bhubaneswar.webp',
     'excerpt' => 'Running generic ₹200 \\"Boost Posts\\" on Instagram brings hundreds of comments asking \\"Price?\\" from people who don\'t even own a flat. Here is how to.',
@@ -5623,7 +5623,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How to Filter Out \\"Time | Web Optimizer',
     'meta_description' => 'Running generic ₹200 \\"Boost Posts\\" on Instagram brings hundreds of comments asking \\"Price?\\" from people who don\'t even own a flat. Here is how to.',
@@ -5655,7 +5655,7 @@ $blogs_catalog = array (
     'service_slug' => 'google-ads',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/b2b-manufacturing-distributor-leads-google-search-ads.webp',
     'excerpt' => 'If you manufacture PVC pipes, fly-ash bricks, steel structures, packaging boxes, or electrical panels in Odisha, buyers are searching Google right now for.',
@@ -5679,7 +5679,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-ads" style="color:var(--gold-light); text-decoration:underline;">Google Ads (PPC) & Search Campaign Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-ads" style="color:var(--gold-light); text-decoration:underline;">Google Ads (PPC) & Search Campaign Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Odisha Manufacturers Use Exact | Web Optimizer',
     'meta_description' => 'If you manufacture PVC pipes, fly-ash bricks, steel structures, packaging boxes, or electrical panels in Odisha, buyers are searching Google right now for.',
@@ -5711,7 +5711,7 @@ $blogs_catalog = array (
     'service_slug' => 'youtube-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/youtube-skippable-in-stream-ads-odisha-brand-awareness.webp',
     'excerpt' => 'TV commercials cost lakhs with zero click tracking. YouTube In-Stream Ads let your brand appear on smart TVs and mobile phones only inside your exact.',
@@ -5735,7 +5735,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/youtube-marketing" style="color:var(--gold-light); text-decoration:underline;">YouTube Channel Growth, Video SEO & Advertising</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/youtube-marketing" style="color:var(--gold-light); text-decoration:underline;">YouTube Channel Growth, Video SEO & Advertising</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Running Geo-Targeted YouTube Video Ads | Web Optimizer',
     'meta_description' => 'TV commercials cost lakhs with zero click tracking. YouTube In-Stream Ads let your brand appear on smart TVs and mobile phones only inside your exact.',
@@ -5767,7 +5767,7 @@ $blogs_catalog = array (
     'service_slug' => 'search-engine-marketing',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/ecommerce-google-shopping-performance-max-roas-odisha.webp',
     'excerpt' => 'When shoppers search Google to buy sarees, handicrafts, silver jewellery, or organic foods, Google Shopping product cards with photos, prices, and star.',
@@ -5791,7 +5791,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/search-engine-marketing" style="color:var(--gold-light); text-decoration:underline;">Search Engine Marketing (SEM) & Paid Search Strategy</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/search-engine-marketing" style="color:var(--gold-light); text-decoration:underline;">Search Engine Marketing (SEM) & Paid Search Strategy</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Scaling Odisha E-Commerce Brands With Google | Web Optimizer',
     'meta_description' => 'When shoppers search Google to buy sarees, handicrafts, silver jewellery, or organic foods, Google Shopping product cards with photos, prices, and star.',
@@ -5823,7 +5823,7 @@ $blogs_catalog = array (
     'service_slug' => 'paid-social-media',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/wedding-jewellery-banquet-catering-seasonal-ads-odisha.webp',
     'excerpt' => 'A single wedding booking in Odisha is worth ₹2 Lakhs to ₹25 Lakhs. Learn how to target newly engaged couples and parents 4 to 6 months before peak.',
@@ -5847,7 +5847,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Dominating the Odisha Wedding Season | Web Optimizer',
     'meta_description' => 'A single wedding booking in Odisha is worth ₹2 Lakhs to ₹25 Lakhs. Learn how to target newly engaged couples and parents 4 to 6 months before peak.',
@@ -5879,7 +5879,7 @@ $blogs_catalog = array (
     'service_slug' => 'lead-generation',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/landing-page-vs-homepage-for-google-ads-odisha.webp',
     'excerpt' => 'Your homepage talks about 10 different things and has 25 navigation links that distract paid visitors. Dedicated conversion landing pages focus 100% on.',
@@ -5903,7 +5903,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">B2B & B2C Lead Generation Campaigns</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Sending Google Ads Traffic to Your | Web Optimizer',
     'meta_description' => 'Your homepage talks about 10 different things and has 25 navigation links that distract paid visitors. Dedicated conversion landing pages focus 100% on.',
@@ -5935,7 +5935,7 @@ $blogs_catalog = array (
     'service_slug' => 'paid-social-media',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/meta-lead-forms-vs-whatsapp-click-ads-in-odisha.webp',
     'excerpt' => 'Should you collect name & phone number via Meta Instant Forms or send ad clicks straight to your WhatsApp? Here is what our data across 100+ Odisha.',
@@ -5959,7 +5959,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Instant Lead Forms vs Click | Web Optimizer',
     'meta_description' => 'Should you collect name & phone number via Meta Instant Forms or send ad clicks straight to your WhatsApp? Here is what our data across 100+ Odisha.',
@@ -5991,7 +5991,7 @@ $blogs_catalog = array (
     'service_slug' => 'google-ads',
     'read_time' => '3 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/negative-keywords-saving-google-ads-budget-odisha.webp',
     'excerpt' => 'Without a strict Negative Keyword list, an interior firm or hospital ends up paying ₹40 per click when students search for \\"interior design job.',
@@ -6015,7 +6015,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-ads" style="color:var(--gold-light); text-decoration:underline;">Google Ads (PPC) & Search Campaign Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-ads" style="color:var(--gold-light); text-decoration:underline;">Google Ads (PPC) & Search Campaign Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Adding \\"Job\\", \\"Free\\", and \\"Cheap\\" | Web Optimizer',
     'meta_description' => 'Without a strict Negative Keyword list, an interior firm or hospital ends up paying ₹40 per click when students search for \\"interior design job.',
@@ -6047,7 +6047,7 @@ $blogs_catalog = array (
     'service_slug' => 'analytics-reporting',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/offline-conversion-tracking-feeding-crm-sales-to-google.webp',
     'excerpt' => 'Standard ad tracking stops when a lead fills a form. Offline Conversion Tracking tells Google and Meta which specific leads actually approved a quotation.',
@@ -6071,7 +6071,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Feeding Your Closed Quotation & Billing | Web Optimizer',
     'meta_description' => 'Standard ad tracking stops when a lead fills a form. Offline Conversion Tracking tells Google and Meta which specific leads actually approved a quotation.',
@@ -6103,7 +6103,7 @@ $blogs_catalog = array (
     'service_slug' => 'strategy-consulting',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/political-public-relations-digital-campaign-strategy-odisha.webp',
     'excerpt' => 'How trade associations, industry chambers, public figures, and social organizations in Odisha manage block-level digital communication, vernacular video.',
@@ -6127,7 +6127,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Data-Driven Public Relations & Digital | Web Optimizer',
     'meta_description' => 'How trade associations, industry chambers, public figures, and social organizations in Odisha manage block-level digital communication, vernacular video.',
@@ -6159,7 +6159,7 @@ $blogs_catalog = array (
     'service_slug' => 'paid-social-media',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/festive-marketing-rath-yatra-raja-durga-puja-odisha-ads.webp',
     'excerpt' => 'Odisha\'s consumer spending peaks during Raja Sankranti, Rath Yatra, Nuakhai, Durga Puja, and Dhanteras. Launching ads on the day of the festival is too.',
@@ -6183,7 +6183,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/paid-social-media" style="color:var(--gold-light); text-decoration:underline;">Paid Social Media Advertising (Meta, Instagram & LinkedIn)</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Planning High-ROAS Festive Campaigns for | Web Optimizer',
     'meta_description' => 'Odisha\'s consumer spending peaks during Raja Sankranti, Rath Yatra, Nuakhai, Durga Puja, and Dhanteras. Launching ads on the day of the festival is too.',
@@ -6215,7 +6215,7 @@ $blogs_catalog = array (
     'service_slug' => 'whatsapp-automation',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/whatsapp-business-api-green-tick-verification-odisha.webp',
     'excerpt' => 'Using unofficial bulk WhatsApp sender software gets your company phone number banned permanently. Learn how Official Meta WhatsApp Cloud API works for.',
@@ -6239,7 +6239,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How to Get Official WhatsApp Business API & | Web Optimizer',
     'meta_description' => 'Using unofficial bulk WhatsApp sender software gets your company phone number banned permanently. Learn how Official Meta WhatsApp Cloud API works for.',
@@ -6271,7 +6271,7 @@ $blogs_catalog = array (
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/automated-payment-reminder-quotation-followup-whatsapp.webp',
     'excerpt' => '80% of B2B and high-ticket sales require 3 to 5 follow-ups after sending a quotation, yet busy sales staff rarely follow up more than once. Let automation.',
@@ -6295,7 +6295,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Automated WhatsApp Follow | Web Optimizer',
     'meta_description' => '80% of B2B and high-ticket sales require 3 to 5 follow-ups after sending a quotation, yet busy sales staff rarely follow up more than once. Let automation.',
@@ -6327,7 +6327,7 @@ $blogs_catalog = array (
     'service_slug' => 'whatsapp-automation',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/ai-voice-and-chat-agents-for-odisha-customer-support.webp',
     'excerpt' => 'Customers often browse your website at 10:30 PM after work. If nobody answers their question until 11 AM the next day, they move on. Meet custom AI sales.',
@@ -6351,7 +6351,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Deploying 24/7 AI Chatbots Trained on Your | Web Optimizer',
     'meta_description' => 'Customers often browse your website at 10:30 PM after work. If nobody answers their question until 11 AM the next day, they move on. Meet custom AI sales.',
@@ -6383,7 +6383,7 @@ $blogs_catalog = array (
     'service_slug' => 'online-reputation',
     'read_time' => '3 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/google-review-automation-qr-whatsapp-for-odisha-stores.webp',
     'excerpt' => 'Happy customers rarely remember to leave a Google review unless you make it effortless at the exact moment they receive their bill or delivery.',
@@ -6407,7 +6407,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/online-reputation" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/online-reputation" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Turning Every Paid Invoice Into a 5 | Web Optimizer',
     'meta_description' => 'Happy customers rarely remember to leave a Google review unless you make it effortless at the exact moment they receive their bill or delivery.',
@@ -6439,7 +6439,7 @@ $blogs_catalog = array (
     'service_slug' => 'marketing-collaterals',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/fmcg-spice-food-packaging-design-fssai-rules-odisha.webp',
     'excerpt' => 'Many great Odisha food products fail to get shelf space in Reliance Smart, modern supermarkets, or Amazon because their pouch/box packaging looks homemade.',
@@ -6463,7 +6463,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/marketing-collaterals" style="color:var(--gold-light); text-decoration:underline;">Brochures, Pitch Decks & Marketing Collateral Design</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/marketing-collaterals" style="color:var(--gold-light); text-decoration:underline;">Brochures, Pitch Decks & Marketing Collateral Design</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Designing Supermarket | Web Optimizer',
     'meta_description' => 'Many great Odisha food products fail to get shelf space in Reliance Smart, modern supermarkets, or Amazon because their pouch/box packaging looks homemade.',
@@ -6495,7 +6495,7 @@ $blogs_catalog = array (
     'service_slug' => 'corporate-branding',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/corporate-company-profile-brochure-pdf-design-odisha.webp',
     'excerpt' => 'When you message a procurement head, architect, or corporate director on WhatsApp or email, attaching a crisp 12-page interactive PDF Company Profile.',
@@ -6519,7 +6519,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/corporate-branding" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/corporate-branding" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'B2B Company Needs an Interactive Digital PDF | Web Optimizer',
     'meta_description' => 'When you message a procurement head, architect, or corporate director on WhatsApp or email, attaching a crisp 12-page interactive PDF Company Profile.',
@@ -6551,7 +6551,7 @@ $blogs_catalog = array (
     'service_slug' => 'linkedin-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/founder-personal-branding-on-linkedin-for-odisha-ceos.webp',
     'excerpt' => 'People trust people more than faceless company logos. When the founder of an Odisha manufacturing, IT, logistics, or real estate firm shares real industry.',
@@ -6575,7 +6575,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/linkedin-marketing" style="color:var(--gold-light); text-decoration:underline;">LinkedIn B2B Marketing & Executive Branding</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/linkedin-marketing" style="color:var(--gold-light); text-decoration:underline;">LinkedIn B2B Marketing & Executive Branding</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Odisha Founders & Managing Directors Use | Web Optimizer',
     'meta_description' => 'People trust people more than faceless company logos. When the founder of an Odisha manufacturing, IT, logistics, or real estate firm shares real industry.',
@@ -6607,7 +6607,7 @@ $blogs_catalog = array (
     'service_slug' => 'instagram-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/doctor-educational-reels-healthcare-trust-odisha.webp',
     'excerpt' => 'Patients are terrified of surgery and medical jargon. When a doctor calmly explains a health condition in simple Odia/English for 60 seconds on video.',
@@ -6631,7 +6631,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/instagram-marketing" style="color:var(--gold-light); text-decoration:underline;">Instagram Growth, Reels & Visual Brand Marketing</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/instagram-marketing" style="color:var(--gold-light); text-decoration:underline;">Instagram Growth, Reels & Visual Brand Marketing</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Odisha Doctors Build Massive Patient Trust | Web Optimizer',
     'meta_description' => 'Patients are terrified of surgery and medical jargon. When a doctor calmly explains a health condition in simple Odia/English for 60 seconds on video.',
@@ -6663,7 +6663,7 @@ $blogs_catalog = array (
     'service_slug' => 'brand-strategy',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/rebranding-legacy-family-business-in-odisha.webp',
     'excerpt' => 'Second-generation entrepreneurs in Cuttack, Berhampur, Sambalpur, and Bhubaneswar are taking over established family trading and manufacturing houses.',
@@ -6687,7 +6687,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/brand-strategy" style="color:var(--gold-light); text-decoration:underline;">Brand Strategy, Positioning & Messaging Framework</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/brand-strategy" style="color:var(--gold-light); text-decoration:underline;">Brand Strategy, Positioning & Messaging Framework</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Modernizing a 30-Year-Old Family Business | Web Optimizer',
     'meta_description' => 'Second-generation entrepreneurs in Cuttack, Berhampur, Sambalpur, and Bhubaneswar are taking over established family trading and manufacturing houses.',
@@ -6719,7 +6719,7 @@ $blogs_catalog = array (
     'service_slug' => 'strategy-consulting',
     'read_time' => '6 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/complete-digital-transformation-roadmap-for-odisha-smes.webp',
     'excerpt' => 'How to upgrade your traditional Odisha business into a modern, automated growth machine in 90 days without disrupting daily operations.',
@@ -6743,7 +6743,7 @@ $blogs_catalog = array (
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with Senior Web Developer <strong>Hrushikesh Swain</strong> at Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'The 90-Day Digital Transformation Blueprint | Web Optimizer',
     'meta_description' => 'How to upgrade your traditional Odisha business into a modern, automated growth machine in 90 days without disrupting daily operations.',
@@ -6777,7 +6777,7 @@ $blogs_catalog = array (
     'service_slug' => 'hospital-doctor-appointment-booking',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/online-doctor-appointment-booking-system-with-payment-odisha.webp',
     'excerpt' => 'Learn how hospitals, clinics, and doctors in Odisha reduce reception calls and patient no-shows with online appointment booking and UPI payment integration.',
@@ -6828,7 +6828,7 @@ $blogs_catalog = array (
     'service_slug' => 'school-website-maintenance',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/school-website-design-and-annual-maintenance-guide-odisha.webp',
     'excerpt' => 'Keep your school or college website updated with same-day notice uploads, CBSE/ICSE mandatory disclosures, online admission forms, and year-round AMC care.',
@@ -6879,7 +6879,7 @@ $blogs_catalog = array (
     'service_slug' => 'mobile-application-development',
     'read_time' => '5 min read',
     'date' => 'November 2026',
-    'author' => 'Hrushikesh Swain',
+    'author' => 'Web Optimizer',
     'author_role' => 'Founder & Senior Web Developer',
     'image' => 'assets/images/blogs/custom-mobile-application-development-service-for-odisha-businesses.webp',
     'excerpt' => 'Discover how custom Android and iOS mobile app development services help Odisha businesses boost repeat orders, bookings, and field-staff productivity.',
@@ -6899,7 +6899,7 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Plan Your Custom Mobile App With Senior Engineers</h2>
-<p>Have an idea for a customer or internal business mobile app? <a href="contact" style="color:var(--gold-light); text-decoration:underline;">Discuss your project</a> directly with Founder &amp; Senior Developer Hrushikesh Swain at +91 7735973818.</p>',
+<p>Have an idea for a customer or internal business mobile app? <a href="contact" style="color:var(--gold-light); text-decoration:underline;">Discuss your project</a> directly with Web Optimizer at +91 7735973818.</p>',
     'faqs' => 
     array (
       0 => 

@@ -3,7 +3,7 @@
  * Web Optimizer - Master Client Guides & Knowledge Hub
  * Practical, non-confusing guides for Odisha business owners
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818)
+ * Brand: Web Optimizer (+91 7735973818)
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
@@ -46,7 +46,7 @@ require __DIR__ . '/includes/header.php';
             <a href="blog#blogs-grid" onclick="const el=document.getElementById('blogs-grid'); if(el){el.scrollIntoView({behavior:'smooth'}); return false;}" class="btn-gold" style="padding: 12px 26px; font-size: 14px;">
               <i class="fa-solid fa-book-open"></i> Read All <?php echo count($blogs_catalog); ?> Verified Guides
             </a>
-            <a href="https://wa.me/917735973818?text=Hello%20Hrushikesh%2C%20I%20have%20a%20question%20about%20your%20digital%20guides." 
+            <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20have%20a%20question%20about%20your%20digital%20guides." 
                target="_blank" 
                rel="noopener noreferrer" 
                class="btn-luxury-outline"
@@ -161,10 +161,10 @@ require __DIR__ . '/includes/header.php';
                 <div class="pt-3 border-top border-secondary border-opacity-25 d-flex align-items-center justify-content-between mt-auto">
                   <div class="d-flex align-items-center gap-2">
                     <div style="width: 28px; height: 28px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark)); color: #04070e; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 11px;">
-                      HS
+                      WO
                     </div>
                     <div style="font-size: 11.5px; color: var(--text-dim);">
-                      <?php echo htmlspecialchars($post['author']); ?>
+                      <?php echo htmlspecialchars($post['author'] ?: 'Web Optimizer'); ?>
                     </div>
                   </div>
 
@@ -189,7 +189,7 @@ require __DIR__ . '/includes/header.php';
               Want Us to Audit Your Current Business Website for Free?
             </h3>
             <p style="font-size: 15px; color: var(--text-cream); line-height: 1.7; margin-bottom: 28px;">
-              No sales pitches, no obligation. Founder & Senior Web Developer Hrushikesh Swain will review your current website, Google Maps profile, and mobile speedâ€”giving you an honest, 2-page architectural diagnosis within 2 hours.
+              No sales pitches, no obligation. Web Optimizer will review your current website, Google Maps profile, and mobile speedâ€”giving you an honest, 2-page architectural diagnosis within 2 hours.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
               <button type="button" class="btn-gold" data-bs-toggle="modal" data-bs-target="#inquiryModal" style="padding: 15px 30px; font-size: 15px;">
@@ -198,7 +198,7 @@ require __DIR__ . '/includes/header.php';
               <a href="tel:+917735973818" class="btn-luxury-outline" style="padding: 15px 28px; font-size: 15px;">
                 <i class="fa-solid fa-phone"></i> Call +91 7735973818
               </a>
-              <a href="https://wa.me/917735973818?text=Hello%20Hrushikesh%2C%20I%20would%20like%20a%20free%20website%20and%20SEO%20audit%20for%20my%20Odisha%20business." 
+              <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20would%20like%20a%20free%20website%20and%20SEO%20audit%20for%20my%20Odisha%20business." 
                  target="_blank" 
                  rel="noopener noreferrer" 
                  class="btn-luxury-outline" 

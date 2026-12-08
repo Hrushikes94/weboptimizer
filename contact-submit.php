@@ -3,7 +3,7 @@
  * Web Optimizer - Secure Executive Lead & Proposal Submission Endpoint
  * Protected against Malware Injection, XSS, Header Injection & Bot Spam
  * Saves incoming leads into MySQL (`wo_leads` table) + Email + JSON Backup.
- * https://www.weboptimizer.in | Founder: Hrushikesh Swain (+91 7735973818)
+ * https://www.weboptimizer.in | Brand: Web Optimizer (+91 7735973818)
  */
 require_once __DIR__ . '/includes/security-and-seo.php';
 require_once __DIR__ . '/includes/db.php';
@@ -218,7 +218,7 @@ echo json_encode([
     'status'       => 'success',
     'ref_id'       => $ref_id,
     'storage'      => $stored_in,
-    'message'      => "Thank you, {$name}! Your inquiry ({$ref_id}) has been registered. Senior Developer Hrushikesh Swain will review and respond within 2 hours.",
+    'message'      => "Thank you, {$name}! Your inquiry ({$ref_id}) has been registered. the Web Optimizer team will review and respond within 2 hours.",
     'whatsapp_url' => $wa_url
 ]);
 exit;

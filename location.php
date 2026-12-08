@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - City Hub Landing Page (Programmatic SEO, AEO & GEO)
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  * Official Phone: +91 7735973818 | Email: info@weboptimizer.in | Location: Bhubaneswar, Odisha
  */
 require_once __DIR__ . '/includes/services-data.php';
@@ -82,10 +82,9 @@ require __DIR__ . '/includes/header.php';
           "name": "Odisha, India"
         }
       },
-      "founder": {
-        "@type": "Person",
-        "name": "Hrushikesh Swain",
-        "jobTitle": "Senior Associate Web Developer & Founder"
+      "brand": {
+        "@type": "Brand",
+        "name": "Web Optimizer"
       }
     },
     {
@@ -104,7 +103,7 @@ require __DIR__ . '/includes/header.php';
           "name": "Do you provide on-site meetings and consultations in <?php echo $city_name; ?>?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Headquartered in Bhubaneswar, Senior Web Developer Hrushikesh Swain and our executive consulting team regularly conduct on-site discovery sessions for enterprise clients in <?php echo $city_name; ?>."
+            "text": "Yes. Headquartered in Bhubaneswar, the Web Optimizer senior engineering and consulting team regularly conduct on-site discovery sessions for enterprise clients in <?php echo $city_name; ?>."
           }
         },
         {
@@ -264,7 +263,7 @@ require __DIR__ . '/includes/header.php';
           </div>
         </div>
         <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-cream); margin-bottom: 20px;">
-          Enterprises in <strong><?php echo htmlspecialchars($city_name); ?></strong> choose <strong>Web Optimizer</strong> because we eliminate the risks of generic freelancer handoffs and slow, template-based websites. Directed personally by Senior Associate Web Developer <strong>Hrushikesh Swain</strong>, our engineering team handcrafts lightweight custom WordPress code, implements Google-certified Schema.org structured data, and drives verified return on advertising capital across Odisha.
+          Enterprises in <strong><?php echo htmlspecialchars($city_name); ?></strong> choose <strong>Web Optimizer</strong> because we eliminate the risks of generic freelancer handoffs and slow, template-based websites. Directed personally by the <strong>Web Optimizer</strong> Senior Engineering Team, our engineering team handcrafts lightweight custom WordPress code, implements Google-certified Schema.org structured data, and drives verified return on advertising capital across Odisha.
         </p>
         <div class="row g-3 mt-1">
           <div class="col-md-4">
@@ -410,7 +409,7 @@ require __DIR__ . '/includes/header.php';
               Ready to Upgrade Your Digital Presence in <?php echo htmlspecialchars($city_name); ?>?
             </h3>
             <p style="font-size:14px; color:var(--text-cream); line-height:1.7; margin-bottom:28px;">
-              Speak directly with Senior Web Developer Hrushikesh Swain. Get a tailored architectural roadmap, timeline, and exact investment proposal for your <?php echo htmlspecialchars($city_name); ?> business within 2 hours.
+              Speak directly with the Web Optimizer team. Get a tailored architectural roadmap, timeline, and exact investment proposal for your <?php echo htmlspecialchars($city_name); ?> business within 2 hours.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
               <button type="button" class="btn-gold" data-bs-toggle="modal" data-bs-target="#inquiryModal" style="padding:14px 28px; font-size:15px;">

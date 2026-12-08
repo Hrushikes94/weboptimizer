@@ -3,7 +3,7 @@
  * Web Optimizer - Hyper-Local Service + Location Programmatic Landing Page
  * Full Programmatic SEO, AEO & GEO Infrastructure (2,500+ Programmatic URL combinations)
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  * Official Phone: +91 7735973818 | Email: info@weboptimizer.in | Location: Bhubaneswar, Odisha
  */
 require_once __DIR__ . '/includes/services-data.php';
@@ -91,10 +91,9 @@ require __DIR__ . '/includes/header.php';
           "name": "Odisha, India"
         }
       },
-      "founder": {
-        "@type": "Person",
-        "name": "Hrushikesh Swain",
-        "jobTitle": "Senior Associate Web Developer & Founder"
+      "brand": {
+        "@type": "Brand",
+        "name": "Web Optimizer"
       }
     },
     {
@@ -118,10 +117,10 @@ require __DIR__ . '/includes/header.php';
         },
         {
           "@type": "Question",
-          "name": "Can we consult with Senior Developer Hrushikesh Swain directly for our <?php echo $city_name; ?> project?",
+          "name": "Can we consult with the Web Optimizer team directly for our <?php echo $city_name; ?> project?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. All client engagements are directed personally by Founder & Senior Web Developer Hrushikesh Swain with direct phone (+91 7735973818) and WhatsApp access."
+            "text": "Yes. All client engagements are directed personally by Web Optimizer with direct phone (+91 7735973818) and WhatsApp access."
           }
         }
       ]
@@ -335,7 +334,7 @@ require __DIR__ . '/includes/header.php';
             </h2>
             <div id="slFaqC2" class="accordion-collapse collapse" aria-labelledby="slFaqH2" data-bs-parent="#serviceLocFaq">
               <div class="accordion-body">
-                Standard bespoke projects are completed and deployed live within 2 to 4 weeks. Clients in <?php echo htmlspecialchars($city_name); ?> receive direct weekly milestone staging links and real-time sprint updates directly from Founder Hrushikesh Swain.
+                Standard bespoke projects are completed and deployed live within 2 to 4 weeks. Clients in <?php echo htmlspecialchars($city_name); ?> receive direct weekly milestone staging links and real-time sprint updates directly from Web Optimizer.
               </div>
             </div>
           </div>
@@ -418,7 +417,7 @@ require __DIR__ . '/includes/header.php';
               Ready to Upgrade Your <?php echo htmlspecialchars($service['short_title']); ?> in <?php echo htmlspecialchars($city_name); ?>?
             </h3>
             <p style="font-size:14px; color:var(--text-cream); line-height:1.7; margin-bottom:28px;">
-              Speak directly with Senior Web Developer Hrushikesh Swain. Get a tailored architectural roadmap, timeline, and exact investment proposal within 2 hours.
+              Speak directly with the Web Optimizer team. Get a tailored architectural roadmap, timeline, and exact investment proposal within 2 hours.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
               <button type="button" class="btn-gold" data-bs-toggle="modal" data-bs-target="#inquiryModal" style="padding:14px 28px; font-size:15px;">

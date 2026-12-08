@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Dedicated Contact Us & Architecture Proposal Page
  * Clean URL: https://www.weboptimizer.in/contact
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818)
+ * Brand: Web Optimizer (+91 7735973818)
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
@@ -51,14 +51,14 @@ require __DIR__ . '/includes/header.php';
           </h1>
 
           <p class="banner-lead mx-auto" style="max-width: 780px;">
-            Whether you need a high-converting corporate website, a custom <strong>Quotation, Billing &amp; GST Invoice Software Application</strong>, #1 Google Maps dominance, or high-ROAS paid advertising across Odisha &mdash; connect directly with Founder &amp; Senior Web Developer <strong>Hrushikesh Swain</strong>.
+            Whether you need a high-converting corporate website, a custom <strong>Quotation, Billing &amp; GST Invoice Software Application</strong>, #1 Google Maps dominance, or high-ROAS paid advertising across Odisha &mdash; connect directly with the <strong>Web Optimizer</strong> Senior Engineering Team.
           </p>
 
           <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
             <a href="tel:+917735973818" class="btn-gold" style="padding: 12px 26px; font-size: 14px;">
               <i class="fa-solid fa-phone"></i> Call +91 77359 73818
             </a>
-            <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20Senior%20Developer%20Hrushikesh%20Swain."
+            <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20the%20Web%20Optimizer%20team."
                target="_blank"
                rel="noopener noreferrer"
                class="btn-luxury-outline"
@@ -86,7 +86,7 @@ require __DIR__ . '/includes/header.php';
       <div class="banner-visual-frame">
         <img src="<?php echo $base_path; ?>assets/images/banners/banner-contact.webp"
              alt="Contact Web Optimizer - Website Design, Custom Billing Software & Digital Marketing in Bhubaneswar, Odisha"
-             title="Contact Web Optimizer | Direct Consultation with Hrushikesh Swain"
+             title="Contact Web Optimizer | Direct Consultation with Web Optimizer"
              draggable="false"
              class="img-fluid">
         <div class="banner-floating-badge">
@@ -109,7 +109,7 @@ require __DIR__ . '/includes/header.php';
               <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold-primary); font-weight: 700;">Direct Engineering Line</span>
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: #fff; font-weight: 700; margin: 6px 0 8px 0;">+91 77359 73818</h3>
               <p style="font-size: 13px; color: var(--text-muted); line-height: 1.6;">
-                Speak directly with Founder &amp; Senior Web Developer Hrushikesh Swain for technical architecture &amp; pricing.
+                Speak directly with Web Optimizer for technical architecture &amp; pricing.
               </p>
             </div>
             <div class="mt-3 pt-3 border-top border-secondary border-opacity-25" style="font-size: 12.5px; color: var(--gold-light); font-weight: 600;">
@@ -185,7 +185,7 @@ require __DIR__ . '/includes/header.php';
             <span class="section-tag"><i class="fa-solid fa-handshake"></i> Direct Partnership</span>
             <h3>Why Odisha Businesses Trust Web Optimizer</h3>
             <p>
-              No junior account managers or generic templates. Every project is architected directly under the supervision of Founder &amp; Senior Web Developer <strong>Hrushikesh Swain</strong> with transparent milestone deliverables.
+              No junior account managers or generic templates. Every project is architected directly under the supervision of the <strong>Web Optimizer</strong> Senior Engineering Team with transparent milestone deliverables.
             </p>
 
             <div class="contact-links-stack">
@@ -352,7 +352,7 @@ require __DIR__ . '/includes/header.php';
               </h2>
               <div id="cFaqCol1" class="accordion-collapse collapse show" aria-labelledby="cFaqHead1" data-bs-parent="#contactFaqAccordion">
                 <div class="accordion-body">
-                  All inquiries are reviewed directly by Founder &amp; Senior Web Developer <strong>Hrushikesh Swain</strong> within <strong>2 business hours</strong>. For immediate priority discussions, you can also click the WhatsApp button or call <strong>+91 7735973818</strong> directly.
+                  All inquiries are reviewed directly by the <strong>Web Optimizer</strong> Senior Engineering Team within <strong>2 business hours</strong>. For immediate priority discussions, you can also click the WhatsApp button or call <strong>+91 7735973818</strong> directly.
                 </div>
               </div>
             </div>

@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Website Design, Custom Business Software & Digital Marketing Company
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+ * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
  */
 $page_title = 'Web Optimizer | Web Design, Software & SEO Company';
 $meta_desc = 'Custom website design, GST billing software, technical SEO, and digital marketing that help businesses grow leads and sales. Call +91 7735973818.';
@@ -48,7 +48,7 @@ $homepage_faqs = [
     ],
     [
         'q' => 'How do we get started or request a quotation?',
-        'a' => 'Simply click "Get a Free Consultation" or "Request a Quote", call/WhatsApp us directly at +91 7735973818, or fill out our contact form. Senior Web Developer Hrushikesh Swain will review your requirements and provide a clear project roadmap and transparent quotation within 24 hours.'
+        'a' => 'Simply click "Get a Free Consultation" or "Request a Quote", call/WhatsApp us directly at +91 7735973818, or fill out our contact form. the Web Optimizer team will review your requirements and provide a clear project roadmap and transparent quotation within 24 hours.'
     ]
 ];
 ?>
@@ -992,22 +992,22 @@ $homepage_faqs = [
                     <i class="fa-solid fa-user-tie"></i>
                   </div>
                   <h4>Direct Senior Specialist Access</h4>
-                  <p>Communicate directly with Founder &amp; Senior Web Developer Hrushikesh Swain—no junior account-manager delays or miscommunication.</p>
+                  <p>Communicate directly with the <strong>Web Optimizer</strong> senior engineering &amp; growth team—no junior account-manager delays or miscommunication.</p>
                 </div>
               </div>
             </div>
 
-            <!-- Founder Credibility Card -->
+            <!-- Brand Credibility Card -->
             <div class="founder-seal-card">
               <div class="founder-seal-avatar">
-                <i class="fa-solid fa-user-check"></i>
+                <i class="fa-solid fa-award"></i>
               </div>
               <div class="founder-seal-info">
-                <h5>Hrushikesh Swain &bull; Founder &amp; Lead Architect</h5>
-                <p>8+ Years Experience &bull; 158+ Projects Delivered Across Odisha &amp; Global Markets</p>
+                <h5>Web Optimizer &bull; Digital Engineering &amp; Growth</h5>
+                <p>8+ Years Experience &bull; 158+ Projects Delivered Across Odisha, Bangalore &amp; Global Markets</p>
                 <div class="founder-seal-badges">
                   <a href="<?php echo $base_path; ?>about" class="badge-google-verified" style="text-decoration:none;"><i class="fa-solid fa-building-user"></i> Read Full About Us Story &rarr;</a>
-                  <a href="https://wa.me/917735973818?text=Hello%20Hrushikesh%2C%20I%20would%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer" style="color:#15803d; font-size:11.5px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px; margin-left:8px;">
+                  <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20would%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer" style="color:#15803d; font-size:11.5px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px; margin-left:8px;">
                     <i class="fa-brands fa-whatsapp"></i> Chat Direct (+91 7735973818)
                   </a>
                 </div>
@@ -1332,7 +1332,7 @@ $homepage_faqs = [
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                 </div>
                 <p style="font-size: 14px; color: var(--text-cream); line-height: 1.75; font-style: italic; margin-bottom: 18px;">
-                  "Preparing B2B quotations and GST invoices in Excel used to take our sales team hours every day. Hrushikesh and his team built a custom quotation and billing web application tailored to our exact steel and fabrication items. Now we send branded WhatsApp PDF quotes in two minutes."
+                  "Preparing B2B quotations and GST invoices in Excel used to take our sales team hours every day. The Web Optimizer team built a custom quotation and billing web application tailored to our exact steel and fabrication items. Now we send branded WhatsApp PDF quotes in two minutes."
                 </p>
               </div>
               <div class="pt-3 border-top border-secondary border-opacity-25">

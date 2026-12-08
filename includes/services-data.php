@@ -3,7 +3,7 @@
  * Web Optimizer - Master Services & Sub-Services Catalog (50 Services)
  * Complete Professional Content & SEO Architecture
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+ * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
  */
 
 $service_parents = array (
@@ -147,7 +147,7 @@ $services_catalog = array (
     'meta_description' => 'Grow your business with our digital marketing services in Bhubaneswar. SEO, Google Ads, social media, and lead generation. Call +91 7735973818.',
     'hero_headline' => 'Grow Your Revenue With <span class="gold-gradient-text">Results-Driven Digital Marketing</span>',
     'hero_lead' => 'We help businesses attract qualified customers, increase website enquiries, and build lasting brand visibility through integrated SEO, paid advertising, social media management, and marketing automation.',
-    'overview' => 'Many businesses invest in disconnected marketing activities—running social media posts without a clear conversion funnel, or paying for ads that send visitors to a slow, confusing website. At Web Optimizer, we bring your website, search engine optimization, paid advertising, social media, and WhatsApp lead follow-up together under one coordinated strategy. Led by Hrushikesh Swain in Bhubaneswar, our team focuses on metrics that actually matter to your business: qualified phone calls, verified form enquiries, lower customer acquisition costs, and measurable sales growth.',
+    'overview' => 'Many businesses invest in disconnected marketing activities—running social media posts without a clear conversion funnel, or paying for ads that send visitors to a slow, confusing website. At Web Optimizer, we bring your website, search engine optimization, paid advertising, social media, and WhatsApp lead follow-up together under one coordinated strategy. From Bhubaneswar and Bengaluru, the Web Optimizer team focuses on metrics that actually matter to your business: qualified phone calls, verified form enquiries, lower customer acquisition costs, and measurable sales growth.',
     'deliverables' => 
     array (
       0 => 
@@ -255,7 +255,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Digital Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Digital Marketing Agency in Bhubaneswar | Web Optimizer',
@@ -337,7 +337,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -520,7 +520,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Web & UI/UX?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Website Design & Web Development Company | Web Optimizer',
@@ -602,7 +602,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -783,7 +783,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for AI SEO & Growth?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'SEO & AI Search Optimization Services | Web Optimizer',
@@ -865,7 +865,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -1046,7 +1046,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Allied Services?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Business Automation & Analytics Services | Web Optimizer',
@@ -1128,7 +1128,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -1311,7 +1311,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for WordPress Development?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Custom WordPress Development Services | Web Optimizer',
@@ -1393,7 +1393,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -1574,7 +1574,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Shopify Development?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Shopify Store Development & Customization | Web Optimizer',
@@ -1656,7 +1656,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -1839,7 +1839,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Custom Web Apps?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Custom Web Application Development Company | Web Optimizer',
@@ -1921,7 +1921,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -2103,7 +2103,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for API Integrations?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Custom API Integration & Webhook Services | Web Optimizer',
@@ -2185,7 +2185,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -2367,7 +2367,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Website Maintenance?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Website Maintenance & Security AMC Services | Web Optimizer',
@@ -2449,7 +2449,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -2630,7 +2630,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for SEO Audit Services?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Comprehensive SEO Audit & Diagnostics | Web Optimizer',
@@ -2712,7 +2712,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -2893,7 +2893,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Local SEO Services?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Local SEO & Google Maps Ranking Services | Web Optimizer',
@@ -2975,7 +2975,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -3156,7 +3156,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Link Building Services?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'White-Hat Link Building & Digital PR | Web Optimizer',
@@ -3238,7 +3238,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -3419,7 +3419,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for On-Page SEO?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'On-Page SEO Optimization Services | Web Optimizer',
@@ -3501,7 +3501,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -3682,7 +3682,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Off-Page SEO?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Off-Page SEO & Brand Authority Services | Web Optimizer',
@@ -3764,7 +3764,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -3945,7 +3945,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Content Writing Agency?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'SEO Content Writing & Copywriting Services | Web Optimizer',
@@ -4027,7 +4027,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -4208,7 +4208,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Google Ads & PPC?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Google Ads (PPC) Management Services | Web Optimizer',
@@ -4290,7 +4290,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -4471,7 +4471,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Paid Social Media?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Paid Social Media Ads (Meta & LinkedIn) | Web Optimizer',
@@ -4553,7 +4553,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -4734,7 +4734,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Lead Generation?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'B2B & B2C Lead Generation Services | Web Optimizer',
@@ -4816,7 +4816,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -4996,7 +4996,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Search Engine Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Search Engine Marketing (SEM) Services | Web Optimizer',
@@ -5078,7 +5078,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -5259,7 +5259,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Email Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Email Marketing & Automation Services | Web Optimizer',
@@ -5341,7 +5341,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -5522,7 +5522,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Affiliate Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Affiliate Marketing Program Management | Web Optimizer',
@@ -5604,7 +5604,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -5785,7 +5785,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Content Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Content Marketing Strategy & Services | Web Optimizer',
@@ -5867,7 +5867,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -6048,7 +6048,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Facebook Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Facebook Marketing & Ad Management | Web Optimizer',
@@ -6130,7 +6130,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -6311,7 +6311,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Instagram Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Instagram Marketing & Reels Management | Web Optimizer',
@@ -6393,7 +6393,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -6574,7 +6574,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for LinkedIn Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'LinkedIn B2B Marketing & Lead Generation | Web Optimizer',
@@ -6656,7 +6656,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -6837,7 +6837,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for YouTube Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'YouTube Marketing & Video SEO Services | Web Optimizer',
@@ -6919,7 +6919,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -7099,7 +7099,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Logo & Brand Identity?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Custom Logo & Brand Identity Design | Web Optimizer',
@@ -7181,7 +7181,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -7361,7 +7361,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Brand Strategy?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Brand Strategy & Market Positioning | Web Optimizer',
@@ -7443,7 +7443,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -7623,7 +7623,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Corporate Branding?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Corporate Branding & Brand Guidelines | Web Optimizer',
@@ -7705,7 +7705,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -7885,7 +7885,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Marketing Collaterals?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Brochure, Pitch Deck & Collateral Design | Web Optimizer',
@@ -7967,7 +7967,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -8147,7 +8147,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Creative Advertising?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Creative Advertising & Campaign Design | Web Optimizer',
@@ -8229,7 +8229,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -8409,7 +8409,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Brand Consulting?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Brand Consulting & Rebranding Services | Web Optimizer',
@@ -8491,7 +8491,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -8671,7 +8671,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for WhatsApp Automation?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'WhatsApp Business API & Chatbot Setup | Web Optimizer',
@@ -8753,7 +8753,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -8933,7 +8933,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for GMB Optimization?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Google Business Profile (GMB) Management | Web Optimizer',
@@ -9015,7 +9015,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -9196,7 +9196,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Analytics & Reporting?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'GA4 Web Analytics & Conversion Tracking | Web Optimizer',
@@ -9278,7 +9278,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -9459,7 +9459,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Reputation Management?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Online Reputation Management (ORM) | Web Optimizer',
@@ -9541,7 +9541,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -9613,7 +9613,7 @@ $services_catalog = array (
     'icon' => 'fa-solid fa-compass',
     'meta_description' => 'Get practical, senior-level guidance on your website architecture, custom software roadmap, and digital marketing budget. Book an advisory session.',
     'hero_headline' => 'Clear, Practical Roadmaps for <span class="gold-gradient-text">Business Digitization & Growth</span>',
-    'hero_lead' => 'Not sure whether to rebuild your website, invest in custom billing software, or prioritize SEO vs. paid ads? Work directly with Senior Developer Hrushikesh Swain to map out the highest-ROI plan.',
+    'hero_lead' => 'Not sure whether to rebuild your website, invest in custom billing software, or prioritize SEO vs. paid ads? Work directly with the Web Optimizer team to map out the highest-ROI plan.',
     'overview' => 'Business owners are often overwhelmed by conflicting advice from different vendors—each trying to sell their own package regardless of whether it fits your current stage of growth. Our Digital Strategy & Technology Consulting service gives you unbiased, technical and commercial guidance. We audit your existing workflows, evaluate your technology options, estimate realistic timelines and budgets, and create a phased execution roadmap.',
     'deliverables' => 
     array (
@@ -9706,7 +9706,7 @@ $services_catalog = array (
       1 => 
       array (
         'q' => 'Who leads the consulting engagements?',
-        'a' => 'Our consulting engagements are led personally by Founder & Senior Web Developer Hrushikesh Swain and senior technology strategists with over a decade of real-world enterprise experience.',
+        'a' => 'Our consulting engagements are led personally by Web Optimizer and senior technology strategists with over a decade of real-world enterprise experience.',
       ),
       2 => 
       array (
@@ -9721,7 +9721,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Strategy & Consulting?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Digital Strategy & Technology Consulting | Web Optimizer',
@@ -9803,7 +9803,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -9986,7 +9986,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Web Development?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Business Website Design & Development | Web Optimizer',
@@ -10068,7 +10068,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -10249,7 +10249,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Technical SEO?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Technical SEO & Core Web Vitals Services | Web Optimizer',
@@ -10331,7 +10331,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -10512,7 +10512,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Performance Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Performance Marketing & Paid Ads Agency | Web Optimizer',
@@ -10594,7 +10594,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -10775,7 +10775,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Social Media Marketing?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Social Media Marketing Agency | Web Optimizer',
@@ -10857,7 +10857,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -11038,7 +11038,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Branding & Design?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Branding & Visual Identity Design | Web Optimizer',
@@ -11120,7 +11120,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -11300,7 +11300,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Influencer & UGC?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Influencer Marketing & UGC Campaigns | Web Optimizer',
@@ -11382,7 +11382,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -11563,7 +11563,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Plugin Development?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Custom WordPress Plugin Development | Web Optimizer',
@@ -11645,7 +11645,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -11826,7 +11826,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Theme Development?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Custom WordPress Theme Development | Web Optimizer',
@@ -11908,7 +11908,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -12089,7 +12089,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for E-Commerce Engineering?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'E-Commerce & WooCommerce Development | Web Optimizer',
@@ -12171,7 +12171,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -12353,7 +12353,7 @@ $services_catalog = array (
       4 => 
       array (
         'q' => 'Do I work directly with senior specialists for Quotation, Billing & Invoice App?',
-        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by Founder & Senior Developer Hrushikesh Swain alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
+        'a' => 'Yes. Every project at Web Optimizer is led and reviewed directly by our senior engineers alongside dedicated specialists, ensuring clear communication, fast turnaround, and high technical quality.',
       ),
     ),
     'seo_title' => 'Quotation & GST Billing App Service | Web Optimizer',
@@ -12435,7 +12435,7 @@ $services_catalog = array (
       0 => 
       array (
         'title' => 'Direct Access to Senior Engineers & Strategists',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced specialists—no junior account-manager bottlenecks or miscommunication.',
+        'desc' => 'Work directly with Web Optimizer senior engineers and specialists—no junior account-manager bottlenecks or miscommunication.',
       ),
       1 => 
       array (
@@ -12677,7 +12677,7 @@ $services_catalog = array (
       2 => 
       array (
         'title' => 'Direct Senior Developer Support',
-        'desc' => 'Direct technical support from Founder Hrushikesh Swain and our Bhubaneswar engineering team whenever you add new doctors or departments.',
+        'desc' => 'Direct technical support from the Web Optimizer engineering team whenever you add new doctors or departments.',
       ),
       3 => 
       array (
@@ -13213,7 +13213,7 @@ $services_catalog = array (
       2 => 
       array (
         'title' => 'Direct Senior Developer Oversight',
-        'desc' => 'Work directly with Founder Hrushikesh Swain and experienced app engineers for clear milestones and dependable delivery.',
+        'desc' => 'Work directly with Web Optimizer senior app engineers for clear milestones and dependable delivery.',
       ),
       3 => 
       array (

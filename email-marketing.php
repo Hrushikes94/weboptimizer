@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - email-marketing
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  */
 $service_slug = 'email-marketing';
 require_once __DIR__ . '/service-detail.php';

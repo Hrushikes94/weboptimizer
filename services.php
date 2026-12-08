@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Master Services & Sub-Services Catalog Directory
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';

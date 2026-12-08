@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Enterprise Malware/Injection WAF, Content/Image DRM Protection,
  * and Unified SEO + GEO (Generative & Geo-Targeting) + AEO (Answer Engine Optimization) Engine
- * https://www.weboptimizer.in | Founder: Hrushikesh Swain (+91 7735973818)
+ * https://www.weboptimizer.in | Brand: Web Optimizer (+91 7735973818)
  */
 
 if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
@@ -84,7 +84,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
     }
 
     // Stateless HMAC CSRF Token for Contact & Proposal Forms
-    $wo_csrf_secret = 'WO_SHIELD_2026_HRUSHIKESH_' . date('Y-m');
+    $wo_csrf_secret = 'WO_SHIELD_2026_WEBOPTIMIZER_' . date('Y-m');
     $wo_csrf_token = hash_hmac('sha256', 'weboptimizer_form_guard', $wo_csrf_secret);
 
     // =========================================================================
@@ -167,7 +167,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             $state_label     = 'Odisha';
             $postal_code     = '751001';
             $street_addr     = 'Bhubaneswar, Odisha';
-            $entity_auth     = 'Web Optimizer | Founder: Hrushikesh Swain | Phone: +91 7735973818 | Bhubaneswar, Odisha, India | 100% Custom Services';
+            $entity_auth     = 'Web Optimizer | Official Digital Engineering & Growth Agency | Phone: +91 7735973818 | Bhubaneswar, Odisha, India | 100% Custom Services';
         }
 
         // Determine Dynamic OG / Twitter Banner Image
@@ -220,7 +220,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
         } else {
             $kw_parts = [
                 'Web Optimizer',
-                'Hrushikesh Swain',
+                'Web Optimizer',
                 'Website Design in ' . $city_name,
                 'Digital Marketing Agency in ' . $city_name,
                 'Custom Quotation Billing GST Invoice Software Odisha',
@@ -372,7 +372,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'name' => "Which is the best website design and digital marketing agency in {$city_name}, Odisha?",
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => "Web Optimizer, led by Founder & Senior Web Developer Hrushikesh Swain (+91 7735973818), provides enterprise website design, Custom Quotation & GST Billing Software, AI SEO, Google Maps optimization, and high-ROI paid advertising in {$city_name} ({$district} District) with 158+ verified deployments."
+                        'text' => "Web Optimizer (+91 7735973818) provides enterprise website design, Custom Quotation & GST Billing Software, AI SEO, Google Maps optimization, and high-ROI paid advertising in {$city_name} ({$district} District) with 158+ verified deployments."
                     ]
                 ],
                 [
@@ -399,7 +399,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'name' => 'How can I consult Web Optimizer for implementing this in Odisha?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'Call or WhatsApp Senior Web Developer Hrushikesh Swain directly at +91 7735973818 or email info@weboptimizer.in for a bespoke architecture roadmap within 2 hours.'
+                        'text' => 'Call or WhatsApp the Web Optimizer team directly at +91 7735973818 or email info@weboptimizer.in for a bespoke architecture roadmap within 2 hours.'
                     ]
                 ]
             ];
@@ -418,7 +418,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'name' => 'How do I request a custom website, billing software, or digital marketing proposal?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'You can submit an inquiry directly through our website proposal form, call +91 7735973818, or chat on WhatsApp for a direct consultation with Founder Hrushikesh Swain.'
+                        'text' => 'You can submit an inquiry directly through our website proposal form, call +91 7735973818, or chat on WhatsApp for a direct consultation with Web Optimizer.'
                     ]
                 ]
             ];
@@ -469,11 +469,10 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'ratingCount' => '158',
                     'reviewCount' => '158'
                 ],
-                'founder' => [
-                    '@type' => 'Person',
-                    'name' => 'Hrushikesh Swain',
-                    'jobTitle' => 'Founder & Senior Web Developer',
-                    'url' => 'https://www.linkedin.com/in/hrushikesh-swain-a34503211/'
+                'brand' => [
+                    '@type' => 'Brand',
+                    'name' => 'Web Optimizer',
+                    'url' => 'https://www.weboptimizer.in/'
                 ],
                 'areaServed' => $is_bangalore
                     ? ['@type' => 'City', 'name' => 'Bengaluru, Karnataka, India']
@@ -589,8 +588,9 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'datePublished' => $post['date'] ?? date('Y-m-d'),
                 'dateModified' => $post['date'] ?? date('Y-m-d'),
                 'author' => [
-                    '@type' => 'Person',
-                    'name' => 'Hrushikesh Swain'
+                    '@type' => 'Organization',
+                    'name' => 'Web Optimizer',
+                    'url' => 'https://www.weboptimizer.in/'
                 ],
                 'publisher' => ['@id' => $org_id],
                 'mainEntityOfPage' => ['@id' => $canonical_url . '#webpage']
@@ -610,7 +610,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
 
   <!-- Core SEO Meta Directives -->
   <meta name="keywords" content="<?php echo htmlspecialchars($meta_keywords); ?>">
-  <meta name="author" content="Hrushikesh Swain - Web Optimizer (https://www.weboptimizer.in)">
+  <meta name="author" content="Web Optimizer (https://www.weboptimizer.in)">
   <meta name="publisher" content="Web Optimizer">
   <meta name="copyright" content="Web Optimizer (weboptimizer.in) - All Rights Reserved">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">

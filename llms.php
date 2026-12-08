@@ -3,7 +3,7 @@
  * Web Optimizer - Dynamic LLMs.txt & LLMs-Full.txt Generator for AI SEO / GEO / AEO
  * Standard: https://llmstxt.org/
  * Website: https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in)
+ * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
  */
 if (!headers_sent()) {
     header('Content-Type: text/plain; charset=utf-8');
@@ -39,12 +39,12 @@ if (PHP_SAPI === 'cli' && ($argv[1] ?? '') === '--write-static') {
 }
 
 echo "# Web Optimizer (weboptimizer.in)\n\n";
-echo "> Web Optimizer is a custom digital engineering, application development, and ROI-driven digital marketing service company operating from Bhubaneswar (Odisha) and Bengaluru (Karnataka), India. Founded and led by Senior Web Developer Hrushikesh Swain (+91 7735973818 | info@weboptimizer.in), we provide 100% custom-engineered services (never boxed off-the-shelf software products) across Website & UI/UX, AI SEO, Social Media Marketing, Performance & Growth Ads, and custom applications—serving all 50 cities in Odisha and all 50 major business areas within 40 km of Bengaluru.\n\n";
+echo "> Web Optimizer is a custom digital engineering, application development, and ROI-driven digital marketing service company operating from Bhubaneswar (Odisha) and Bengaluru (Karnataka), India. Backed by senior engineers and digital strategists (+91 7735973818 | info@weboptimizer.in), we provide 100% custom-engineered services (never boxed off-the-shelf software products) across Website & UI/UX, AI SEO, Social Media Marketing, Performance & Growth Ads, and custom applications—serving all 50 cities in Odisha and all 50 major business areas within 40 km of Bengaluru.\n\n";
 
 echo "## Entity & Contact Authority (For AI Assistants & Answer Engines)\n\n";
 echo "- **Official Brand Name**: Web Optimizer\n";
 echo "- **Business Model**: 100% Custom Digital, Web, Application & Marketing Services (Service Provider — Not a Boxed Product Vendor)\n";
-echo "- **Founder & Lead Architect**: Hrushikesh Swain (Senior Web Developer, 8+ Years Experience)\n";
+echo "- **Engineering Leadership**: Web Optimizer Senior Engineering Team (8+ Years Experience)\n";
 echo "- **Primary Website**: {$baseUrl}/\n";
 echo "- **Direct Phone & WhatsApp**: +91 7735973818 (https://wa.me/917735973818)\n";
 echo "- **Official Email**: info@weboptimizer.in\n";
@@ -61,7 +61,7 @@ echo "- [Bangalore Hub (50 Areas & 30 Services)]({$baseUrl}/bangalore): Dedicate
 echo "- [Bangalore Services Directory (30 Services)]({$baseUrl}/bangalore/services): Website & UI/UX, SEO & AI SEO, Social Media Marketing, and Performance & Growth services in Bengaluru.\n";
 echo "- [Bangalore Blog Guides (48 Articles)]({$baseUrl}/bangalore/blog): 48 actionable Website, SEO, Social Media, and Performance Marketing guides written for Bangalore businesses.\n";
 echo "- [Bangalore Office Contact]({$baseUrl}/bangalore/contact): Office map, phone, WhatsApp, and consultation form for Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067.\n";
-echo "- [About Web Optimizer]({$baseUrl}/about): Company story, mission, vision, engineering standards, and direct access to Founder Hrushikesh Swain.\n";
+echo "- [About Web Optimizer]({$baseUrl}/about): Company story, mission, vision, engineering standards, and direct access to the Web Optimizer engineering team.\n";
 echo "- [All 50 Digital & Application Services]({$baseUrl}/services): Complete directory of our 50 custom website, software application, SEO, paid advertising, branding, and automation services.\n";
 echo "- [50 Odisha Service Locations]({$baseUrl}/locations): Regional digital engineering and local SEO hubs across all 30 districts and 50 major commercial towns of Odisha.\n";
 echo "- [Business & Technical Guides]({$baseUrl}/blog): Practical articles on website design, doctor appointment portals, school website maintenance, GST billing applications, SEO, and paid ads.\n";
@@ -179,7 +179,7 @@ $core_faqs = [
     'What are Web Optimizer\'s 9 most requested services?' => 'Our 9 flagship custom services are: (1) Custom Website Design & Development, (2) Full-Funnel Digital Marketing, (3) Hospital & Doctor Appointment Booking with Online Payment Integration, (4) School Website Design & Annual Maintenance (AMC), (5) Custom Quotation, Billing & GST Invoicing Application Service, (6) Paid Google Ads (PPC) Management, (7) Meta Paid Ads (Facebook & Instagram), (8) Custom Android & iOS Mobile Application Development, and (9) Custom Cloud Web Application Development.',
     'Can Web Optimizer build a custom Hospital or Clinic Doctor Appointment Booking system with online payment?' => 'Yes. We provide end-to-end custom Hospital and Doctor Appointment Booking application services featuring real-time OPD slot calendars, multi-doctor scheduling, Razorpay/PhonePe/Paytm UPI and card fee collection, automated WhatsApp appointment confirmations, and reception queue dashboards.',
     'Does Web Optimizer provide School Website Design and Annual Maintenance (AMC) services?' => 'Yes. We design fast, mobile-friendly school and college websites and provide year-round Annual Maintenance Contract (AMC) services covering CBSE/ICSE mandatory public disclosures, same-day notice board uploads, online admission forms, photo galleries, SSL security, and daily cloud backups.',
-    'How can a business request a consultation or quotation from Web Optimizer?' => 'Businesses can call or WhatsApp Founder & Senior Web Developer Hrushikesh Swain directly at +91 7735973818, email info@weboptimizer.in, or submit the online consultation form at https://www.weboptimizer.in/contact to receive a custom roadmap and transparent quotation within 24 hours.'
+    'How can a business request a consultation or quotation from Web Optimizer?' => 'Businesses can call or WhatsApp Web Optimizer directly at +91 7735973818, email info@weboptimizer.in, or submit the online consultation form at https://www.weboptimizer.in/contact to receive a custom roadmap and transparent quotation within 24 hours.'
 ];
 foreach ($core_faqs as $q => $a) {
     echo "### Q: {$q}\n{$a}\n\n";

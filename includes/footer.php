@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Modular Footer Component with Expandable Mobile Drawer
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  */
 $base_path = $base_path ?? './';
 ?>
@@ -199,7 +199,7 @@ $base_path = $base_path ?? './';
             Need a High-Speed Website, Custom Billing App, or #1 Google Ranking?
           </h3>
           <p style="font-size: 13.5px; color: var(--text-muted); margin: 0;">
-            Consult directly with Founder &amp; Senior Web Developer <strong>Hrushikesh Swain</strong>. Get a custom roadmap &amp; quotation within 2 hours.
+            Consult directly with the <strong>Web Optimizer</strong> Engineering Team. Get a custom roadmap &amp; quotation within 2 hours.
           </p>
         </div>
         <div class="d-flex flex-wrap justify-content-center gap-2">
@@ -236,7 +236,7 @@ $base_path = $base_path ?? './';
             <span style="font-size:11px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); color:#38bdf8; padding:3px 10px; border-radius:999px; font-weight:600;">50 Odisha Cities</span>
           </div>
           <div class="wo-social-row" aria-label="Social Media Links">
-            <a href="https://www.linkedin.com/in/hrushikesh-swain-a34503211/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Connect on LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Connect on LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             <a href="https://wa.me/917735973818" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Chat on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow on Facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="wo-social-btn" title="Follow on Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
@@ -357,7 +357,7 @@ $base_path = $base_path ?? './';
       <!-- Footer Bottom Copyright & Quick Links -->
       <div class="wo-footer-bottom">
         <div>
-          &copy; 2017 &ndash; <?php echo date('Y'); ?> <strong>Web Optimizer</strong> (weboptimizer.in). All Rights Reserved. Engineered by <strong>Hrushikesh Swain</strong>.
+          &copy; 2017 &ndash; <?php echo date('Y'); ?> <strong>Web Optimizer</strong> (weboptimizer.in). All Rights Reserved. Engineered by <strong>Web Optimizer</strong>.
         </div>
         <div class="wo-footer-bottom-links">
           <a href="<?php echo $base_path; ?>bangalore" style="color:var(--gold-light); font-weight:700;">Bangalore (50 Areas)</a>

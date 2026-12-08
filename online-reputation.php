@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - online-reputation
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  */
 $service_slug = 'online-reputation';
 require_once __DIR__ . '/service-detail.php';

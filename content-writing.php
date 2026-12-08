@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - content-writing
  * https://www.weboptimizer.in
- * Founder & Senior Web Developer: Hrushikesh Swain
+ * Brand: Web Optimizer
  */
 $service_slug = 'content-writing';
 require_once __DIR__ . '/service-detail.php';
