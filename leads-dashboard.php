@@ -633,8 +633,8 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
           <input type="password" id="dashPinInput" class="ctrl-input" placeholder="Enter dashboard passcode (Default: WO2026)" required autocomplete="current-password">
         </div>
         <div style="margin-bottom: 18px;">
-          <label for="lockCloudUrlInput" class="field-label">Google Sheets Cloud Sync URL (Optional)</label>
-          <input type="url" id="lockCloudUrlInput" class="ctrl-input" placeholder="https://script.google.com/macros/s/.../exec">
+          <label for="lockServerApiInput" class="field-label">PHP + MySQL Server URL (Leave blank if on same server)</label>
+          <input type="url" id="lockServerApiInput" class="ctrl-input" placeholder="e.g. https://api.weboptimizer.in (optional)">
         </div>
         <button type="submit" id="unlockBtn" class="btn-gold" style="width:100%;">
           <i class="fa-solid fa-unlock-keyhole"></i> Open Lead Dashboard
@@ -671,7 +671,7 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
           <i class="fa-solid fa-file-csv"></i> Export CSV
         </button>
         <button type="button" class="btn-ghost" onclick="openSetupModal()">
-          <i class="fa-solid fa-cloud-arrow-up"></i> Cloud Sync Setup
+          <i class="fa-solid fa-database"></i> Server DB Setup
         </button>
         <a href="<?php echo htmlspecialchars($home_url); ?>" class="btn-ghost">
           <i class="fa-solid fa-globe"></i> Website
@@ -682,14 +682,14 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
       </div>
     </header>
 
-    <!-- Cloud Setup Helper Banner (Shown when running on GitHub Pages without Cloud URL connected yet) -->
+    <!-- Server Database Setup Helper Banner (Shown when running on static GitHub Pages without Server/Cloud connected) -->
     <div id="cloudSetupBanner" class="setup-banner">
       <div>
-        <strong style="color:var(--gold-light);"><i class="fa-solid fa-bolt"></i> Running in Local Browser Mode:</strong>
-        <span style="color:#e2e8f0;">Enquiries submitted from this browser appear here automatically. To see <strong>all customers' leads from any phone/laptop live on GitHub Pages</strong>, connect your free Google Sheets Sync (takes 2 minutes).</span>
+        <strong style="color:var(--gold-light);"><i class="fa-solid fa-database"></i> Running in Local Browser Mode:</strong>
+        <span style="color:#e2e8f0;">Static GitHub Pages does not run PHP/MySQL. Connect your <strong>PHP + MySQL Server URL</strong> (cPanel / Hostinger / VPS / XAMPP) or Google Sheets Sync so all customers' leads appear live here.</span>
       </div>
       <button type="button" class="btn-gold" style="padding:8px 14px; font-size:12.5px;" onclick="openSetupModal()">
-        <i class="fa-brands fa-google"></i> Connect Google Sheets Live
+        <i class="fa-solid fa-plug"></i> Connect Server Database
       </button>
     </div>
 
@@ -897,47 +897,53 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
     </div>
   </div>
 
-  <!-- MODAL 3: GOOGLE SHEETS CLOUD SYNC SETUP (FOR LIVE GITHUB PAGES) -->
+  <!-- MODAL 3: SERVER MYSQL DATABASE & CLOUD SYNC SETUP -->
   <div id="setupModal" class="modal-backdrop-wo" role="dialog" aria-modal="true" aria-labelledby="setupModalTitle">
     <div class="modal-box" style="max-width:680px;">
       <div class="modal-head">
-        <h3 id="setupModalTitle"><i class="fa-solid fa-cloud-arrow-up" style="color:var(--gold); margin-right:6px;"></i> Connect Live Cloud Sync (Free Google Sheets Backend)</h3>
+        <h3 id="setupModalTitle"><i class="fa-solid fa-database" style="color:var(--gold); margin-right:6px;"></i> Server MySQL Database Connection Setup</h3>
         <button type="button" class="icon-btn" onclick="closeModal('setupModal')"><i class="fa-solid fa-xmark"></i></button>
       </div>
-      <p style="font-size:13px; color:#cbd5e1; margin-bottom:12px;">
-        Because <strong>weboptimizer.in</strong> runs on fast static GitHub Pages, connecting a free Google Sheet lets <strong>every lead submitted from any visitor's phone</strong> appear live here AND sync status updates across all your devices.
-      </p>
-      <ol style="font-size:12.5px; color:#e2e8f0; padding-left:18px; margin-bottom:10px; line-height:1.7;">
-        <li>Open <a href="https://sheets.new" target="_blank" rel="noopener noreferrer" style="color:var(--gold-light);">sheets.new</a> while signed into <code>weboptimizer.in@gmail.com</code> and name it <strong>Web Optimizer Leads</strong>.</li>
-        <li>Click <strong>Extensions &rarr; Apps Script</strong>, delete existing code, paste the script below, and click <strong>Deploy &rarr; New deployment &rarr; Web app</strong> (Execute as: <em>Me</em>, Who has access: <em>Anyone</em>).</li>
-        <li>Copy the generated <strong>Web App URL</strong> (`https://script.google.com/macros/s/.../exec`), paste it below, and also share it so we can wire it into your live site forms.</li>
-      </ol>
-
-      <div style="display:flex; justify-content:space-between; align-items:center;">
-        <span class="field-label" style="margin:0;">Google Apps Script Code (Code.gs)</span>
-        <button type="button" class="btn-ghost" style="padding:5px 10px; font-size:11.5px;" onclick="copyAppsScriptCode()">
-          <i class="fa-regular fa-copy"></i> Copy Code
-        </button>
+      <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.35); border-radius:12px; padding:12px 14px; margin-bottom:14px; font-size:12.5px; color:#d1fae5;">
+        <strong>MySQL Server Setup (cPanel / Hostinger / VPS / XAMPP):</strong>
+        <ol style="margin:6px 0 0 18px; line-height:1.65;">
+          <li>Create a MySQL database (e.g. <code>weboptimizer_leads</code>) and import <code>database/schema.sql</code> in phpMyAdmin (or let <code>includes/db.php</code> auto-create the <code>wo_leads</code> table).</li>
+          <li>Copy <code>includes/db-config.example.php</code> to <code>includes/db-config.local.php</code> on your PHP server and enter your DB host, database name, username, password, and dashboard passcode.</li>
+          <li>If your site runs directly on that PHP server, leave the Server URL below blank. If your frontend stays on GitHub Pages and your PHP+MySQL API is on another server/subdomain (e.g. <code>https://api.weboptimizer.in</code>), paste that URL below.</li>
+        </ol>
       </div>
-      <pre id="appsScriptCodeBlock" class="code-pre"></pre>
 
       <form onsubmit="saveCloudConfig(event)">
         <div style="margin-bottom:12px;">
-          <label class="field-label" for="setupCloudUrl">Google Apps Script Web App URL</label>
+          <label class="field-label" for="setupServerApiUrl">PHP + MySQL Server API Base URL (Optional)</label>
+          <input type="url" id="setupServerApiUrl" class="ctrl-input" placeholder="Leave blank for same server, or e.g. https://api.weboptimizer.in">
+        </div>
+        <div style="margin-bottom:12px;">
+          <label class="field-label" for="setupCloudUrl">Alternative: Google Sheets Apps Script URL (Optional)</label>
           <input type="url" id="setupCloudUrl" class="ctrl-input" placeholder="https://script.google.com/macros/s/.../exec">
         </div>
         <div style="margin-bottom:14px;">
-          <label class="field-label" for="setupPinInput">Dashboard Admin Passcode (Must match ADMIN_PIN in script)</label>
+          <label class="field-label" for="setupPinInput">Dashboard Admin Passcode</label>
           <input type="text" id="setupPinInput" class="ctrl-input" placeholder="WO2026">
         </div>
-        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
-          <button type="button" class="btn-ghost btn-danger" onclick="clearCloudConfig()">Disconnect Cloud</button>
+        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+          <button type="button" class="btn-ghost btn-danger" onclick="clearCloudConfig()">Reset Custom URLs</button>
           <div style="display:flex; gap:10px;">
             <button type="button" class="btn-ghost" onclick="closeModal('setupModal')">Close</button>
-            <button type="submit" class="btn-gold"><i class="fa-solid fa-plug"></i> Save &amp; Sync Now</button>
+            <button type="submit" class="btn-gold"><i class="fa-solid fa-plug"></i> Save &amp; Connect Database</button>
           </div>
         </div>
       </form>
+
+      <details style="border-top:1px solid var(--border-subtle); padding-top:10px;">
+        <summary style="cursor:pointer; font-size:12px; color:var(--gold-light); font-weight:600;">View MySQL Table Schema (database/schema.sql)</summary>
+        <div style="display:flex; justify-content:flex-end; margin-top:8px;">
+          <button type="button" class="btn-ghost" style="padding:5px 10px; font-size:11.5px;" onclick="copySqlSchema()">
+            <i class="fa-regular fa-copy"></i> Copy SQL Schema
+          </button>
+        </div>
+        <pre id="sqlSchemaBlock" class="code-pre"></pre>
+      </details>
     </div>
   </div>
 
@@ -946,106 +952,52 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
 
   <script>
     // =========================================================================
-    // WEB OPTIMIZER LEAD CRM ENGINE (CLOUD SHEETS + PHP API + LOCAL FALLBACK)
+    // WEB OPTIMIZER LEAD CRM ENGINE (MYSQL SERVER + CLOUD SHEETS + LOCAL)
     // =========================================================================
     const BASE_URL = <?php echo json_encode($home_url); ?>;
-    const DEFAULT_CLOUD_API_URL = ''; // Paste your deployed Google Apps Script Web App URL here once ready
+    const DEFAULT_SERVER_API_BASE = ''; // Optional: e.g. 'https://api.weboptimizer.in' if PHP+MySQL runs on a separate server
+    const DEFAULT_CLOUD_API_URL = '';
     const LOCAL_LEADS_KEY = 'wo_leads_local_v1';
+    const SERVER_API_KEY = 'wo_server_api_base';
     const CLOUD_URL_KEY = 'wo_leads_cloud_url';
     const SESSION_PIN_KEY = 'wo_dash_pin_session';
 
-    const APPS_SCRIPT_TEMPLATE = `// Web Optimizer Live Leads CRM Backend (Google Apps Script)
-const ADMIN_PIN = 'WO2026'; // Change this to your preferred private passcode
-const SHEET_NAME = 'Leads';
-const HEADERS = ['ref_id','created_at','updated_at','name','phone','email','service','requirement','source_url','status','notes','deal_value'];
-
-function getLeadsSheet() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
-  let sh = ss.getSheetByName(SHEET_NAME);
-  if (!sh) sh = ss.insertSheet(SHEET_NAME);
-  if (sh.getLastRow() === 0) {
-    sh.appendRow(HEADERS);
-    sh.setFrozenRows(1);
-  }
-  return sh;
-}
-
-function jsonOut(obj) {
-  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
-}
-
-function doGet(e) {
-  const pin = (e && e.parameter && e.parameter.pin) || '';
-  if (pin !== ADMIN_PIN) return jsonOut({ status: 'error', message: 'Unauthorized passcode' });
-  const sh = getLeadsSheet();
-  const rows = sh.getDataRange().getValues();
-  const leads = [];
-  for (let i = rows.length - 1; i >= 1; i--) {
-    const obj = {};
-    HEADERS.forEach((h, idx) => obj[h] = String(rows[i][idx] || ''));
-    if (obj.ref_id) leads.push(obj);
-  }
-  return jsonOut({ status: 'success', mode: 'cloud', leads: leads });
-}
-
-function doPost(e) {
-  const payload = JSON.parse((e && e.postData && e.postData.contents) || '{}');
-  const action = payload.action || 'capture';
-  const sh = getLeadsSheet();
-
-  // Public capture from weboptimizer.in enquiry forms
-  if (action === 'capture') {
-    const l = payload.lead || {};
-    if (!l.name || !l.phone) return jsonOut({ status: 'error', message: 'Missing fields' });
-    const now = new Date().toISOString();
-    const row = [
-      l.ref_id || ('WO-' + Utilities.formatDate(new Date(), 'GMT+5:30', 'yyyyMMdd') + '-' + Math.random().toString(36).slice(2,7).toUpperCase()),
-      l.created_at || now, now, l.name, l.phone, l.email || 'Not provided',
-      l.service || 'General Consultation', l.requirement || '', l.source_url || 'Website',
-      l.status || 'New', l.notes || '', l.deal_value || ''
-    ];
-    sh.appendRow(row);
-    return jsonOut({ status: 'success', ref_id: row[0] });
-  }
-
-  // Authenticated Admin Actions (create, update, delete)
-  if (payload.pin !== ADMIN_PIN) return jsonOut({ status: 'error', message: 'Unauthorized passcode' });
-
-  if (action === 'create') {
-    const l = payload.lead || {};
-    const now = new Date().toISOString();
-    const refId = l.ref_id || ('WO-' + Utilities.formatDate(new Date(), 'GMT+5:30', 'yyyyMMdd') + '-' + Math.random().toString(36).slice(2,7).toUpperCase());
-    sh.appendRow([refId, now, now, l.name || '', l.phone || '', l.email || 'Not provided', l.service || '', l.requirement || '', l.source_url || 'Manual Entry', l.status || 'New', l.notes || '', l.deal_value || '']);
-    return jsonOut({ status: 'success', ref_id: refId });
-  }
-
-  const rows = sh.getDataRange().getValues();
-  for (let i = 1; i < rows.length; i++) {
-    if (String(rows[i][0]) === String(payload.ref_id)) {
-      if (action === 'delete') {
-        sh.deleteRow(i + 1);
-        return jsonOut({ status: 'success' });
-      }
-      if (action === 'update') {
-        const now = new Date().toISOString();
-        sh.getRange(i + 1, 3).setValue(now);
-        if (payload.service !== undefined) sh.getRange(i + 1, 7).setValue(payload.service);
-        if (payload.status !== undefined) sh.getRange(i + 1, 10).setValue(payload.status);
-        if (payload.notes !== undefined) sh.getRange(i + 1, 11).setValue(payload.notes);
-        if (payload.deal_value !== undefined) sh.getRange(i + 1, 12).setValue(payload.deal_value);
-        return jsonOut({ status: 'success' });
-      }
-    }
-  }
-  return jsonOut({ status: 'error', message: 'Lead not found' });
-}`;
+    const SQL_SCHEMA_TEMPLATE = `CREATE TABLE IF NOT EXISTS wo_leads (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  ref_id VARCHAR(40) NOT NULL,
+  name VARCHAR(120) NOT NULL,
+  phone VARCHAR(32) NOT NULL,
+  email VARCHAR(160) NOT NULL DEFAULT 'Not provided',
+  service VARCHAR(160) NOT NULL DEFAULT 'General Service Enquiry',
+  requirement TEXT NULL,
+  source_url VARCHAR(255) NOT NULL DEFAULT '',
+  client_ip VARCHAR(64) NOT NULL DEFAULT '',
+  status ENUM('New','Contacted','Proposal Sent','Negotiation','Won','Lost') NOT NULL DEFAULT 'New',
+  deal_value VARCHAR(40) NOT NULL DEFAULT '',
+  notes TEXT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uniq_ref_id (ref_id),
+  KEY idx_status (status),
+  KEY idx_created_at (created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;`;
 
     let currentPin = '';
-    let activeMode = 'local'; // 'cloud' | 'php' | 'local'
+    let activeMode = 'local'; // 'mysql' | 'php' | 'cloud' | 'local'
     let allLeads = [];
 
     function escHtml(str) {
       return String(str || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    function getServerApiBase() {
+      return (localStorage.getItem(SERVER_API_KEY) || DEFAULT_SERVER_API_BASE || '').trim().replace(/\/+$/, '');
+    }
+
+    function getPhpApiUrl() {
+      const customBase = getServerApiBase();
+      return customBase ? (customBase + '/api-leads.php') : (BASE_URL + 'api-leads.php');
     }
 
     function getCloudUrl() {
@@ -1081,13 +1033,17 @@ function doPost(e) {
       activeMode = mode;
       const badge = document.getElementById('syncModeBadge');
       const banner = document.getElementById('cloudSetupBanner');
-      if (mode === 'cloud') {
+      if (mode === 'mysql') {
         badge.className = 'sync-pill live';
-        badge.innerHTML = '<i class="fa-solid fa-cloud"></i> Cloud Live (Google Sheets)';
+        badge.innerHTML = '<i class="fa-solid fa-database"></i> MySQL Database Live';
         banner.style.display = 'none';
       } else if (mode === 'php') {
         badge.className = 'sync-pill live';
-        badge.innerHTML = '<i class="fa-solid fa-server"></i> PHP Server Live';
+        badge.innerHTML = '<i class="fa-solid fa-server"></i> PHP Server Live (JSON)';
+        banner.style.display = 'none';
+      } else if (mode === 'cloud') {
+        badge.className = 'sync-pill live';
+        badge.innerHTML = '<i class="fa-solid fa-cloud"></i> Cloud Live (Google Sheets)';
         banner.style.display = 'none';
       } else {
         badge.className = 'sync-pill warn';
@@ -1099,7 +1055,7 @@ function doPost(e) {
     async function unlockDashboard(e) {
       if (e) e.preventDefault();
       const pinVal = (document.getElementById('dashPinInput').value || '').trim();
-      const cloudVal = (document.getElementById('lockCloudUrlInput').value || '').trim();
+      const serverVal = (document.getElementById('lockServerApiInput').value || '').trim();
       const errEl = document.getElementById('lockError');
       errEl.style.display = 'none';
 
@@ -1109,8 +1065,8 @@ function doPost(e) {
         return;
       }
 
-      if (cloudVal) {
-        localStorage.setItem(CLOUD_URL_KEY, cloudVal);
+      if (serverVal) {
+        localStorage.setItem(SERVER_API_KEY, serverVal);
       }
 
       currentPin = pinVal;
@@ -1123,7 +1079,7 @@ function doPost(e) {
       unlockBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> Open Lead Dashboard';
 
       if (!ok) {
-        errEl.textContent = 'Invalid passcode. Default passcode is WO2026 (or your custom ADMIN_PIN in Google Apps Script).';
+        errEl.textContent = 'Invalid passcode. Default passcode is WO2026 (or the dashboard_pin in includes/db-config.local.php).';
         errEl.style.display = 'block';
         return;
       }
@@ -1142,9 +1098,33 @@ function doPost(e) {
     }
 
     async function loadLeads(notify, isAuthCheck) {
-      const cloudUrl = getCloudUrl();
+      // Priority 1: PHP + MySQL Server Backend (api-leads.php)
+      try {
+        const res = await fetch(getPhpApiUrl() + '?action=list&pin=' + encodeURIComponent(currentPin));
+        if (res.status === 401) {
+          return false;
+        }
+        const ct = (res.headers.get('content-type') || '').toLowerCase();
+        if (res.ok && ct.includes('application/json')) {
+          const data = await res.json();
+          if (data && data.status === 'success' && Array.isArray(data.leads)) {
+            allLeads = data.leads;
+            writeLocalLeads(allLeads);
+            const serverMode = data.mode === 'mysql' ? 'mysql' : 'php';
+            setSyncBadge(serverMode);
+            refreshUI();
+            if (notify) {
+              showToast('Loaded ' + allLeads.length + ' live leads from ' + (serverMode === 'mysql' ? 'MySQL Database.' : 'PHP Server.'));
+            }
+            return true;
+          }
+        }
+      } catch (err) {
+        // Static host without external PHP server — try Cloud or Local below
+      }
 
-      // Priority 1: Cloud Google Sheets Apps Script
+      // Priority 2: Optional Google Sheets Cloud Sync
+      const cloudUrl = getCloudUrl();
       if (cloudUrl) {
         try {
           const res = await fetch(cloudUrl + '?action=list&pin=' + encodeURIComponent(currentPin));
@@ -1162,30 +1142,8 @@ function doPost(e) {
             return false;
           }
         } catch (err) {
-          if (notify) showToast('Could not reach Google Sheets URL; showing local cache.', true);
+          if (notify) showToast('Could not reach Cloud Sync URL; showing local cache.', true);
         }
-      }
-
-      // Priority 2: PHP Backend (api-leads.php on XAMPP / PHP Hosting)
-      try {
-        const res = await fetch(BASE_URL + 'api-leads.php?action=list&pin=' + encodeURIComponent(currentPin));
-        if (res.status === 401) {
-          return false;
-        }
-        const ct = (res.headers.get('content-type') || '').toLowerCase();
-        if (res.ok && ct.includes('application/json')) {
-          const data = await res.json();
-          if (data && data.status === 'success' && Array.isArray(data.leads)) {
-            allLeads = data.leads;
-            writeLocalLeads(allLeads);
-            setSyncBadge('php');
-            refreshUI();
-            if (notify) showToast('Loaded ' + allLeads.length + ' leads from PHP server.');
-            return true;
-          }
-        }
-      } catch (err) {
-        // Static GitHub Pages host — fall back to Local Browser Mode
       }
 
       // Priority 3: Local Browser Mode (Verify passcode against default WO2026)
@@ -1357,14 +1315,14 @@ function doPost(e) {
         if (!data || data.status !== 'success') throw new Error((data && data.message) || 'Cloud save failed');
         return data;
       }
-      if (activeMode === 'php') {
-        const res = await fetch(BASE_URL + 'api-leads.php', {
+      if (activeMode === 'mysql' || activeMode === 'php') {
+        const res = await fetch(getPhpApiUrl(), {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'X-Admin-Pin': currentPin },
           body: JSON.stringify(Object.assign({ action, pin: currentPin }, payload))
         });
         const data = await res.json();
-        if (!res.ok || !data || data.status !== 'success') throw new Error((data && data.message) || 'Server save failed');
+        if (!res.ok || !data || data.status !== 'success') throw new Error((data && data.message) || 'Database save failed');
         return data;
       }
       return { status: 'success' };
@@ -1514,25 +1472,30 @@ function doPost(e) {
     }
 
     function openSetupModal() {
-      document.getElementById('appsScriptCodeBlock').textContent = APPS_SCRIPT_TEMPLATE;
+      const sqlEl = document.getElementById('sqlSchemaBlock');
+      if (sqlEl) sqlEl.textContent = SQL_SCHEMA_TEMPLATE;
+      document.getElementById('setupServerApiUrl').value = getServerApiBase();
       document.getElementById('setupCloudUrl').value = getCloudUrl();
       document.getElementById('setupPinInput').value = currentPin || 'WO2026';
       document.getElementById('setupModal').classList.add('open');
     }
 
-    function copyAppsScriptCode() {
-      navigator.clipboard.writeText(APPS_SCRIPT_TEMPLATE).then(() => {
-        showToast('Google Apps Script copied to clipboard!');
+    function copySqlSchema() {
+      navigator.clipboard.writeText(SQL_SCHEMA_TEMPLATE).then(() => {
+        showToast('MySQL schema copied to clipboard!');
       }).catch(() => {
-        showToast('Please select and copy the code manually.', true);
+        showToast('Please select and copy the SQL manually.', true);
       });
     }
 
     async function saveCloudConfig(e) {
       e.preventDefault();
-      const url = document.getElementById('setupCloudUrl').value.trim();
+      const serverUrl = document.getElementById('setupServerApiUrl').value.trim();
+      const cloudUrl = document.getElementById('setupCloudUrl').value.trim();
       const pin = document.getElementById('setupPinInput').value.trim() || 'WO2026';
-      if (url) localStorage.setItem(CLOUD_URL_KEY, url);
+      if (serverUrl) localStorage.setItem(SERVER_API_KEY, serverUrl);
+      else localStorage.removeItem(SERVER_API_KEY);
+      if (cloudUrl) localStorage.setItem(CLOUD_URL_KEY, cloudUrl);
       else localStorage.removeItem(CLOUD_URL_KEY);
       currentPin = pin;
       try { sessionStorage.setItem(SESSION_PIN_KEY, pin); } catch (ex) {}
@@ -1541,6 +1504,7 @@ function doPost(e) {
     }
 
     async function clearCloudConfig() {
+      localStorage.removeItem(SERVER_API_KEY);
       localStorage.removeItem(CLOUD_URL_KEY);
       closeModal('setupModal');
       await loadLeads(true, false);
@@ -1552,7 +1516,8 @@ function doPost(e) {
 
     // Auto-restore active session on refresh
     document.addEventListener('DOMContentLoaded', async function() {
-      document.getElementById('lockCloudUrlInput').value = getCloudUrl();
+      const lockServerEl = document.getElementById('lockServerApiInput');
+      if (lockServerEl) lockServerEl.value = getServerApiBase();
       let savedPin = '';
       try { savedPin = sessionStorage.getItem(SESSION_PIN_KEY) || ''; } catch (e) {}
       if (savedPin) {

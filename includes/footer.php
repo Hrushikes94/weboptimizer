@@ -784,7 +784,9 @@ $base_path = $base_path ?? './';
 
     // Google reCAPTCHA v2 Explicit Multi-Widget Controller (Supports Modal + Page Forms on Same Page)
     window.WO_RECAPTCHA_SITE_KEY = '6Lezl0IuAAAAANKV7DKrswsp7Du1_xXCqdpRUl51';
-    // Optional Global Live Lead Dashboard Endpoint (Paste your Google Apps Script Web App URL here to sync all website visitors' leads live to /leads-dashboard)
+    // Optional PHP + MySQL Server API Base URL (Leave '' if hosted directly on PHP/cPanel/XAMPP, or set e.g. 'https://api.weboptimizer.in/')
+    window.WO_SERVER_API_BASE_URL = '';
+    // Optional Google Sheets Apps Script URL (Alternative serverless cloud sync if no PHP+MySQL server is used)
     window.WO_LEADS_CLOUD_API_URL = '';
     window.woRecaptchaWidgetIds = window.woRecaptchaWidgetIds || {};
 
@@ -809,7 +811,7 @@ $base_path = $base_path ?? './';
       });
     };
 
-    // Unified Multi-Channel Submission (Works on PHP Servers AND Static GitHub Pages)
+    // Unified Multi-Channel Submission (Works on PHP+MySQL Servers AND Static GitHub Pages)
     async function woProcessFormSubmission(opts) {
       const name = woSanitizeText(opts.name);
       const email = woAutoFixGmail(opts.email);
@@ -868,12 +870,13 @@ $base_path = $base_path ?? './';
       const mailSubject = `[${refId}] New Service Enquiry - ${service} (${name})`;
       const mailUrl = `mailto:info@weboptimizer.in,weboptimizer.in@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(waText)}`;
 
-      // Channel 1: Try PHP Backend (contact-submit.php -> sends to info@weboptimizer.in & weboptimizer.in@gmail.com)
+      // Channel 1: PHP + MySQL Server Backend (contact-submit.php -> saves into MySQL wo_leads + sends dual emails)
       try {
         const fd = new FormData();
         fd.append('lead_name', name);
         fd.append('lead_email', email);
-        fd.append('lead_phone', phone);
+        fd.append('lead_phone_code', phoneCode);
+        fd.append('lead_phone', phone10);
         fd.append('lead_service', service);
         fd.append('lead_message', message);
         fd.append('page_url', window.location.href);
@@ -882,7 +885,12 @@ $base_path = $base_path ?? './';
           fd.append('g-recaptcha-response', recaptchaToken);
         }
 
-        const res = await fetch('<?php echo $base_path; ?>contact-submit.php', {
+        const customApiBase = (window.WO_SERVER_API_BASE_URL || localStorage.getItem('wo_server_api_base') || '').trim();
+        const submitEndpoint = customApiBase
+          ? (customApiBase.replace(/\/+$/, '') + '/contact-submit.php')
+          : '<?php echo $base_path; ?>contact-submit.php';
+
+        const res = await fetch(submitEndpoint, {
           method: 'POST',
           body: fd
         });

@@ -1,0 +1,138 @@
+<?php
+/**
+ * Web Optimizer - Secure PDO MySQL / MariaDB Connection & Auto-Schema Helper
+ * Reads credentials from includes/db-config.local.php (untracked) or server environment variables.
+ */
+
+if (!function_exists('wo_get_db_config')) {
+    function wo_get_db_config(): array {
+        static $cfg = null;
+        if ($cfg !== null) {
+            return $cfg;
+        }
+
+        $local_file = __DIR__ . '/db-config.local.php';
+        $file_cfg = [];
+        if (file_exists($local_file)) {
+            $loaded = include $local_file;
+            if (is_array($loaded)) {
+                $file_cfg = $loaded;
+            }
+        }
+
+        $cfg = [
+            'host'             => (string)($file_cfg['host'] ?? getenv('WO_DB_HOST') ?: getenv('DB_HOST') ?: ''),
+            'port'             => (string)($file_cfg['port'] ?? getenv('WO_DB_PORT') ?: getenv('DB_PORT') ?: '3306'),
+            'database'         => (string)($file_cfg['database'] ?? getenv('WO_DB_NAME') ?: getenv('DB_NAME') ?: ''),
+            'username'         => (string)($file_cfg['username'] ?? getenv('WO_DB_USER') ?: getenv('DB_USER') ?: ''),
+            'password'         => (string)($file_cfg['password'] ?? getenv('WO_DB_PASS') ?: getenv('DB_PASS') ?: ''),
+            'dashboard_pin'    => (string)($file_cfg['dashboard_pin'] ?? getenv('WO_DASHBOARD_PIN') ?: 'WO2026'),
+            'recaptcha_secret' => (string)($file_cfg['recaptcha_secret'] ?? getenv('RECAPTCHA_SECRET_KEY') ?: ''),
+        ];
+
+        return $cfg;
+    }
+
+    function wo_get_dashboard_pin(): string {
+        $cfg = wo_get_db_config();
+        return $cfg['dashboard_pin'] !== '' ? $cfg['dashboard_pin'] : 'WO2026';
+    }
+
+    function wo_get_recaptcha_secret(): string {
+        $cfg = wo_get_db_config();
+        return $cfg['recaptcha_secret'];
+    }
+
+    function wo_send_api_cors_headers(): void {
+        if (headers_sent()) {
+            return;
+        }
+        $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
+        $allowed = [
+            'https://www.weboptimizer.in',
+            'https://weboptimizer.in',
+            'http://localhost',
+            'http://127.0.0.1'
+        ];
+        if ($origin !== '') {
+            foreach ($allowed as $prefix) {
+                if (stripos($origin, $prefix) === 0) {
+                    header('Access-Control-Allow-Origin: ' . $origin);
+                    header('Vary: Origin');
+                    break;
+                }
+            }
+        }
+        header('Access-Control-Allow-Methods: GET, POST, OPTIONS');
+        header('Access-Control-Allow-Headers: Content-Type, X-Admin-Pin, Accept');
+    }
+
+    /**
+     * Returns a connected PDO instance for MySQL/MariaDB with wo_leads table ensured,
+     * or null if MySQL is not configured/reachable on this host.
+     */
+    function wo_get_pdo(): ?PDO {
+        static $pdo = false;
+        if ($pdo !== false) {
+            return $pdo;
+        }
+
+        $cfg = wo_get_db_config();
+        if ($cfg['host'] === '' || $cfg['database'] === '' || $cfg['username'] === '') {
+            $pdo = null;
+            return null;
+        }
+
+        if (!class_exists('PDO')) {
+            $pdo = null;
+            return null;
+        }
+
+        try {
+            $dsn = sprintf(
+                'mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4',
+                $cfg['host'],
+                $cfg['port'] !== '' ? $cfg['port'] : '3306',
+                $cfg['database']
+            );
+            $conn = new PDO($dsn, $cfg['username'], $cfg['password'], [
+                PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+                PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+                PDO::ATTR_EMULATE_PREPARES   => false,
+                PDO::ATTR_TIMEOUT            => 4,
+            ]);
+
+            // Auto-create wo_leads table on first connection if missing
+            $conn->exec("
+                CREATE TABLE IF NOT EXISTS `wo_leads` (
+                  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+                  `ref_id` VARCHAR(40) NOT NULL,
+                  `name` VARCHAR(120) NOT NULL,
+                  `phone` VARCHAR(32) NOT NULL,
+                  `email` VARCHAR(160) NOT NULL DEFAULT 'Not provided',
+                  `service` VARCHAR(160) NOT NULL DEFAULT 'General Service Enquiry',
+                  `requirement` TEXT NULL,
+                  `source_url` VARCHAR(255) NOT NULL DEFAULT '',
+                  `client_ip` VARCHAR(64) NOT NULL DEFAULT '',
+                  `status` ENUM('New', 'Contacted', 'Proposal Sent', 'Negotiation', 'Won', 'Lost') NOT NULL DEFAULT 'New',
+                  `deal_value` VARCHAR(40) NOT NULL DEFAULT '',
+                  `notes` TEXT NULL,
+                  `created_at` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                  `updated_at` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+                  PRIMARY KEY (`id`),
+                  UNIQUE KEY `uniq_ref_id` (`ref_id`),
+                  KEY `idx_status` (`status`),
+                  KEY `idx_created_at` (`created_at`),
+                  KEY `idx_phone` (`phone`),
+                  KEY `idx_email` (`email`)
+                ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+            ");
+
+            $pdo = $conn;
+            return $pdo;
+        } catch (Throwable $e) {
+            $pdo = null;
+            return null;
+        }
+    }
+}
