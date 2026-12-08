@@ -130,6 +130,50 @@ $base_path = $base_path ?? './';
       color: var(--gold-light) !important;
       background: rgba(212, 175, 55, 0.12);
     }
+    .wo-footer-hubs-section {
+      padding: 26px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .wo-hub-card {
+      background: rgba(15, 22, 41, 0.55);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .wo-hub-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .wo-hub-card-title {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--gold-light);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .wo-hub-card-link {
+      font-size: 11.5px;
+      color: var(--gold-primary) !important;
+      font-weight: 700;
+      text-decoration: none !important;
+    }
+    .wo-hub-card-link:hover {
+      color: var(--gold-light) !important;
+    }
+    .wo-hub-card .wo-city-pills {
+      margin-top: 0;
+      gap: 7px;
+    }
     .wo-footer-bottom {
       padding-top: 24px;
       display: flex;
@@ -161,6 +205,11 @@ $base_path = $base_path ?? './';
         grid-template-columns: repeat(3, 1fr);
       }
     }
+    @media (max-width: 991px) {
+      .wo-footer-hubs-section {
+        grid-template-columns: 1fr;
+      }
+    }
     @media (max-width: 767px) {
       .wo-luxury-footer {
         padding: 44px 0 24px 0;
@@ -174,6 +223,9 @@ $base_path = $base_path ?? './';
       .wo-footer-grid {
         grid-template-columns: 1fr;
         gap: 28px;
+      }
+      .wo-hub-card {
+        padding: 16px;
       }
       .wo-footer-bottom {
         flex-direction: column;
@@ -228,11 +280,11 @@ $base_path = $base_path ?? './';
                  onerror="this.style.display='none';">
           </a>
           <p style="color:var(--text-muted); font-size:13px; line-height:1.7; margin-bottom:14px;">
-            <strong>Web Optimizer</strong> is Bhubaneswar&rsquo;s premier website engineering, custom <strong>Quotation &amp; GST Billing Software</strong>, AI SEO, and performance marketing agency delivering measurable commercial growth across all 30 districts of Odisha since 2017.
+            <strong>Web Optimizer</strong> is a premier website engineering, custom <strong>Quotation &amp; GST Billing Software</strong>, AI SEO, Social Media, and performance marketing agency operating across <strong>Odisha</strong> &amp; <strong>Bengaluru (Karnataka)</strong> since 2017.
           </p>
           <div class="d-flex flex-wrap gap-2 mb-2">
             <span style="font-size:11px; background:rgba(212,175,55,0.1); border:1px solid var(--border-gold); color:var(--gold-light); padding:3px 10px; border-radius:999px; font-weight:600;">158+ Projects</span>
-            <span style="font-size:11px; background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:3px 10px; border-radius:999px; font-weight:600;">99.8% CWV Speed</span>
+            <span style="font-size:11px; background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:3px 10px; border-radius:999px; font-weight:600;">50 Bangalore Areas</span>
             <span style="font-size:11px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); color:#38bdf8; padding:3px 10px; border-radius:999px; font-weight:600;">50 Odisha Cities</span>
           </div>
           <div class="wo-social-row" aria-label="Official Web Optimizer Social Media Links">
@@ -324,32 +376,68 @@ $base_path = $base_path ?? './';
               <span>Mon &ndash; Sun: 08:00 AM &ndash; 10:00 PM IST</span>
             </li>
           </ul>
+        </div>
+      </div>
 
-          <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(148,163,184,0.12);">
-            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-primary); font-weight: 700; margin-bottom: 6px;">
-              Bangalore Hubs (50 Areas &bull; 40 km)
-            </div>
-            <div class="wo-city-pills mb-3">
-              <a href="<?php echo $base_path; ?>bangalore/location/kr-puram" class="wo-city-pill">KR Puram (Office)</a>
-              <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="wo-city-pill">Whitefield</a>
-              <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="wo-city-pill">Koramangala</a>
-              <a href="<?php echo $base_path; ?>bangalore/location/indiranagar" class="wo-city-pill">Indiranagar</a>
-              <a href="<?php echo $base_path; ?>bangalore/location/hsr-layout" class="wo-city-pill">HSR Layout</a>
-              <a href="<?php echo $base_path; ?>bangalore/location/electronic-city" class="wo-city-pill">Electronic City</a>
-              <a href="<?php echo $base_path; ?>bangalore" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">All 50 Bangalore Areas &rarr;</a>
-            </div>
-            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-primary); font-weight: 700; margin-bottom: 6px;">
-              Major Odisha Service Hubs
-            </div>
-            <div class="wo-city-pills">
-              <a href="<?php echo $base_path; ?>location/bhubaneswar" class="wo-city-pill">Bhubaneswar</a>
-              <a href="<?php echo $base_path; ?>location/cuttack" class="wo-city-pill">Cuttack</a>
-              <a href="<?php echo $base_path; ?>location/rourkela" class="wo-city-pill">Rourkela</a>
-              <a href="<?php echo $base_path; ?>location/berhampur" class="wo-city-pill">Berhampur</a>
-              <a href="<?php echo $base_path; ?>location/sambalpur" class="wo-city-pill">Sambalpur</a>
-              <a href="<?php echo $base_path; ?>location/puri" class="wo-city-pill">Puri</a>
-              <a href="<?php echo $base_path; ?>locations" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">All 50 Odisha Cities &rarr;</a>
-            </div>
+      <!-- Dedicated Full-Width Regional Service Hubs Strip (Bangalore 50 Areas + Odisha 50 Cities) -->
+      <div class="wo-footer-hubs-section" aria-label="Highlighted Bangalore & Odisha Service Locations">
+        <div class="wo-hub-card">
+          <div class="wo-hub-card-head">
+            <span class="wo-hub-card-title">
+              <i class="fa-solid fa-city" style="color:var(--gold-primary);"></i> Bangalore Service Hubs (50 Areas &bull; 40 km Belt)
+            </span>
+            <a href="<?php echo $base_path; ?>bangalore" class="wo-hub-card-link">View All 50 Areas &rarr;</a>
+          </div>
+          <div class="wo-city-pills">
+            <a href="<?php echo $base_path; ?>bangalore/location/kr-puram" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">KR Puram (Office)</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="wo-city-pill">Whitefield</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="wo-city-pill">Koramangala</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/indiranagar" class="wo-city-pill">Indiranagar</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/hsr-layout" class="wo-city-pill">HSR Layout</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/electronic-city" class="wo-city-pill">Electronic City</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/marathahalli" class="wo-city-pill">Marathahalli</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/bellandur" class="wo-city-pill">Bellandur</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/sarjapur-road" class="wo-city-pill">Sarjapur Road</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/hebbal" class="wo-city-pill">Hebbal</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/yelahanka" class="wo-city-pill">Yelahanka</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/jayanagar" class="wo-city-pill">Jayanagar</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/jp-nagar" class="wo-city-pill">JP Nagar</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/btm-layout" class="wo-city-pill">BTM Layout</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/mahadevapura" class="wo-city-pill">Mahadevapura</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/malleswaram" class="wo-city-pill">Malleswaram</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/rajajinagar" class="wo-city-pill">Rajajinagar</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/devanahalli" class="wo-city-pill">Devanahalli</a>
+            <a href="<?php echo $base_path; ?>bangalore" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">+32 More Bangalore Areas &rarr;</a>
+          </div>
+        </div>
+
+        <div class="wo-hub-card">
+          <div class="wo-hub-card-head">
+            <span class="wo-hub-card-title">
+              <i class="fa-solid fa-map-location-dot" style="color:var(--gold-primary);"></i> Major Odisha Service Hubs (50 Cities &bull; 30 Districts)
+            </span>
+            <a href="<?php echo $base_path; ?>locations" class="wo-hub-card-link">View All 50 Cities &rarr;</a>
+          </div>
+          <div class="wo-city-pills">
+            <a href="<?php echo $base_path; ?>location/bhubaneswar" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">Bhubaneswar (HQ)</a>
+            <a href="<?php echo $base_path; ?>location/cuttack" class="wo-city-pill">Cuttack</a>
+            <a href="<?php echo $base_path; ?>location/rourkela" class="wo-city-pill">Rourkela</a>
+            <a href="<?php echo $base_path; ?>location/berhampur" class="wo-city-pill">Berhampur</a>
+            <a href="<?php echo $base_path; ?>location/sambalpur" class="wo-city-pill">Sambalpur</a>
+            <a href="<?php echo $base_path; ?>location/puri" class="wo-city-pill">Puri</a>
+            <a href="<?php echo $base_path; ?>location/balasore" class="wo-city-pill">Balasore</a>
+            <a href="<?php echo $base_path; ?>location/jharsuguda" class="wo-city-pill">Jharsuguda</a>
+            <a href="<?php echo $base_path; ?>location/angul" class="wo-city-pill">Angul</a>
+            <a href="<?php echo $base_path; ?>location/paradeep" class="wo-city-pill">Paradeep</a>
+            <a href="<?php echo $base_path; ?>location/baripada" class="wo-city-pill">Baripada</a>
+            <a href="<?php echo $base_path; ?>location/bhadrak" class="wo-city-pill">Bhadrak</a>
+            <a href="<?php echo $base_path; ?>location/jajpur" class="wo-city-pill">Jajpur</a>
+            <a href="<?php echo $base_path; ?>location/koraput" class="wo-city-pill">Koraput</a>
+            <a href="<?php echo $base_path; ?>location/jeypore" class="wo-city-pill">Jeypore</a>
+            <a href="<?php echo $base_path; ?>location/rayagada" class="wo-city-pill">Rayagada</a>
+            <a href="<?php echo $base_path; ?>location/dhenkanal" class="wo-city-pill">Dhenkanal</a>
+            <a href="<?php echo $base_path; ?>location/balangir" class="wo-city-pill">Balangir</a>
+            <a href="<?php echo $base_path; ?>locations" class="wo-city-pill" style="border-color:var(--gold-primary); color:var(--gold-light) !important;">+32 More Odisha Cities &rarr;</a>
           </div>
         </div>
       </div>
