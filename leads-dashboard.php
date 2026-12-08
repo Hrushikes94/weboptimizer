@@ -631,24 +631,24 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
       <!-- LOGIN PANEL -->
       <form id="unlockForm" onsubmit="unlockDashboard(event)">
         <div style="margin-bottom: 14px;">
-          <label for="dashPinInput" class="field-label">Admin Passcode *</label>
-          <input type="password" id="dashPinInput" class="ctrl-input" placeholder="Enter your dashboard passcode" required autocomplete="current-password">
+          <label for="dashPinInput" class="field-label">Admin Password *</label>
+          <input type="password" id="dashPinInput" class="ctrl-input" placeholder="Enter your dashboard password" required autocomplete="current-password">
         </div>
         <div style="margin-bottom: 18px;">
           <label for="lockServerApiInput" class="field-label">PHP + MySQL Server URL</label>
           <input type="url" id="lockServerApiInput" class="ctrl-input" placeholder="https://api.weboptimizer.in">
         </div>
         <button type="submit" id="unlockBtn" class="btn-gold" style="width:100%;">
-          <i class="fa-solid fa-unlock-keyhole"></i> Open Lead Dashboard
+          <i class="fa-solid fa-unlock-keyhole"></i> Sign In to Dashboard
         </button>
         <div style="text-align:center; margin-top:12px;">
           <button type="button" onclick="showForgotPinPanel()" style="background:none; border:none; color:var(--gold-light); font-size:12.5px; font-weight:600; cursor:pointer; text-decoration:underline;">
-            <i class="fa-solid fa-key"></i> Forgot Passcode? Reset via Email OTP
+            <i class="fa-solid fa-key"></i> Forgot Password? Reset via Email OTP
           </button>
         </div>
       </form>
 
-      <!-- FORGOT PASSCODE (2-STEP EMAIL OTP VERIFICATION PANEL) -->
+      <!-- FORGOT PASSWORD (2-STEP EMAIL OTP VERIFICATION PANEL) -->
       <div id="forgotPinPanel" style="display:none;">
         <div id="otpStep1Box">
           <p style="font-size:12.5px; color:#cbd5e1; margin-bottom:12px;">
@@ -672,15 +672,15 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
               <input type="text" id="otpCodeInput" class="ctrl-input" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="e.g. 482910" required style="letter-spacing:4px; font-weight:700; font-family:'JetBrains Mono', monospace; text-align:center; font-size:16px;">
             </div>
             <div style="margin-bottom:12px;">
-              <label for="otpNewPinInput" class="field-label">New Passcode (Min 6 characters) *</label>
-              <input type="password" id="otpNewPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Enter new strong passcode" required>
+              <label for="otpNewPinInput" class="field-label">New Password (Min 6 characters) *</label>
+              <input type="password" id="otpNewPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Enter new strong password" required>
             </div>
             <div style="margin-bottom:14px;">
-              <label for="otpConfirmPinInput" class="field-label">Confirm New Passcode *</label>
-              <input type="password" id="otpConfirmPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Re-enter new passcode" required>
+              <label for="otpConfirmPinInput" class="field-label">Confirm New Password *</label>
+              <input type="password" id="otpConfirmPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Re-enter new password" required>
             </div>
             <button type="submit" id="verifyOtpBtn" class="btn-gold" style="width:100%;">
-              <i class="fa-solid fa-circle-check"></i> Verify OTP &amp; Update Passcode
+              <i class="fa-solid fa-circle-check"></i> Verify OTP &amp; Reset Password
             </button>
           </form>
         </div>
@@ -722,7 +722,7 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
           <i class="fa-solid fa-file-csv"></i> Export CSV
         </button>
         <button type="button" class="btn-ghost" onclick="openChangePinModal()">
-          <i class="fa-solid fa-key"></i> Passcode
+          <i class="fa-solid fa-key"></i> Change Password
         </button>
         <button type="button" class="btn-ghost" onclick="openSetupModal()">
           <i class="fa-solid fa-database"></i> Server DB Setup
@@ -731,7 +731,7 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
           <i class="fa-solid fa-globe"></i> Website
         </a>
         <button type="button" class="btn-ghost btn-danger" onclick="lockDashboard()">
-          <i class="fa-solid fa-lock"></i> Lock
+          <i class="fa-solid fa-right-from-bracket"></i> Log Out
         </button>
       </div>
     </header>
@@ -1001,25 +1001,30 @@ $home_url = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/
     </div>
   </div>
 
-  <!-- MODAL 4: CHANGE DASHBOARD PASSCODE -->
+  <!-- MODAL 4: CHANGE DASHBOARD PASSWORD -->
   <div id="changePinModal" class="modal-backdrop-wo" role="dialog" aria-modal="true" aria-labelledby="changePinTitle">
     <div class="modal-box" style="max-width:440px;">
       <div class="modal-head">
-        <h3 id="changePinTitle"><i class="fa-solid fa-key" style="color:var(--gold); margin-right:6px;"></i> Change Admin Passcode</h3>
+        <h3 id="changePinTitle"><i class="fa-solid fa-key" style="color:var(--gold); margin-right:6px;"></i> Change Admin Password</h3>
         <button type="button" class="icon-btn" onclick="closeModal('changePinModal')"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <form id="changePinForm" onsubmit="submitChangePin(event)">
         <div style="margin-bottom:12px;">
-          <label class="field-label" for="newPinInput">New Passcode (Min 6 characters) *</label>
-          <input type="password" id="newPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Enter new strong passcode" required>
+          <label class="field-label" for="newPinInput">New Password (Min 6 characters) *</label>
+          <input type="password" id="newPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Enter new strong password" required>
         </div>
         <div style="margin-bottom:16px;">
-          <label class="field-label" for="confirmNewPinInput">Confirm New Passcode *</label>
-          <input type="password" id="confirmNewPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Re-enter new passcode" required>
+          <label class="field-label" for="confirmNewPinInput">Confirm New Password *</label>
+          <input type="password" id="confirmNewPinInput" class="ctrl-input" minlength="6" maxlength="64" placeholder="Re-enter new password" required>
         </div>
-        <div style="display:flex; justify-content:flex-end; gap:10px;">
-          <button type="button" class="btn-ghost" onclick="closeModal('changePinModal')">Cancel</button>
-          <button type="submit" id="saveNewPinBtn" class="btn-gold"><i class="fa-solid fa-check"></i> Update Passcode</button>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <button type="button" onclick="closeModal('changePinModal'); lockDashboard(); showForgotPinPanel();" style="background:none; border:none; color:var(--gold-light); font-size:12px; font-weight:600; cursor:pointer; text-decoration:underline;">
+            Reset via Email OTP
+          </button>
+          <div style="display:flex; gap:10px;">
+            <button type="button" class="btn-ghost" onclick="closeModal('changePinModal')">Cancel</button>
+            <button type="submit" id="saveNewPinBtn" class="btn-gold"><i class="fa-solid fa-check"></i> Update Password</button>
+          </div>
         </div>
       </form>
     </div>
