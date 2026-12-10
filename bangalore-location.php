@@ -6,6 +6,7 @@
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/bangalore-data.php';
 require_once __DIR__ . '/includes/bangalore-blogs-data.php';
+require_once __DIR__ . '/includes/money-pages-data.php';
 
 $city_slug = preg_replace('/[^a-z0-9\-]/i', '', strtolower($_GET['city'] ?? $_GET['area'] ?? 'bengaluru'));
 if (!isset($bangalore_locations[$city_slug])) {
@@ -177,6 +178,9 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       <?php endif; ?>
     </div>
   </section>
+  <?php if (function_exists('wo_render_pricing_and_conversion_block')) {
+      wo_render_pricing_and_conversion_block('bangalore-hub', ['city_label' => $area_name . ', Bangalore', 'service_name' => 'Website Design, AI SEO & Digital Marketing']);
+  } ?>
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'blrAreaFaqs',
       'badge' => $area_name . ' (' . $area_pin . ') FAQs',

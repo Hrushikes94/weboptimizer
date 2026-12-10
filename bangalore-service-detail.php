@@ -227,7 +227,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
     </div>
   </section>
   <?php if (function_exists('wo_render_pricing_and_conversion_block')) {
-      wo_render_pricing_and_conversion_block($service_slug, ['city_label' => 'Bangalore', 'service_name' => $svc_label]);
+      wo_render_pricing_and_conversion_block($service_slug, ['parent_slug' => $service['parent_slug'] ?? '', 'city_label' => 'Bangalore', 'service_name' => $svc_label]);
   } ?>
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'blrServiceFaqs',

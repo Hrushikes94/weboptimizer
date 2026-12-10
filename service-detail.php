@@ -499,11 +499,11 @@ require __DIR__ . '/includes/header.php';
         </div>
       <?php endif; ?>
 
-      <!-- 9B. TRANSPARENT INVESTMENT & CONVERSION SCOPE GUIDE (TOP MONEY PAGES) -->
-      <?php if (function_exists('wo_get_money_page_packages') && wo_get_money_page_packages($slug)): ?>
+      <!-- 9B. TRANSPARENT INVESTMENT & CONVERSION SCOPE GUIDE -->
+      <?php if (function_exists('wo_get_money_page_packages') && wo_get_money_page_packages($slug, $service['parent_slug'] ?? '')): ?>
     </div>
   </section>
-  <?php wo_render_pricing_and_conversion_block($slug, ['service_name' => $service['title']]); ?>
+  <?php wo_render_pricing_and_conversion_block($slug, ['parent_slug' => $service['parent_slug'] ?? '', 'service_name' => $service['title']]); ?>
   <section class="section-wrap pt-4">
     <div class="container">
       <?php endif; ?>

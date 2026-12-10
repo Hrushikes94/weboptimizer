@@ -708,23 +708,25 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             ];
             if (file_exists(__DIR__ . '/money-pages-data.php')) {
                 require_once __DIR__ . '/money-pages-data.php';
-                $mp_pkg = function_exists('wo_get_money_page_packages') ? wo_get_money_page_packages((string)($service['slug'] ?? '')) : null;
+                $mp_pkg = function_exists('wo_get_money_page_packages')
+                    ? wo_get_money_page_packages((string)($service['slug'] ?? ''), (string)($service['parent_slug'] ?? ''))
+                    : null;
                 if ($mp_pkg && !empty($mp_pkg['tiers'])) {
                     $offer_items = [];
                     foreach ($mp_pkg['tiers'] as $tier) {
                         $num_price = preg_replace('/[^\d]/', '', (string)($tier['price'] ?? ''));
                         $offer_items[] = [
                             '@type' => 'Offer',
-                            'name' => $tier['name'] . ' — ' . $svc_title_display,
+                            'name' => $tier['name'] . ' — ' . $svc_title_display . ($loc ? (' in ' . $city_name) : ''),
                             'priceCurrency' => 'INR',
-                            'price' => $num_price !== '' ? $num_price : '12000',
+                            'price' => $num_price !== '' ? $num_price : '4999',
                             'availability' => 'https://schema.org/InStock',
                             'url' => $canonical_url . '#pricing-guide'
                         ];
                     }
                     $service_node['hasOfferCatalog'] = [
                         '@type' => 'OfferCatalog',
-                        'name' => $mp_pkg['heading'],
+                        'name' => $mp_pkg['heading'] . ($loc ? (' in ' . $city_name) : ''),
                         'itemListElement' => $offer_items
                     ];
                 }
@@ -749,6 +751,34 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                     'description' => $service['tagline'] ?? $meta_desc,
                     'step' => $steps
                 ];
+            }
+        }
+
+        // Add OfferCatalog to LocalBusiness on Location Hubs (Bangalore & Odisha) when no single Service node is emitted
+        if (!$service && ($loc || $active_nav === 'locations' || ($is_bangalore && strpos($canonical_url, '/bangalore/blog') === false && strpos($canonical_url, '/bangalore/contact') === false))) {
+            if (file_exists(__DIR__ . '/money-pages-data.php')) {
+                require_once __DIR__ . '/money-pages-data.php';
+                $hub_key = $is_bangalore ? 'bangalore-hub' : 'odisha-hub';
+                $hub_pkg = function_exists('wo_get_money_page_packages') ? wo_get_money_page_packages($hub_key) : null;
+                if ($hub_pkg && !empty($hub_pkg['tiers'])) {
+                    $hub_offers = [];
+                    foreach ($hub_pkg['tiers'] as $tier) {
+                        $num_price = preg_replace('/[^\d]/', '', (string)($tier['price'] ?? ''));
+                        $hub_offers[] = [
+                            '@type' => 'Offer',
+                            'name' => $tier['name'] . ' in ' . $city_name,
+                            'priceCurrency' => 'INR',
+                            'price' => $num_price !== '' ? $num_price : '4999',
+                            'availability' => 'https://schema.org/InStock',
+                            'url' => $canonical_url . '#pricing-guide'
+                        ];
+                    }
+                    $graph[0]['hasOfferCatalog'] = [
+                        '@type' => 'OfferCatalog',
+                        'name' => $hub_pkg['heading'] . ' in ' . $city_name,
+                        'itemListElement' => $hub_offers
+                    ];
+                }
             }
         }
 

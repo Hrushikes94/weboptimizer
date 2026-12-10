@@ -9,6 +9,7 @@
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
+require_once __DIR__ . '/includes/money-pages-data.php';
 
 $canonical_url = "https://www.weboptimizer.in/locations";
 $page_title = '50 Odisha Service Locations | Web Optimizer';
@@ -249,7 +250,7 @@ require __DIR__ . '/includes/header.php';
               Grow Your Business Anywhere in Odisha
             </h3>
             <p style="font-size: 15px; color: var(--text-cream); line-height: 1.7; margin-bottom: 28px;">
-              Whether your enterprise is located in Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, or any of the 50 commercial belts â€” our Senior Engineering team delivers world-class solutions backed by direct SLAs.
+              Whether your enterprise is located in Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, or any of the 50 commercial belts &mdash; our Senior Engineering team delivers world-class solutions backed by direct SLAs.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
               <button type="button" class="btn-gold" data-bs-toggle="modal" data-bs-target="#inquiryModal" style="padding: 15px 30px; font-size: 15px;">
@@ -272,6 +273,9 @@ require __DIR__ . '/includes/header.php';
 
     </div>
   </section>
+  <?php if (function_exists('wo_render_pricing_and_conversion_block')) {
+      wo_render_pricing_and_conversion_block('odisha-hub', ['city_label' => 'All 50 Odisha Cities', 'service_name' => 'Website Design, Custom Apps & Digital Marketing']);
+  } ?>
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'locationsFaqs',
       'badge' => 'Odisha Coverage FAQs',

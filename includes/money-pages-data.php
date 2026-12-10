@@ -17,7 +17,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Business Starter',
-                    'price'    => '₹12,000',
+                    'price'    => '₹4,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Small Businesses & Clinics',
                     'featured' => false,
@@ -31,7 +31,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Growth Corporate & SEO',
-                    'price'    => '₹25,000',
+                    'price'    => '₹9,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -45,7 +45,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Enterprise / E-Commerce',
-                    'price'    => '₹45,000',
+                    'price'    => '₹18,999',
                     'unit'     => 'onwards (Custom Scope)',
                     'badge'    => 'High-Scale Brands',
                     'featured' => false,
@@ -68,7 +68,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Local Growth Pack',
-                    'price'    => '₹15,000',
+                    'price'    => '₹6,500',
                     'unit'     => '/ month (Mgmt Fee)',
                     'badge'    => 'Local Businesses',
                     'featured' => false,
@@ -82,7 +82,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => '360° Lead Generation',
-                    'price'    => '₹28,000',
+                    'price'    => '₹12,000',
                     'unit'     => '/ month (Mgmt Fee)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -96,7 +96,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Multi-City Scale Retainer',
-                    'price'    => '₹50,000',
+                    'price'    => '₹22,000',
                     'unit'     => '/ month (Custom Scope)',
                     'badge'    => 'Multi-Branch / D2C',
                     'featured' => false,
@@ -119,7 +119,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Smart Quotation & GST App',
-                    'price'    => '₹25,000',
+                    'price'    => '₹9,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Traders & Agencies',
                     'featured' => false,
@@ -133,7 +133,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Business Billing + Inventory',
-                    'price'    => '₹45,000',
+                    'price'    => '₹18,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -147,7 +147,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Multi-Branch Custom ERP',
-                    'price'    => '₹85,000',
+                    'price'    => '₹34,999',
                     'unit'     => 'onwards (Custom Scope)',
                     'badge'    => 'Manufacturers & Distributors',
                     'featured' => false,
@@ -170,7 +170,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Single Clinic Portal',
-                    'price'    => '₹18,000',
+                    'price'    => '₹7,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Doctors & Dental Clinics',
                     'featured' => false,
@@ -184,7 +184,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Multi-Doctor Hospital Suite',
-                    'price'    => '₹38,000',
+                    'price'    => '₹16,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -198,7 +198,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Diagnostic & Hospital ERP',
-                    'price'    => '₹75,000',
+                    'price'    => '₹32,000',
                     'unit'     => 'onwards (Custom Scope)',
                     'badge'    => 'Hospitals & Pathology Labs',
                     'featured' => false,
@@ -221,7 +221,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Annual Maintenance (AMC)',
-                    'price'    => '₹12,000',
+                    'price'    => '₹5,999',
                     'unit'     => '/ year (Existing Site)',
                     'badge'    => 'Year-Round Care',
                     'featured' => false,
@@ -235,7 +235,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'New School Website + 1 Yr AMC',
-                    'price'    => '₹24,000',
+                    'price'    => '₹11,999',
                     'unit'     => 'complete first year',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -249,7 +249,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'College / Group Portal',
-                    'price'    => '₹48,000',
+                    'price'    => '₹22,000',
                     'unit'     => 'onwards (Custom Scope)',
                     'badge'    => 'Colleges & Multi-Campus',
                     'featured' => false,
@@ -272,7 +272,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Local & AI SEO Starter',
-                    'price'    => '₹12,000',
+                    'price'    => '₹5,500',
                     'unit'     => '/ month',
                     'badge'    => 'Single City Focus',
                     'featured' => false,
@@ -286,7 +286,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Regional Authority SEO',
-                    'price'    => '₹22,000',
+                    'price'    => '₹10,500',
                     'unit'     => '/ month',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -300,7 +300,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'National / SaaS AI SEO',
-                    'price'    => '₹40,000',
+                    'price'    => '₹18,000',
                     'unit'     => '/ month (Custom Scope)',
                     'badge'    => 'Pan-India & E-Commerce',
                     'featured' => false,
@@ -323,7 +323,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'GBP Launch & Cleanup',
-                    'price'    => '₹8,000',
+                    'price'    => '₹3,999',
                     'unit'     => '/ month',
                     'badge'    => 'Single Location',
                     'featured' => false,
@@ -337,7 +337,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'City Domination Top-3',
-                    'price'    => '₹15,000',
+                    'price'    => '₹7,500',
                     'unit'     => '/ month',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -351,7 +351,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Multi-Branch Local SEO',
-                    'price'    => '₹30,000',
+                    'price'    => '₹14,999',
                     'unit'     => '/ month (Up to 5 Branches)',
                     'badge'    => 'Clinics, Retail & Chains',
                     'featured' => false,
@@ -374,7 +374,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Search Leads Starter',
-                    'price'    => '₹10,000',
+                    'price'    => '₹4,999',
                     'unit'     => '/ month (Mgmt Fee)',
                     'badge'    => 'Ad Spend Up to ₹50K/mo',
                     'featured' => false,
@@ -388,7 +388,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'High-ROI Growth PPC',
-                    'price'    => '₹18,000',
+                    'price'    => '₹9,500',
                     'unit'     => '/ month (Mgmt Fee)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -402,7 +402,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'E-Commerce / Scale PPC',
-                    'price'    => '₹32,000',
+                    'price'    => '₹16,500',
                     'unit'     => '/ month (Or 10% Ad Spend)',
                     'badge'    => 'Ad Spend ₹2L+ / mo',
                     'featured' => false,
@@ -425,7 +425,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Business PWA / MVP App',
-                    'price'    => '₹35,000',
+                    'price'    => '₹14,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Fast Launch MVP',
                     'featured' => false,
@@ -439,7 +439,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Cross-Platform Native App',
-                    'price'    => '₹75,000',
+                    'price'    => '₹29,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -453,7 +453,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Enterprise / Marketplace App',
-                    'price'    => '₹1,50,000',
+                    'price'    => '₹59,999',
                     'unit'     => 'onwards (Custom Scope)',
                     'badge'    => 'On-Demand & Multi-Vendor',
                     'featured' => false,
@@ -476,7 +476,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Internal Workflow Portal',
-                    'price'    => '₹35,000',
+                    'price'    => '₹14,999',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'SMEs & Operations',
                     'featured' => false,
@@ -490,7 +490,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'B2B Client / Dealer Portal',
-                    'price'    => '₹65,000',
+                    'price'    => '₹28,000',
                     'unit'     => 'onwards (One-Time)',
                     'badge'    => 'Most Popular',
                     'featured' => true,
@@ -504,7 +504,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Custom SaaS / Multi-Tenant',
-                    'price'    => '₹1,25,000',
+                    'price'    => '₹49,999',
                     'unit'     => 'onwards (Custom Scope)',
                     'badge'    => 'Startups & Enterprises',
                     'featured' => false,
@@ -527,7 +527,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Website & UI/UX Engineering',
-                    'price'    => '₹15,000',
+                    'price'    => '₹5,999',
                     'unit'     => 'onwards (Custom Build)',
                     'badge'    => 'WordPress • Shopify • Custom',
                     'featured' => false,
@@ -541,7 +541,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'AI SEO & Local Maps Top-3',
-                    'price'    => '₹15,000',
+                    'price'    => '₹6,500',
                     'unit'     => '/ month (No Lock-In)',
                     'badge'    => 'Most Popular in Bengaluru',
                     'featured' => true,
@@ -555,7 +555,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Performance Ads & SMM',
-                    'price'    => '₹18,000',
+                    'price'    => '₹7,999',
                     'unit'     => '/ month (Mgmt Fee)',
                     'badge'    => 'Google Ads • Meta • LinkedIn',
                     'featured' => false,
@@ -568,29 +568,357 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                     ]
                 ]
             ]
+        ],
+
+        'odisha-hub' => [
+            'heading'   => 'Transparent Custom Website, Software & SEO Pricing',
+            'sub'       => 'Direct execution from our Bhubaneswar headquarters across all 30 districts and 50 Odisha cities — transparent ₹ milestone pricing, GST invoices, and 100% ownership.',
+            'timeline'  => '7 – 21 Days Delivery | 2-Hour Custom Proposal',
+            'guarantee' => 'Bhubaneswar HQ Support • 100% Ownership • Zero Lock-In',
+            'tiers'     => [
+                [
+                    'name'     => 'Business Website & Local SEO',
+                    'price'    => '₹4,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Fast Mobile Launch',
+                    'featured' => false,
+                    'features' => [
+                        'Custom Mobile-First Website (5–10 Pages, 95+ Speed)',
+                        'Direct Click-to-Call & Floating WhatsApp Enquiry Funnel',
+                        'On-Page SEO, Google Maps Embed & SSL Security',
+                        'Ideal for Local Businesses, Clinics, Hotels & Traders',
+                        '100% Domain, Hosting & Source Code Ownership'
+                    ]
+                ],
+                [
+                    'name'     => 'Growth SEO, Ads & Lead Funnel',
+                    'price'    => '₹6,500',
+                    'unit'     => '/ month (No Lock-In)',
+                    'badge'    => 'Most Popular in Odisha',
+                    'featured' => true,
+                    'features' => [
+                        'Local SEO & Google Maps Top-3 City Ranking Focus',
+                        'AI SEO (Google, ChatGPT & Gemini) + Authority Content',
+                        'Google Search Ads or Meta Facebook/Instagram Lead Ads',
+                        'Live Lead Dashboard Access & Monthly ROI Reporting',
+                        'Zero Ad-Spend Markup — Direct Google/Meta Billing'
+                    ]
+                ],
+                [
+                    'name'     => 'Custom Billing, Booking & Apps',
+                    'price'    => '₹9,999',
+                    'unit'     => 'onwards (Custom Build)',
+                    'badge'    => 'Software • Hospitals • Schools',
+                    'featured' => false,
+                    'features' => [
+                        'Custom Quotation & GST Billing App with WhatsApp PDF',
+                        'Hospital & Doctor OPD Booking with Razorpay/UPI Payment',
+                        'School Website Design + Year-Round Maintenance AMC',
+                        'Custom Android/iOS Mobile Apps & B2B Dealer Portals',
+                        'Full Code Transfer, Staff Training & Priority Support'
+                    ]
+                ]
+            ]
+        ],
+
+        // Smart Category Fallbacks so ALL 50 services & ALL 2,450+ location pages have accurate pricing
+        '_cat_web-development' => [
+            'heading'   => 'Transparent Web Engineering & Development Pricing',
+            'sub'       => 'Clean, hand-engineered WordPress, WooCommerce, Shopify, API integration, and maintenance plans built for speed, security, and conversion.',
+            'timeline'  => '7 – 28 Days Delivery',
+            'guarantee' => '95+ Core Web Vitals • Full Ownership • Zero Bloat',
+            'tiers'     => [
+                [
+                    'name'     => 'Essential Custom Build',
+                    'price'    => '₹5,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Small Business',
+                    'featured' => false,
+                    'features' => [
+                        'Custom Mobile-Responsive Architecture & UI/UX',
+                        'Core SEO, Schema Markup & SSL Hardening',
+                        'WhatsApp, Call & Lead Form CRM Integration',
+                        'Speed Optimization (<1s Load Time)',
+                        '30 Days Post-Launch Technical Support'
+                    ]
+                ],
+                [
+                    'name'     => 'Growth Store / Portal',
+                    'price'    => '₹11,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'Custom WordPress / WooCommerce / Shopify Build',
+                        'Razorpay / PhonePe UPI & Shipping API Integration',
+                        'Conversion-Focused Product / Service Landing Layouts',
+                        'GA4 E-Commerce & Lead Conversion Tracking',
+                        '90 Days Priority Maintenance & Security Backups'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise Custom & API',
+                    'price'    => '₹22,999',
+                    'unit'     => 'onwards (Custom Scope)',
+                    'badge'    => 'High-Scale Systems',
+                    'featured' => false,
+                    'features' => [
+                        'Bespoke Plugin, Theme, Webhook & ERP Integration',
+                        'Multi-Location Programmatic SEO Architecture',
+                        'Role-Based Dashboards & Automated Workflows',
+                        'Staging + Production Zero-Downtime Deployment',
+                        'Dedicated Senior Engineer & Annual AMC Option'
+                    ]
+                ]
+            ]
+        ],
+
+        '_cat_social-media-marketing' => [
+            'heading'   => 'Social Media Marketing & Content Growth Packages',
+            'sub'       => 'Turn Instagram, Facebook, LinkedIn, and YouTube into consistent brand authority and direct WhatsApp/DM lead channels.',
+            'timeline'  => 'Content Calendar Live in 5 Days',
+            'guarantee' => '100% Custom Brand Creatives • Zero Recycled Templates',
+            'tiers'     => [
+                [
+                    'name'     => 'Brand Presence Starter',
+                    'price'    => '₹5,500',
+                    'unit'     => '/ month',
+                    'badge'    => 'Local Brands',
+                    'featured' => false,
+                    'features' => [
+                        '12 Custom Branded Posts + 4 Short Reels / Month',
+                        'Instagram & Facebook Profile Bio + Highlights Setup',
+                        'Local Hashtag, Caption & Geo-Tag Optimization',
+                        'Monthly Reach, Engagement & Follower Growth Report',
+                        'Direct WhatsApp Approval Workflow'
+                    ]
+                ],
+                [
+                    'name'     => 'Growth Reels & Leads',
+                    'price'    => '₹9,999',
+                    'unit'     => '/ month',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        '16 Custom Creatives + 8 High-Retention Reels / Month',
+                        'Instagram, Facebook & LinkedIn Multi-Channel Growth',
+                        'Paid Lead Boost & Retargeting Funnel Management',
+                        'DM & WhatsApp Lead Qualification Script Setup',
+                        'Bi-Weekly Strategy Calls & Lead Attribution Report'
+                    ]
+                ],
+                [
+                    'name'     => 'Creator & Multi-Platform Scale',
+                    'price'    => '₹18,000',
+                    'unit'     => '/ month (Custom Scope)',
+                    'badge'    => 'D2C, Hospitals & Real Estate',
+                    'featured' => false,
+                    'features' => [
+                        'Daily Content Engine + YouTube Shorts & LinkedIn B2B',
+                        'Local Micro-Influencer & UGC Campaign Coordination',
+                        'Full Paid Social Lead Ads & Lookalike Scaling',
+                        'Competitor Creative Benchmarking & Funnel CRO',
+                        'Dedicated Account Manager & Executive Analytics'
+                    ]
+                ]
+            ]
+        ],
+
+        '_cat_performance-marketing' => [
+            'heading'   => 'Performance Marketing & Paid Lead Generation Plans',
+            'sub'       => 'Every rupee tracked to real enquiries, phone calls, and revenue across Google Ads, Meta Ads, LinkedIn, Email, and conversion landing pages.',
+            'timeline'  => 'Campaign Launch in 48 – 72 Hours',
+            'guarantee' => 'Direct Platform Billing • Transparent Cost-Per-Lead Tracking',
+            'tiers'     => [
+                [
+                    'name'     => 'Single-Channel Leads',
+                    'price'    => '₹4,999',
+                    'unit'     => '/ month (Mgmt Fee)',
+                    'badge'    => 'Fast Lead Flow',
+                    'featured' => false,
+                    'features' => [
+                        'Google Search OR Meta (FB/IG) Lead Funnel Setup',
+                        'Audience Targeting, Ad Copies & Creative Hooks',
+                        'Pixel, GA4 & Conversion Event Tracking',
+                        'Weekly Waste-Spend Pruning & Bid Optimization',
+                        'Clear Weekly Cost-Per-Lead Summary'
+                    ]
+                ],
+                [
+                    'name'     => 'Multi-Channel ROAS Engine',
+                    'price'    => '₹9,999',
+                    'unit'     => '/ month (Mgmt Fee)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'Google Search + Meta Ads + Full Retargeting Loop',
+                        'Dedicated High-Converting Landing Page Included',
+                        'WhatsApp Instant Lead Notification + CRM Sync',
+                        'A/B Creative Testing & Funnel Drop-Off Optimization',
+                        'Live Executive Lead & ROAS Dashboard Access'
+                    ]
+                ],
+                [
+                    'name'     => 'High-Budget Scale Retainer',
+                    'price'    => '₹18,000',
+                    'unit'     => '/ month (Custom Scope)',
+                    'badge'    => 'D2C & Multi-City',
+                    'featured' => false,
+                    'features' => [
+                        'Search, Shopping, PMax, Meta, YouTube & Email Flows',
+                        'Server-Side CAPI & Enhanced Conversion Tracking',
+                        'Automated Abandoned-Cart & Lead Drip Sequences',
+                        'Dedicated Performance Strategist + Landing Page CRO',
+                        'Weekly Boardroom-Ready ROAS & CAC Reports'
+                    ]
+                ]
+            ]
+        ],
+
+        '_cat_branding' => [
+            'heading'   => 'Brand Identity, Logo & Creative Design Investment',
+            'sub'       => 'Build an unmistakable, trust-commanding brand identity with custom vector logos, brand guidelines, pitch decks, and conversion-focused marketing collaterals.',
+            'timeline'  => '5 – 14 Working Days Delivery',
+            'guarantee' => '100% Original Vector Files • Full Commercial Copyright',
+            'tiers'     => [
+                [
+                    'name'     => 'Logo & Identity Kit',
+                    'price'    => '₹2,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Startups & Shops',
+                    'featured' => false,
+                    'features' => [
+                        '3 Original Custom Logo Concepts + 3 Revisions',
+                        'Color Palette & Brand Typography Pairing',
+                        'Print & Web Source Files (AI, SVG, EPS, PNG, PDF)',
+                        'Social Media Profile & Cover Kit',
+                        'Full Commercial Copyright Handover'
+                    ]
+                ],
+                [
+                    'name'     => 'Complete Corporate Brand',
+                    'price'    => '₹7,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'Full Brand Strategy, Positioning & Logo Suite',
+                        'Visiting Card, Letterhead, Envelope & Invoice Design',
+                        'Company Profile Brochure / Pitch Deck (12 Pages)',
+                        'Brand Usage Guidelines Book (PDF)',
+                        'Social Media & WhatsApp Branded Template Pack'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise Rebrand & Campaign',
+                    'price'    => '₹16,999',
+                    'unit'     => 'onwards (Custom Scope)',
+                    'badge'    => 'Multi-Product & D2C',
+                    'featured' => false,
+                    'features' => [
+                        'End-to-End Brand Architecture & Packaging Design',
+                        'Ad Campaign Key Visuals & Hoarding/Print Layouts',
+                        'Website UI/UX Design System Alignment',
+                        'Sales Deck, Catalog & Trade-Show Collaterals',
+                        'Dedicated Brand Consultant Oversight'
+                    ]
+                ]
+            ]
+        ],
+
+        '_cat_allied-services' => [
+            'heading'   => 'Automation, Reputation & Growth Advisory Investment',
+            'sub'       => 'Automate WhatsApp customer replies, safeguard your Google rating, and connect real-time GA4 analytics dashboards for faster sales conversion.',
+            'timeline'  => '5 – 14 Days Implementation',
+            'guarantee' => 'Official Meta / Google APIs • 100% Account Ownership',
+            'tiers'     => [
+                [
+                    'name'     => 'Starter Automation / Setup',
+                    'price'    => '₹4,500',
+                    'unit'     => 'onwards (Setup / Mo)',
+                    'badge'    => 'Quick Win',
+                    'featured' => false,
+                    'features' => [
+                        'Official WhatsApp Cloud API OR GA4/GBP Setup',
+                        'Automated Welcome, Pricing & FAQ Reply Flows',
+                        'Website Form-to-WhatsApp Instant Lead Alert',
+                        'Google Review Collection Link & Response Templates',
+                        'Complete Team Walkthrough & Documentation'
+                    ]
+                ],
+                [
+                    'name'     => 'Growth Automation Suite',
+                    'price'    => '₹8,999',
+                    'unit'     => 'onwards (Custom Scope)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'WhatsApp Cloud API + Green Tick Verification Guidance',
+                        'Automated Follow-Up Sequences & CRM Integration',
+                        'GA4 + Looker Executive ROI Reporting Dashboard',
+                        'Proactive Online Reputation (ORM) Monitoring',
+                        '30 Days Priority Engineering & Support'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise Growth Advisory',
+                    'price'    => '₹16,000',
+                    'unit'     => '/ month (Custom Scope)',
+                    'badge'    => 'Multi-Location Brands',
+                    'featured' => false,
+                    'features' => [
+                        'Custom WhatsApp Bots + Payment & Billing Webhooks',
+                        'Multi-Branch ORM, Review Defense & PR Strategy',
+                        'Full Funnel Attribution & Conversion Rate Audits',
+                        'Monthly Executive Strategy & Growth Roadmap',
+                        'Dedicated Senior Engineer & Consultant Access'
+                    ]
+                ]
+            ]
         ]
     ];
 
     /**
-     * Get pricing package configuration for a given slug (or null if none)
+     * Get pricing package configuration for a given slug with smart parent-category fallback
      */
-    function wo_get_money_page_packages(string $slug): ?array {
+    function wo_get_money_page_packages(string $slug, string $parent_slug = ''): ?array {
         global $wo_money_page_packages;
-        return $wo_money_page_packages[$slug] ?? null;
+        if (isset($wo_money_page_packages[$slug])) {
+            return $wo_money_page_packages[$slug];
+        }
+        $cat_map = [
+            'web-development'        => '_cat_web-development',
+            'ai-seo'                 => 'ai-seo',
+            'social-media-marketing' => '_cat_social-media-marketing',
+            'performance-marketing'  => '_cat_performance-marketing',
+            'branding'               => '_cat_branding',
+            'allied-services'        => '_cat_allied-services',
+            'digital-marketing'      => 'digital-marketing',
+        ];
+        if ($parent_slug !== '' && isset($cat_map[$parent_slug]) && isset($wo_money_page_packages[$cat_map[$parent_slug]])) {
+            return $wo_money_page_packages[$cat_map[$parent_slug]];
+        }
+        return null;
     }
 
     /**
      * Render conversion-optimized Transparent Investment (₹) & Guarantee Block
      */
     function wo_render_pricing_and_conversion_block(string $slug, array $opts = []): void {
-        $pkg = wo_get_money_page_packages($slug);
+        $parent_slug = (string)($opts['parent_slug'] ?? '');
+        $pkg = wo_get_money_page_packages($slug, $parent_slug);
         if (!$pkg) {
             return;
         }
-        $city_label   = $opts['city_label'] ?? '';
-        $service_name = $opts['service_name'] ?? 'Custom Service';
-        $heading      = $pkg['heading'] . ($city_label ? (' in ' . $city_label) : '');
-        $wa_msg       = 'Hello Web Optimizer, I would like a custom quotation for ' . $service_name . ($city_label ? (' in ' . $city_label) : '') . '.';
+        $city_label   = trim((string)($opts['city_label'] ?? ''));
+        $service_name = trim((string)($opts['service_name'] ?? 'Custom Service'));
+        $is_generic_cat = !isset($GLOBALS['wo_money_page_packages'][$slug]);
+        if ($is_generic_cat && $service_name !== '' && $service_name !== 'Custom Service') {
+            $heading = 'Transparent ' . $service_name . ' Pricing' . ($city_label ? (' in ' . $city_label) : '');
+        } else {
+            $heading = $pkg['heading'] . ($city_label ? (' in ' . $city_label) : '');
+        }
+        $wa_msg = 'Hello Web Optimizer, I would like a custom quotation for ' . $service_name . ($city_label ? (' in ' . $city_label) : '') . '.';
         ?>
         <section class="section-wrap py-5" id="pricing-guide" style="border-top: 1px solid rgba(212,175,55,0.16); border-bottom: 1px solid rgba(212,175,55,0.16); background: radial-gradient(ellipse at 50% 0%, rgba(212,175,55,0.07) 0%, transparent 65%);">
           <div class="container">

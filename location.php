@@ -8,6 +8,7 @@
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
+require_once __DIR__ . '/includes/money-pages-data.php';
 
 // Determine city slug
 $city_slug = $_GET['city'] ?? 'bhubaneswar';
@@ -418,6 +419,9 @@ require __DIR__ . '/includes/header.php';
 
     </div>
   </section>
+  <?php if (function_exists('wo_render_pricing_and_conversion_block')) {
+      wo_render_pricing_and_conversion_block('odisha-hub', ['city_label' => $city_name . ', Odisha', 'service_name' => 'Website Design, Billing Software & Digital Marketing']);
+  } ?>
 </main>
 
 <?php
