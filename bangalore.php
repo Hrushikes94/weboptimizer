@@ -40,7 +40,7 @@ $page_faqs = [
     ],
     [
         'q' => 'How much does website design, AI SEO, or digital marketing cost in Bangalore?',
-        'a' => 'At Web Optimizer Bangalore (KR Puram 560067), custom business website design starts from ₹5,999, AI SEO & Google Maps Top-3 plans start from ₹6,500/month, and Performance Ads (Google & Meta) management starts from ₹7,999/month—with transparent milestone billing, GST invoicing, and 100% ownership.'
+        'a' => 'At Web Optimizer Bangalore (KR Puram 560067), custom business website design starts from ₹8,999, AI SEO & Google Maps Top-3 plans start from ₹9,500/month, and Performance Ads (Google & Meta) management starts from ₹11,999/month—with transparent milestone billing, GST invoicing, and 100% ownership.'
     ],
     [
         'q' => 'How quickly can I get a custom quote or meet the Bangalore team?',

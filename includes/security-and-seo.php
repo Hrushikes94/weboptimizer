@@ -709,7 +709,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             if (file_exists(__DIR__ . '/money-pages-data.php')) {
                 require_once __DIR__ . '/money-pages-data.php';
                 $mp_pkg = function_exists('wo_get_money_page_packages')
-                    ? wo_get_money_page_packages((string)($service['slug'] ?? ''), (string)($service['parent_slug'] ?? ''))
+                    ? wo_get_money_page_packages((string)($service['slug'] ?? ''), (string)($service['parent_slug'] ?? ''), $is_bangalore)
                     : null;
                 if ($mp_pkg && !empty($mp_pkg['tiers'])) {
                     $offer_items = [];
@@ -759,7 +759,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             if (file_exists(__DIR__ . '/money-pages-data.php')) {
                 require_once __DIR__ . '/money-pages-data.php';
                 $hub_key = $is_bangalore ? 'bangalore-hub' : 'odisha-hub';
-                $hub_pkg = function_exists('wo_get_money_page_packages') ? wo_get_money_page_packages($hub_key) : null;
+                $hub_pkg = function_exists('wo_get_money_page_packages') ? wo_get_money_page_packages($hub_key, '', $is_bangalore) : null;
                 if ($hub_pkg && !empty($hub_pkg['tiers'])) {
                     $hub_offers = [];
                     foreach ($hub_pkg['tiers'] as $tier) {

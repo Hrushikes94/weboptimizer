@@ -527,7 +527,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'tiers'     => [
                 [
                     'name'     => 'Website & UI/UX Engineering',
-                    'price'    => '₹5,999',
+                    'price'    => '₹8,999',
                     'unit'     => 'onwards (Custom Build)',
                     'badge'    => 'WordPress • Shopify • Custom',
                     'featured' => false,
@@ -541,7 +541,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'AI SEO & Local Maps Top-3',
-                    'price'    => '₹6,500',
+                    'price'    => '₹9,500',
                     'unit'     => '/ month (No Lock-In)',
                     'badge'    => 'Most Popular in Bengaluru',
                     'featured' => true,
@@ -555,7 +555,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                 ],
                 [
                     'name'     => 'Performance Ads & SMM',
-                    'price'    => '₹7,999',
+                    'price'    => '₹11,999',
                     'unit'     => '/ month (Mgmt Fee)',
                     'badge'    => 'Google Ads • Meta • LinkedIn',
                     'featured' => false,
@@ -776,37 +776,74 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
         ]
     ];
 
+    // Bangalore-market tier price overrides (Bengaluru metro pricing, slightly higher than Odisha)
+    $wo_bangalore_price_overrides = [
+        'website-development'            => ['₹8,999',  '₹16,999', '₹29,999'],
+        'digital-marketing'              => ['₹9,999',  '₹17,999', '₹32,000'],
+        'quotation-billing-invoice-software' => ['₹14,999', '₹26,999', '₹48,000'],
+        'hospital-doctor-appointment-booking' => ['₹12,999', '₹24,999', '₹45,000'],
+        'school-website-maintenance'     => ['₹8,999',  '₹16,999', '₹32,000'],
+        'ai-seo'                         => ['₹8,999',  '₹15,999', '₹26,999'],
+        'local-seo'                      => ['₹6,500',  '₹11,999', '₹22,999'],
+        'google-ads'                     => ['₹7,999',  '₹14,500', '₹24,999'],
+        'mobile-application-development' => ['₹24,999', '₹45,000', '₹85,000'],
+        'custom-web-application'         => ['₹24,999', '₹45,000', '₹79,999'],
+        '_cat_web-development'           => ['₹9,999',  '₹18,999', '₹34,999'],
+        '_cat_social-media-marketing'    => ['₹8,999',  '₹14,999', '₹26,999'],
+        '_cat_performance-marketing'     => ['₹8,999',  '₹15,999', '₹27,999'],
+    ];
+
     /**
      * Get pricing package configuration for a given slug with smart parent-category fallback
+     * and region-aware Bangalore metro pricing adjustment.
      */
-    function wo_get_money_page_packages(string $slug, string $parent_slug = ''): ?array {
-        global $wo_money_page_packages;
+    function wo_get_money_page_packages(string $slug, string $parent_slug = '', bool $is_bangalore = false): ?array {
+        global $wo_money_page_packages, $wo_bangalore_price_overrides;
+        $resolved_key = null;
         if (isset($wo_money_page_packages[$slug])) {
-            return $wo_money_page_packages[$slug];
+            $resolved_key = $slug;
+        } else {
+            $cat_map = [
+                'web-development'        => '_cat_web-development',
+                'ai-seo'                 => 'ai-seo',
+                'social-media-marketing' => '_cat_social-media-marketing',
+                'performance-marketing'  => '_cat_performance-marketing',
+                'digital-marketing'      => 'digital-marketing',
+            ];
+            if ($parent_slug !== '' && isset($cat_map[$parent_slug]) && isset($wo_money_page_packages[$cat_map[$parent_slug]])) {
+                $resolved_key = $cat_map[$parent_slug];
+            }
         }
-        $cat_map = [
-            'web-development'        => '_cat_web-development',
-            'ai-seo'                 => 'ai-seo',
-            'social-media-marketing' => '_cat_social-media-marketing',
-            'performance-marketing'  => '_cat_performance-marketing',
-            'digital-marketing'      => 'digital-marketing',
-        ];
-        if ($parent_slug !== '' && isset($cat_map[$parent_slug]) && isset($wo_money_page_packages[$cat_map[$parent_slug]])) {
-            return $wo_money_page_packages[$cat_map[$parent_slug]];
+        if ($resolved_key === null) {
+            return null;
         }
-        return null;
+        $pkg = $wo_money_page_packages[$resolved_key];
+        if ($is_bangalore && isset($wo_bangalore_price_overrides[$resolved_key]) && !empty($pkg['tiers'])) {
+            $ov = $wo_bangalore_price_overrides[$resolved_key];
+            foreach ($pkg['tiers'] as $idx => &$tier) {
+                if (isset($ov[$idx])) {
+                    $tier['price'] = $ov[$idx];
+                }
+            }
+            unset($tier);
+        }
+        return $pkg;
     }
 
     /**
      * Render conversion-optimized Transparent Investment (₹) & Guarantee Block
      */
     function wo_render_pricing_and_conversion_block(string $slug, array $opts = []): void {
-        $parent_slug = (string)($opts['parent_slug'] ?? '');
-        $pkg = wo_get_money_page_packages($slug, $parent_slug);
+        $parent_slug  = (string)($opts['parent_slug'] ?? '');
+        $city_label   = trim((string)($opts['city_label'] ?? ''));
+        $is_bangalore = !empty($opts['is_bangalore'])
+            || $slug === 'bangalore-hub'
+            || stripos($city_label, 'bangalore') !== false
+            || stripos($city_label, 'bengaluru') !== false;
+        $pkg = wo_get_money_page_packages($slug, $parent_slug, $is_bangalore);
         if (!$pkg) {
             return;
         }
-        $city_label   = trim((string)($opts['city_label'] ?? ''));
         $service_name = trim((string)($opts['service_name'] ?? 'Custom Service'));
         $is_generic_cat = !isset($GLOBALS['wo_money_page_packages'][$slug]);
         if ($is_generic_cat && $service_name !== '' && $service_name !== 'Custom Service') {
