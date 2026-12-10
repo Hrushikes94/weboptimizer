@@ -55,12 +55,13 @@ if (empty($service_guides)) {
 }
 
 $page_title = "{$service['short_title']} in {$city_name} | Web Optimizer";
-if (strlen($page_title) > 60) {
-    $page_title = substr($service['short_title'], 0, 25) . " in {$city_name} | Web Optimizer";
+if (strlen($page_title) > 65) {
+    $short_trim = preg_replace('/\s+\S*$/', '', substr($service['short_title'], 0, 28));
+    $page_title = ($short_trim ?: substr($service['short_title'], 0, 25)) . " in {$city_name} | Web Optimizer";
 }
-$meta_desc = "Professional {$service['short_title']} in {$city_name} ({$loc['district']} Dist), Odisha by Web Optimizer. Fast execution & measurable ROI. Call +91 7735973818.";
-if (strlen($meta_desc) > 158) {
-    $meta_desc = substr($meta_desc, 0, 155) . '...';
+$meta_desc = "Custom {$service['short_title']} in {$city_name} ({$loc['district']}), Odisha by Web Optimizer. Fast execution & measurable ROI. Call +91 7735973818.";
+if (strlen($meta_desc) > 160) {
+    $meta_desc = "Custom {$service['short_title']} in {$city_name}, Odisha by Web Optimizer. Measurable ROI & local support. Call +91 7735973818.";
 }
 $active_nav = 'locations';
 

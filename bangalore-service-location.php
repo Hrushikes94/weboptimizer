@@ -29,15 +29,16 @@ $svc_label  = $service['blore_label'];
 $region_state     = 'karnataka';
 $canonical_url    = "https://www.weboptimizer.in/bangalore/service/{$service_slug}/{$city_slug}";
 $page_title       = "{$svc_label} in {$area_name}, Bangalore | Web Optimizer";
-if (strlen($page_title) > 60) {
+if (strlen($page_title) > 65) {
     $page_title = "{$svc_label} in {$area_name} | Web Optimizer";
 }
-if (strlen($page_title) > 60) {
-    $page_title = substr($svc_label, 0, 24) . " in {$area_name} | Web Optimizer";
+if (strlen($page_title) > 65) {
+    $trim_svc = preg_replace('/\s+\S*$/', '', substr($svc_label, 0, 28));
+    $page_title = ($trim_svc ?: substr($svc_label, 0, 24)) . " in {$area_name} | Web Optimizer";
 }
 $meta_desc        = "Best {$svc_label} in {$area_name} ({$loc['pincode']}), Bangalore by Web Optimizer KR Puram Office. Custom execution & verified ROI. Call +91 7735973818.";
-if (strlen($meta_desc) > 158) {
-    $meta_desc = substr($meta_desc, 0, 155) . '...';
+if (strlen($meta_desc) > 160) {
+    $meta_desc = "Best {$svc_label} in {$area_name}, Bangalore by Web Optimizer KR Puram. Custom execution & verified ROI. Call +91 7735973818.";
 }
 $active_nav       = 'bangalore';
 $blore_sub_active = 'services';

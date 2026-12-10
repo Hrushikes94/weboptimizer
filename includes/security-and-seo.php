@@ -238,46 +238,98 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             }
         }
 
-        // Dynamic SEO + GEO Keywords
+        // Dynamic, 100% Unique Page-Specific SEO + GEO + AEO Keywords
         if ($is_bangalore) {
-            $kw_parts = [
-                'Web Optimizer Bangalore',
-                'Website Design Company in ' . $city_name . ' Bangalore',
-                'Digital Marketing Agency in ' . $city_name . ' Bengaluru',
-                'AI SEO Agency in ' . $city_name . ' Bangalore',
-                'Social Media Marketing in ' . $city_name,
-                'Performance Marketing & Google Ads ' . $city_name . ' Bengaluru',
-                'WordPress & Shopify Developers KR Puram Bengaluru 560067'
-            ];
+            $kw_parts = [];
+            if ($service && $loc) {
+                $lbl = $service['blore_label'] ?? $service['title'];
+                $kw_parts[] = $lbl . ' in ' . $city_name . ', Bangalore';
+                $kw_parts[] = 'Best ' . $lbl . ' Company in ' . $city_name . ' Bengaluru ' . $postal_code;
+                $kw_parts[] = $lbl . ' Agency Near ' . $city_name . ' Karnataka';
+            } elseif ($service) {
+                $lbl = $service['blore_label'] ?? $service['title'];
+                $kw_parts[] = $lbl . ' in Bangalore';
+                $kw_parts[] = 'Best ' . $lbl . ' Agency Bengaluru Karnataka';
+                $kw_parts[] = 'Custom ' . $lbl . ' Services KR Puram Bangalore';
+            } elseif ($loc) {
+                $kw_parts[] = 'Website Design & Digital Marketing in ' . $city_name . ', Bangalore';
+                $kw_parts[] = 'AI SEO & Web Development Agency ' . $city_name . ' Bengaluru ' . $postal_code;
+                $kw_parts[] = 'Best Digital Agency Near ' . $city_name . ' Bangalore';
+            } elseif ($post) {
+                if (!empty($post['keyword'])) $kw_parts[] = $post['keyword'];
+                $kw_parts[] = $post['title'];
+                $kw_parts[] = ($post['category'] ?? 'Bangalore Digital Guide') . ' Bengaluru';
+            } elseif (strpos($canonical_url, '/bangalore/services') !== false) {
+                $kw_parts[] = 'All 30 Digital Marketing & Web Services in Bangalore';
+                $kw_parts[] = 'Web Optimizer Bangalore Services Directory Bengaluru';
+                $kw_parts[] = 'Website UI/UX, AI SEO, Social Media & PPC Agency Bangalore';
+            } elseif (strpos($canonical_url, '/bangalore/blog') !== false) {
+                $kw_parts[] = 'Bangalore Digital Marketing & Website Design Blog Guides';
+                $kw_parts[] = '48 Bengaluru SEO, Paid Ads & Growth Playbooks';
+                $kw_parts[] = 'Web Optimizer Bangalore Business Resources';
+            } elseif (strpos($canonical_url, '/bangalore/contact') !== false) {
+                $kw_parts[] = 'Contact Web Optimizer Bangalore Office KR Puram 560067';
+                $kw_parts[] = 'Website & SEO Consultation Bengaluru +91 7735973818';
+                $kw_parts[] = 'Kodigehalli Krishnarajapuram Digital Agency Phone & Address';
+            } else {
+                $kw_parts[] = 'Web Optimizer Bangalore Hub — 50 Bengaluru Areas';
+                $kw_parts[] = 'Website Design & AI SEO Company in Bengaluru Karnataka';
+                $kw_parts[] = 'KR Puram Digital Engineering & Performance Marketing Agency';
+            }
             if ($service && !empty($service['blore_keywords']) && is_array($service['blore_keywords'])) {
                 foreach ($service['blore_keywords'] as $bk) {
-                    array_unshift($kw_parts, $bk);
+                    $kw_parts[] = $bk;
                 }
             }
-            if ($service && !empty($service['blore_label'])) {
-                array_unshift($kw_parts, $service['blore_label'] . ' in ' . $city_name . ', Bangalore', 'Best ' . $service['blore_label'] . ' Agency Bengaluru');
-            }
-            if ($post && !empty($post['keyword'])) {
-                array_unshift($kw_parts, $post['keyword'], $post['title']);
-            }
+            $kw_parts[] = 'Web Optimizer Bangalore';
+            $kw_parts[] = 'WordPress & Shopify Developers Bengaluru 560067';
         } else {
-            $kw_parts = [
-                'Web Optimizer',
-                'Website Design in ' . $city_name,
-                'Digital Marketing Agency in ' . $city_name,
-                'Custom Quotation Billing GST Invoice Software Odisha',
-                'AI SEO & Google Maps Ranking ' . $city_name,
-                'WordPress & WooCommerce Developer Odisha',
-                $district . ' Digital Engineering'
-            ];
-            if ($service && !empty($service['title'])) {
-                array_unshift($kw_parts, $service['title'] . ' in ' . $city_name, 'Best ' . ($service['short_title'] ?? $service['title']) . ' Odisha');
+            $kw_parts = [];
+            if ($service && $loc) {
+                $kw_parts[] = $service['title'] . ' in ' . $city_name . ', Odisha';
+                $kw_parts[] = 'Best ' . ($service['short_title'] ?? $service['title']) . ' Agency in ' . $city_name . ' (' . $district . ')';
+                $kw_parts[] = 'Custom ' . ($service['short_title'] ?? $service['title']) . ' ' . $city_name . ' Web Optimizer';
+            } elseif ($service) {
+                $kw_parts[] = $service['title'] . ' in Odisha';
+                $kw_parts[] = 'Best ' . ($service['short_title'] ?? $service['title']) . ' Company Bhubaneswar Odisha';
+                $kw_parts[] = 'Custom ' . ($service['short_title'] ?? $service['title']) . ' Services India';
+            } elseif ($loc) {
+                $kw_parts[] = 'Website Design & Digital Marketing Agency in ' . $city_name . ', Odisha';
+                $kw_parts[] = 'Custom GST Billing Software & AI SEO in ' . $city_name . ' (' . $district . ' District)';
+                $kw_parts[] = 'Google Maps & Local SEO Services ' . $city_name;
+            } elseif ($post) {
+                $kw_parts[] = $post['title'];
+                $kw_parts[] = ($post['category'] ?? 'Business Guide') . ' Odisha';
+                $kw_parts[] = 'Web Optimizer Business Guide ' . ($post['category'] ?? 'Digital Growth');
+            } elseif ($active_nav === 'about') {
+                $kw_parts[] = 'About Web Optimizer Bhubaneswar & Bangalore';
+                $kw_parts[] = 'Custom Web Engineering & Digital Marketing Agency Since 2017';
+                $kw_parts[] = '158+ Projects Delivered Web Optimizer Team';
+            } elseif ($active_nav === 'services') {
+                $kw_parts[] = 'All 50 Custom Digital Marketing & Web Engineering Services';
+                $kw_parts[] = 'Website Design, Mobile Apps, GST Billing, AI SEO & PPC Directory';
+                $kw_parts[] = 'Web Optimizer Complete Services Catalog Odisha';
+            } elseif ($active_nav === 'locations') {
+                $kw_parts[] = '50 Odisha Service Locations — All 30 Districts';
+                $kw_parts[] = 'Bhubaneswar, Cuttack, Rourkela, Sambalpur, Berhampur & Puri Web Agency';
+                $kw_parts[] = 'Odisha Regional Local SEO & Web Design Hubs';
+            } elseif ($active_nav === 'blog') {
+                $kw_parts[] = '128 Odisha Business & Technical Digital Growth Guides';
+                $kw_parts[] = 'Website Design, SEO, GST Billing & Paid Ads Blog Odisha';
+                $kw_parts[] = 'Web Optimizer Knowledge Hub';
+            } elseif ($active_nav === 'contact') {
+                $kw_parts[] = 'Contact Web Optimizer Bhubaneswar & Bangalore';
+                $kw_parts[] = 'Request Free Website Design & Digital Marketing Quotation';
+                $kw_parts[] = 'Web Optimizer Phone +91 7735973818 & WhatsApp Consultation';
+            } else {
+                $kw_parts[] = 'Web Optimizer — Website Design, Custom Software & AI SEO Company';
+                $kw_parts[] = 'Custom Quotation Billing GST Invoice Software Odisha';
+                $kw_parts[] = 'Hospital Appointment Booking & School Website AMC Services';
             }
-            if ($post && !empty($post['title'])) {
-                array_unshift($kw_parts, $post['title'], ($post['category'] ?? 'Business Guide') . ' Odisha');
-            }
+            $kw_parts[] = 'Web Optimizer';
+            $kw_parts[] = $district . ' Digital Engineering';
         }
-        $meta_keywords = implode(', ', array_unique($kw_parts));
+        $meta_keywords = implode(', ', array_unique(array_filter($kw_parts)));
 
         // Build BreadcrumbList Items
         $breadcrumbs = [
@@ -506,6 +558,16 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'description' => $meta_desc,
                 'telephone' => '+91 7735973818',
                 'email' => 'info@weboptimizer.in',
+                'contactPoint' => [
+                    [
+                        '@type' => 'ContactPoint',
+                        'telephone' => '+91-7735973818',
+                        'email' => 'info@weboptimizer.in',
+                        'contactType' => 'customer service',
+                        'areaServed' => 'IN',
+                        'availableLanguage' => ['English', 'Hindi', 'Odia', 'Kannada']
+                    ]
+                ],
                 'priceRange' => '$$',
                 'address' => [
                     '@type' => 'PostalAddress',
@@ -580,7 +642,17 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 'publisher' => ['@id' => $org_id]
             ],
             [
-                '@type' => 'WebPage',
+                '@type' => ($active_nav === 'about')
+                    ? 'AboutPage'
+                    : (($active_nav === 'contact' || strpos($canonical_url, '/bangalore/contact') !== false)
+                        ? 'ContactPage'
+                        : (($post)
+                            ? 'ItemPage'
+                            : ((in_array($active_nav, ['services', 'locations', 'blog'], true) && !$service && !$loc)
+                                || strpos($canonical_url, '/bangalore/services') !== false
+                                || strpos($canonical_url, '/bangalore/blog') !== false
+                                ? 'CollectionPage'
+                                : 'WebPage'))),
                 '@id' => $canonical_url . '#webpage',
                 'url' => $canonical_url,
                 'name' => $page_title,
@@ -738,13 +810,73 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
     }
 
     // =========================================================================
-    // 4. OUTPUT BUFFER POST-PROCESSOR: ENFORCE ALT + TITLE + DRM ON ALL <img>
+    // 4. OUTPUT BUFFER POST-PROCESSOR: ENFORCE ALT/TITLE ON <img>, TITLE/REL ON <a> & CLEAN URLS
     // =========================================================================
+    function weboptimizer_build_link_title($href, $inner_text, $aria_label = '') {
+        $label = trim(html_entity_decode(strip_tags((string)$aria_label), ENT_QUOTES, 'UTF-8'));
+        $text  = trim(preg_replace('/\s+/', ' ', html_entity_decode(strip_tags((string)$inner_text), ENT_QUOTES, 'UTF-8')));
+        // Remove decorative arrows/bullets at edges
+        $text  = trim(preg_replace('/^[\s\-\x{2192}\x{2190}\x{2022}\x{00BB}\x{00AB}\x{25B8}]+|[\s\-\x{2192}\x{2190}\x{2022}\x{00BB}\x{00AB}\x{25B8}]+$/u', '', $text));
+        $href_s = trim((string)$href);
+
+        if ($label !== '') {
+            $t = $label;
+        } elseif (stripos($href_s, 'tel:') === 0) {
+            $num = trim(substr($href_s, 4));
+            $t = 'Call Web Optimizer at ' . ($num ?: '+91 7735973818');
+        } elseif (stripos($href_s, 'mailto:') === 0) {
+            $em = trim(preg_replace('/\?.*$/', '', substr($href_s, 7)));
+            $t = 'Email Web Optimizer at ' . ($em ?: 'info@weboptimizer.in');
+        } elseif (stripos($href_s, 'https://wa.me/') === 0 || stripos($href_s, 'https://api.whatsapp.com/') === 0) {
+            $t = ($text !== '' ? $text . ' — ' : '') . 'Chat on WhatsApp with Web Optimizer (+91 7735973818)';
+        } elseif ($href_s !== '' && $href_s[0] === '#') {
+            $sec = ucwords(str_replace(['-', '_'], ' ', ltrim($href_s, '#')));
+            $t = ($text !== '' ? $text : ('Jump to ' . $sec)) . ' | Web Optimizer';
+        } else {
+            // Derive clean contextual target from URL path if text is short or generic
+            $path = trim((string)(parse_url($href_s, PHP_URL_PATH) ?: ''), '/');
+            $generic = in_array(strtolower($text), ['', 'learn more', 'read more', 'view details', 'explore', 'view all', 'get started', 'click here', 'read guide', 'explore service', 'open'], true);
+            if (!$generic && $text !== '') {
+                $t = $text;
+                if (stripos($t, 'Web Optimizer') === false) {
+                    if (strpos($path, 'bangalore/') === 0 && stripos($t, 'Bangalore') === false && stripos($t, 'Bengaluru') === false) {
+                        $t .= ' in Bangalore | Web Optimizer';
+                    } else {
+                        $t .= ' | Web Optimizer';
+                    }
+                }
+            } elseif ($path !== '') {
+                $parts = explode('/', $path);
+                $slugLabel = ucwords(str_replace(['-', '_'], ' ', implode(' — ', array_slice($parts, -2))));
+                $t = ($text !== '' ? ($text . ': ') : '') . $slugLabel . ' | Web Optimizer';
+            } else {
+                $t = 'Web Optimizer — Website Design, Custom Software & AI SEO';
+            }
+        }
+
+        if (mb_strlen($t, 'UTF-8') > 110) {
+            $t = rtrim(mb_substr($t, 0, 107, 'UTF-8')) . '...';
+        }
+        return htmlspecialchars($t, ENT_QUOTES, 'UTF-8');
+    }
+
     function weboptimizer_enforce_img_attributes($html) {
-        return preg_replace_callback('/<img\b[^>]*>/i', function ($matches) {
+        if (!is_string($html) || $html === '') {
+            return $html;
+        }
+
+        // Mask <script> and <style> blocks so JS template strings/CSS are never mutated
+        $masked = [];
+        $html = preg_replace_callback('/<(script|style)\b[^>]*>.*?<\/\1>/is', function ($m) use (&$masked) {
+            $key = '<!--WO_MASK_' . count($masked) . '-->';
+            $masked[$key] = $m[0];
+            return $key;
+        }, $html);
+
+        // 1. Enforce alt, title, draggable & contextmenu protection on every <img>
+        $html = preg_replace_callback('/<img\b[^>]*>/i', function ($matches) {
             $tag = $matches[0];
 
-            // Extract existing src, alt, title
             $src = '';
             if (preg_match('/\bsrc\s*=\s*(["\'])(.*?)\1/i', $tag, $m)) {
                 $src = $m[2];
@@ -762,14 +894,13 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 $title = trim($m[2]);
             }
 
-            // Generate fallback descriptive label from filename if needed
-            $fallback = 'Web Optimizer Digital Engineering & Marketing Showcase in Odisha';
+            $fallback = 'Web Optimizer Digital Engineering & Marketing Showcase';
             if ($src !== '') {
                 $base = pathinfo(parse_url($src, PHP_URL_PATH) ?: $src, PATHINFO_FILENAME);
                 $base = preg_replace('/^(banner-|port-|logo-)/i', '', $base);
                 $base = ucwords(str_replace(['-', '_'], ' ', $base));
                 if (strlen($base) > 2) {
-                    $fallback = $base . ' - Web Optimizer Odisha';
+                    $fallback = $base . ' - Web Optimizer';
                 }
             }
 
@@ -786,21 +917,18 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             $safe_alt = htmlspecialchars(html_entity_decode($alt, ENT_QUOTES, 'UTF-8'), ENT_QUOTES, 'UTF-8');
             $safe_title = htmlspecialchars(html_entity_decode($title, ENT_QUOTES, 'UTF-8'), ENT_QUOTES, 'UTF-8');
 
-            // Replace or inject alt
             if ($has_alt) {
                 $tag = preg_replace('/\balt\s*=\s*(["\'])(.*?)\1/i', 'alt="' . $safe_alt . '"', $tag, 1);
             } else {
                 $tag = preg_replace('/^<img\b/i', '<img alt="' . $safe_alt . '"', $tag, 1);
             }
 
-            // Replace or inject title
             if ($has_title) {
                 $tag = preg_replace('/\btitle\s*=\s*(["\'])(.*?)\1/i', 'title="' . $safe_title . '"', $tag, 1);
             } else {
                 $tag = preg_replace('/^<img\b/i', '<img title="' . $safe_title . '"', $tag, 1);
             }
 
-            // Enforce anti-drag and contextmenu protection on every image
             if (stripos($tag, 'draggable=') === false) {
                 $tag = preg_replace('/^<img\b/i', '<img draggable="false"', $tag, 1);
             }
@@ -811,15 +939,57 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             return $tag;
         }, $html);
 
-        // Enforce 100% Clean Extensionless URLs across all internal href attributes
+        // 2. Enforce 100% Clean Extensionless URLs across all internal href attributes
         $html = preg_replace('/href="([^"]*?)service-location\.php\?service=([a-z0-9\-]+)&(?:amp;)?city=([a-z0-9\-]+)"/i', 'href="$1service/$2/$3"', $html);
         $html = preg_replace('/href="([^"]*?)location\.php\?city=([a-z0-9\-]+)"/i', 'href="$1location/$2"', $html);
         $html = preg_replace('/href="([^"]*?)service-detail\.php\?slug=([a-z0-9\-]+)"/i', 'href="$1service/$2"', $html);
         $html = preg_replace('/href="([^"]*?)blog-post\.php\?slug=([a-z0-9\-]+)"/i', 'href="$1blog/$2"', $html);
         $html = preg_replace('/href="([^"]*?)index\.php#contact"/i', 'href="$1contact"', $html);
         $html = preg_replace('/href="([^"]*?)index\.php(#[^"]*)?"/i', 'href="$1$2"', $html);
-        $html = preg_replace('/href="([^"]*?)(services|locations|blog|contact)\.php(#[^"]*)?"/i', 'href="$1$2$3"', $html);
+        $html = preg_replace('/href="([^"]*?)(services|locations|blog|contact|about|bangalore)\.php(#[^"]*)?"/i', 'href="$1$2$3"', $html);
         $html = preg_replace('/href="([^"]*?)([a-z0-9\-]+)\.php(#[^"]*)?"/i', 'href="$1service/$2$3"', $html);
+
+        // 3. Enforce descriptive title="..." & rel="noopener noreferrer" on EVERY <a> link
+        $html = preg_replace_callback('/<a\b([^>]*)>(.*?)<\/a>/is', function ($m) {
+            $attrs = $m[1];
+            $inner = $m[2];
+
+            $href = '';
+            if (preg_match('/\bhref\s*=\s*(["\'])(.*?)\1/i', $attrs, $hm)) {
+                $href = $hm[2];
+            }
+
+            // Enforce rel="noopener noreferrer" on target="_blank" links
+            if (preg_match('/\btarget\s*=\s*(["\'])_blank\1/i', $attrs)) {
+                if (!preg_match('/\brel\s*=\s*(["\'])(.*?)\1/i', $attrs)) {
+                    $attrs .= ' rel="noopener noreferrer"';
+                } elseif (stripos($attrs, 'noopener') === false) {
+                    $attrs = preg_replace('/\brel\s*=\s*(["\'])(.*?)\1/i', 'rel="$2 noopener noreferrer"', $attrs, 1);
+                }
+            }
+
+            // Enforce non-empty descriptive title="..." on every <a> tag
+            $has_title = preg_match('/\btitle\s*=\s*(["\'])(.*?)\1/i', $attrs, $tm);
+            if (!$has_title || trim($tm[2]) === '') {
+                $aria = '';
+                if (preg_match('/\baria-label\s*=\s*(["\'])(.*?)\1/i', $attrs, $am)) {
+                    $aria = $am[2];
+                }
+                $safe_title = weboptimizer_build_link_title($href, $inner, $aria);
+                if ($has_title) {
+                    $attrs = preg_replace('/\btitle\s*=\s*(["\'])(.*?)\1/i', 'title="' . $safe_title . '"', $attrs, 1);
+                } else {
+                    $attrs .= ' title="' . $safe_title . '"';
+                }
+            }
+
+            return '<a' . $attrs . '>' . $inner . '</a>';
+        }, $html);
+
+        // Restore masked <script> and <style> blocks
+        if (!empty($masked)) {
+            $html = strtr($html, $masked);
+        }
 
         return $html;
     }
