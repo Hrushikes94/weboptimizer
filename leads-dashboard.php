@@ -1154,7 +1154,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         <strong>MySQL Server Setup (cPanel / Hostinger / VPS / XAMPP):</strong>
         <ol style="margin:6px 0 0 18px; line-height:1.65;">
           <li>Create a MySQL database (e.g. <code>weboptimizer_leads</code>) and import <code>database/schema.sql</code> in phpMyAdmin (or let <code>includes/db.php</code> auto-create the <code>wo_leads</code> table).</li>
-          <li>Copy <code>includes/db-config.example.php</code> to <code>includes/db-config.local.php</code> on your PHP server and enter your DB host, database name, username, password, and dashboard passcode.</li>
+          <li>Configure your server database credentials and admin passcode in your private server configuration (or environment variables).</li>
           <li>If your site runs directly on that PHP server, leave the Server URL below blank. If your frontend stays on GitHub Pages and your PHP+MySQL API is on another server/subdomain (e.g. <code>https://api.weboptimizer.in</code>), paste that URL below.</li>
         </ol>
       </div>
@@ -1170,7 +1170,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         </div>
         <div style="margin-bottom:14px;">
           <label class="field-label" for="setupPinInput">Dashboard Admin Passcode</label>
-          <input type="text" id="setupPinInput" class="ctrl-input" placeholder="WO2026">
+          <input type="password" id="setupPinInput" class="ctrl-input" placeholder="Enter your admin passcode" autocomplete="off">
         </div>
         <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
           <button type="button" class="btn-ghost btn-danger" onclick="clearCloudConfig()">Reset Custom URLs</button>
@@ -1354,7 +1354,9 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       unlockBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> Open Lead Dashboard';
 
       if (!ok) {
-        errEl.textContent = 'Invalid passcode. Default passcode is WO2026 (or the dashboard_pin in includes/db-config.local.php).';
+        if (!errEl.textContent) {
+          errEl.textContent = 'Invalid passcode. Please check your admin passcode or use Forgot Passcode to reset via OTP.';
+        }
         errEl.style.display = 'block';
         return;
       }
@@ -1375,7 +1377,16 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     async function loadLeads(notify, isAuthCheck) {
       // Priority 1: PHP + MySQL Server Backend (api-leads.php)
       try {
-        const res = await fetch(getPhpApiUrl() + '?action=list&pin=' + encodeURIComponent(currentPin));
+        const res = await fetch(getPhpApiUrl() + '?action=list', {
+          method: 'GET',
+          headers: { 'X-Admin-Pin': currentPin, 'Accept': 'application/json' }
+        });
+        if (res.status === 429) {
+          const errData = await res.json().catch(() => ({}));
+          const errEl = document.getElementById('lockError');
+          if (errEl) errEl.textContent = errData.message || 'Too many failed attempts. Please wait before trying again.';
+          return false;
+        }
         if (res.status === 401) {
           return false;
         }
@@ -1421,8 +1432,8 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         }
       }
 
-      // Priority 3: Local Browser Mode (Verify passcode against default WO2026)
-      if (isAuthCheck && currentPin !== 'WO2026') {
+      // Priority 3: Local Browser Mode (Only when no live server API responded)
+      if (isAuthCheck && currentPin.length < 4) {
         return false;
       }
 
@@ -2048,7 +2059,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       if (sqlEl) sqlEl.textContent = SQL_SCHEMA_TEMPLATE;
       document.getElementById('setupServerApiUrl').value = getServerApiBase();
       document.getElementById('setupCloudUrl').value = getCloudUrl();
-      document.getElementById('setupPinInput').value = currentPin || 'WO2026';
+      document.getElementById('setupPinInput').value = currentPin || '';
       document.getElementById('setupModal').classList.add('open');
     }
 
@@ -2064,7 +2075,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       e.preventDefault();
       const serverUrl = document.getElementById('setupServerApiUrl').value.trim();
       const cloudUrl = document.getElementById('setupCloudUrl').value.trim();
-      const pin = document.getElementById('setupPinInput').value.trim() || 'WO2026';
+      const pin = document.getElementById('setupPinInput').value.trim() || currentPin;
       if (serverUrl) localStorage.setItem(SERVER_API_KEY, serverUrl);
       else localStorage.removeItem(SERVER_API_KEY);
       if (cloudUrl) localStorage.setItem(CLOUD_URL_KEY, cloudUrl);

@@ -88,10 +88,12 @@ foreach ($flagship_slugs as $fSlug) {
 echo "\n";
 
 echo "## Complete Directory of 50 Custom Services (Grouped by Practice Area)\n\n";
+$listedSlugs = [];
 foreach ($service_parents as $parentSlug => $parentInfo) {
     echo "### {$parentInfo['title']}\n\n";
     foreach ($services_catalog as $sSlug => $svc) {
         if (($svc['parent_slug'] ?? '') !== $parentSlug) continue;
+        $listedSlugs[$sSlug] = true;
         echo "- [{$svc['title']}]({$baseUrl}/service/{$sSlug}): {$svc['meta_description']}\n";
         if ($mode === 'full') {
             if (!empty($svc['hero_lead'])) {
@@ -110,6 +112,17 @@ foreach ($service_parents as $parentSlug => $parentInfo) {
                     echo "  - **Q: {$faq['q']}** A: {$faq['a']}\n";
                 }
             }
+        }
+    }
+    echo "\n";
+}
+$unlistedServices = array_diff_key($services_catalog, $listedSlugs);
+if (!empty($unlistedServices)) {
+    echo "### Full-Funnel Digital Marketing & Cross-Channel Services\n\n";
+    foreach ($unlistedServices as $sSlug => $svc) {
+        echo "- [{$svc['title']}]({$baseUrl}/service/{$sSlug}): {$svc['meta_description']}\n";
+        if ($mode === 'full' && !empty($svc['hero_lead'])) {
+            echo "  - **Service Summary**: {$svc['hero_lead']}\n";
         }
     }
     echo "\n";

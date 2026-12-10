@@ -41,7 +41,7 @@ function renderPhpPage(string $scriptFile, array $getParams = [], string $basePa
     // Rewrite internal .php links to clean static URLs for GitHub Pages
     $html = preg_replace('/href="([^"]*?)index\.php#contact"/i', 'href="$1contact"', $html);
     $html = preg_replace('/href="([^"]*?)index\.php(#[^"]*)?"/i', 'href="$1$2"', $html);
-    $html = preg_replace('/href="([^"]*?)(services|locations|blog|contact|bangalore)\.php(#[^"]*)?"/i', 'href="$1$2$3"', $html);
+    $html = preg_replace('/href="([^"]*?)(services|locations|blog|contact|about|bangalore)\.php(#[^"]*)?"/i', 'href="$1$2$3"', $html);
     $html = preg_replace('/href="([^"]*?)([a-z0-9\-]+)\.php(#[^"]*)?"/i', 'href="$1service/$2$3"', $html);
 
     if (function_exists('weboptimizer_enforce_img_attributes') && !in_array($scriptFile, ['sitemap.php', 'llms.php'], true)) {

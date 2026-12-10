@@ -64,70 +64,23 @@ if (strlen($meta_desc) > 158) {
 }
 $active_nav = 'locations';
 
+$page_faqs = [
+    [
+        'q' => "Why choose Web Optimizer for {$service['short_title']} in {$city_name}?",
+        'a' => "Web Optimizer delivers clean, hand-coded architectures with zero third-party plugin bloat, guaranteed sub-second loading, 99+ Core Web Vitals, and direct senior developer oversight tailored for businesses in {$city_name}."
+    ],
+    [
+        'q' => "How quickly can you start our {$service['short_title']} project in {$city_name}?",
+        'a' => "We begin immediate technical discovery upon engagement. Projects for {$city_name} clients typically deploy within 2 to 4 weeks depending on exact scope and feature requirements."
+    ],
+    [
+        'q' => "Can we consult with the Web Optimizer team directly for our {$city_name} project?",
+        'a' => "Yes. All client engagements are directed personally by Web Optimizer with direct phone (+91 7735973818) and WhatsApp access."
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 ?>
-
-<!-- Hyper-Local Structured Data (SEO, AEO & GEO) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://www.weboptimizer.in/service/<?php echo $service_slug; ?>/<?php echo $city_slug; ?>#service",
-      "name": "Web Optimizer - <?php echo htmlspecialchars($service['title']); ?> in <?php echo $city_name; ?>",
-      "url": "https://www.weboptimizer.in/service/<?php echo $service_slug; ?>/<?php echo $city_slug; ?>",
-      "logo": "https://www.weboptimizer.in/assets/images/weboptimizer-logo.webp",
-      "image": "https://www.weboptimizer.in/assets/images/weboptimizer-logo.webp",
-      "telephone": "+91 7735973818",
-      "email": "info@weboptimizer.in",
-      "description": "Leading <?php echo htmlspecialchars($service['title']); ?> in <?php echo $city_name; ?>, Odisha. Engineered for speed, conversion, and verified ROI.",
-      "priceRange": "$$",
-      "areaServed": {
-        "@type": "City",
-        "name": "<?php echo $city_name; ?>",
-        "containedInPlace": {
-          "@type": "AdministrativeArea",
-          "name": "Odisha, India"
-        }
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "Web Optimizer"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Why choose Web Optimizer for <?php echo htmlspecialchars($service['short_title']); ?> in <?php echo $city_name; ?>?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Web Optimizer delivers clean, hand-coded architectures with zero third-party plugin bloat, guaranteed sub-second loading, 99+ Core Web Vitals, and direct senior developer oversight tailored for businesses in <?php echo $city_name; ?>."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How quickly can you start our <?php echo htmlspecialchars($service['short_title']); ?> project in <?php echo $city_name; ?>?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We begin immediate technical discovery upon engagement. Projects for <?php echo $city_name; ?> clients typically deploy within 2 to 4 weeks depending on exact scope and feature requirements."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can we consult with the Web Optimizer team directly for our <?php echo $city_name; ?> project?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. All client engagements are directed personally by Web Optimizer with direct phone (+91 7735973818) and WhatsApp access."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
 
 <main>
   <!-- HYPER-LOCAL HERO (FULL-WIDTH SEPARATE SECTION) -->

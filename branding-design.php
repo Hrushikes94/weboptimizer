@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - branding-design
  * https://www.weboptimizer.in

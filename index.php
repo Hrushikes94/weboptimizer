@@ -15,9 +15,8 @@ require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
 require_once __DIR__ . '/includes/portfolio-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
-require __DIR__ . '/includes/header.php';
 
-// Homepage FAQs for Answer Engine & Search Visibility
+// Homepage FAQs for Answer Engine & Search Visibility (passed to unified JSON-LD graph in header.php)
 $homepage_faqs = [
     [
         'q' => 'What services does Web Optimizer provide to businesses?',
@@ -49,35 +48,13 @@ $homepage_faqs = [
     ],
     [
         'q' => 'How do we get started or request a quotation?',
-        'a' => 'Simply click "Get a Free Consultation" or "Request a Quote", call/WhatsApp us directly at +91 7735973818, or fill out our contact form. the Web Optimizer team will review your requirements and provide a clear project roadmap and transparent quotation within 24 hours.'
+        'a' => 'Simply click "Get a Free Consultation" or "Request a Quote", call/WhatsApp us directly at +91 7735973818, or fill out our contact form. The Web Optimizer team will review your requirements and provide a clear project roadmap and transparent quotation within 24 hours.'
     ]
 ];
-?>
+$page_faqs = $homepage_faqs;
 
-<!-- Homepage FAQPage Structured Data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.weboptimizer.in/#faq",
-  "mainEntity": [
-    <?php
-    $hp_faq_json = [];
-    foreach ($homepage_faqs as $hf) {
-        $hp_faq_json[] = json_encode([
-            '@type' => 'Question',
-            'name' => $hf['q'],
-            'acceptedAnswer' => [
-                '@type' => 'Answer',
-                'text' => $hf['a']
-            ]
-        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-    }
-    echo implode(",\n    ", $hp_faq_json);
-    ?>
-  ]
-}
-</script>
+require __DIR__ . '/includes/header.php';
+?>
 
 <main>
     <?php

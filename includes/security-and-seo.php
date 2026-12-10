@@ -17,7 +17,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
         header('X-Frame-Options: SAMEORIGIN');
         header('X-XSS-Protection: 1; mode=block');
         header('Referrer-Policy: strict-origin-when-cross-origin');
-        header('Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=()');
+        header('Permissions-Policy: geolocation=(self), microphone=(), camera=(), payment=(), usb=()');
         header('Cross-Origin-Opener-Policy: same-origin-allow-popups');
     }
 
@@ -121,9 +121,52 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             'kalahandi'     => ['lat' => '19.9137', 'lng' => '83.1649'],
             'rayagada'      => ['lat' => '19.1712', 'lng' => '83.4162'],
             'koraput'       => ['lat' => '18.8135', 'lng' => '82.7123'],
-            'jeypore'       => ['lat' => '18.8562', 'lng' => '82.5716']
+            'jeypore'       => ['lat' => '18.8562', 'lng' => '82.5716'],
+            'bhawanipatna'  => ['lat' => '19.9074', 'lng' => '83.1649'],
+            'phulbani'      => ['lat' => '20.4794', 'lng' => '84.2336'],
+            'sonepur'       => ['lat' => '20.8333', 'lng' => '83.9167'],
+            'nuapada'       => ['lat' => '20.8054', 'lng' => '82.5364'],
+            'malkangiri'    => ['lat' => '18.3436', 'lng' => '81.8825'],
+            'nabarangpur'   => ['lat' => '19.2311', 'lng' => '82.5483'],
+            'deogarh'       => ['lat' => '21.5370', 'lng' => '84.7338'],
+            'sundargarh'    => ['lat' => '22.1167', 'lng' => '84.0306'],
+            'boudh'         => ['lat' => '20.8359', 'lng' => '84.3248'],
+            'ganjam'        => ['lat' => '19.3833', 'lng' => '85.0500'],
+            'gajapati'      => ['lat' => '18.7817', 'lng' => '84.0942'],
+            'kandhamal'     => ['lat' => '20.4794', 'lng' => '84.2336'],
+            'mayurbhanj'    => ['lat' => '21.9320', 'lng' => '86.7515'],
+            'soro'          => ['lat' => '21.2881', 'lng' => '86.6889'],
+            'chhatrapur'    => ['lat' => '19.3547', 'lng' => '84.9866'],
+            'aska'          => ['lat' => '19.6119', 'lng' => '84.6596'],
+            'hinjilicut'    => ['lat' => '19.4744', 'lng' => '84.7492'],
+            'gopalpur'      => ['lat' => '19.2647', 'lng' => '84.9052'],
+            'pipili'        => ['lat' => '20.1125', 'lng' => '85.8333'],
+            'athagarh'      => ['lat' => '20.5261', 'lng' => '85.6226'],
+            'banki'         => ['lat' => '20.3811', 'lng' => '85.5317'],
+            'anandapur'     => ['lat' => '21.2156', 'lng' => '86.1182']
         ];
         return $coords[$city_slug] ?? ['lat' => '20.2961', 'lng' => '85.8245'];
+    }
+
+    /**
+     * Normalize date strings (e.g. "October 2026" or "2026-10-15") to ISO 8601 YYYY-MM-DD for Schema.org
+     */
+    function weboptimizer_normalize_iso_date($raw_date) {
+        $raw = trim((string)$raw_date);
+        if ($raw === '') {
+            return date('Y-m-d');
+        }
+        if (preg_match('/^\d{4}-\d{2}-\d{2}/', $raw)) {
+            return substr($raw, 0, 10);
+        }
+        if (preg_match('/^[A-Za-z]+\s+\d{4}$/', $raw)) {
+            $ts = strtotime('15 ' . $raw);
+            if ($ts !== false) {
+                return date('Y-m-d', $ts);
+            }
+        }
+        $ts = strtotime($raw);
+        return $ts !== false ? date('Y-m-d', $ts) : date('Y-m-d');
     }
 
     // =========================================================================
@@ -219,7 +262,6 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
             }
         } else {
             $kw_parts = [
-                'Web Optimizer',
                 'Web Optimizer',
                 'Website Design in ' . $city_name,
                 'Digital Marketing Agency in ' . $city_name,
@@ -609,14 +651,15 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
 
         // Add BlogPosting Schema on Blog Article Pages
         if ($post) {
+            $iso_pub_date = weboptimizer_normalize_iso_date($post['date'] ?? '');
             $graph[] = [
                 '@type' => 'BlogPosting',
                 '@id' => $canonical_url . '#article',
                 'headline' => $post['title'] ?? $page_title,
                 'description' => $meta_desc,
                 'image' => $og_image,
-                'datePublished' => $post['date'] ?? date('Y-m-d'),
-                'dateModified' => $post['date'] ?? date('Y-m-d'),
+                'datePublished' => $iso_pub_date,
+                'dateModified' => $iso_pub_date,
                 'author' => [
                     '@type' => 'Organization',
                     'name' => 'Web Optimizer',

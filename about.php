@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/portfolio-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 
 $page_title = 'About Us | Web Design & Digital Agency | Web Optimizer';
-$meta_desc = 'Learn about Web Optimizer, a Bhubaneswar-based website design, custom software, and digital marketing agency delivering high-performance digital growth. 158+ projects delivered.';
+$meta_desc = 'Web Optimizer is a Bhubaneswar & Bangalore web design, custom software, and AI SEO agency with 158+ projects delivered since 2017.';
 $canonical_url = 'https://www.weboptimizer.in/about';
 $active_nav = 'about';
 $base_path = './';
@@ -55,42 +55,6 @@ $page_faqs = [
 
 require __DIR__ . '/includes/header.php';
 ?>
-
-<!-- AboutPage & Organization Structured Data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "AboutPage",
-  "@id": "https://www.weboptimizer.in/about#aboutpage",
-  "url": "https://www.weboptimizer.in/about",
-  "name": "About Web Optimizer | Website Design, Custom Software & Digital Marketing Company",
-  "description": "<?php echo htmlspecialchars($meta_desc); ?>",
-  "mainEntity": {
-    "@type": "ProfessionalService",
-    "name": "Web Optimizer",
-    "url": "https://www.weboptimizer.in/",
-    "foundingDate": "2017",
-    "brand": {
-      "@type": "Brand",
-      "name": "Web Optimizer"
-    },
-    "sameAs": [
-      "https://www.instagram.com/weboptimizer.in/",
-      "https://www.facebook.com/profile.php?id=100065147613556",
-      "https://www.youtube.com/@weboptimizer-in",
-      "https://www.linkedin.com/in/weboptimizer-in/"
-    ],
-    "telephone": "+91 7735973818",
-    "email": "info@weboptimizer.in",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bhubaneswar",
-      "addressRegion": "Odisha",
-      "addressCountry": "IN"
-    }
-  }
-}
-</script>
 
 <main>
   <!-- ABOUT US HERO SECTION -->

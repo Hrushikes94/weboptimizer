@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - ecommerce-development
  * https://www.weboptimizer.in

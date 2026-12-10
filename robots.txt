@@ -23,27 +23,15 @@ Disallow: /leads-dashboard/
 Disallow: /leads-dashboard.html
 Disallow: /leads-dashboard.php
 Disallow: /api-leads.php
+Disallow: /contact-submit.php
 Disallow: /data/
 Disallow: /includes/
+Disallow: /database/
 Disallow: /build-static.php
 
 # 2. OpenAI / ChatGPT Search & GPT Crawlers
 User-agent: OAI-SearchBot
-Allow: /
-Allow: /llms.txt
-Allow: /llms-full.txt
-Disallow: /resume
-Disallow: /resume/
-Disallow: /resume.html
-
 User-agent: ChatGPT-User
-Allow: /
-Allow: /llms.txt
-Allow: /llms-full.txt
-Disallow: /resume
-Disallow: /resume/
-Disallow: /resume.html
-
 User-agent: GPTBot
 Allow: /
 Allow: /llms.txt
@@ -51,6 +39,17 @@ Allow: /llms-full.txt
 Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
+Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /contact-submit.php
+Disallow: /data/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /build-static.php
 
 # 3. Perplexity AI Answer Engine
 User-agent: PerplexityBot
@@ -60,16 +59,20 @@ Allow: /llms-full.txt
 Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
+Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /contact-submit.php
+Disallow: /data/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /build-static.php
 
 # 4. Anthropic / Claude AI
 User-agent: ClaudeBot
-Allow: /
-Allow: /llms.txt
-Allow: /llms-full.txt
-Disallow: /resume
-Disallow: /resume/
-Disallow: /resume.html
-
 User-agent: anthropic-ai
 Allow: /
 Allow: /llms.txt
@@ -77,6 +80,17 @@ Allow: /llms-full.txt
 Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
+Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /contact-submit.php
+Disallow: /data/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /build-static.php
 
 # 5. Google Gemini / AI Overviews / Google-Extended
 User-agent: Google-Extended
@@ -86,6 +100,17 @@ Allow: /llms-full.txt
 Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
+Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /contact-submit.php
+Disallow: /data/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /build-static.php
 
 # 6. Apple Intelligence / Applebot-Extended
 User-agent: Applebot-Extended
@@ -95,24 +120,21 @@ Allow: /llms-full.txt
 Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
+Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /contact-submit.php
+Disallow: /data/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /build-static.php
 
 # 7. Meta AI / Cohere / You.com
 User-agent: Meta-ExternalAgent
-Allow: /
-Allow: /llms.txt
-Allow: /llms-full.txt
-Disallow: /resume
-Disallow: /resume/
-Disallow: /resume.html
-
 User-agent: cohere-ai
-Allow: /
-Allow: /llms.txt
-Allow: /llms-full.txt
-Disallow: /resume
-Disallow: /resume/
-Disallow: /resume.html
-
 User-agent: YouBot
 Allow: /
 Allow: /llms.txt
@@ -120,6 +142,17 @@ Allow: /llms-full.txt
 Disallow: /resume
 Disallow: /resume/
 Disallow: /resume.html
+Disallow: /resume.php
+Disallow: /leads-dashboard
+Disallow: /leads-dashboard/
+Disallow: /leads-dashboard.html
+Disallow: /leads-dashboard.php
+Disallow: /api-leads.php
+Disallow: /contact-submit.php
+Disallow: /data/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /build-static.php
 
 # Canonical XML Sitemap
 Sitemap: https://www.weboptimizer.in/sitemap.xml

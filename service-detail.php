@@ -116,61 +116,6 @@ $cta_button_label = $service['cta_text'] ?? ('Request a Quote for ' . $service['
 require __DIR__ . '/includes/header.php';
 ?>
 
-<!-- Service & FAQPage Structured Data (SEO, GEO & AEO) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "@id": "https://www.weboptimizer.in/service/<?php echo htmlspecialchars($slug); ?>#service",
-      "name": "<?php echo htmlspecialchars($service['title']); ?>",
-      "serviceType": "<?php echo htmlspecialchars($service['short_title']); ?>",
-      "description": "<?php echo htmlspecialchars($service['meta_description']); ?>",
-      "url": "https://www.weboptimizer.in/service/<?php echo htmlspecialchars($slug); ?>",
-      "provider": {
-        "@type": "ProfessionalService",
-        "name": "Web Optimizer",
-        "url": "https://www.weboptimizer.in/",
-        "telephone": "+91 7735973818",
-        "email": "info@weboptimizer.in",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Bhubaneswar",
-          "addressRegion": "Odisha",
-          "addressCountry": "IN"
-        }
-      },
-      "areaServed": [
-        { "@type": "AdministrativeArea", "name": "Odisha" },
-        { "@type": "Country", "name": "India" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.weboptimizer.in/service/<?php echo htmlspecialchars($slug); ?>#faq",
-      "mainEntity": [
-        <?php 
-        $faq_items = $service['faqs'] ?? [];
-        $faq_json_parts = [];
-        foreach ($faq_items as $fItem) {
-            $faq_json_parts[] = json_encode([
-                '@type' => 'Question',
-                'name' => $fItem['q'],
-                'acceptedAnswer' => [
-                    '@type' => 'Answer',
-                    'text' => $fItem['a']
-                ]
-            ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-        }
-        echo implode(",\n        ", $faq_json_parts);
-        ?>
-      ]
-    }
-  ]
-}
-</script>
-
 <main>
   <!-- 1 & 2. BREADCRUMB, SEO H1 HEADING & STRONG INTRODUCTORY PARAGRAPH -->
   <section class="page-banner-section" style="padding-bottom: 45px;">
@@ -240,7 +185,7 @@ require __DIR__ . '/includes/header.php';
              title="<?php echo htmlspecialchars($service['title']); ?> | Web Optimizer"
              draggable="false"
              class="img-fluid"
-             onerror="this.src='<?php echo $base_path; ?>assets/images/banners/banner-<?php echo $parent_key; ?>.webp';">
+             onerror="this.onerror=null; this.src='<?php echo $base_path; ?>assets/images/banners/<?php echo file_exists(__DIR__ . '/assets/images/banners/banner-' . $parent_key . '.webp') ? 'banner-' . $parent_key . '.webp' : 'banner-services.webp'; ?>';">
         <div class="banner-floating-badge">
           <span class="gold-dot"></span> <?php echo htmlspecialchars($service['short_title']); ?> &bull; Custom Business Solutions
         </div>

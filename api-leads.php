@@ -73,8 +73,10 @@ if (!is_array($json_in)) {
 }
 
 $action = $_GET['action'] ?? $_POST['action'] ?? ($json_in['action'] ?? 'list');
-$pin    = $_SERVER['HTTP_X_ADMIN_PIN'] ?? $_GET['pin'] ?? $_POST['pin'] ?? ($json_in['pin'] ?? '');
+// Never accept admin PIN in URL query strings (prevents leakage into access logs/history)
+$pin    = $_SERVER['HTTP_X_ADMIN_PIN'] ?? $_POST['pin'] ?? ($json_in['pin'] ?? '');
 $pdo    = wo_get_pdo();
+$client_ip = (string)($_SERVER['REMOTE_ADDR'] ?? 'unknown');
 
 // =========================================================================
 // PUBLIC AUTH RECOVERY ENDPOINTS: FORGOT PASSCODE WITH 6-DIGIT EMAIL OTP
@@ -259,9 +261,21 @@ if ($action === 'reset_pin_with_otp') {
 }
 
 // =========================================================================
-// AUTHENTICATION GUARD FOR ALL DASHBOARD DATA ENDPOINTS
+// AUTHENTICATION GUARD FOR ALL DASHBOARD DATA ENDPOINTS (WITH BRUTE-FORCE LOCKOUT)
 // =========================================================================
+$pin_rl = wo_rate_limit_check('admin_pin_fail', $client_ip, 8, 900, false);
+if (!$pin_rl['allowed']) {
+    http_response_code(429);
+    header('Retry-After: ' . $pin_rl['retry_after']);
+    echo json_encode([
+        'status'  => 'error',
+        'message' => 'Too many failed passcode attempts. Please wait ' . ceil($pin_rl['retry_after'] / 60) . ' minute(s) and try again.'
+    ]);
+    exit;
+}
+
 if (!wo_verify_dashboard_pin($pdo, (string)$pin)) {
+    wo_rate_limit_check('admin_pin_fail', $client_ip, 8, 900, true);
     http_response_code(401);
     echo json_encode([
         'status'  => 'error',
@@ -269,6 +283,7 @@ if (!wo_verify_dashboard_pin($pdo, (string)$pin)) {
     ]);
     exit;
 }
+wo_rate_limit_clear('admin_pin_fail', $client_ip);
 
 $allowed_statuses = ['New', 'Contacted', 'Proposal Sent', 'Negotiation', 'Won', 'Lost'];
 

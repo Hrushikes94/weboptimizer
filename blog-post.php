@@ -11,7 +11,11 @@ $slug = $_GET['slug'] ?? '';
 $slug = preg_replace('/[^a-z0-9\-]/i', '', strtolower($slug));
 
 if (empty($slug) || !isset($blogs_catalog[$slug])) {
-    header("Location: blog.php");
+    $script_dir = dirname($_SERVER['SCRIPT_NAME'] ?? '');
+    $clean_dir = str_replace('\\', '/', $script_dir);
+    $bp = ($clean_dir === '/' || $clean_dir === '.' || $clean_dir === '') ? '/' : rtrim($clean_dir, '/') . '/';
+    header("HTTP/1.1 301 Moved Permanently");
+    header("Location: " . $bp . "blog");
     exit;
 }
 
@@ -36,36 +40,6 @@ $canonical_url = 'https://www.weboptimizer.in/blog/' . $slug;
 
 require __DIR__ . '/includes/header.php';
 ?>
-
-<!-- Article Schema.org JSON-LD Structured Data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://www.weboptimizer.in/blog/<?php echo $slug; ?>"
-  },
-  "headline": "<?php echo htmlspecialchars($post['title']); ?>",
-  "description": "<?php echo htmlspecialchars($post['excerpt']); ?>",
-  "image": "<?php echo htmlspecialchars($post['image']); ?>",
-  "author": {
-    "@type": "Organization",
-    "name": "Web Optimizer",
-    "url": "https://www.weboptimizer.in/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Web Optimizer",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.weboptimizer.in/assets/images/weboptimizer-logo.webp"
-    }
-  },
-  "datePublished": "2026-10-15",
-  "dateModified": "2026-10-30"
-}
-</script>
 
 <style>
   .article-container {

@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - technical-seo
  * https://www.weboptimizer.in

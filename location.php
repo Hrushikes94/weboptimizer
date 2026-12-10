@@ -55,70 +55,23 @@ if (count($adjacent_cities) < 4) {
     }
 }
 
+$page_faqs = [
+    [
+        'q' => "Why choose Web Optimizer for digital marketing and web design in {$city_name}?",
+        'a' => "Web Optimizer combines local Odisha market knowledge with elite enterprise engineering — delivering sub-second loading WordPress sites, 99+ Core Web Vitals, and data-backed performance marketing with direct senior developer access."
+    ],
+    [
+        'q' => "Do you provide on-site meetings and consultations in {$city_name}?",
+        'a' => "Yes. Headquartered in Bhubaneswar, the Web Optimizer senior engineering and consulting team regularly conduct on-site discovery sessions for enterprise clients in {$city_name}."
+    ],
+    [
+        'q' => "How quickly can a new website project be deployed for a business in {$city_name}?",
+        'a' => "Standard luxury websites are designed, engineered, and deployed live within 2 to 4 weeks, backed by zero-downtime guarantees and complete training."
+    ]
+];
+
 require __DIR__ . '/includes/header.php';
 ?>
-
-<!-- City-Specific Schema.org JSON-LD (SEO, AEO & GEO) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://www.weboptimizer.in/location/<?php echo $city_slug; ?>#service",
-      "name": "Web Optimizer - <?php echo $city_name; ?>",
-      "url": "https://www.weboptimizer.in/location/<?php echo $city_slug; ?>",
-      "logo": "https://www.weboptimizer.in/assets/images/weboptimizer-logo.webp",
-      "image": "https://www.weboptimizer.in/assets/images/weboptimizer-logo.webp",
-      "telephone": "+91 7735973818",
-      "email": "info@weboptimizer.in",
-      "description": "Premier Website Design, WordPress Engineering, AI SEO, and Performance Marketing in <?php echo $city_name; ?>, Odisha.",
-      "priceRange": "$$",
-      "areaServed": {
-        "@type": "City",
-        "name": "<?php echo $city_name; ?>",
-        "containedInPlace": {
-          "@type": "AdministrativeArea",
-          "name": "Odisha, India"
-        }
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "Web Optimizer"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Why choose Web Optimizer for digital marketing and web design in <?php echo $city_name; ?>?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Web Optimizer combines local Odisha market knowledge with elite enterprise engineering — delivering sub-second loading WordPress sites, 99+ Core Web Vitals, and data-backed performance marketing with direct senior developer access."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you provide on-site meetings and consultations in <?php echo $city_name; ?>?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Headquartered in Bhubaneswar, the Web Optimizer senior engineering and consulting team regularly conduct on-site discovery sessions for enterprise clients in <?php echo $city_name; ?>."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How quickly can a new website project be deployed for a business in <?php echo $city_name; ?>?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Standard luxury websites are designed, engineered, and deployed live within 2 to 4 weeks, backed by zero-downtime guarantees and complete training."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
 
 <main>
   <!-- CITY HERO SECTION (FULL-WIDTH SEPARATE SECTION) -->

@@ -7,8 +7,8 @@
 Options -Indexes
 ServerSignature Off
 
-# Protect Hidden & Internal Build Files from Public Access
-<FilesMatch "(^\.|\.(env|git|htaccess|htpasswd|ini|log|sh|sql|bak)$|^build-static\.php$)">
+# Protect Hidden, Archive & Internal Build Files from Public Access
+<FilesMatch "(^\.|\.(env|git|htaccess|htpasswd|ini|log|sh|sql|bak|zip|tar|gz|rar)$|^build-static\.php$)">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
@@ -24,7 +24,7 @@ ServerSignature Off
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set X-XSS-Protection "1; mode=block"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
+  Header always set Permissions-Policy "geolocation=(self), microphone=(), camera=(), payment=(), usb=()"
   Header always unset X-Powered-By
 </IfModule>
 
@@ -90,10 +90,17 @@ ServerSignature Off
   RewriteCond %{REQUEST_URI} !/(index|services|locations|location|service-detail|service-location|blog|blog-post|contact|contact-submit|about|resume|leads-dashboard|api-leads|llms|sitemap|build-static|bangalore|bangalore-services|bangalore-service-detail|bangalore-location|bangalore-service-location|bangalore-blog|bangalore-blog-post|bangalore-contact)\.php$ [NC]
   RewriteRule ^([a-z0-9\-]+)\.php$ service/$1? [R=301,L]
 
+  # Redirect direct Bangalore .php pages -> clean /bangalore/... URLs
+  RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?bangalore\.php[\s?] [NC]
+  RewriteRule ^bangalore\.php$ bangalore? [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/(?:Portfolio/)?bangalore-(services|blog|contact)\.php[\s?] [NC]
+  RewriteRule ^bangalore-(services|blog|contact)\.php$ bangalore/$1? [R=301,L]
+
   # ----------------------------------------------------------------------------
-  # Retired Services 301 Permanent Redirects
+  # Retired & Legacy Stub 301 Permanent Redirects
   # ----------------------------------------------------------------------------
-  RewriteRule ^(production-content|video-production|commercial-photography|audio-production)(\.php)?/?$ services [R=301,L]
+  RewriteRule ^(production-content|video-production|commercial-photography|audio-production|benefits|deliverables|faqs|metrics)(\.php)?/?$ services [R=301,L]
+  RewriteRule ^branding(\.php)?/?$ service/branding-design [R=301,L]
 
   # ----------------------------------------------------------------------------
   # 2. Dynamic XML Sitemap & LLMs.txt AI SEO Rewrites

@@ -28,6 +28,19 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
     exit;
 }
 
+// Rate-limit lead submissions per IP (max 10 per 10 minutes) to prevent spam flooding
+$req_ip = (string)($_SERVER['REMOTE_ADDR'] ?? 'unknown');
+$lead_rl = wo_rate_limit_check('lead_submit', $req_ip, 10, 600, true);
+if (!$lead_rl['allowed']) {
+    http_response_code(429);
+    header('Retry-After: ' . $lead_rl['retry_after']);
+    echo json_encode([
+        'status'  => 'error',
+        'message' => 'Too many enquiries submitted recently. Please wait a few minutes or call +91 7735973818 directly.'
+    ]);
+    exit;
+}
+
 // Check Honeypot field (bots fill hidden fields)
 $honeypot = trim($_POST['website_url_hp'] ?? '');
 if ($honeypot !== '') {
@@ -52,14 +65,18 @@ $email   = $raw_email !== '' ? (filter_var($raw_email, FILTER_VALIDATE_EMAIL) ?:
 $raw_phone = wo_clean_input($_POST['lead_phone'] ?? $_POST['modal_phone'] ?? '', 30);
 $phone_code = wo_clean_input($_POST['lead_phone_code'] ?? $_POST['modal_phone_code'] ?? '+91', 10);
 $phone_digits = preg_replace('/\D+/', '', $raw_phone);
-if (strlen($phone_digits) === 12 && strpos($phone_digits, '91') === 0) {
-    $phone_digits = substr($phone_digits, 2);
-} elseif (strlen($phone_digits) === 11 && strpos($phone_digits, '0') === 0) {
-    $phone_digits = substr($phone_digits, 1);
-} elseif (strlen($phone_digits) > 10) {
-    $phone_digits = substr($phone_digits, -10);
+if ($phone_code === '+91') {
+    if (strlen($phone_digits) === 12 && strpos($phone_digits, '91') === 0) {
+        $phone_digits = substr($phone_digits, 2);
+    } elseif (strlen($phone_digits) === 11 && strpos($phone_digits, '0') === 0) {
+        $phone_digits = substr($phone_digits, 1);
+    } elseif (strlen($phone_digits) > 10) {
+        $phone_digits = substr($phone_digits, -10);
+    }
+    $phone = (strlen($phone_digits) === 10) ? ($phone_code . ' ' . $phone_digits) : '';
+} else {
+    $phone = (strlen($phone_digits) >= 7 && strlen($phone_digits) <= 15) ? ($phone_code . ' ' . $phone_digits) : '';
 }
-$phone   = (strlen($phone_digits) === 10) ? ($phone_code . ' ' . $phone_digits) : '';
 $service = wo_clean_input($_POST['lead_service'] ?? $_POST['modal_service'] ?? 'General Service Enquiry', 150);
 $message = strip_tags(trim($_POST['lead_message'] ?? $_POST['modal_message'] ?? ''));
 $message = mb_substr($message, 0, 2000, 'UTF-8');
@@ -181,12 +198,12 @@ if ($stored_in !== 'mysql') {
     }
 }
 
-// 3. Dual Email Delivery to BOTH info@weboptimizer.in & weboptimizer.in@gmail.com
+// 3. Single Clean Email Delivery to info@weboptimizer.in & weboptimizer.in@gmail.com (no duplicate Cc)
 $subject = "[$ref_id] New Customer Enquiry: $service - $name ($phone)";
 $headers  = "From: Web Optimizer Portal <noreply@weboptimizer.in>\r\n";
-$headers .= "Cc: weboptimizer.in@gmail.com\r\n";
 if ($email !== 'Not provided') {
-    $headers .= "Reply-To: $email\r\n";
+    $safe_reply = preg_replace('/[\r\n]+/', '', $email);
+    $headers .= "Reply-To: $safe_reply\r\n";
 }
 $headers .= "MIME-Version: 1.0\r\n";
 $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
@@ -218,7 +235,7 @@ echo json_encode([
     'status'       => 'success',
     'ref_id'       => $ref_id,
     'storage'      => $stored_in,
-    'message'      => "Thank you, {$name}! Your inquiry ({$ref_id}) has been registered. the Web Optimizer team will review and respond within 2 hours.",
+    'message'      => "Thank you, {$name}! Your inquiry ({$ref_id}) has been registered. The Web Optimizer team will review and respond within 2 hours.",
     'whatsapp_url' => $wa_url
 ]);
 exit;

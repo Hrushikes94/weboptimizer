@@ -47,24 +47,115 @@ if (!function_exists('wo_get_db_config')) {
         if (headers_sent()) {
             return;
         }
-        $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-        $allowed = [
-            'https://www.weboptimizer.in',
-            'https://weboptimizer.in',
-            'http://localhost',
-            'http://127.0.0.1'
-        ];
+        $origin = trim((string)($_SERVER['HTTP_ORIGIN'] ?? ''));
         if ($origin !== '') {
-            foreach ($allowed as $prefix) {
-                if (stripos($origin, $prefix) === 0) {
-                    header('Access-Control-Allow-Origin: ' . $origin);
-                    header('Vary: Origin');
-                    break;
-                }
+            $parsed = @parse_url($origin);
+            $scheme = strtolower((string)($parsed['scheme'] ?? ''));
+            $host   = strtolower((string)($parsed['host'] ?? ''));
+            $is_allowed = false;
+
+            if ($scheme === 'https' && in_array($host, ['www.weboptimizer.in', 'weboptimizer.in'], true)) {
+                $is_allowed = true;
+            } elseif (in_array($scheme, ['http', 'https'], true) && in_array($host, ['localhost', '127.0.0.1'], true)) {
+                $is_allowed = true;
+            }
+
+            if ($is_allowed) {
+                header('Access-Control-Allow-Origin: ' . $origin);
+                header('Vary: Origin');
             }
         }
         header('Access-Control-Allow-Methods: GET, POST, OPTIONS');
         header('Access-Control-Allow-Headers: Content-Type, X-Admin-Pin, Accept');
+    }
+
+    /**
+     * File-backed per-IP sliding-window rate limiter (works in both MySQL and JSON modes).
+     * Returns ['allowed' => bool, 'retry_after' => int].
+     */
+    function wo_rate_limit_check(string $bucket, string $ip, int $max_attempts, int $window_seconds, bool $record = true): array {
+        $data_dir = dirname(__DIR__) . '/data';
+        if (!is_dir($data_dir)) {
+            @mkdir($data_dir, 0755, true);
+        }
+        $file = $data_dir . '/.rl_' . preg_replace('/[^a-z0-9_\-]/i', '_', $bucket) . '.json';
+        $key  = hash('sha256', $ip);
+        $now  = time();
+
+        $fp = @fopen($file, 'c+');
+        if (!$fp) {
+            return ['allowed' => true, 'retry_after' => 0];
+        }
+        if (!flock($fp, LOCK_EX)) {
+            fclose($fp);
+            return ['allowed' => true, 'retry_after' => 0];
+        }
+
+        $raw = stream_get_contents($fp);
+        $store = $raw ? json_decode($raw, true) : [];
+        if (!is_array($store)) {
+            $store = [];
+        }
+
+        // Prune expired timestamps across buckets
+        foreach ($store as $k => $timestamps) {
+            if (!is_array($timestamps)) {
+                unset($store[$k]);
+                continue;
+            }
+            $fresh = array_values(array_filter($timestamps, function ($ts) use ($now, $window_seconds) {
+                return is_int($ts) && ($now - $ts) < $window_seconds;
+            }));
+            if (empty($fresh)) {
+                unset($store[$k]);
+            } else {
+                $store[$k] = $fresh;
+            }
+        }
+
+        $hits = $store[$key] ?? [];
+        if (count($hits) >= $max_attempts) {
+            $oldest = (int)min($hits);
+            $retry_after = max(1, $window_seconds - ($now - $oldest));
+            flock($fp, LOCK_UN);
+            fclose($fp);
+            return ['allowed' => false, 'retry_after' => $retry_after];
+        }
+
+        if ($record) {
+            $hits[] = $now;
+            $store[$key] = $hits;
+            ftruncate($fp, 0);
+            rewind($fp);
+            fwrite($fp, json_encode($store));
+            fflush($fp);
+        }
+
+        flock($fp, LOCK_UN);
+        fclose($fp);
+        return ['allowed' => true, 'retry_after' => 0];
+    }
+
+    function wo_rate_limit_clear(string $bucket, string $ip): void {
+        $file = dirname(__DIR__) . '/data/.rl_' . preg_replace('/[^a-z0-9_\-]/i', '_', $bucket) . '.json';
+        if (!file_exists($file)) return;
+        $key = hash('sha256', $ip);
+        $fp = @fopen($file, 'c+');
+        if (!$fp || !flock($fp, LOCK_EX)) {
+            if ($fp) fclose($fp);
+            return;
+        }
+        $raw = stream_get_contents($fp);
+        $store = $raw ? json_decode($raw, true) : [];
+        if (is_array($store) && isset($store[$key])) {
+            unset($store[$key]);
+            ftruncate($fp, 0);
+            rewind($fp);
+            fwrite($fp, json_encode($store));
+            fflush($fp);
+        }
+        flock($fp, LOCK_UN);
+        fclose($fp);
     }
 
     /**

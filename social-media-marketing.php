@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - social-media-marketing
  * https://www.weboptimizer.in

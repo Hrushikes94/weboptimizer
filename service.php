@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - Dynamic Service Router
  * https://www.weboptimizer.in

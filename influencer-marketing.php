@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - influencer-marketing
  * https://www.weboptimizer.in

@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - performance-marketing
  * https://www.weboptimizer.in

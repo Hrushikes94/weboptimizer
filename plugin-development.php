@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Web Optimizer - plugin-development
  * https://www.weboptimizer.in
