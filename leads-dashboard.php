@@ -1,11 +1,12 @@
 <?php
 /**
- * Web Optimizer - Private Lead Management Dashboard (Mini CRM)
+ * Web Optimizer - Executive Lead Intelligence & CRM Dashboard
  * Unlisted Admin Utility: Accessible directly at /leads-dashboard (noindex, nofollow)
- * Supports:
- *   1. Cloud Live Sync (Google Sheets Apps Script — works live on GitHub Pages across all devices)
- *   2. PHP Server Mode (api-leads.php + protected data/leads.json — works on XAMPP / cPanel)
- *   3. Local Browser Mode (instant local testing & manual lead tracking)
+ * Features:
+ *   - Collapsible Left Dashboard Sidebar Navigation (Overview, Leads Pipeline, Analytics Report, Geographic Insights)
+ *   - Interactive Chart.js Graphs (Lead Trend, Status Doughnut, Service Demand, Regional Split)
+ *   - Visual Pipeline Conversion Funnel & Executive Report Infographics + Printable PDF Report
+ *   - Live MySQL / PHP Server / Google Sheets Cloud Sync + Local Fallback
  */
 $script_dir = dirname($_SERVER['SCRIPT_NAME'] ?? '');
 $clean_dir = str_replace('\\', '/', $script_dir);
@@ -44,302 +45,1268 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Lead Management Dashboard | Web Optimizer CRM</title>
+  <title>Executive Lead CRM &amp; Analytics Report | Web Optimizer</title>
   <link rel="icon" href="<?php echo htmlspecialchars($home_url); ?>assets/images/weboptimizer-icon.webp" sizes="32x32">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
   <style>
     :root {
-      --bg-black: #04070e;
-      --bg-midnight: #080d1a;
-      --bg-surface: #0f1629;
-      --bg-elevated: #16203a;
-      --border-subtle: rgba(148, 163, 184, 0.16);
-      --border-gold: rgba(212, 175, 55, 0.35);
+      --bg-canvas: #04070f;
+      --bg-sidebar: #070c18;
+      --bg-surface: #0d1527;
+      --bg-surface-2: #121c33;
+      --bg-elevated: #17233f;
+      --bg-glass: rgba(13, 21, 39, 0.86);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.24);
+      --border-gold: rgba(212, 175, 55, 0.34);
       --gold: #d4af37;
-      --gold-light: #f3d778;
+      --gold-light: #f5d87e;
+      --gold-dim: rgba(212, 175, 55, 0.14);
       --text-white: #f8fafc;
+      --text-soft: #cbd5e1;
       --text-muted: #94a3b8;
+      --text-dim: #64748b;
       --blue: #38bdf8;
       --amber: #f59e0b;
       --purple: #a78bfa;
       --indigo: #818cf8;
       --green: #10b981;
+      --emerald-light: #34d399;
       --red: #f43f5e;
+      --sidebar-w: 268px;
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.32);
+      --shadow-gold: 0 8px 26px rgba(212, 175, 55, 0.16);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
+    html, body {
+      height: 100%;
+    }
+
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.08), transparent 45%), var(--bg-black);
+      background:
+        radial-gradient(ellipse 75% 50% at 85% 0%, rgba(212, 175, 55, 0.08), transparent 60%),
+        radial-gradient(ellipse 60% 45% at 10% 100%, rgba(56, 189, 248, 0.06), transparent 60%),
+        var(--bg-canvas);
       color: var(--text-white);
       min-height: 100vh;
       line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* LOCK SCREEN */
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #060a14; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(212, 175, 55, 0.45); }
+
+    /* =========================================================================
+       LOCK SCREEN
+       ========================================================================= */
     .lock-screen {
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lock-screen::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(212, 175, 55, 0.11) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: 0.35;
+      pointer-events: none;
     }
 
     .lock-card {
+      position: relative;
+      z-index: 2;
       width: 100%;
-      max-width: 430px;
-      background: linear-gradient(180deg, rgba(15, 22, 41, 0.96), rgba(8, 13, 26, 0.98));
+      max-width: 440px;
+      background: linear-gradient(165deg, rgba(16, 25, 48, 0.96), rgba(7, 11, 22, 0.98));
       border: 1px solid var(--border-gold);
-      border-radius: 20px;
-      padding: 34px 28px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      border-radius: 22px;
+      padding: 36px 30px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65), 0 0 40px rgba(212, 175, 55, 0.08);
+    }
+
+    .lock-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
     }
 
     .lock-badge {
-      width: 56px;
-      height: 56px;
+      width: 54px;
+      height: 54px;
       border-radius: 16px;
-      background: rgba(212, 175, 55, 0.14);
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(212, 175, 55, 0.05));
       border: 1px solid var(--border-gold);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 24px;
-      color: var(--gold);
-      margin-bottom: 18px;
+      font-size: 22px;
+      color: var(--gold-light);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .lock-badge img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
     }
 
     .lock-title {
       font-family: 'Cinzel', serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin-bottom: 6px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.4px;
+      line-height: 1.2;
+    }
+
+    .lock-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 2px;
     }
 
     .lock-sub {
       font-size: 13px;
       color: var(--text-muted);
       margin-bottom: 22px;
+      line-height: 1.55;
     }
 
     .field-label {
       display: block;
-      font-size: 12px;
-      font-weight: 600;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
       color: var(--gold-light);
       margin-bottom: 6px;
     }
 
+    .input-wrap {
+      position: relative;
+    }
+
+    .input-toggle-eye {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 4px 6px;
+      font-size: 13px;
+    }
+    .input-toggle-eye:hover { color: var(--gold-light); }
+
     .ctrl-input, .ctrl-select, .ctrl-textarea {
       width: 100%;
-      background: rgba(4, 7, 14, 0.85);
+      background: rgba(4, 7, 15, 0.85);
       border: 1px solid var(--border-subtle);
       color: var(--text-white);
-      border-radius: 10px;
-      padding: 11px 13px;
+      border-radius: 11px;
+      padding: 10.5px 13px;
       font-size: 13.5px;
       font-family: inherit;
       outline: none;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
     }
 
     .ctrl-input:focus, .ctrl-select:focus, .ctrl-textarea:focus {
       border-color: var(--gold);
       box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.14);
+      background: rgba(6, 11, 22, 0.98);
     }
 
+    .ctrl-select option {
+      background: #0d1527;
+      color: #f8fafc;
+    }
+
+    /* Buttons */
     .btn-gold {
-      background: linear-gradient(135deg, #d4af37, #b88b1e);
-      color: #04070e;
-      border: none;
-      border-radius: 10px;
-      padding: 11px 18px;
-      font-weight: 700;
-      font-size: 13.5px;
-      cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
+      background: linear-gradient(135deg, #f3d778 0%, #d4af37 55%, #b68d1e 100%);
+      color: #050811;
+      border: none;
+      border-radius: 11px;
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
       text-decoration: none;
-      transition: transform 0.15s ease, filter 0.15s ease;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      white-space: nowrap;
     }
 
-    .btn-gold:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(212, 175, 55, 0.34);
+      filter: brightness(1.04);
+    }
+
+    .btn-gold:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
 
     .btn-ghost {
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-white);
-      border: 1px solid var(--border-subtle);
-      border-radius: 10px;
-      padding: 9px 14px;
-      font-weight: 600;
-      font-size: 13px;
-      cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 7px;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-white);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 8.5px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
       text-decoration: none;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      transition: all 0.2s ease;
+      white-space: nowrap;
     }
 
-    .btn-ghost:hover { border-color: var(--border-gold); background: rgba(212, 175, 55, 0.09); }
+    .btn-ghost:hover {
+      border-color: var(--border-gold);
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-light);
+    }
 
     .btn-danger {
-      background: rgba(244, 63, 94, 0.12);
+      border-color: rgba(244, 63, 94, 0.32);
       color: #fda4af;
-      border: 1px solid rgba(244, 63, 94, 0.35);
     }
-    .btn-danger:hover { background: rgba(244, 63, 94, 0.22); border-color: #f43f5e; }
 
-    /* DASHBOARD SHELL */
-    .dash-wrap {
+    .btn-danger:hover {
+      background: rgba(244, 63, 94, 0.14);
+      border-color: var(--red);
+      color: #fecdd3;
+    }
+
+    /* =========================================================================
+       DASHBOARD APP SHELL (LEFT SIDEBAR + MAIN EXECUTIVE WORKSPACE)
+       ========================================================================= */
+    .crm-shell {
       display: none;
-      max-width: 1440px;
-      margin: 0 auto;
-      padding: 20px 20px 60px;
+      min-height: 100vh;
     }
 
-    .dash-topbar {
+    .crm-shell.active {
       display: flex;
-      flex-wrap: wrap;
+    }
+
+    /* Left Sidebar */
+    .crm-sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: var(--sidebar-w);
+      background: linear-gradient(180deg, #080e1d 0%, #050914 100%);
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      z-index: 1200;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow-y: auto;
+    }
+
+    .sidebar-brand {
+      padding: 20px 18px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      padding: 16px 22px;
-      background: rgba(15, 22, 41, 0.9);
-      border: 1px solid var(--border-gold);
-      border-radius: 16px;
-      margin-bottom: 20px;
+      gap: 10px;
     }
 
-    .brand-group {
+    .sidebar-brand-left {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
+      min-width: 0;
     }
 
-    .brand-icon {
-      width: 42px;
-      height: 42px;
+    .sidebar-logo {
+      width: 40px;
+      height: 40px;
       border-radius: 12px;
-      background: rgba(212, 175, 55, 0.14);
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(15, 22, 41, 0.9));
       border: 1px solid var(--border-gold);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--gold);
-      font-size: 18px;
       flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.16);
     }
 
-    .brand-group h1 {
+    .sidebar-logo img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+
+    .sidebar-brand-title {
       font-family: 'Cinzel', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin: 0;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.7px;
+      line-height: 1.15;
     }
 
-    .brand-group p {
-      font-size: 12px;
-      color: var(--text-muted);
+    .sidebar-brand-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 1.1px;
       margin-top: 2px;
+    }
+
+    .sidebar-close-mobile {
+      display: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-muted);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Live Sync Card inside Sidebar */
+    .sidebar-sync-card {
+      margin: 14px 14px 8px;
+      padding: 11px 13px;
+      border-radius: 13px;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border-subtle);
     }
 
     .sync-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       font-size: 11.5px;
       font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 999px;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      background: rgba(56, 189, 248, 0.12);
-      color: #7dd3fc;
+      color: var(--text-soft);
     }
 
-    .sync-pill.live {
-      border-color: rgba(16, 185, 129, 0.45);
-      background: rgba(16, 185, 129, 0.14);
-      color: #6ee7b7;
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 10px var(--gold);
+      animation: pulseDot 2s infinite;
     }
 
-    .sync-pill.warn {
-      border-color: rgba(245, 158, 11, 0.45);
-      background: rgba(245, 158, 11, 0.14);
-      color: #fcd34d;
+    .sync-pill.live { color: #6ee7b7; }
+    .sync-pill.live .sync-dot { background: #10b981; box-shadow: 0 0 10px #10b981; }
+    .sync-pill.warn { color: #fde68a; }
+    .sync-pill.warn .sync-dot { background: #f59e0b; box-shadow: 0 0 10px #f59e0b; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.55; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.18); }
     }
 
-    .topbar-actions {
+    .sync-meta {
+      margin-top: 5px;
+      font-size: 10.5px;
+      color: var(--text-dim);
+      font-family: 'JetBrains Mono', monospace;
       display: flex;
-      flex-wrap: wrap;
+      justify-content: space-between;
       align-items: center;
-      gap: 8px;
     }
 
-    /* KPI GRID */
+    /* Sidebar Navigation Groups */
+    .sidebar-section {
+      padding: 10px 12px 4px;
+    }
+
+    .sidebar-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--text-dim);
+      padding: 4px 10px 7px;
+    }
+
+    .nav-item-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-soft);
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s ease;
+      margin-bottom: 3px;
+      text-align: left;
+    }
+
+    .nav-item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .nav-item-left i {
+      width: 18px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      transition: color 0.18s ease;
+    }
+
+    .nav-item-btn:hover {
+      background: rgba(255, 255, 255, 0.04);
+      color: #fff;
+    }
+
+    .nav-item-btn:hover .nav-item-left i {
+      color: var(--gold-light);
+    }
+
+    .nav-item-btn.active {
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.04));
+      border-color: rgba(212, 175, 55, 0.32);
+      color: var(--gold-light);
+      box-shadow: inset 3px 0 0 var(--gold);
+    }
+
+    .nav-item-btn.active .nav-item-left i {
+      color: var(--gold-light);
+    }
+
+    .nav-count-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-soft);
+    }
+
+    .nav-item-btn.active .nav-count-badge {
+      background: rgba(212, 175, 55, 0.22);
+      color: var(--gold-light);
+    }
+
+    .stage-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .sidebar-footer {
+      margin-top: auto;
+      padding: 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 15, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 1150;
+    }
+
+    .sidebar-backdrop.open { display: block; }
+
+    /* Main Workspace Area */
+    .crm-main {
+      margin-left: var(--sidebar-w);
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sticky Executive Topbar */
+    .crm-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(6, 10, 21, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 14px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border-gold);
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-light);
+      font-size: 16px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .topbar-title-group h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar-title-group p {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .report-live-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .date-range-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(15, 22, 41, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 0 10px;
+    }
+
+    .date-range-wrap i {
+      color: var(--gold);
+      font-size: 12px;
+    }
+
+    .date-range-select {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      padding: 8px 4px 8px 0;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .date-range-select option {
+      background: #0d1527;
+      color: #fff;
+    }
+
+    /* Main Content Container */
+    .crm-content {
+      padding: 22px 26px 46px;
+      max-width: 1540px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Setup Banner */
+    .setup-banner {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(15, 22, 41, 0.95));
+      border: 1px dashed var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    /* =========================================================================
+       EXECUTIVE REPORT BANNER & KPI CARDS
+       ========================================================================= */
+    .report-header-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: linear-gradient(135deg, rgba(16, 26, 51, 0.85), rgba(9, 14, 29, 0.95));
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 16px 22px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-gold);
+    }
+
+    .report-header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .report-emblem {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.24), rgba(56, 189, 248, 0.12));
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .report-header-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .report-header-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .report-quick-stats {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .report-mini-stat {
+      text-align: right;
+    }
+
+    .report-mini-label {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .report-mini-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    /* Executive KPI Grid */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 12px;
-      margin-bottom: 18px;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
     }
 
     .kpi-card {
-      background: var(--bg-surface);
+      position: relative;
+      background: linear-gradient(160deg, rgba(16, 25, 48, 0.92), rgba(10, 16, 31, 0.96));
       border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 15px 16px;
+      border-radius: var(--radius-md);
+      padding: 16px 16px 14px;
       cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--kpi-accent, var(--gold));
+      opacity: 0.75;
     }
 
     .kpi-card:hover, .kpi-card.active {
+      border-color: var(--border-gold);
       transform: translateY(-2px);
-      border-color: var(--gold);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+    }
+
+    .kpi-card.active {
+      background: linear-gradient(160deg, rgba(212, 175, 55, 0.12), rgba(10, 16, 31, 0.98));
     }
 
     .kpi-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: var(--text-muted);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .kpi-title {
+      font-size: 11px;
       font-weight: 700;
-      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.65px;
+      color: var(--text-muted);
+    }
+
+    .kpi-icon-box {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
     }
 
     .kpi-val {
-      font-size: 1.7rem;
+      font-size: 1.75rem;
       font-weight: 800;
-      line-height: 1.1;
+      color: #fff;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.5px;
     }
 
     .kpi-sub {
       font-size: 11.5px;
       color: var(--text-muted);
+      margin-top: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .kpi-bar {
+      height: 4px;
+      border-radius: 99px;
+      background: rgba(148, 163, 184, 0.12);
+      margin-top: 10px;
+      overflow: hidden;
+    }
+
+    .kpi-bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: var(--kpi-accent, var(--gold));
+      transition: width 0.45s ease;
+    }
+
+    /* =========================================================================
+       CHARTS & INFOGRAPHIC REPORT GRIDS
+       ========================================================================= */
+    .report-grid-primary {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .report-grid-secondary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .report-card {
+      background: linear-gradient(165deg, rgba(14, 22, 42, 0.94), rgba(9, 14, 28, 0.98));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .report-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .report-card-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .report-card-title i {
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    .report-card-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .seg-toggle {
+      display: inline-flex;
+      background: rgba(4, 7, 15, 0.75);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .seg-btn.active {
+      background: rgba(212, 175, 55, 0.2);
+      color: var(--gold-light);
+    }
+
+    .chart-canvas-wrap {
+      position: relative;
+      flex: 1;
+      min-height: 255px;
+      width: 100%;
+    }
+
+    .chart-canvas-wrap.doughnut-wrap {
+      min-height: 210px;
+      max-height: 230px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .doughnut-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .doughnut-center-val {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .doughnut-center-lbl {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
       margin-top: 4px;
     }
 
-    /* FILTER TOOLBAR */
-    .toolbar-card {
+    /* Pipeline Conversion Funnel Infographic */
+    .funnel-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .funnel-row {
+      background: rgba(4, 7, 15, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      border-radius: 12px;
+      padding: 10px 13px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .funnel-row:hover {
+      border-color: var(--border-gold);
+      transform: translateX(2px);
+    }
+
+    .funnel-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 7px;
+      font-size: 12.5px;
+    }
+
+    .funnel-stage-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .funnel-stage-metrics {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+    }
+
+    .funnel-count {
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .funnel-pct {
+      color: var(--text-muted);
+      font-size: 11px;
+    }
+
+    .funnel-track {
+      height: 9px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.1);
+      overflow: hidden;
+    }
+
+    .funnel-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+      min-width: 4px;
+    }
+
+    .funnel-footer {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Service & Geo Infographic Ranked Bars */
+    .rank-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      flex: 1;
+    }
+
+    .rank-item {
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .rank-item:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .rank-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      margin-bottom: 5px;
+    }
+
+    .rank-name {
+      color: #e2e8f0;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 72%;
+    }
+
+    .rank-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+
+    .rank-bar {
+      height: 7px;
+      border-radius: 99px;
+      background: rgba(148, 163, 184, 0.11);
+      overflow: hidden;
+    }
+
+    .rank-bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #d4af37, #f5d87e);
+      transition: width 0.5s ease;
+    }
+
+    /* Status Legend Grid */
+    .custom-legend {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px 10px;
+      margin-top: 14px;
+    }
+
+    .legend-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 5px 9px;
+      border-radius: 8px;
+      background: rgba(4, 7, 15, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .legend-pill:hover { border-color: var(--border-gold); }
+
+    .legend-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-soft);
+      font-weight: 600;
+    }
+
+    .legend-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: #fff;
+      font-size: 11px;
+    }
+
+    /* Regional Infographic Split Cards */
+    .geo-split-bar {
+      display: flex;
+      height: 12px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(148, 163, 184, 0.12);
+      margin-bottom: 14px;
+      gap: 2px;
+    }
+
+    .geo-split-seg {
+      height: 100%;
+      transition: width 0.5s ease;
+    }
+
+    .geo-cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .geo-mini-card {
+      background: rgba(4, 7, 15, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 11px;
+      padding: 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .geo-mini-card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-1px);
+    }
+
+    .geo-mini-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .geo-mini-lbl {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       LOCATION CHIPS, FILTERS & LEADS DATA TABLE
+       ========================================================================= */
+    .loc-summary-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
-      background: var(--bg-surface);
+      gap: 7px;
+      background: rgba(13, 21, 39, 0.8);
       border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 14px 16px;
-      margin-bottom: 18px;
+      border-radius: var(--radius-md);
+      padding: 11px 14px;
+      margin-bottom: 14px;
+    }
+
+    .loc-summary-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-right: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .loc-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(4, 7, 15, 0.78);
+      border: 1px solid var(--border-subtle);
+      color: #cbd5e1;
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .loc-chip:hover, .loc-chip.active {
+      border-color: var(--gold);
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.14);
+    }
+
+    .loc-chip.blr { border-color: rgba(16, 185, 129, 0.35); color: #6ee7b7; }
+    .loc-chip.blr.active { background: rgba(16, 185, 129, 0.2); border-color: #10b981; color: #fff; }
+    .loc-chip.odisha { border-color: rgba(56, 189, 248, 0.35); color: #7dd3fc; }
+    .loc-chip.odisha.active { background: rgba(56, 189, 248, 0.2); border-color: #38bdf8; color: #fff; }
+
+    .loc-chip-count {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .toolbar-card {
+      background: rgba(13, 21, 39, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
     }
 
     .search-box {
@@ -362,197 +1329,117 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
     .filter-select {
       width: auto;
-      min-width: 170px;
+      min-width: 165px;
     }
 
-    /* CLOUD NOTICE BANNER */
-    .setup-banner {
-      display: none;
+    /* Table Card */
+    .table-card {
+      background: linear-gradient(180deg, rgba(14, 22, 42, 0.95), rgba(9, 14, 28, 0.98));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .table-card-header {
+      padding: 15px 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
-      background: linear-gradient(90deg, rgba(212, 175, 55, 0.12), rgba(56, 189, 248, 0.08));
-      border: 1px solid var(--border-gold);
-      border-radius: 14px;
-      padding: 13px 18px;
-      margin-bottom: 18px;
-      font-size: 13px;
+      gap: 10px;
     }
 
-    /* TABLE CARD */
-    .table-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px;
-      overflow: hidden;
+    .table-card-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .table-responsive {
+      width: 100%;
       overflow-x: auto;
     }
 
     table.leads-table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 960px;
+      min-width: 1020px;
     }
 
     table.leads-table thead th {
       text-align: left;
-      font-size: 11px;
+      font-size: 10.5px;
       text-transform: uppercase;
-      letter-spacing: 0.7px;
+      letter-spacing: 0.75px;
       color: var(--gold-light);
-      background: rgba(4, 7, 14, 0.75);
-      padding: 13px 14px;
+      background: rgba(5, 9, 20, 0.85);
+      padding: 13px 15px;
       border-bottom: 1px solid var(--border-subtle);
       white-space: nowrap;
+      font-weight: 700;
     }
 
     table.leads-table tbody td {
-      padding: 14px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+      padding: 13px 15px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.08);
       vertical-align: top;
       font-size: 13px;
     }
 
+    table.leads-table tbody tr {
+      transition: background 0.15s ease;
+    }
+
     table.leads-table tbody tr:hover {
-      background: rgba(255, 255, 255, 0.025);
+      background: rgba(212, 175, 55, 0.045);
     }
 
     .ref-code {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--gold-light);
-      font-weight: 600;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      padding: 2px 7px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 5px;
     }
 
     .lead-date {
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--text-muted);
-      margin-top: 3px;
     }
 
     .client-name {
       font-weight: 700;
-      font-size: 14px;
       color: #fff;
+      font-size: 13.5px;
       margin-bottom: 3px;
     }
 
     .client-contact {
       display: flex;
       flex-direction: column;
-      gap: 2px;
-      font-size: 12.5px;
+      gap: 3px;
+      font-size: 12px;
+      color: #cbd5e1;
     }
 
     .client-contact a {
       color: #cbd5e1;
       text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
+
     .client-contact a:hover { color: var(--gold-light); }
-
-    .service-tag {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 4px 9px;
-      border-radius: 7px;
-      background: rgba(212, 175, 55, 0.12);
-      border: 1px solid rgba(212, 175, 55, 0.28);
-      color: var(--gold-light);
-      margin-bottom: 5px;
-    }
-
-    .req-snippet {
-      font-size: 12.5px;
-      color: #cbd5e1;
-      max-width: 280px;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .notes-preview {
-      font-size: 11.5px;
-      color: #93c5fd;
-      margin-top: 5px;
-      max-width: 240px;
-    }
-
-    /* LOCATION / AREA BADGES & SUMMARY STRIP */
-    .loc-summary-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 14px;
-      padding: 11px 14px;
-      background: rgba(15, 22, 41, 0.78);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-    }
-
-    .loc-summary-label {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.7px;
-      color: var(--text-muted);
-      font-weight: 700;
-      margin-right: 4px;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .loc-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 999px;
-      border: 1px solid var(--border-subtle);
-      background: rgba(255, 255, 255, 0.03);
-      color: #cbd5e1;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .loc-chip:hover {
-      border-color: var(--gold);
-      color: #fff;
-    }
-
-    .loc-chip.active {
-      background: rgba(212, 175, 55, 0.18);
-      border-color: var(--gold);
-      color: var(--gold-light);
-    }
-
-    .loc-chip.blr.active, .loc-chip.blr:hover {
-      background: rgba(16, 185, 129, 0.16);
-      border-color: rgba(16, 185, 129, 0.55);
-      color: #6ee7b7;
-    }
-
-    .loc-chip.odisha.active, .loc-chip.odisha:hover {
-      background: rgba(245, 158, 11, 0.16);
-      border-color: rgba(245, 158, 11, 0.55);
-      color: #fcd34d;
-    }
-
-    .loc-chip-count {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-    }
 
     .loc-region-pill {
       display: inline-flex;
@@ -560,40 +1447,40 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       gap: 5px;
       font-size: 10.5px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.45px;
-      padding: 3px 8px;
+      padding: 2px 8px;
       border-radius: 999px;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
     }
 
     .loc-region-Bangalore {
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(16, 185, 129, 0.42);
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
       color: #6ee7b7;
     }
 
     .loc-region-Odisha {
-      background: rgba(245, 158, 11, 0.16);
-      border: 1px solid rgba(245, 158, 11, 0.42);
-      color: #fcd34d;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
     }
 
     .loc-region-Other {
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.36);
-      color: #7dd3fc;
+      background: rgba(148, 163, 184, 0.14);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: #cbd5e1;
     }
 
     .loc-area-name {
       font-weight: 700;
-      font-size: 13px;
       color: #f8fafc;
+      font-size: 12.5px;
       line-height: 1.3;
     }
 
     .loc-area-sub {
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -602,50 +1489,69 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      font-family: 'JetBrains Mono', monospace;
       font-size: 10.5px;
       color: #93c5fd;
       text-decoration: none;
       margin-top: 4px;
-      max-width: 210px;
+      max-width: 195px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .loc-source-link:hover { text-decoration: underline; color: var(--gold-light); }
+
+    .service-tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #bae6fd;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .req-snippet {
+      font-size: 12px;
+      color: var(--text-muted);
+      max-width: 245px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .status-select {
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 999px;
+      padding: 6px 12px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      outline: none;
+      font-family: inherit;
+    }
+
+    .status-New { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.4); }
+    .status-Contacted { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border-color: rgba(245, 158, 11, 0.4); }
+    .status-Proposal-Sent { background: rgba(167, 139, 250, 0.16); color: #ddd6fe; border-color: rgba(167, 139, 250, 0.4); }
+    .status-Negotiation { background: rgba(129, 140, 248, 0.16); color: #c7d2fe; border-color: rgba(129, 140, 248, 0.4); }
+    .status-Won { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.45); }
+    .status-Lost { background: rgba(244, 63, 94, 0.16); color: #fda4af; border-color: rgba(244, 63, 94, 0.4); }
+
+    .notes-preview {
+      font-size: 12px;
+      color: #e2e8f0;
+      max-width: 195px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
-    .loc-source-link:hover {
-      color: var(--gold-light);
-      text-decoration: underline;
-    }
-
-    /* INLINE STATUS UPGRADE SELECT */
-    .status-select {
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 6px 10px;
-      border-radius: 8px;
-      border: 1px solid transparent;
-      cursor: pointer;
-      outline: none;
-      min-width: 138px;
-    }
-
-    .status-New { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.45); }
-    .status-Contacted { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border-color: rgba(245, 158, 11, 0.45); }
-    .status-Proposal-Sent { background: rgba(167, 139, 250, 0.18); color: #c4b5fd; border-color: rgba(167, 139, 250, 0.45); }
-    .status-Negotiation { background: rgba(129, 140, 248, 0.18); color: #a5b4fc; border-color: rgba(129, 140, 248, 0.45); }
-    .status-Won { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.5); }
-    .status-Lost { background: rgba(244, 63, 94, 0.16); color: #fda4af; border-color: rgba(244, 63, 94, 0.45); }
-
-    .status-select option {
-      background: #0f1629;
-      color: #f8fafc;
-    }
-
     .action-btns {
       display: flex;
-      align-items: center;
       gap: 6px;
       flex-wrap: nowrap;
     }
@@ -653,22 +1559,24 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     .icon-btn {
       width: 32px;
       height: 32px;
-      border-radius: 8px;
+      border-radius: 9px;
       border: 1px solid var(--border-subtle);
       background: rgba(255, 255, 255, 0.04);
-      color: #e2e8f0;
+      color: var(--text-white);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
       text-decoration: none;
       font-size: 13px;
-      transition: all 0.15s ease;
+      transition: all 0.18s ease;
     }
-    .icon-btn:hover { border-color: var(--gold); color: var(--gold-light); }
-    .icon-btn.wa { border-color: rgba(37, 211, 102, 0.35); color: #25d366; background: rgba(37, 211, 102, 0.1); }
-    .icon-btn.wa:hover { background: rgba(37, 211, 102, 0.22); }
-    .icon-btn.del:hover { border-color: #f43f5e; color: #fda4af; background: rgba(244, 63, 94, 0.14); }
+
+    .icon-btn:hover { border-color: var(--gold); color: var(--gold-light); background: rgba(212, 175, 55, 0.12); }
+    .icon-btn.wa { border-color: rgba(37, 211, 102, 0.35); color: #25d366; }
+    .icon-btn.wa:hover { background: rgba(37, 211, 102, 0.16); border-color: #25d366; }
+    .icon-btn.del { border-color: rgba(244, 63, 94, 0.3); color: #fda4af; }
+    .icon-btn.del:hover { background: rgba(244, 63, 94, 0.16); border-color: var(--red); }
 
     .empty-state {
       text-align: center;
@@ -677,22 +1585,57 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     .empty-state i {
-      font-size: 38px;
-      color: var(--gold);
-      opacity: 0.65;
+      font-size: 40px;
+      color: rgba(212, 175, 55, 0.45);
       margin-bottom: 12px;
     }
 
-    /* MODALS */
+    /* Monthly Executive Summary Table (Reports View) */
+    .report-table-wrap {
+      overflow-x: auto;
+    }
+
+    table.report-summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+    }
+
+    table.report-summary-table th {
+      text-align: left;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--gold-light);
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(4, 7, 15, 0.6);
+    }
+
+    table.report-summary-table td {
+      padding: 10px 12px;
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+      color: var(--text-soft);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* View Visibility Control */
+    .view-section { display: block; }
+    .view-section.hidden-view { display: none !important; }
+
+    /* =========================================================================
+       MODALS & TOAST
+       ========================================================================= */
     .modal-backdrop-wo {
       position: fixed;
       inset: 0;
-      background: rgba(2, 6, 15, 0.78);
-      backdrop-filter: blur(4px);
+      background: rgba(2, 5, 14, 0.78);
+      backdrop-filter: blur(6px);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: 18px;
       z-index: 9999;
     }
 
@@ -703,18 +1646,17 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       max-width: 580px;
       max-height: 92vh;
       overflow-y: auto;
-      background: #0d1426;
+      background: linear-gradient(180deg, #0f172a, #080d1a);
       border: 1px solid var(--border-gold);
       border-radius: 18px;
       padding: 24px;
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7);
     }
 
     .modal-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
       margin-bottom: 16px;
       padding-bottom: 12px;
       border-bottom: 1px solid var(--border-subtle);
@@ -723,34 +1665,33 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     .modal-head h3 {
       font-family: 'Cinzel', serif;
       font-size: 1.08rem;
-      margin: 0;
+      color: var(--gold-light);
     }
 
     .form-grid-2 {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
 
     .code-pre {
-      background: #04070e;
+      background: #03060d;
       border: 1px solid var(--border-subtle);
       border-radius: 10px;
       padding: 12px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      color: #cbd5e1;
-      max-height: 210px;
-      overflow: auto;
+      font-size: 11px;
+      color: #a5f3fc;
+      overflow-x: auto;
+      max-height: 220px;
       white-space: pre;
-      margin: 8px 0 12px;
+      margin-top: 8px;
     }
 
-    /* TOAST */
     .wo-toast {
       position: fixed;
-      right: 20px;
-      bottom: 20px;
+      right: 22px;
+      bottom: 22px;
       background: #0f172a;
       border: 1px solid var(--gold);
       color: #fff;
@@ -758,7 +1699,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       border-radius: 12px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
       display: none;
       align-items: center;
       gap: 9px;
@@ -767,14 +1708,75 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
     .wo-toast.show { display: flex; }
 
-    @media (max-width: 1100px) {
-      .kpi-grid { grid-template-columns: repeat(3, 1fr); }
+    /* =========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================= */
+    @media (max-width: 1320px) {
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .report-grid-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
-    @media (max-width: 640px) {
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 1040px) {
+      .crm-sidebar {
+        transform: translateX(-100%);
+      }
+      .crm-sidebar.mobile-open {
+        transform: translateX(0);
+      }
+      .sidebar-close-mobile {
+        display: inline-flex;
+      }
+      .crm-main {
+        margin-left: 0;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .report-grid-primary {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .crm-topbar { padding: 12px 16px; }
+      .crm-content { padding: 16px 14px 36px; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .report-grid-secondary { grid-template-columns: 1fr; }
       .form-grid-2 { grid-template-columns: 1fr; }
-      .dash-topbar { padding: 14px; }
+      .report-quick-stats { width: 100%; justify-content: space-between; }
+      .report-mini-stat { text-align: left; }
+    }
+
+    /* =========================================================================
+       EXECUTIVE PRINT / PDF REPORT MODE
+       ========================================================================= */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .crm-sidebar, .sidebar-backdrop, .crm-topbar, .toolbar-card, .setup-banner, .action-btns, .loc-summary-bar, .modal-backdrop-wo, .wo-toast, .seg-toggle {
+        display: none !important;
+      }
+      .crm-main { margin-left: 0 !important; }
+      .crm-content { padding: 0 !important; max-width: 100% !important; }
+      .view-section.hidden-view { display: block !important; }
+      .report-header-strip, .kpi-card, .report-card, .table-card, .funnel-row, .geo-mini-card, .legend-pill {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .kpi-val, .report-header-title, .report-card-title, .client-name, .funnel-stage-name, .funnel-count, .rank-name, .table-card-title {
+        color: #0f172a !important;
+      }
+      .report-mini-val, .rank-val, .ref-code {
+        color: #92400e !important;
+      }
+      table.leads-table { min-width: 0 !important; }
+      table.leads-table thead th { background: #f1f5f9 !important; color: #0f172a !important; }
+      table.leads-table tbody td { color: #1e293b !important; border-bottom-color: #e2e8f0 !important; }
     }
   </style>
 </head>
@@ -783,9 +1785,16 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
   <!-- PASSCODE LOCK SCREEN -->
   <div id="lockScreen" class="lock-screen">
     <div class="lock-card">
-      <div class="lock-badge"><i class="fa-solid fa-shield-halved"></i></div>
-      <h1 class="lock-title">Web Optimizer Lead CRM</h1>
-      <p class="lock-sub">Private executive dashboard to view incoming enquiries, track follow-ups, and upgrade lead statuses.</p>
+      <div class="lock-brand-row">
+        <div class="lock-badge">
+          <img src="<?php echo htmlspecialchars($home_url); ?>assets/images/weboptimizer-icon.webp" alt="Web Optimizer" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-shield-halved\'></i>';">
+        </div>
+        <div>
+          <h2 class="lock-title">Web Optimizer CRM</h2>
+          <div class="lock-kicker">Executive Lead Intelligence</div>
+        </div>
+      </div>
+      <p class="lock-sub">Sign in to access real-time lead analytics, visual pipeline reports, geographic insights, and client follow-up management.</p>
 
       <div id="lockError" style="display:none; background:rgba(244,63,94,0.14); border:1px solid #f43f5e; color:#fda4af; border-radius:10px; padding:10px 12px; font-size:12.5px; margin-bottom:14px;"></div>
       <div id="lockSuccess" style="display:none; background:rgba(16,185,129,0.14); border:1px solid #10b981; color:#6ee7b7; border-radius:10px; padding:10px 12px; font-size:12.5px; margin-bottom:14px;"></div>
@@ -794,16 +1803,19 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       <form id="unlockForm" onsubmit="unlockDashboard(event)">
         <div style="margin-bottom: 14px;">
           <label for="dashPinInput" class="field-label">Admin Password *</label>
-          <input type="password" id="dashPinInput" class="ctrl-input" placeholder="Enter your dashboard password" required autocomplete="current-password">
+          <div class="input-wrap">
+            <input type="password" id="dashPinInput" class="ctrl-input" style="padding-right:38px;" placeholder="Enter your admin password" required autocomplete="current-password">
+            <button type="button" class="input-toggle-eye" aria-label="Show password" onclick="togglePassVis('dashPinInput', this)"><i class="fa-regular fa-eye"></i></button>
+          </div>
         </div>
         <div style="margin-bottom: 18px;">
           <label for="lockServerApiInput" class="field-label">PHP + MySQL Server URL</label>
           <input type="url" id="lockServerApiInput" class="ctrl-input" placeholder="https://api.weboptimizer.in">
         </div>
-        <button type="submit" id="unlockBtn" class="btn-gold" style="width:100%;">
-          <i class="fa-solid fa-unlock-keyhole"></i> Sign In to Dashboard
+        <button type="submit" id="unlockBtn" class="btn-gold" style="width:100%; padding:12px 18px;">
+          <i class="fa-solid fa-unlock-keyhole"></i> Sign In to Executive CRM
         </button>
-        <div style="text-align:center; margin-top:12px;">
+        <div style="text-align:center; margin-top:14px;">
           <button type="button" onclick="showForgotPinPanel()" style="background:none; border:none; color:var(--gold-light); font-size:12.5px; font-weight:600; cursor:pointer; text-decoration:underline;">
             <i class="fa-solid fa-key"></i> Forgot Password? Reset via Email OTP
           </button>
@@ -854,155 +1866,471 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         </div>
       </div>
 
-      <div style="margin-top: 16px; display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--text-muted);">
+      <div style="margin-top: 20px; padding-top:14px; border-top:1px solid var(--border-subtle); display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--text-muted);">
         <a href="<?php echo htmlspecialchars($home_url); ?>" style="color:var(--gold-light); text-decoration:none;"><i class="fa-solid fa-arrow-left"></i> Back to Website</a>
-        <span>Private &bull; NoIndex</span>
+        <span>Private &bull; Encrypted</span>
       </div>
     </div>
   </div>
 
-  <!-- MAIN DASHBOARD -->
-  <div id="dashboardApp" class="dash-wrap">
-    <!-- Top Header -->
-    <header class="dash-topbar">
-      <div class="brand-group">
-        <div class="brand-icon"><i class="fa-solid fa-chart-line"></i></div>
-        <div>
-          <h1>Web Optimizer &mdash; Lead Management Dashboard</h1>
-          <p>Track all incoming website enquiries, contact clients on WhatsApp, and upgrade lead statuses.</p>
+  <!-- MAIN EXECUTIVE DASHBOARD SHELL -->
+  <div id="dashboardApp" class="crm-shell">
+
+    <!-- Mobile Sidebar Overlay -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop" onclick="toggleSidebar(false)"></div>
+
+    <!-- LEFT DASHBOARD SIDEBAR -->
+    <aside id="crmSidebar" class="crm-sidebar" aria-label="CRM Dashboard Navigation">
+      <div class="sidebar-brand">
+        <div class="sidebar-brand-left">
+          <div class="sidebar-logo">
+            <img src="<?php echo htmlspecialchars($home_url); ?>assets/images/weboptimizer-icon.webp" alt="Web Optimizer" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-chart-line\' style=\'color:#f5d87e;\'></i>';">
+          </div>
+          <div>
+            <div class="sidebar-brand-title">WEB OPTIMIZER</div>
+            <div class="sidebar-brand-sub">Executive CRM &amp; BI</div>
+          </div>
         </div>
-        <span id="syncModeBadge" class="sync-pill"><i class="fa-solid fa-database"></i> Connecting...</span>
+        <button type="button" class="sidebar-close-mobile" onclick="toggleSidebar(false)" aria-label="Close sidebar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
       </div>
-      <div class="topbar-actions">
-        <button type="button" class="btn-gold" onclick="openAddLeadModal()">
-          <i class="fa-solid fa-plus"></i> Add Lead
+
+      <!-- Live DB Connection Status Card -->
+      <div class="sidebar-sync-card">
+        <div id="syncModeBadge" class="sync-pill"><span class="sync-dot"></span><span>Connecting...</span></div>
+        <div class="sync-meta">
+          <span id="lastSyncedTime">Waiting sync</span>
+          <button type="button" onclick="loadLeads(true)" style="background:none; border:none; color:var(--gold-light); cursor:pointer; font-size:11px;" title="Sync now">
+            <i class="fa-solid fa-rotate"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Workspace Views -->
+      <div class="sidebar-section">
+        <div class="sidebar-label">Executive Workspace</div>
+        <button type="button" class="nav-item-btn active" data-view-nav="overview" onclick="switchView('overview')">
+          <span class="nav-item-left"><i class="fa-solid fa-gauge-high"></i><span>Executive Overview</span></span>
+          <span class="nav-count-badge" id="navTotalBadge">0</span>
         </button>
-        <button type="button" class="btn-ghost" onclick="loadLeads(true)">
-          <i class="fa-solid fa-rotate"></i> Refresh
+        <button type="button" class="nav-item-btn" data-view-nav="leads" onclick="switchView('leads')">
+          <span class="nav-item-left"><i class="fa-solid fa-table-list"></i><span>Leads Pipeline</span></span>
+          <span class="nav-count-badge" id="navActiveBadge">0</span>
         </button>
-        <button type="button" class="btn-ghost" onclick="exportLeadsCsv()">
-          <i class="fa-solid fa-file-csv"></i> Export CSV
+        <button type="button" class="nav-item-btn" data-view-nav="reports" onclick="switchView('reports')">
+          <span class="nav-item-left"><i class="fa-solid fa-chart-pie"></i><span>Analytics &amp; Reports</span></span>
+          <span class="nav-count-badge" id="navConvBadge">0%</span>
         </button>
-        <button type="button" class="btn-ghost" onclick="openChangePinModal()">
-          <i class="fa-solid fa-key"></i> Change Password
+        <button type="button" class="nav-item-btn" data-view-nav="geo" onclick="switchView('geo')">
+          <span class="nav-item-left"><i class="fa-solid fa-map-location-dot"></i><span>Geo Intelligence</span></span>
+          <span class="nav-count-badge" id="navGeoBadge">2</span>
         </button>
-        <button type="button" class="btn-ghost" onclick="openSetupModal()">
-          <i class="fa-solid fa-database"></i> Server DB Setup
+      </div>
+
+      <!-- Pipeline Stage Quick Filters -->
+      <div class="sidebar-section">
+        <div class="sidebar-label">Pipeline Stages</div>
+        <button type="button" class="nav-item-btn" data-stage-nav="ALL" onclick="jumpToStage('ALL')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--gold);"></span><span>All Enquiries</span></span>
+          <span class="nav-count-badge" id="sbCountAll">0</span>
         </button>
-        <a href="<?php echo htmlspecialchars($home_url); ?>" class="btn-ghost">
-          <i class="fa-solid fa-globe"></i> Website
+        <button type="button" class="nav-item-btn" data-stage-nav="New" onclick="jumpToStage('New')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--blue);"></span><span>New Leads</span></span>
+          <span class="nav-count-badge" id="sbCountNew">0</span>
+        </button>
+        <button type="button" class="nav-item-btn" data-stage-nav="Contacted" onclick="jumpToStage('Contacted')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--amber);"></span><span>Contacted</span></span>
+          <span class="nav-count-badge" id="sbCountContacted">0</span>
+        </button>
+        <button type="button" class="nav-item-btn" data-stage-nav="Proposal Sent" onclick="jumpToStage('Proposal Sent')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--purple);"></span><span>Proposal Sent</span></span>
+          <span class="nav-count-badge" id="sbCountProposal">0</span>
+        </button>
+        <button type="button" class="nav-item-btn" data-stage-nav="Negotiation" onclick="jumpToStage('Negotiation')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--indigo);"></span><span>Negotiation</span></span>
+          <span class="nav-count-badge" id="sbCountNegotiation">0</span>
+        </button>
+        <button type="button" class="nav-item-btn" data-stage-nav="Won" onclick="jumpToStage('Won')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--green);"></span><span>Won Deals</span></span>
+          <span class="nav-count-badge" id="sbCountWon">0</span>
+        </button>
+        <button type="button" class="nav-item-btn" data-stage-nav="Lost" onclick="jumpToStage('Lost')">
+          <span class="nav-item-left"><span class="stage-dot" style="background:var(--red);"></span><span>Lost / Archived</span></span>
+          <span class="nav-count-badge" id="sbCountLost">0</span>
+        </button>
+      </div>
+
+      <!-- Reports & System Controls -->
+      <div class="sidebar-section">
+        <div class="sidebar-label">Actions &amp; Settings</div>
+        <button type="button" class="nav-item-btn" onclick="printExecutiveReport()">
+          <span class="nav-item-left"><i class="fa-solid fa-print"></i><span>Print / PDF Report</span></span>
+        </button>
+        <button type="button" class="nav-item-btn" onclick="exportLeadsCsv()">
+          <span class="nav-item-left"><i class="fa-solid fa-file-csv"></i><span>Export CSV Data</span></span>
+        </button>
+        <button type="button" class="nav-item-btn" onclick="openSetupModal()">
+          <span class="nav-item-left"><i class="fa-solid fa-database"></i><span>Server DB Setup</span></span>
+        </button>
+        <button type="button" class="nav-item-btn" onclick="openChangePinModal()">
+          <span class="nav-item-left"><i class="fa-solid fa-key"></i><span>Change Password</span></span>
+        </button>
+        <a href="<?php echo htmlspecialchars($home_url); ?>" class="nav-item-btn">
+          <span class="nav-item-left"><i class="fa-solid fa-arrow-up-right-from-square"></i><span>Visit Live Website</span></span>
         </a>
-        <button type="button" class="btn-ghost btn-danger" onclick="lockDashboard()">
-          <i class="fa-solid fa-right-from-bracket"></i> Log Out
+      </div>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn-gold" style="width:100%;" onclick="openAddLeadModal()">
+          <i class="fa-solid fa-plus"></i> Add New Lead
+        </button>
+        <button type="button" class="btn-ghost btn-danger" style="width:100%;" onclick="lockDashboard()">
+          <i class="fa-solid fa-right-from-bracket"></i> Lock &amp; Log Out
         </button>
       </div>
-    </header>
+    </aside>
 
-    <!-- Server Database Setup Helper Banner (Shown when running on static GitHub Pages without Server/Cloud connected) -->
-    <div id="cloudSetupBanner" class="setup-banner">
-      <div>
-        <strong style="color:var(--gold-light);"><i class="fa-solid fa-database"></i> Running in Local Browser Mode:</strong>
-        <span style="color:#e2e8f0;">Static GitHub Pages does not run PHP/MySQL. Connect your <strong>PHP + MySQL Server URL</strong> (cPanel / Hostinger / VPS / XAMPP) or Google Sheets Sync so all customers' leads appear live here.</span>
-      </div>
-      <button type="button" class="btn-gold" style="padding:8px 14px; font-size:12.5px;" onclick="openSetupModal()">
-        <i class="fa-solid fa-plug"></i> Connect Server Database
-      </button>
+    <!-- RIGHT WORKSPACE AREA -->
+    <div class="crm-main">
+      <!-- Top Command Header -->
+      <header class="crm-topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" onclick="toggleSidebar(true)" aria-label="Open navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="topbar-title-group">
+            <h1>
+              <span id="viewHeadingText">Executive Overview &amp; Report</span>
+              <span class="report-live-chip" id="reportPeriodChip">ALL TIME</span>
+            </h1>
+            <p id="viewSubtitleText">Real-time lead conversion analytics, sales pipeline funnel, and geographic intelligence.</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="date-range-wrap" title="Filter report period">
+            <i class="fa-regular fa-calendar"></i>
+            <select id="dateRangeFilter" class="date-range-select" onchange="refreshUI()">
+              <option value="ALL">All Time Report</option>
+              <option value="TODAY">Today</option>
+              <option value="7D">Last 7 Days</option>
+              <option value="30D">Last 30 Days</option>
+              <option value="MONTH">This Month</option>
+              <option value="90D">Last 90 Days</option>
+            </select>
+          </div>
+          <button type="button" class="btn-ghost" onclick="loadLeads(true)" title="Sync live leads">
+            <i class="fa-solid fa-rotate"></i> Sync
+          </button>
+          <button type="button" class="btn-ghost" onclick="printExecutiveReport()" title="Print or Save PDF Report">
+            <i class="fa-solid fa-file-pdf"></i> PDF Report
+          </button>
+          <button type="button" class="btn-gold" onclick="openAddLeadModal()">
+            <i class="fa-solid fa-plus"></i> Add Lead
+          </button>
+        </div>
+      </header>
+
+      <main class="crm-content">
+        <!-- Server Database Setup Helper Banner -->
+        <div id="cloudSetupBanner" class="setup-banner">
+          <div>
+            <strong style="color:var(--gold-light);"><i class="fa-solid fa-database"></i> Running in Local Browser Mode:</strong>
+            <span style="color:#e2e8f0;">Connect your <strong>PHP + MySQL Server URL</strong> (or Google Sheets Sync) so all incoming website enquiries appear live in this report.</span>
+          </div>
+          <button type="button" class="btn-gold" style="padding:8px 14px; font-size:12.5px;" onclick="openSetupModal()">
+            <i class="fa-solid fa-plug"></i> Connect Database
+          </button>
+        </div>
+
+        <!-- EXECUTIVE REPORT SUMMARY STRIP -->
+        <section id="secReportBanner" class="view-section report-header-strip" aria-label="Executive Report Summary">
+          <div class="report-header-left">
+            <div class="report-emblem"><i class="fa-solid fa-file-chart-column"></i></div>
+            <div>
+              <div class="report-header-title">Web Optimizer — Executive Lead Performance Report</div>
+              <div class="report-header-meta" id="reportGeneratedMeta">Generated dynamically from live CRM records &bull; Bhubaneswar HQ &amp; Bangalore Office</div>
+            </div>
+          </div>
+          <div class="report-quick-stats">
+            <div class="report-mini-stat">
+              <div class="report-mini-label">Won Revenue</div>
+              <div class="report-mini-val" id="repWonRevenue" style="color:var(--emerald-light);">₹0</div>
+            </div>
+            <div class="report-mini-stat">
+              <div class="report-mini-label">Active Pipeline Value</div>
+              <div class="report-mini-val" id="repPipelineValue">₹0</div>
+            </div>
+            <div class="report-mini-stat">
+              <div class="report-mini-label">Win Rate</div>
+              <div class="report-mini-val" id="repWinRate" style="color:var(--blue);">0%</div>
+            </div>
+            <div class="report-mini-stat">
+              <div class="report-mini-label">Avg Deal Size</div>
+              <div class="report-mini-val" id="repAvgDeal">₹0</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EXECUTIVE KPI CARDS -->
+        <section id="secKpis" class="view-section kpi-grid" aria-label="Lead Pipeline Summary">
+          <div class="kpi-card active" style="--kpi-accent: var(--gold);" data-kpi-status="ALL" onclick="filterByKpi('ALL')">
+            <div class="kpi-top">
+              <span class="kpi-title">Total Leads</span>
+              <span class="kpi-icon-box" style="color:var(--gold);"><i class="fa-solid fa-users"></i></span>
+            </div>
+            <div class="kpi-val" id="kpiTotal">0</div>
+            <div class="kpi-sub"><span id="kpiTotalSub">0 today</span><span id="kpiTotalPct">100%</span></div>
+            <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarTotal" style="width:100%;"></div></div>
+          </div>
+
+          <div class="kpi-card" style="--kpi-accent: var(--blue);" data-kpi-status="New" onclick="filterByKpi('New')">
+            <div class="kpi-top">
+              <span class="kpi-title">New Leads</span>
+              <span class="kpi-icon-box" style="color:var(--blue);"><i class="fa-solid fa-bolt"></i></span>
+            </div>
+            <div class="kpi-val" id="kpiNew" style="color:var(--blue);">0</div>
+            <div class="kpi-sub"><span>Action required</span><span id="kpiNewPct">0%</span></div>
+            <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarNew" style="width:0%;"></div></div>
+          </div>
+
+          <div class="kpi-card" style="--kpi-accent: var(--amber);" data-kpi-status="Contacted" onclick="filterByKpi('Contacted')">
+            <div class="kpi-top">
+              <span class="kpi-title">Contacted</span>
+              <span class="kpi-icon-box" style="color:var(--amber);"><i class="fa-solid fa-phone-volume"></i></span>
+            </div>
+            <div class="kpi-val" id="kpiContacted" style="color:var(--amber);">0</div>
+            <div class="kpi-sub"><span>In discovery</span><span id="kpiContactedPct">0%</span></div>
+            <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarContacted" style="width:0%;"></div></div>
+          </div>
+
+          <div class="kpi-card" style="--kpi-accent: var(--purple);" data-kpi-status="Proposal Sent" onclick="filterByKpi('Proposal Sent')">
+            <div class="kpi-top">
+              <span class="kpi-title">Proposals</span>
+              <span class="kpi-icon-box" style="color:var(--purple);"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+            </div>
+            <div class="kpi-val" id="kpiProposal" style="color:var(--purple);">0</div>
+            <div class="kpi-sub"><span>Quotes shared</span><span id="kpiProposalPct">0%</span></div>
+            <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarProposal" style="width:0%;"></div></div>
+          </div>
+
+          <div class="kpi-card" style="--kpi-accent: var(--indigo);" data-kpi-status="Negotiation" onclick="filterByKpi('Negotiation')">
+            <div class="kpi-top">
+              <span class="kpi-title">Negotiation</span>
+              <span class="kpi-icon-box" style="color:var(--indigo);"><i class="fa-solid fa-handshake"></i></span>
+            </div>
+            <div class="kpi-val" id="kpiNegotiation" style="color:var(--indigo);">0</div>
+            <div class="kpi-sub"><span>Closing stage</span><span id="kpiNegotiationPct">0%</span></div>
+            <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarNegotiation" style="width:0%;"></div></div>
+          </div>
+
+          <div class="kpi-card" style="--kpi-accent: var(--green);" data-kpi-status="Won" onclick="filterByKpi('Won')">
+            <div class="kpi-top">
+              <span class="kpi-title">Won Deals</span>
+              <span class="kpi-icon-box" style="color:var(--green);"><i class="fa-solid fa-trophy"></i></span>
+            </div>
+            <div class="kpi-val" id="kpiWon" style="color:var(--green);">0</div>
+            <div class="kpi-sub"><span id="kpiWonSub">0% conv</span><span id="kpiWonPct">0%</span></div>
+            <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarWon" style="width:0%;"></div></div>
+          </div>
+        </section>
+
+        <!-- PRIMARY ANALYTICS ROW: LEAD ACQUISITION TREND + PIPELINE FUNNEL INFOGRAPHIC -->
+        <section id="secChartsPrimary" class="view-section report-grid-primary" aria-label="Trend Chart and Conversion Funnel">
+          <!-- Lead Acquisition & Won Trend Chart -->
+          <div class="report-card">
+            <div class="report-card-head">
+              <div>
+                <div class="report-card-title"><i class="fa-solid fa-chart-area"></i> Lead Volume &amp; Conversion Trend</div>
+                <div class="report-card-sub">Incoming enquiries vs. closed-won deals over time</div>
+              </div>
+              <div class="seg-toggle" role="group" aria-label="Chart granularity">
+                <button type="button" class="seg-btn active" data-trend-mode="daily" onclick="setTrendMode('daily')">Daily</button>
+                <button type="button" class="seg-btn" data-trend-mode="weekly" onclick="setTrendMode('weekly')">Weekly</button>
+                <button type="button" class="seg-btn" data-trend-mode="monthly" onclick="setTrendMode('monthly')">Monthly</button>
+              </div>
+            </div>
+            <div class="chart-canvas-wrap">
+              <canvas id="leadsTrendChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Sales Pipeline Conversion Funnel Infographic -->
+          <div class="report-card">
+            <div class="report-card-head">
+              <div>
+                <div class="report-card-title"><i class="fa-solid fa-filter-circle-dollar"></i> Sales Pipeline Funnel Infographic</div>
+                <div class="report-card-sub">Stage progression, volume share &amp; estimated deal value</div>
+              </div>
+              <span class="report-live-chip" id="funnelHealthChip">ACTIVE</span>
+            </div>
+            <div id="pipelineFunnelBox" class="funnel-stack"></div>
+            <div class="funnel-footer">
+              <span id="funnelLostNote"><i class="fa-solid fa-circle-xmark" style="color:var(--red);"></i> Lost / Closed: <strong>0</strong></span>
+              <span id="funnelActiveNote">Active Pipeline: <strong style="color:var(--gold-light);">0</strong></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECONDARY INFOGRAPHICS ROW: STATUS DONUT + SERVICE DEMAND + REGIONAL GEOGRAPHY -->
+        <section id="secChartsSecondary" class="view-section report-grid-secondary" aria-label="Status, Service, and Regional Infographics">
+          <!-- Status Mix Donut Chart -->
+          <div class="report-card">
+            <div class="report-card-head">
+              <div>
+                <div class="report-card-title"><i class="fa-solid fa-chart-pie"></i> Pipeline Status Breakdown</div>
+                <div class="report-card-sub">Distribution across all CRM stages</div>
+              </div>
+            </div>
+            <div class="chart-canvas-wrap doughnut-wrap">
+              <canvas id="statusDonutChart"></canvas>
+              <div class="doughnut-center">
+                <div class="doughnut-center-val" id="donutCenterTotal">0</div>
+                <div class="doughnut-center-lbl">Total Leads</div>
+              </div>
+            </div>
+            <div id="statusLegendGrid" class="custom-legend"></div>
+          </div>
+
+          <!-- Top Services Infographic -->
+          <div class="report-card">
+            <div class="report-card-head">
+              <div>
+                <div class="report-card-title"><i class="fa-solid fa-ranking-star"></i> Top Requested Services</div>
+                <div class="report-card-sub">Click any service bar to filter the pipeline</div>
+              </div>
+            </div>
+            <div id="serviceInfographicList" class="rank-list"></div>
+          </div>
+
+          <!-- Geographic Demand Infographic (Bangalore vs Odisha) -->
+          <div class="report-card">
+            <div class="report-card-head">
+              <div>
+                <div class="report-card-title"><i class="fa-solid fa-earth-asia"></i> Geographic Demand Split</div>
+                <div class="report-card-sub">Bangalore 50-Area Belt vs. Odisha 50-City Belt</div>
+              </div>
+            </div>
+            <div class="geo-split-bar" id="geoSplitBar">
+              <div class="geo-split-seg" id="geoSegBlr" style="width:0%; background:var(--green);" title="Bangalore"></div>
+              <div class="geo-split-seg" id="geoSegOdi" style="width:0%; background:var(--blue);" title="Odisha"></div>
+              <div class="geo-split-seg" id="geoSegOth" style="width:0%; background:var(--gold);" title="General / Pan-India"></div>
+            </div>
+            <div class="geo-cards-3">
+              <div class="geo-mini-card" onclick="filterByLocation('REGION:Bangalore')">
+                <div class="geo-mini-val" id="geoBlrCount" style="color:var(--emerald-light);">0</div>
+                <div class="geo-mini-lbl">Bangalore <span id="geoBlrPct">(0%)</span></div>
+              </div>
+              <div class="geo-mini-card" onclick="filterByLocation('REGION:Odisha')">
+                <div class="geo-mini-val" id="geoOdiCount" style="color:var(--blue);">0</div>
+                <div class="geo-mini-lbl">Odisha <span id="geoOdiPct">(0%)</span></div>
+              </div>
+              <div class="geo-mini-card" onclick="filterByLocation('REGION:Other')">
+                <div class="geo-mini-val" id="geoOthCount" style="color:var(--gold-light);">0</div>
+                <div class="geo-mini-lbl">General <span id="geoOthPct">(0%)</span></div>
+              </div>
+            </div>
+            <div style="font-size:10.5px; text-transform:uppercase; letter-spacing:0.8px; color:var(--text-muted); font-weight:700; margin-bottom:8px;">Top Lead Hotspots</div>
+            <div id="topAreasRankList" class="rank-list"></div>
+          </div>
+        </section>
+
+        <!-- MONTHLY PERFORMANCE REPORT TABLE (SHOWN IN REPORTS & GEO VIEWS) -->
+        <section id="secMonthlyReport" class="view-section report-card hidden-view" style="margin-bottom:22px;" aria-label="Monthly Executive Breakdown">
+          <div class="report-card-head">
+            <div>
+              <div class="report-card-title"><i class="fa-solid fa-table-columns"></i> Monthly Performance Report Summary</div>
+              <div class="report-card-sub">Month-by-month lead volume, regional split, won deals, win rate &amp; revenue</div>
+            </div>
+            <button type="button" class="btn-ghost" onclick="printExecutiveReport()"><i class="fa-solid fa-print"></i> Print Summary</button>
+          </div>
+          <div class="report-table-wrap">
+            <table class="report-summary-table">
+              <thead>
+                <tr>
+                  <th>Month</th>
+                  <th>Total Leads</th>
+                  <th>Bangalore</th>
+                  <th>Odisha</th>
+                  <th>Won Deals</th>
+                  <th>Conversion Rate</th>
+                  <th>Won Revenue (₹)</th>
+                </tr>
+              </thead>
+              <tbody id="monthlyReportBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- LEADS PIPELINE SECTION (LOCATION CHIPS + FILTERS + DATA TABLE) -->
+        <section id="secLeadsTable" class="view-section" aria-label="Leads Pipeline Directory">
+          <!-- Leads by Area / Location Breakdown Strip -->
+          <div id="locationSummaryBar" class="loc-summary-bar" aria-label="Leads by Location & Area">
+            <span class="loc-summary-label"><i class="fa-solid fa-location-dot" style="color:var(--gold);"></i> Leads by Location:</span>
+            <span style="font-size:12px; color:var(--text-muted);">Loading area breakdown...</span>
+          </div>
+
+          <!-- Search & Filters -->
+          <div class="toolbar-card">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="searchInput" class="ctrl-input" placeholder="Search by name, phone, email, area/location, Ref ID, service, or notes..." oninput="renderLeadsTable()">
+            </div>
+            <select id="locationFilter" class="ctrl-select filter-select" onchange="syncLocationChips(); renderLeadsTable();">
+              <option value="ALL">All Locations / Areas</option>
+              <option value="REGION:Bangalore">Bangalore (All Areas)</option>
+              <option value="REGION:Odisha">Odisha (All Cities)</option>
+              <option value="REGION:Other">General / Other</option>
+            </select>
+            <select id="statusFilter" class="ctrl-select filter-select" onchange="syncKpiHighlight(); renderLeadsTable();">
+              <option value="ALL">All Statuses</option>
+              <option value="New">New</option>
+              <option value="Contacted">Contacted</option>
+              <option value="Proposal Sent">Proposal Sent</option>
+              <option value="Negotiation">Negotiation</option>
+              <option value="Won">Won</option>
+              <option value="Lost">Lost</option>
+            </select>
+            <select id="serviceFilter" class="ctrl-select filter-select" onchange="renderLeadsTable()">
+              <option value="ALL">All Services</option>
+            </select>
+            <button type="button" class="btn-ghost" onclick="resetAllFilters()" title="Reset filters"><i class="fa-solid fa-filter-circle-xmark"></i> Reset</button>
+          </div>
+
+          <!-- Leads Data Table -->
+          <div class="table-card">
+            <div class="table-card-header">
+              <div class="table-card-title"><i class="fa-solid fa-address-book" style="color:var(--gold);"></i> Client Enquiries &amp; Follow-Up Pipeline</div>
+              <span id="visibleCountLabel" style="font-size:12px; color:var(--text-muted); font-weight:700; font-family:'JetBrains Mono', monospace;">0 leads</span>
+            </div>
+            <div class="table-responsive">
+              <table class="leads-table">
+                <thead>
+                  <tr>
+                    <th>Ref ID &amp; Date</th>
+                    <th>Client Details</th>
+                    <th>Location / Area</th>
+                    <th>Service &amp; Requirement</th>
+                    <th>Upgrade Status</th>
+                    <th>Value &amp; Notes</th>
+                    <th>Quick Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="leadsTableBody"></tbody>
+              </table>
+            </div>
+            <div id="emptyStateBox" class="empty-state" style="display:none;">
+              <i class="fa-solid fa-inbox"></i>
+              <h3 style="color:#fff; margin-bottom:6px;">No matching leads found</h3>
+              <p style="font-size:13px; max-width:460px; margin:0 auto 16px;">
+                Try adjusting your date range or filters, or click <strong>+ Add New Lead</strong> to log a phone/WhatsApp enquiry.
+              </p>
+              <button type="button" class="btn-gold" onclick="openAddLeadModal()"><i class="fa-solid fa-plus"></i> Add Lead</button>
+            </div>
+          </div>
+        </section>
+      </main>
     </div>
-
-    <!-- KPI Pipeline Summary Cards -->
-    <section class="kpi-grid" aria-label="Lead Pipeline Summary">
-      <div class="kpi-card active" data-kpi-status="ALL" onclick="filterByKpi('ALL')">
-        <div class="kpi-top"><span>Total Leads</span><i class="fa-solid fa-users" style="color:var(--gold);"></i></div>
-        <div class="kpi-val" id="kpiTotal">0</div>
-        <div class="kpi-sub">All recorded enquiries</div>
-      </div>
-      <div class="kpi-card" data-kpi-status="New" onclick="filterByKpi('New')">
-        <div class="kpi-top"><span>New</span><i class="fa-solid fa-sparkles" style="color:var(--blue);"></i></div>
-        <div class="kpi-val" id="kpiNew" style="color:var(--blue);">0</div>
-        <div class="kpi-sub">Needs quick call / WA</div>
-      </div>
-      <div class="kpi-card" data-kpi-status="Contacted" onclick="filterByKpi('Contacted')">
-        <div class="kpi-top"><span>Contacted</span><i class="fa-solid fa-phone-volume" style="color:var(--amber);"></i></div>
-        <div class="kpi-val" id="kpiContacted" style="color:var(--amber);">0</div>
-        <div class="kpi-sub">Initial discussion done</div>
-      </div>
-      <div class="kpi-card" data-kpi-status="Proposal Sent" onclick="filterByKpi('Proposal Sent')">
-        <div class="kpi-top"><span>Proposal Sent</span><i class="fa-solid fa-file-invoice" style="color:var(--purple);"></i></div>
-        <div class="kpi-val" id="kpiProposal" style="color:var(--purple);">0</div>
-        <div class="kpi-sub">Quotation shared</div>
-      </div>
-      <div class="kpi-card" data-kpi-status="Negotiation" onclick="filterByKpi('Negotiation')">
-        <div class="kpi-top"><span>Negotiation</span><i class="fa-solid fa-handshake" style="color:var(--indigo);"></i></div>
-        <div class="kpi-val" id="kpiNegotiation" style="color:var(--indigo);">0</div>
-        <div class="kpi-sub">Finalizing scope</div>
-      </div>
-      <div class="kpi-card" data-kpi-status="Won" onclick="filterByKpi('Won')">
-        <div class="kpi-top"><span>Won / Closed</span><i class="fa-solid fa-trophy" style="color:var(--green);"></i></div>
-        <div class="kpi-val" id="kpiWon" style="color:var(--green);">0</div>
-        <div class="kpi-sub" id="kpiWonSub">0% conversion</div>
-      </div>
-    </section>
-
-    <!-- Leads by Area / Location Breakdown Strip -->
-    <section id="locationSummaryBar" class="loc-summary-bar" aria-label="Leads by Location & Area">
-      <span class="loc-summary-label"><i class="fa-solid fa-location-dot" style="color:var(--gold);"></i> Leads by Location:</span>
-      <span style="font-size:12px; color:var(--text-muted);">Loading area breakdown...</span>
-    </section>
-
-    <!-- Search & Filters -->
-    <section class="toolbar-card">
-      <div class="search-box">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" id="searchInput" class="ctrl-input" placeholder="Search by name, phone, email, area/location, Ref ID, service, or notes..." oninput="renderLeadsTable()">
-      </div>
-      <select id="locationFilter" class="ctrl-select filter-select" onchange="syncLocationChips(); renderLeadsTable();">
-        <option value="ALL">All Locations / Areas</option>
-        <option value="REGION:Bangalore">Bangalore (All Areas)</option>
-        <option value="REGION:Odisha">Odisha (All Cities)</option>
-        <option value="REGION:Other">General / Other</option>
-      </select>
-      <select id="statusFilter" class="ctrl-select filter-select" onchange="syncKpiHighlight(); renderLeadsTable();">
-        <option value="ALL">All Statuses</option>
-        <option value="New">New</option>
-        <option value="Contacted">Contacted</option>
-        <option value="Proposal Sent">Proposal Sent</option>
-        <option value="Negotiation">Negotiation</option>
-        <option value="Won">Won</option>
-        <option value="Lost">Lost</option>
-      </select>
-      <select id="serviceFilter" class="ctrl-select filter-select" onchange="renderLeadsTable()">
-        <option value="ALL">All Services</option>
-      </select>
-      <span id="visibleCountLabel" style="font-size:12.5px; color:var(--text-muted); font-weight:600; white-space:nowrap;">0 leads</span>
-    </section>
-
-    <!-- Leads Data Table -->
-    <section class="table-card">
-      <div class="table-responsive">
-        <table class="leads-table">
-          <thead>
-            <tr>
-              <th>Ref ID &amp; Date</th>
-              <th>Client Details</th>
-              <th>Location / Area</th>
-              <th>Service &amp; Requirement</th>
-              <th>Upgrade Status</th>
-              <th>Value &amp; Notes</th>
-              <th>Quick Actions</th>
-            </tr>
-          </thead>
-          <tbody id="leadsTableBody"></tbody>
-        </table>
-      </div>
-      <div id="emptyStateBox" class="empty-state" style="display:none;">
-        <i class="fa-solid fa-inbox"></i>
-        <h3 style="color:#fff; margin-bottom:6px;">No leads found yet</h3>
-        <p style="font-size:13px; max-width:460px; margin:0 auto 16px;">
-          Submit a test enquiry on your website, click <strong>+ Add Lead</strong> to record a phone/WhatsApp enquiry, or connect your live Google Sheets Sync.
-        </p>
-        <button type="button" class="btn-gold" onclick="openAddLeadModal()"><i class="fa-solid fa-plus"></i> Add Your First Lead</button>
-      </div>
-    </section>
   </div>
 
   <!-- SHARED BANGALORE & ODISHA AREA SUGGESTIONS FOR CRM -->
@@ -1155,7 +2483,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         <ol style="margin:6px 0 0 18px; line-height:1.65;">
           <li>Create a MySQL database (e.g. <code>weboptimizer_leads</code>) and import <code>database/schema.sql</code> in phpMyAdmin (or let <code>includes/db.php</code> auto-create the <code>wo_leads</code> table).</li>
           <li>Configure your server database credentials and admin passcode in your private server configuration (or environment variables).</li>
-          <li>If your site runs directly on that PHP server, leave the Server URL below blank. If your frontend stays on GitHub Pages and your PHP+MySQL API is on another server/subdomain (e.g. <code>https://api.weboptimizer.in</code>), paste that URL below.</li>
+          <li>If your site runs directly on that PHP server, leave the Server URL below blank. If your PHP+MySQL API runs on a dedicated subdomain (e.g. <code>https://api.weboptimizer.in</code>), paste that URL below.</li>
         </ol>
       </div>
 
@@ -1227,10 +2555,10 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
   <script>
     // =========================================================================
-    // WEB OPTIMIZER LEAD CRM ENGINE (MYSQL SERVER + CLOUD SHEETS + LOCAL)
+    // WEB OPTIMIZER EXECUTIVE LEAD CRM & ANALYTICS ENGINE
     // =========================================================================
     const BASE_URL = <?php echo json_encode($home_url); ?>;
-    const DEFAULT_SERVER_API_BASE = 'https://api.weboptimizer.in'; // Live Hostinger PHP + MySQL API Server
+    const DEFAULT_SERVER_API_BASE = 'https://api.weboptimizer.in';
     const DEFAULT_CLOUD_API_URL = '';
     const LOCAL_LEADS_KEY = 'wo_leads_local_v1';
     const SERVER_API_KEY = 'wo_server_api_base';
@@ -1259,11 +2587,111 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;`;
 
     let currentPin = '';
-    let activeMode = 'local'; // 'mysql' | 'php' | 'cloud' | 'local'
+    let activeMode = 'local';
     let allLeads = [];
+    let activeView = 'overview'; // 'overview' | 'leads' | 'reports' | 'geo'
+    let trendMode = 'daily'; // 'daily' | 'weekly' | 'monthly'
+    let trendChartInstance = null;
+    let statusChartInstance = null;
 
     function escHtml(str) {
       return String(str || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    function togglePassVis(inputId, btn) {
+      const inp = document.getElementById(inputId);
+      if (!inp) return;
+      const isPass = inp.type === 'password';
+      inp.type = isPass ? 'text' : 'password';
+      btn.innerHTML = isPass ? '<i class="fa-regular fa-eye-slash"></i>' : '<i class="fa-regular fa-eye"></i>';
+    }
+
+    function toggleSidebar(open) {
+      const sb = document.getElementById('crmSidebar');
+      const bd = document.getElementById('sidebarBackdrop');
+      if (!sb || !bd) return;
+      sb.classList.toggle('mobile-open', !!open);
+      bd.classList.toggle('open', !!open);
+    }
+
+    const VIEW_META = {
+      overview: {
+        title: 'Executive Overview & Report',
+        sub: 'Real-time lead conversion analytics, sales pipeline funnel, and geographic intelligence.'
+      },
+      leads: {
+        title: 'Leads Pipeline Management',
+        sub: 'Search, qualify, contact on WhatsApp, and upgrade incoming enquiries across stages.'
+      },
+      reports: {
+        title: 'Analytics & Executive Reports',
+        sub: 'Visual performance graphs, funnel diagnostics, and printable monthly executive summary.'
+      },
+      geo: {
+        title: 'Geographic Lead Intelligence',
+        sub: 'Regional demand across Bangalore (50 Areas) and Odisha (50 Cities) commercial belts.'
+      }
+    };
+
+    function switchView(viewName) {
+      activeView = VIEW_META[viewName] ? viewName : 'overview';
+      document.querySelectorAll('[data-view-nav]').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-view-nav') === activeView);
+      });
+
+      const meta = VIEW_META[activeView];
+      document.getElementById('viewHeadingText').textContent = meta.title;
+      document.getElementById('viewSubtitleText').textContent = meta.sub;
+
+      const showMap = {
+        overview: { secReportBanner: true, secKpis: true, secChartsPrimary: true, secChartsSecondary: true, secMonthlyReport: false, secLeadsTable: true },
+        leads:    { secReportBanner: false, secKpis: true, secChartsPrimary: false, secChartsSecondary: false, secMonthlyReport: false, secLeadsTable: true },
+        reports:  { secReportBanner: true, secKpis: true, secChartsPrimary: true, secChartsSecondary: true, secMonthlyReport: true, secLeadsTable: false },
+        geo:      { secReportBanner: true, secKpis: false, secChartsPrimary: false, secChartsSecondary: true, secMonthlyReport: true, secLeadsTable: true }
+      };
+
+      const cfg = showMap[activeView];
+      Object.keys(cfg).forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden-view', !cfg[id]);
+      });
+
+      toggleSidebar(false);
+      // Resize Chart.js canvases cleanly after becoming visible
+      setTimeout(() => {
+        if (trendChartInstance) trendChartInstance.resize();
+        if (statusChartInstance) statusChartInstance.resize();
+      }, 60);
+    }
+
+    function jumpToStage(status) {
+      document.getElementById('statusFilter').value = status;
+      syncKpiHighlight();
+      if (activeView === 'reports') {
+        switchView('leads');
+      } else {
+        toggleSidebar(false);
+      }
+      renderLeadsTable();
+      const tbl = document.getElementById('secLeadsTable');
+      if (tbl && !tbl.classList.contains('hidden-view')) {
+        tbl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function resetAllFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('statusFilter').value = 'ALL';
+      document.getElementById('locationFilter').value = 'ALL';
+      document.getElementById('serviceFilter').value = 'ALL';
+      document.getElementById('dateRangeFilter').value = 'ALL';
+      refreshUI();
+      showToast('All filters reset.');
+    }
+
+    function printExecutiveReport() {
+      toggleSidebar(false);
+      window.print();
     }
 
     function getServerApiBase() {
@@ -1299,30 +2727,32 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function writeLocalLeads(leads) {
-      try {
-        localStorage.setItem(LOCAL_LEADS_KEY, JSON.stringify(leads));
-      } catch (e) {}
+      try { localStorage.setItem(LOCAL_LEADS_KEY, JSON.stringify(leads)); } catch (e) {}
     }
 
     function setSyncBadge(mode) {
       activeMode = mode;
       const badge = document.getElementById('syncModeBadge');
       const banner = document.getElementById('cloudSetupBanner');
+      const timeEl = document.getElementById('lastSyncedTime');
+      if (timeEl) {
+        timeEl.textContent = 'Synced ' + new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+      }
       if (mode === 'mysql') {
         badge.className = 'sync-pill live';
-        badge.innerHTML = '<i class="fa-solid fa-database"></i> MySQL Database Live';
+        badge.innerHTML = '<span class="sync-dot"></span><span>MySQL Database Live</span>';
         banner.style.display = 'none';
       } else if (mode === 'php') {
         badge.className = 'sync-pill live';
-        badge.innerHTML = '<i class="fa-solid fa-server"></i> PHP Server Live (JSON)';
+        badge.innerHTML = '<span class="sync-dot"></span><span>PHP Server Live</span>';
         banner.style.display = 'none';
       } else if (mode === 'cloud') {
         badge.className = 'sync-pill live';
-        badge.innerHTML = '<i class="fa-solid fa-cloud"></i> Cloud Live (Google Sheets)';
+        badge.innerHTML = '<span class="sync-dot"></span><span>Google Sheets Live</span>';
         banner.style.display = 'none';
       } else {
         badge.className = 'sync-pill warn';
-        badge.innerHTML = '<i class="fa-solid fa-laptop"></i> Local Browser Mode';
+        badge.innerHTML = '<span class="sync-dot"></span><span>Local Browser Mode</span>';
         banner.style.display = 'flex';
       }
     }
@@ -1333,6 +2763,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       const serverVal = (document.getElementById('lockServerApiInput').value || '').trim();
       const errEl = document.getElementById('lockError');
       errEl.style.display = 'none';
+      errEl.textContent = '';
 
       if (!pinVal) {
         errEl.textContent = 'Please enter your dashboard passcode.';
@@ -1351,11 +2782,11 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
       const ok = await loadLeads(false, true);
       unlockBtn.disabled = false;
-      unlockBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> Open Lead Dashboard';
+      unlockBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> Sign In to Executive CRM';
 
       if (!ok) {
         if (!errEl.textContent) {
-          errEl.textContent = 'Invalid passcode. Please check your admin passcode or use Forgot Passcode to reset via OTP.';
+          errEl.textContent = 'Invalid passcode. Please check your admin passcode or use Forgot Password to reset via OTP.';
         }
         errEl.style.display = 'block';
         return;
@@ -1363,15 +2794,17 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
       try { sessionStorage.setItem(SESSION_PIN_KEY, currentPin); } catch (ex) {}
       document.getElementById('lockScreen').style.display = 'none';
-      document.getElementById('dashboardApp').style.display = 'block';
+      document.getElementById('dashboardApp').classList.add('active');
+      refreshUI();
     }
 
     function lockDashboard() {
       currentPin = '';
       try { sessionStorage.removeItem(SESSION_PIN_KEY); } catch (e) {}
       document.getElementById('dashPinInput').value = '';
-      document.getElementById('dashboardApp').style.display = 'none';
+      document.getElementById('dashboardApp').classList.remove('active');
       document.getElementById('lockScreen').style.display = 'flex';
+      toggleSidebar(false);
     }
 
     async function loadLeads(notify, isAuthCheck) {
@@ -1400,13 +2833,13 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
             setSyncBadge(serverMode);
             refreshUI();
             if (notify) {
-              showToast('Loaded ' + allLeads.length + ' live leads from ' + (serverMode === 'mysql' ? 'MySQL Database.' : 'PHP Server.'));
+              showToast('Synced ' + allLeads.length + ' live leads from ' + (serverMode === 'mysql' ? 'MySQL Database.' : 'PHP Server.'));
             }
             return true;
           }
         }
       } catch (err) {
-        // Static host without external PHP server — try Cloud or Local below
+        // Fallback below
       }
 
       // Priority 2: Optional Google Sheets Cloud Sync
@@ -1432,7 +2865,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         }
       }
 
-      // Priority 3: Local Browser Mode (Only when no live server API responded)
+      // Priority 3: Local Browser Mode
       if (isAuthCheck && currentPin.length < 4) {
         return false;
       }
@@ -1451,10 +2884,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     const ODISHA_AREA_MAP = <?php echo json_encode($dash_odisha_areas, JSON_UNESCAPED_UNICODE); ?>;
 
     function titleCaseSlug(slug) {
-      return String(slug || '')
-        .replace(/[-_]+/g, ' ')
-        .replace(/\b\w/g, c => c.toUpperCase())
-        .trim();
+      return String(slug || '').replace(/[-_]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase()).trim();
     }
 
     function detectRegionFromText(text) {
@@ -1467,7 +2897,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         const nm = (BANGALORE_AREA_MAP[slug].name || '').toLowerCase();
         if (nm && low.includes(nm)) return 'Bangalore';
       }
-      if (/\b(odisha|orissa|bhubaneswar|cuttack|rourkela|puri|sambalpur|berhampur|balasore|bhadrak|baripada|jharsuguda|angul|dhenkanal|jajpur|kendrapara|jagatsinghpur|paradip|khordha|nayagarh|kendujhar|keonjhar|sundargarh|bargarh|balangir|kalahandi|bhawanipatna|koraput|jeypore|rayagada|nabarangpur|malkangiri|gajapati|paralakhemundi|kandhamal|phulbani|boudh|sonepur|subarnapur|deogarh|nuapada|mayurbhanj|75\d{4}|76\d{4})\b/.test(low)) {
+      if (/\b(odisha|orissa|bhubaneswar|cuttack|rourkela|puri|sambalpur|berhampur|balasore|bhadrak|baripada|jharsuguda|angul|dhenkanal|jajpur|kendrapara|jagatsinghpur|paradip|paradeep|khordha|nayagarh|kendujhar|keonjhar|sundargarh|bargarh|balangir|kalahandi|bhawanipatna|koraput|jeypore|rayagada|nabarangpur|malkangiri|gajapati|paralakhemundi|kandhamal|phulbani|boudh|sonepur|subarnapur|deogarh|nuapada|mayurbhanj|75\d{4}|76\d{4})\b/.test(low)) {
         return 'Odisha';
       }
       for (const slug in ODISHA_AREA_MAP) {
@@ -1482,7 +2912,6 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       let urlPart = rawSrc;
       let explicitArea = '';
 
-      // Extract explicit "| Area: ..." suffix if captured from form or manual entry
       const areaMatch = rawSrc.match(/\|\s*Area:\s*(.+)$/i);
       if (areaMatch) {
         explicitArea = areaMatch[1].trim();
@@ -1499,23 +2928,17 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         try {
           const u = new URL(urlPart);
           path = (u.pathname || '/').replace(/\/+$/, '') || '/';
-        } catch (e) {
-          path = urlPart;
-        }
+        } catch (e) { path = urlPart; }
       } else if (urlPart.startsWith('/')) {
         path = urlPart.replace(/\/+$/, '') || '/';
         pageHref = 'https://www.weboptimizer.in' + path;
       }
 
-      let region = '';
-      let area = '';
-      let sub = '';
+      let region = '', area = '', sub = '';
 
-      // 1. Parse /bangalore/... silo paths
       if (path === '/bangalore' || path.startsWith('/bangalore/')) {
         region = 'Bangalore';
         const segs = path.replace(/^\/+/, '').split('/');
-        // /bangalore/service/{service-slug}/{area-slug}
         if (segs[1] === 'service' && segs[3]) {
           const aSlug = segs[3].toLowerCase();
           const meta = BANGALORE_AREA_MAP[aSlug];
@@ -1539,9 +2962,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
           area = 'Bangalore Hub';
           sub = 'Bengaluru, Karnataka';
         }
-      }
-      // 2. Parse Odisha location & service+location paths
-      else if (path.startsWith('/location/')) {
+      } else if (path.startsWith('/location/')) {
         const cSlug = path.split('/')[2] ? path.split('/')[2].toLowerCase() : '';
         const meta = ODISHA_AREA_MAP[cSlug];
         region = 'Odisha';
@@ -1585,7 +3006,6 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         sub = 'General Website';
       }
 
-      // 3. If customer or admin entered an explicit Area / City, prioritize it!
       if (explicitArea) {
         const detected = detectRegionFromText(explicitArea);
         if (detected) region = detected;
@@ -1595,7 +3015,6 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
           ? ('Bangalore, KA • ' + pageCtx)
           : (region === 'Odisha' ? ('Odisha • ' + pageCtx) : pageCtx);
       } else if (region === 'Other') {
-        // Fallback check on service label / requirement text
         const fallbackReg = detectRegionFromText((lead && lead.service) + ' ' + (lead && lead.requirement));
         if (fallbackReg) {
           region = fallbackReg;
@@ -1603,10 +3022,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         }
       }
 
-      const regionLabel = region === 'Bangalore'
-        ? 'Bangalore, KA'
-        : (region === 'Odisha' ? 'Odisha' : 'General');
-
+      const regionLabel = region === 'Bangalore' ? 'Bangalore, KA' : (region === 'Odisha' ? 'Odisha' : 'General');
       return {
         region: region || 'Other',
         regionLabel: regionLabel,
@@ -1617,52 +3033,580 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       };
     }
 
+    // =========================================================================
+    // DATE RANGE & ANALYTICS COMPUTATION ENGINE
+    // =========================================================================
+    function parseLeadDate(raw) {
+      if (!raw) return null;
+      const str = String(raw).trim();
+      // Handle MySQL "YYYY-MM-DD HH:MM:SS" safely across Safari/Chrome
+      const iso = /^\d{4}-\d{2}-\d{2}\s\d{2}:\d{2}/.test(str) ? str.replace(' ', 'T') : str;
+      const d = new Date(iso);
+      return isNaN(d.getTime()) ? null : d;
+    }
+
+    function parseDealAmount(val) {
+      const n = parseFloat(String(val || '').replace(/[^\d.]/g, ''));
+      return isNaN(n) ? 0 : n;
+    }
+
+    function formatInr(amount) {
+      const n = Math.round(amount || 0);
+      if (n >= 10000000) return '₹' + (n / 10000000).toFixed(2) + ' Cr';
+      if (n >= 100000) return '₹' + (n / 100000).toFixed(2) + ' L';
+      return '₹' + n.toLocaleString('en-IN');
+    }
+
+    function getDateScopedLeads() {
+      const range = (document.getElementById('dateRangeFilter') || {}).value || 'ALL';
+      const chip = document.getElementById('reportPeriodChip');
+      const labels = {
+        ALL: 'ALL TIME',
+        TODAY: 'TODAY',
+        '7D': 'LAST 7 DAYS',
+        '30D': 'LAST 30 DAYS',
+        MONTH: 'THIS MONTH',
+        '90D': 'LAST 90 DAYS'
+      };
+      if (chip) chip.textContent = labels[range] || 'ALL TIME';
+
+      if (range === 'ALL') return allLeads;
+
+      const now = new Date();
+      const startOfToday = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      let cutoff = null;
+
+      if (range === 'TODAY') cutoff = startOfToday;
+      else if (range === '7D') cutoff = new Date(now.getTime() - 7 * 86400000);
+      else if (range === '30D') cutoff = new Date(now.getTime() - 30 * 86400000);
+      else if (range === '90D') cutoff = new Date(now.getTime() - 90 * 86400000);
+      else if (range === 'MONTH') cutoff = new Date(now.getFullYear(), now.getMonth(), 1);
+
+      return allLeads.filter(l => {
+        const d = parseLeadDate(l.created_at);
+        return d && cutoff && d >= cutoff;
+      });
+    }
+
+    function setTrendMode(mode) {
+      trendMode = mode;
+      document.querySelectorAll('[data-trend-mode]').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-trend-mode') === mode);
+      });
+      renderTrendChart(getDateScopedLeads());
+    }
+
     function refreshUI() {
-      updateKpis();
-      renderLocationSummary();
-      populateLocationFilter();
-      populateServiceFilter();
+      const scoped = getDateScopedLeads();
+      updateKpisAndReportHeader(scoped);
+      renderTrendChart(scoped);
+      renderPipelineFunnel(scoped);
+      renderStatusDonut(scoped);
+      renderServiceInfographic(scoped);
+      renderGeoInfographic(scoped);
+      renderMonthlyReportTable(allLeads);
+      renderLocationSummary(scoped);
+      populateLocationFilter(scoped);
+      populateServiceFilter(scoped);
+      syncKpiHighlight();
       renderLeadsTable();
     }
 
-    function updateKpis() {
+    function updateKpisAndReportHeader(leads) {
       const counts = { New: 0, Contacted: 0, 'Proposal Sent': 0, Negotiation: 0, Won: 0, Lost: 0 };
       let wonRevenue = 0;
-      allLeads.forEach(l => {
+      let activePipelineVal = 0;
+      let wonWithValueCount = 0;
+      let todayCount = 0;
+      const now = new Date();
+      const todayKey = now.toISOString().slice(0, 10);
+
+      leads.forEach(l => {
         const st = l.status || 'New';
         if (counts[st] !== undefined) counts[st]++;
+        const amt = parseDealAmount(l.deal_value);
         if (st === 'Won') {
-          const num = parseFloat(String(l.deal_value || '').replace(/[^\d.]/g, ''));
-          if (!isNaN(num)) wonRevenue += num;
+          wonRevenue += amt;
+          if (amt > 0) wonWithValueCount++;
+        } else if (st === 'Contacted' || st === 'Proposal Sent' || st === 'Negotiation') {
+          activePipelineVal += amt;
         }
+        const d = parseLeadDate(l.created_at);
+        if (d && d.toISOString().slice(0, 10) === todayKey) todayCount++;
       });
-      const total = allLeads.length;
-      const conv = total > 0 ? Math.round((counts.Won / total) * 100) : 0;
 
+      const total = leads.length;
+      const activeCnt = counts.New + counts.Contacted + counts['Proposal Sent'] + counts.Negotiation;
+      const conv = total > 0 ? Math.round((counts.Won / total) * 100) : 0;
+      const avgDeal = wonWithValueCount > 0 ? (wonRevenue / wonWithValueCount) : (counts.Won > 0 ? wonRevenue / counts.Won : 0);
+
+      const pct = n => total > 0 ? Math.round((n / total) * 100) : 0;
+
+      // Top KPI Cards
       document.getElementById('kpiTotal').textContent = total;
+      document.getElementById('kpiTotalSub').textContent = todayCount + ' received today';
+      document.getElementById('kpiTotalPct').textContent = total > 0 ? '100%' : '0%';
+      document.getElementById('kpiBarTotal').style.width = total > 0 ? '100%' : '0%';
+
       document.getElementById('kpiNew').textContent = counts.New;
+      document.getElementById('kpiNewPct').textContent = pct(counts.New) + '%';
+      document.getElementById('kpiBarNew').style.width = pct(counts.New) + '%';
+
       document.getElementById('kpiContacted').textContent = counts.Contacted;
+      document.getElementById('kpiContactedPct').textContent = pct(counts.Contacted) + '%';
+      document.getElementById('kpiBarContacted').style.width = pct(counts.Contacted) + '%';
+
       document.getElementById('kpiProposal').textContent = counts['Proposal Sent'];
+      document.getElementById('kpiProposalPct').textContent = pct(counts['Proposal Sent']) + '%';
+      document.getElementById('kpiBarProposal').style.width = pct(counts['Proposal Sent']) + '%';
+
       document.getElementById('kpiNegotiation').textContent = counts.Negotiation;
+      document.getElementById('kpiNegotiationPct').textContent = pct(counts.Negotiation) + '%';
+      document.getElementById('kpiBarNegotiation').style.width = pct(counts.Negotiation) + '%';
+
       document.getElementById('kpiWon').textContent = counts.Won;
-      document.getElementById('kpiWonSub').textContent = wonRevenue > 0
-        ? (conv + '% conv • ₹' + wonRevenue.toLocaleString('en-IN'))
-        : (conv + '% conversion');
+      document.getElementById('kpiWonSub').textContent = wonRevenue > 0 ? formatInr(wonRevenue) : (conv + '% win rate');
+      document.getElementById('kpiWonPct').textContent = conv + '%';
+      document.getElementById('kpiBarWon').style.width = conv + '%';
+
+      // Executive Report Strip
+      document.getElementById('repWonRevenue').textContent = formatInr(wonRevenue);
+      document.getElementById('repPipelineValue').textContent = formatInr(activePipelineVal);
+      document.getElementById('repWinRate').textContent = conv + '%';
+      document.getElementById('repAvgDeal').textContent = formatInr(avgDeal);
+      document.getElementById('reportGeneratedMeta').textContent =
+        'Report updated ' + new Date().toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) +
+        ' • Showing ' + total + ' leads';
+
+      // Sidebar Live Badges
+      document.getElementById('navTotalBadge').textContent = total;
+      document.getElementById('navActiveBadge').textContent = activeCnt;
+      document.getElementById('navConvBadge').textContent = conv + '%';
+      document.getElementById('sbCountAll').textContent = total;
+      document.getElementById('sbCountNew').textContent = counts.New;
+      document.getElementById('sbCountContacted').textContent = counts.Contacted;
+      document.getElementById('sbCountProposal').textContent = counts['Proposal Sent'];
+      document.getElementById('sbCountNegotiation').textContent = counts.Negotiation;
+      document.getElementById('sbCountWon').textContent = counts.Won;
+      document.getElementById('sbCountLost').textContent = counts.Lost;
     }
 
-    function renderLocationSummary() {
+    function renderTrendChart(leads) {
+      const canvas = document.getElementById('leadsTrendChart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      const buckets = new Map();
+      const now = new Date();
+
+      if (trendMode === 'daily') {
+        for (let i = 13; i >= 0; i--) {
+          const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+          const key = d.toISOString().slice(0, 10);
+          const lbl = d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short' });
+          buckets.set(key, { label: lbl, total: 0, won: 0 });
+        }
+        leads.forEach(l => {
+          const d = parseLeadDate(l.created_at);
+          if (!d) return;
+          const key = d.toISOString().slice(0, 10);
+          if (buckets.has(key)) {
+            buckets.get(key).total++;
+            if (l.status === 'Won') buckets.get(key).won++;
+          }
+        });
+      } else if (trendMode === 'weekly') {
+        for (let w = 7; w >= 0; w--) {
+          const end = new Date(now.getFullYear(), now.getMonth(), now.getDate() - w * 7);
+          const start = new Date(end.getTime() - 6 * 86400000);
+          const key = 'W' + w;
+          const lbl = start.toLocaleDateString('en-IN', { day: '2-digit', month: 'short' });
+          buckets.set(key, { label: lbl, start, end: new Date(end.getTime() + 86399999), total: 0, won: 0 });
+        }
+        leads.forEach(l => {
+          const d = parseLeadDate(l.created_at);
+          if (!d) return;
+          for (const b of buckets.values()) {
+            if (d >= b.start && d <= b.end) {
+              b.total++;
+              if (l.status === 'Won') b.won++;
+              break;
+            }
+          }
+        });
+      } else {
+        for (let m = 5; m >= 0; m--) {
+          const d = new Date(now.getFullYear(), now.getMonth() - m, 1);
+          const key = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+          const lbl = d.toLocaleDateString('en-IN', { month: 'short', year: '2-digit' });
+          buckets.set(key, { label: lbl, total: 0, won: 0 });
+        }
+        leads.forEach(l => {
+          const d = parseLeadDate(l.created_at);
+          if (!d) return;
+          const key = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+          if (buckets.has(key)) {
+            buckets.get(key).total++;
+            if (l.status === 'Won') buckets.get(key).won++;
+          }
+        });
+      }
+
+      const labels = Array.from(buckets.values()).map(b => b.label);
+      const totalData = Array.from(buckets.values()).map(b => b.total);
+      const wonData = Array.from(buckets.values()).map(b => b.won);
+
+      const ctx = canvas.getContext('2d');
+      const goldGrad = ctx.createLinearGradient(0, 0, 0, 260);
+      goldGrad.addColorStop(0, 'rgba(212, 175, 55, 0.36)');
+      goldGrad.addColorStop(1, 'rgba(212, 175, 55, 0.01)');
+
+      if (trendChartInstance) trendChartInstance.destroy();
+
+      trendChartInstance = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: labels,
+          datasets: [
+            {
+              label: 'Incoming Leads',
+              data: totalData,
+              borderColor: '#f5d87e',
+              backgroundColor: goldGrad,
+              borderWidth: 2.5,
+              fill: true,
+              tension: 0.36,
+              pointRadius: 3.5,
+              pointHoverRadius: 6,
+              pointBackgroundColor: '#d4af37',
+              pointBorderColor: '#04070f',
+              pointBorderWidth: 1.5
+            },
+            {
+              label: 'Won Deals',
+              data: wonData,
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.14)',
+              borderWidth: 2.2,
+              borderDash: [4, 4],
+              fill: false,
+              tension: 0.36,
+              pointRadius: 3,
+              pointHoverRadius: 5,
+              pointBackgroundColor: '#34d399'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: {
+              position: 'top',
+              align: 'end',
+              labels: { color: '#cbd5e1', font: { family: 'Plus Jakarta Sans', size: 11.5, weight: '600' }, boxWidth: 12, usePointStyle: true }
+            },
+            tooltip: {
+              backgroundColor: '#080e1d',
+              borderColor: 'rgba(212, 175, 55, 0.45)',
+              borderWidth: 1,
+              titleColor: '#f5d87e',
+              bodyColor: '#f8fafc',
+              padding: 10,
+              cornerRadius: 10
+            }
+          },
+          scales: {
+            x: {
+              grid: { color: 'rgba(148, 163, 184, 0.06)' },
+              ticks: { color: '#94a3b8', font: { size: 11 } }
+            },
+            y: {
+              beginAtZero: true,
+              grid: { color: 'rgba(148, 163, 184, 0.08)' },
+              ticks: { color: '#94a3b8', precision: 0, font: { size: 11 } }
+            }
+          }
+        }
+      });
+    }
+
+    function renderPipelineFunnel(leads) {
+      const box = document.getElementById('pipelineFunnelBox');
+      if (!box) return;
+      const stages = [
+        { key: 'New', label: 'New Enquiries', color: '#38bdf8', grad: 'linear-gradient(90deg, #0284c7, #38bdf8)', icon: 'fa-bolt' },
+        { key: 'Contacted', label: 'Contacted & Qualified', color: '#f59e0b', grad: 'linear-gradient(90deg, #d97706, #fbbf24)', icon: 'fa-phone-volume' },
+        { key: 'Proposal Sent', label: 'Proposal / Quote Sent', color: '#a78bfa', grad: 'linear-gradient(90deg, #7c3aed, #a78bfa)', icon: 'fa-file-invoice' },
+        { key: 'Negotiation', label: 'Final Negotiation', color: '#818cf8', grad: 'linear-gradient(90deg, #4f46e5, #818cf8)', icon: 'fa-handshake' },
+        { key: 'Won', label: 'Closed Won Deals', color: '#10b981', grad: 'linear-gradient(90deg, #059669, #34d399)', icon: 'fa-trophy' }
+      ];
+
+      const total = leads.length;
+      const counts = {};
+      const values = {};
+      let lostCnt = 0;
+
+      leads.forEach(l => {
+        const st = l.status || 'New';
+        counts[st] = (counts[st] || 0) + 1;
+        values[st] = (values[st] || 0) + parseDealAmount(l.deal_value);
+        if (st === 'Lost') lostCnt++;
+      });
+
+      const maxCnt = Math.max(1, ...stages.map(s => counts[s.key] || 0));
+
+      box.innerHTML = stages.map(s => {
+        const c = counts[s.key] || 0;
+        const pctTotal = total > 0 ? Math.round((c / total) * 100) : 0;
+        const barW = total > 0 ? Math.max(c > 0 ? 10 : 0, Math.round((c / maxCnt) * 100)) : 0;
+        const valText = values[s.key] > 0 ? ` • ${formatInr(values[s.key])}` : '';
+        return `
+          <div class="funnel-row" onclick="jumpToStage('${s.key}')">
+            <div class="funnel-row-top">
+              <span class="funnel-stage-name"><i class="fa-solid ${s.icon}" style="color:${s.color}; width:15px;"></i> ${s.label}</span>
+              <span class="funnel-stage-metrics">
+                <span class="funnel-count">${c}</span>
+                <span class="funnel-pct">(${pctTotal}%${valText})</span>
+              </span>
+            </div>
+            <div class="funnel-track">
+              <div class="funnel-fill" style="width:${barW}%; background:${s.grad};"></div>
+            </div>
+          </div>`;
+      }).join('');
+
+      const activeTotal = (counts['New'] || 0) + (counts['Contacted'] || 0) + (counts['Proposal Sent'] || 0) + (counts['Negotiation'] || 0);
+      document.getElementById('funnelLostNote').innerHTML = `<i class="fa-solid fa-circle-xmark" style="color:var(--red);"></i> Lost / Closed: <strong>${lostCnt}</strong>`;
+      document.getElementById('funnelActiveNote').innerHTML = `Active Pipeline: <strong style="color:var(--gold-light);">${activeTotal}</strong>`;
+      document.getElementById('funnelHealthChip').textContent = total > 0 ? (Math.round(((counts['Won'] || 0) / total) * 100) + '% WIN') : 'READY';
+    }
+
+    function renderStatusDonut(leads) {
+      const canvas = document.getElementById('statusDonutChart');
+      const legendEl = document.getElementById('statusLegendGrid');
+      const centerEl = document.getElementById('donutCenterTotal');
+      if (centerEl) centerEl.textContent = leads.length;
+
+      const meta = [
+        { key: 'New', color: '#38bdf8' },
+        { key: 'Contacted', color: '#f59e0b' },
+        { key: 'Proposal Sent', color: '#a78bfa' },
+        { key: 'Negotiation', color: '#818cf8' },
+        { key: 'Won', color: '#10b981' },
+        { key: 'Lost', color: '#f43f5e' }
+      ];
+      const counts = meta.map(m => leads.filter(l => (l.status || 'New') === m.key).length);
+      const total = leads.length;
+
+      if (legendEl) {
+        legendEl.innerHTML = meta.map((m, idx) => {
+          const c = counts[idx];
+          const p = total > 0 ? Math.round((c / total) * 100) : 0;
+          return `
+            <div class="legend-pill" onclick="jumpToStage('${m.key}')">
+              <span class="legend-left"><span class="stage-dot" style="background:${m.color};"></span>${m.key}</span>
+              <span class="legend-val">${c} <span style="color:var(--text-dim); font-weight:500;">(${p}%)</span></span>
+            </div>`;
+        }).join('');
+      }
+
+      if (!canvas || typeof Chart === 'undefined') return;
+      if (statusChartInstance) statusChartInstance.destroy();
+
+      const hasData = total > 0;
+      statusChartInstance = new Chart(canvas.getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: hasData ? meta.map(m => m.key) : ['No Leads Yet'],
+          datasets: [{
+            data: hasData ? counts : [1],
+            backgroundColor: hasData ? meta.map(m => m.color) : ['rgba(148,163,184,0.16)'],
+            borderColor: '#0b1224',
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '70%',
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              enabled: hasData,
+              backgroundColor: '#080e1d',
+              borderColor: 'rgba(212, 175, 55, 0.45)',
+              borderWidth: 1,
+              titleColor: '#f5d87e',
+              bodyColor: '#f8fafc'
+            }
+          }
+        }
+      });
+    }
+
+    function renderServiceInfographic(leads) {
+      const box = document.getElementById('serviceInfographicList');
+      if (!box) return;
+      const map = {};
+      leads.forEach(l => {
+        const s = (l.service || 'General Consultation').trim();
+        map[s] = (map[s] || 0) + 1;
+      });
+      const ranked = Object.entries(map).sort((a, b) => b[1] - a[1]).slice(0, 6);
+      if (ranked.length === 0) {
+        box.innerHTML = '<div style="color:var(--text-muted); font-size:12.5px; text-align:center; padding:34px 10px;">No service enquiries recorded in this period yet.</div>';
+        return;
+      }
+      const total = leads.length;
+      const maxVal = ranked[0][1];
+      const colors = [
+        'linear-gradient(90deg, #d4af37, #f5d87e)',
+        'linear-gradient(90deg, #0284c7, #38bdf8)',
+        'linear-gradient(90deg, #059669, #34d399)',
+        'linear-gradient(90deg, #7c3aed, #a78bfa)',
+        'linear-gradient(90deg, #d97706, #fbbf24)',
+        'linear-gradient(90deg, #4f46e5, #818cf8)'
+      ];
+      box.innerHTML = ranked.map(([svc, cnt], idx) => {
+        const w = Math.max(8, Math.round((cnt / maxVal) * 100));
+        const share = Math.round((cnt / total) * 100);
+        return `
+          <div class="rank-item" onclick="filterByService('${escHtml(svc).replace(/'/g, "\\'")}')">
+            <div class="rank-top">
+              <span class="rank-name" title="${escHtml(svc)}">${idx + 1}. ${escHtml(svc)}</span>
+              <span class="rank-val">${cnt} <span style="color:var(--text-dim); font-weight:500;">(${share}%)</span></span>
+            </div>
+            <div class="rank-bar">
+              <div class="rank-bar-fill" style="width:${w}%; background:${colors[idx % colors.length]};"></div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function filterByService(svc) {
+      const sel = document.getElementById('serviceFilter');
+      if (sel) sel.value = svc;
+      if (activeView === 'reports') switchView('leads');
+      renderLeadsTable();
+      const tbl = document.getElementById('secLeadsTable');
+      if (tbl) tbl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function renderGeoInfographic(leads) {
+      const regCounts = { Bangalore: 0, Odisha: 0, Other: 0 };
+      const areaCounts = {};
+      leads.forEach(l => {
+        const loc = parseLeadLocation(l);
+        if (regCounts[loc.region] !== undefined) regCounts[loc.region]++;
+        else regCounts.Other++;
+        if (loc.area) {
+          if (!areaCounts[loc.area]) areaCounts[loc.area] = { count: 0, region: loc.region };
+          areaCounts[loc.area].count++;
+        }
+      });
+
+      const total = leads.length;
+      const pct = n => total > 0 ? Math.round((n / total) * 100) : 0;
+
+      document.getElementById('geoBlrCount').textContent = regCounts.Bangalore;
+      document.getElementById('geoBlrPct').textContent = '(' + pct(regCounts.Bangalore) + '%)';
+      document.getElementById('geoOdiCount').textContent = regCounts.Odisha;
+      document.getElementById('geoOdiPct').textContent = '(' + pct(regCounts.Odisha) + '%)';
+      document.getElementById('geoOthCount').textContent = regCounts.Other;
+      document.getElementById('geoOthPct').textContent = '(' + pct(regCounts.Other) + '%)';
+
+      document.getElementById('geoSegBlr').style.width = pct(regCounts.Bangalore) + '%';
+      document.getElementById('geoSegOdi').style.width = pct(regCounts.Odisha) + '%';
+      document.getElementById('geoSegOth').style.width = pct(regCounts.Other) + '%';
+
+      const activeRegions = (regCounts.Bangalore > 0 ? 1 : 0) + (regCounts.Odisha > 0 ? 1 : 0) + (regCounts.Other > 0 ? 1 : 0);
+      document.getElementById('navGeoBadge').textContent = Object.keys(areaCounts).length || activeRegions;
+
+      const listEl = document.getElementById('topAreasRankList');
+      if (!listEl) return;
+      const top = Object.entries(areaCounts).sort((a, b) => b[1].count - a[1].count).slice(0, 4);
+      if (top.length === 0) {
+        listEl.innerHTML = '<div style="color:var(--text-muted); font-size:12px; text-align:center; padding:16px 0;">No location hotspots recorded yet.</div>';
+        return;
+      }
+      const maxA = top[0][1].count;
+      listEl.innerHTML = top.map(([area, info]) => {
+        const w = Math.max(10, Math.round((info.count / maxA) * 100));
+        const barBg = info.region === 'Bangalore'
+          ? 'linear-gradient(90deg, #059669, #34d399)'
+          : (info.region === 'Odisha' ? 'linear-gradient(90deg, #0284c7, #38bdf8)' : 'linear-gradient(90deg, #d4af37, #f5d87e)');
+        return `
+          <div class="rank-item" onclick="filterByLocation('AREA:${escHtml(area).replace(/'/g, "\\'")}')">
+            <div class="rank-top">
+              <span class="rank-name">${escHtml(area)}</span>
+              <span class="rank-val">${info.count}</span>
+            </div>
+            <div class="rank-bar">
+              <div class="rank-bar-fill" style="width:${w}%; background:${barBg};"></div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderMonthlyReportTable(leads) {
+      const tbody = document.getElementById('monthlyReportBody');
+      if (!tbody) return;
+      const months = new Map();
+
+      leads.forEach(l => {
+        const d = parseLeadDate(l.created_at);
+        const key = d ? (d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0')) : 'Unknown';
+        const lbl = d ? d.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' }) : 'Unknown Date';
+        if (!months.has(key)) {
+          months.set(key, { label: lbl, total: 0, blr: 0, odi: 0, won: 0, revenue: 0 });
+        }
+        const m = months.get(key);
+        m.total++;
+        const loc = parseLeadLocation(l);
+        if (loc.region === 'Bangalore') m.blr++;
+        else if (loc.region === 'Odisha') m.odi++;
+        if (l.status === 'Won') {
+          m.won++;
+          m.revenue += parseDealAmount(l.deal_value);
+        }
+      });
+
+      const sortedKeys = Array.from(months.keys()).sort((a, b) => b.localeCompare(a)).slice(0, 12);
+      if (sortedKeys.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:24px; color:var(--text-muted);">No monthly performance data available yet.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = sortedKeys.map(k => {
+        const m = months.get(k);
+        const rate = m.total > 0 ? Math.round((m.won / m.total) * 100) : 0;
+        return `
+          <tr>
+            <td style="font-weight:700; color:#fff;">${escHtml(m.label)}</td>
+            <td style="font-weight:700;">${m.total}</td>
+            <td style="color:var(--emerald-light);">${m.blr}</td>
+            <td style="color:var(--blue);">${m.odi}</td>
+            <td style="color:var(--green); font-weight:700;">${m.won}</td>
+            <td>${rate}%</td>
+            <td style="color:var(--gold-light); font-weight:700;">${formatInr(m.revenue)}</td>
+          </tr>`;
+      }).join('');
+    }
+
+    function renderLocationSummary(leads) {
       const bar = document.getElementById('locationSummaryBar');
       if (!bar) return;
       const regCounts = { Bangalore: 0, Odisha: 0, Other: 0 };
       const areaCounts = {};
-      allLeads.forEach(l => {
+      leads.forEach(l => {
         const loc = parseLeadLocation(l);
         if (regCounts[loc.region] !== undefined) regCounts[loc.region]++;
         else regCounts.Other++;
-        const key = loc.area;
-        if (key) {
-          if (!areaCounts[key]) areaCounts[key] = { count: 0, region: loc.region };
-          areaCounts[key].count++;
+        if (loc.area) {
+          if (!areaCounts[loc.area]) areaCounts[loc.area] = { count: 0, region: loc.region };
+          areaCounts[loc.area].count++;
         }
       });
 
@@ -1672,8 +3616,8 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         .sort((a, b) => b.count - a.count)
         .slice(0, 8);
 
-      let html = `<span class="loc-summary-label"><i class="fa-solid fa-location-dot" style="color:var(--gold);"></i> Leads by Location:</span>`;
-      html += `<button type="button" class="loc-chip ${currentLoc === 'ALL' ? 'active' : ''}" data-loc-val="ALL" onclick="filterByLocation('ALL')">All <span class="loc-chip-count">${allLeads.length}</span></button>`;
+      let html = `<span class="loc-summary-label"><i class="fa-solid fa-location-dot" style="color:var(--gold);"></i> Filter Location:</span>`;
+      html += `<button type="button" class="loc-chip ${currentLoc === 'ALL' ? 'active' : ''}" data-loc-val="ALL" onclick="filterByLocation('ALL')">All <span class="loc-chip-count">${leads.length}</span></button>`;
       html += `<button type="button" class="loc-chip blr ${currentLoc === 'REGION:Bangalore' ? 'active' : ''}" data-loc-val="REGION:Bangalore" onclick="filterByLocation('REGION:Bangalore')"><i class="fa-solid fa-city" style="font-size:11px;"></i> Bangalore <span class="loc-chip-count">${regCounts.Bangalore}</span></button>`;
       html += `<button type="button" class="loc-chip odisha ${currentLoc === 'REGION:Odisha' ? 'active' : ''}" data-loc-val="REGION:Odisha" onclick="filterByLocation('REGION:Odisha')"><i class="fa-solid fa-landmark" style="font-size:11px;"></i> Odisha <span class="loc-chip-count">${regCounts.Odisha}</span></button>`;
       html += `<button type="button" class="loc-chip ${currentLoc === 'REGION:Other' ? 'active' : ''}" data-loc-val="REGION:Other" onclick="filterByLocation('REGION:Other')"><i class="fa-solid fa-globe" style="font-size:11px;"></i> General <span class="loc-chip-count">${regCounts.Other}</span></button>`;
@@ -1690,16 +3634,14 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       bar.innerHTML = html;
     }
 
-    function populateLocationFilter() {
+    function populateLocationFilter(leads) {
       const sel = document.getElementById('locationFilter');
       if (!sel) return;
       const prev = sel.value;
       const areaSet = new Map();
-      allLeads.forEach(l => {
+      leads.forEach(l => {
         const loc = parseLeadLocation(l);
-        if (loc.area && !areaSet.has(loc.area)) {
-          areaSet.set(loc.area, loc.regionLabel);
-        }
+        if (loc.area && !areaSet.has(loc.area)) areaSet.set(loc.area, loc.regionLabel);
       });
       const areaOptions = Array.from(areaSet.entries())
         .sort((a, b) => a[0].localeCompare(b[0]))
@@ -1713,14 +3655,13 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         <option value="REGION:Other">General / Other</option>
         ${areaOptions ? '<optgroup label="Specific Lead Areas">' + areaOptions + '</optgroup>' : ''}
       `;
-      if (Array.from(sel.options).some(o => o.value === prev)) {
-        sel.value = prev;
-      }
+      if (Array.from(sel.options).some(o => o.value === prev)) sel.value = prev;
     }
 
     function filterByLocation(val) {
       const sel = document.getElementById('locationFilter');
       if (sel) sel.value = val;
+      if (activeView === 'reports') switchView('leads');
       syncLocationChips();
       renderLeadsTable();
     }
@@ -1732,10 +3673,11 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       });
     }
 
-    function populateServiceFilter() {
+    function populateServiceFilter(leads) {
       const sel = document.getElementById('serviceFilter');
+      if (!sel) return;
       const prev = sel.value;
-      const services = Array.from(new Set(allLeads.map(l => l.service).filter(Boolean))).sort();
+      const services = Array.from(new Set(leads.map(l => l.service).filter(Boolean))).sort();
       sel.innerHTML = '<option value="ALL">All Services</option>' +
         services.map(s => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('');
       if (services.includes(prev)) sel.value = prev;
@@ -1748,16 +3690,19 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function syncKpiHighlight() {
-      const active = document.getElementById('statusFilter').value;
+      const active = (document.getElementById('statusFilter') || {}).value || 'ALL';
       document.querySelectorAll('.kpi-card').forEach(c => {
         c.classList.toggle('active', c.getAttribute('data-kpi-status') === active);
+      });
+      document.querySelectorAll('[data-stage-nav]').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-stage-nav') === active);
       });
     }
 
     function formatDate(iso) {
       if (!iso) return '—';
-      const d = new Date(iso);
-      if (isNaN(d.getTime())) return iso;
+      const d = parseLeadDate(iso);
+      if (!d) return iso;
       return d.toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
     }
 
@@ -1771,20 +3716,19 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function getFilteredLeads() {
+      const scoped = getDateScopedLeads();
       const q = (document.getElementById('searchInput').value || '').toLowerCase().trim();
       const st = document.getElementById('statusFilter').value;
       const svc = document.getElementById('serviceFilter').value;
       const locFilter = (document.getElementById('locationFilter') || {}).value || 'ALL';
-      return allLeads.filter(l => {
+      return scoped.filter(l => {
         if (st !== 'ALL' && (l.status || 'New') !== st) return false;
         if (svc !== 'ALL' && l.service !== svc) return false;
         const loc = parseLeadLocation(l);
         if (locFilter.startsWith('REGION:')) {
-          const targetReg = locFilter.slice(7);
-          if (loc.region !== targetReg) return false;
+          if (loc.region !== locFilter.slice(7)) return false;
         } else if (locFilter.startsWith('AREA:')) {
-          const targetArea = locFilter.slice(5);
-          if (loc.area !== targetArea) return false;
+          if (loc.area !== locFilter.slice(5)) return false;
         }
         if (q) {
           const hay = [l.ref_id, l.name, l.phone, l.email, l.service, l.requirement, l.notes, l.status, l.source_url, loc.region, loc.regionLabel, loc.area, loc.sub].join(' ').toLowerCase();
@@ -1799,10 +3743,11 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function renderLeadsTable() {
+      const scoped = getDateScopedLeads();
       const filtered = getFilteredLeads();
       const tbody = document.getElementById('leadsTableBody');
       const emptyBox = document.getElementById('emptyStateBox');
-      document.getElementById('visibleCountLabel').textContent = filtered.length + ' of ' + allLeads.length + ' leads';
+      document.getElementById('visibleCountLabel').textContent = filtered.length + ' of ' + scoped.length + ' leads';
 
       if (filtered.length === 0) {
         tbody.innerHTML = '';
@@ -1817,7 +3762,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         const st = l.status || 'New';
         const loc = parseLeadLocation(l);
         const optsHtml = statuses.map(s => `<option value="${s}" ${s === st ? 'selected' : ''}>${s}</option>`).join('');
-        const dealBadge = l.deal_value ? `<div style="font-weight:700; color:#6ee7b7; font-size:12.5px; margin-bottom:3px;">₹ ${escHtml(l.deal_value)}</div>` : '';
+        const dealBadge = l.deal_value ? `<div style="font-weight:700; color:#6ee7b7; font-size:12.5px; margin-bottom:3px; font-family:'JetBrains Mono',monospace;">₹ ${escHtml(l.deal_value)}</div>` : '';
         const notesHtml = l.notes ? `<div class="notes-preview"><i class="fa-regular fa-note-sticky"></i> ${escHtml(l.notes)}</div>` : '<span style="font-size:11.5px; color:#64748b;">No notes yet</span>';
         const locIcon = loc.region === 'Other' ? 'fa-globe' : 'fa-location-dot';
         const srcLinkHtml = loc.pageHref
@@ -1904,7 +3849,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       lead.status = newStatus;
       lead.updated_at = new Date().toISOString();
       writeLocalLeads(allLeads);
-      updateKpis();
+      refreshUI();
 
       try {
         await persistMutation('update', { ref_id: refId, status: newStatus });
@@ -1918,6 +3863,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function openAddLeadModal() {
+      toggleSidebar(false);
       document.getElementById('addLeadForm').reset();
       document.getElementById('addLeadModal').classList.add('open');
     }
@@ -2032,6 +3978,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function exportLeadsCsv() {
+      toggleSidebar(false);
       const rows = getFilteredLeads();
       if (rows.length === 0) {
         showToast('No leads to export.', true);
@@ -2040,10 +3987,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       const cols = ['ref_id','created_at','name','phone','email','region','area_location','service','requirement','status','deal_value','notes','source_url'];
       const csv = [cols.join(',')].concat(rows.map(r => {
         const loc = parseLeadLocation(r);
-        const enriched = Object.assign({}, r, {
-          region: loc.regionLabel,
-          area_location: loc.area
-        });
+        const enriched = Object.assign({}, r, { region: loc.regionLabel, area_location: loc.area });
         return cols.map(c => '"' + String(enriched[c] || '').replace(/"/g, '""') + '"').join(',');
       })).join('\n');
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
@@ -2055,6 +3999,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     function openSetupModal() {
+      toggleSidebar(false);
       const sqlEl = document.getElementById('sqlSchemaBlock');
       if (sqlEl) sqlEl.textContent = SQL_SCHEMA_TEMPLATE;
       document.getElementById('setupServerApiUrl').value = getServerApiBase();
@@ -2217,7 +4162,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         });
         const data = await res.json();
         btn.disabled = false;
-        btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Verify OTP & Update Passcode';
+        btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Verify OTP & Reset Password';
 
         if (!res.ok || !data || data.status !== 'success') {
           showLockAlert('error', (data && data.message) || 'Invalid or expired OTP.');
@@ -2232,12 +4177,13 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         showLoginPanel(data.message || 'Passcode updated! Sign in with your new passcode.');
       } catch (err) {
         btn.disabled = false;
-        btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Verify OTP & Update Passcode';
+        btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Verify OTP & Reset Password';
         showLockAlert('error', 'Could not reach server to verify OTP.');
       }
     }
 
     function openChangePinModal() {
+      toggleSidebar(false);
       document.getElementById('changePinForm').reset();
       document.getElementById('changePinModal').classList.add('open');
     }
@@ -2276,6 +4222,19 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       }
     }
 
+    // Close modals on Escape key or clicking backdrop
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-backdrop-wo.open').forEach(m => m.classList.remove('open'));
+        toggleSidebar(false);
+      }
+    });
+    document.querySelectorAll('.modal-backdrop-wo').forEach(m => {
+      m.addEventListener('click', function(e) {
+        if (e.target === m) m.classList.remove('open');
+      });
+    });
+
     // Auto-restore active session on refresh
     document.addEventListener('DOMContentLoaded', async function() {
       const lockServerEl = document.getElementById('lockServerApiInput');
@@ -2287,7 +4246,8 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
         const ok = await loadLeads(false, true);
         if (ok) {
           document.getElementById('lockScreen').style.display = 'none';
-          document.getElementById('dashboardApp').style.display = 'block';
+          document.getElementById('dashboardApp').classList.add('active');
+          refreshUI();
         }
       }
     });
