@@ -107,7 +107,7 @@ $priorityServices = [
     'school-website-maintenance', 'quotation-billing-invoice-software', 'google-ads',
     'paid-social-media', 'mobile-application-development', 'custom-web-application',
     'technical-seo', 'performance-marketing', 'social-media-marketing',
-    'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo', 'whatsapp-automation'
+    'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo'
 ];
 echo "Building Odisha priority service + location landing pages...\n";
 foreach ($priorityServices as $pSlug) {

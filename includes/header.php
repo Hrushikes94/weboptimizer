@@ -136,7 +136,7 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
     <!-- Web Optimizer Shared Stylesheet (Browser-Cached) -->
-  <link rel="stylesheet" href="<?php echo htmlspecialchars($base_path); ?>assets/css/site.css?v=20261210">
+  <link rel="stylesheet" href="<?php echo htmlspecialchars($base_path); ?>assets/css/site.css?v=20261211">
 </head>
 <body>
 
@@ -196,7 +196,7 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
                   Digital Marketing Overview <i class="fa-solid fa-arrow-right" style="margin-left:3px;"></i>
                 </a>
                 <a href="<?php echo $base_path; ?>services" style="font-size:12.5px; color:var(--gold-light); font-weight:700; text-decoration:none;">
-                  Explore All 50 Services <i class="fa-solid fa-arrow-right" style="margin-left:4px;"></i>
+                  Explore All 37 Services <i class="fa-solid fa-arrow-right" style="margin-left:4px;"></i>
                 </a>
               </div>
             </div>
@@ -265,37 +265,6 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
                   <li><a href="<?php echo $base_path; ?>service/website-development" class="mega-sub-link"><i class="fa-solid fa-desktop" style="color:var(--gold-primary); width:14px;"></i> UI-UX Website Design</a></li>
                   <li><a href="<?php echo $base_path; ?>service/ecommerce-development" class="mega-sub-link"><i class="fa-solid fa-cart-shopping" style="color:var(--gold-primary); width:14px;"></i> E-Commerce &amp; WooCommerce</a></li>
                   <li><a href="<?php echo $base_path; ?>service/custom-web-application" class="mega-sub-link"><i class="fa-solid fa-cubes" style="color:var(--gold-primary); width:14px;"></i> Custom Web Applications</a></li>
-                </ul>
-              </div>
-
-              <!-- Col 5: Branding & Creative -->
-              <div class="mega-col-box">
-                <div class="mega-col-title">
-                  <i class="fa-solid fa-bezier-curve"></i>
-                  <a href="<?php echo $base_path; ?>service/branding-design">Branding &amp; Design</a>
-                </div>
-                <ul class="mega-sub-list">
-                  <li><a href="<?php echo $base_path; ?>service/brand-identity-logo" class="mega-sub-link"><i class="fa-solid fa-shield-halved" style="color:var(--gold-primary); width:14px;"></i> Brand Identity &amp; Logo</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/brand-strategy" class="mega-sub-link"><i class="fa-solid fa-chess" style="color:var(--gold-primary); width:14px;"></i> Brand Strategy</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/corporate-branding" class="mega-sub-link"><i class="fa-solid fa-building" style="color:var(--gold-primary); width:14px;"></i> Corporate Branding</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/marketing-collaterals" class="mega-sub-link"><i class="fa-solid fa-folder-open" style="color:var(--gold-primary); width:14px;"></i> Marketing Collaterals</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/creative-advertising" class="mega-sub-link"><i class="fa-solid fa-lightbulb" style="color:var(--gold-primary); width:14px;"></i> Creative Advertising</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/brand-consulting" class="mega-sub-link"><i class="fa-solid fa-comments" style="color:var(--gold-primary); width:14px;"></i> Brand Consulting</a></li>
-                </ul>
-              </div>
-
-              <!-- Col 6: Allied Services & Automation -->
-              <div class="mega-col-box">
-                <div class="mega-col-title">
-                  <i class="fa-solid fa-gears"></i>
-                  <a href="<?php echo $base_path; ?>service/allied-services">Allied &amp; Automation</a>
-                </div>
-                <ul class="mega-sub-list">
-                  <li><a href="<?php echo $base_path; ?>service/whatsapp-automation" class="mega-sub-link"><i class="fa-brands fa-whatsapp" style="color:#25d366; width:14px;"></i> WhatsApp Automation</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/google-my-business" class="mega-sub-link"><i class="fa-solid fa-store" style="color:var(--gold-primary); width:14px;"></i> Google My Business (GMB)</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/analytics-reporting" class="mega-sub-link"><i class="fa-solid fa-chart-pie" style="color:var(--gold-primary); width:14px;"></i> Analytics &amp; Reporting</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/online-reputation" class="mega-sub-link"><i class="fa-solid fa-star" style="color:var(--gold-primary); width:14px;"></i> Reputation Management</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/strategy-consulting" class="mega-sub-link"><i class="fa-solid fa-compass" style="color:var(--gold-primary); width:14px;"></i> Strategy &amp; Consulting</a></li>
                   <li><a href="<?php echo $base_path; ?>service/website-maintenance" class="mega-sub-link"><i class="fa-solid fa-screwdriver-wrench" style="color:var(--gold-primary); width:14px;"></i> Website Maintenance AMC</a></li>
                 </ul>
               </div>
@@ -350,27 +319,11 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
             <a href="<?php echo $base_path; ?>service/paid-social-media" class="standard-drop-item"><i class="fa-brands fa-meta"></i> Meta (FB &amp; Instagram) Ads</a>
             <a href="<?php echo $base_path; ?>service/lead-generation" class="standard-drop-item"><i class="fa-solid fa-filter-circle-dollar"></i> B2B &amp; B2C Lead Generation</a>
             <a href="<?php echo $base_path; ?>service/search-engine-marketing" class="standard-drop-item"><i class="fa-solid fa-bullseye"></i> Search Engine Marketing</a>
-            <a href="<?php echo $base_path; ?>service/whatsapp-automation" class="standard-drop-item"><i class="fa-brands fa-whatsapp"></i> WhatsApp API &amp; Chatbots</a>
             <a href="<?php echo $base_path; ?>service/email-marketing" class="standard-drop-item"><i class="fa-solid fa-envelope-open-text"></i> Email Marketing Automation</a>
           </div>
         </li>
 
-        <!-- 5. BRANDING & DESIGN DROPDOWN -->
-        <li class="nav-dropdown">
-          <a href="<?php echo $base_path; ?>service/branding-design" class="js-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
-            Branding <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
-          </a>
-          <div class="nav-dropdown-menu-standard" role="menu">
-            <a href="<?php echo $base_path; ?>service/brand-identity-logo" class="standard-drop-item"><i class="fa-solid fa-shield-halved"></i> Brand Identity &amp; Logo Design</a>
-            <a href="<?php echo $base_path; ?>service/brand-strategy" class="standard-drop-item"><i class="fa-solid fa-chess"></i> Brand Strategy &amp; Positioning</a>
-            <a href="<?php echo $base_path; ?>service/corporate-branding" class="standard-drop-item"><i class="fa-solid fa-building"></i> Corporate Branding Systems</a>
-            <a href="<?php echo $base_path; ?>service/marketing-collaterals" class="standard-drop-item"><i class="fa-solid fa-folder-open"></i> Marketing Collaterals Design</a>
-            <a href="<?php echo $base_path; ?>service/creative-advertising" class="standard-drop-item"><i class="fa-solid fa-lightbulb"></i> Creative Advertising</a>
-            <a href="<?php echo $base_path; ?>service/brand-consulting" class="standard-drop-item"><i class="fa-solid fa-comments"></i> Brand Consulting</a>
-          </div>
-        </li>
-
-        <!-- 6. BANGALORE (KARNATAKA) HUB DROPDOWN -->
+        <!-- 5. BANGALORE (KARNATAKA) HUB DROPDOWN -->
         <li class="nav-dropdown">
           <a href="<?php echo $base_path; ?>bangalore" class="js-dropdown-trigger <?php echo ($active_nav === 'bangalore') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false" style="color: var(--gold-light) !important;">
             Bangalore <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>

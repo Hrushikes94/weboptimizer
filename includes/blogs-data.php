@@ -360,7 +360,7 @@ $blogs_catalog = array (
     'title' => 'Google Business Profile: The Free Tool Bringing 50+ Inquiries a Month to Odisha Businesses',
     'category' => 'SEO & Maps',
     'category_slug' => 'ai-seo',
-    'service_slug' => 'google-my-business',
+    'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -377,7 +377,7 @@ $blogs_catalog = array (
   <li><strong>Ignoring Reviews:</strong> Never leave a customer review unanswered. Thank happy clients, and respond calmly and professionally to complaints.</li>
   <li><strong>Listing Multiple Phone Numbers:</strong> Stick to one official phone number (+91 7735973818) across all listings to prevent Google verification confusion.</li>
 </ol>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/google-my-business" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Google Business Profile | Web Optimizer',
     'meta_description' => 'Your Google Business Profile (formerly Google My Business) is often more valuable than your website for local foot traffic. Here is how to optimize it.',
     'faqs' => 
@@ -853,8 +853,8 @@ $blogs_catalog = array (
     'slug' => 'why-cheap-logo-design-damages-reputation',
     'title' => 'Why a Cheap ₹500 Logo Damages Your Business Reputation in Odisha',
     'category' => 'Social & Branding',
-    'category_slug' => 'branding-design',
-    'service_slug' => 'brand-identity-logo',
+    'category_slug' => 'web-development',
+    'service_slug' => 'website-development',
     'read_time' => '3 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -870,7 +870,7 @@ $blogs_catalog = array (
   <li><strong>Distinctive Memorability:</strong> Your brand mark must be unique so it registers instantly in the memory of clients across Odisha.</li>
   <li><strong>Vector Scalability:</strong> A real logo must scale cleanly from a 16px favicon on a phone browser to a 20-foot outdoor billboard without pixelation or blurriness.</li>
 </ul>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/brand-identity-logo" style="color:var(--gold-light); text-decoration:underline;">Custom Logo Design & Brand Mark Creation</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Custom Logo Design & Brand Mark Creation</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Why a Cheap ₹500 Logo Damages Your | Web Optimizer',
     'meta_description' => 'When your logo is a generic internet clip-art icon, premium customers assume your service quality is equally cheap. Here is why bespoke identity design.',
     'faqs' => 
@@ -897,8 +897,8 @@ $blogs_catalog = array (
     'slug' => 'building-a-trusted-brand-in-odisha',
     'title' => 'Building a Trusted Brand in Odisha: The 4 Foundations of Cohesive Identity',
     'category' => 'Social & Branding',
-    'category_slug' => 'branding-design',
-    'service_slug' => 'corporate-branding',
+    'category_slug' => 'web-development',
+    'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -915,7 +915,7 @@ $blogs_catalog = array (
   <li><strong>Executive Document Templates:</strong> Every proposal, invoice, and quotation you send should follow your branded letterhead.</li>
   <li><strong>Digital Asset Kit:</strong> Matching branded banners for your website, Google Maps listing, LinkedIn page, and WhatsApp profile.</li>
 </ol>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/corporate-branding" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Building a Trusted Brand in Odisha | Web Optimizer',
     'meta_description' => 'How to maintain visual consistency across your website, WhatsApp, office stationery, and proposals to look like the established market leader in your city.',
     'faqs' => 
@@ -942,8 +942,8 @@ $blogs_catalog = array (
     'slug' => 'why-odisha-businesses-need-whatsapp-automation',
     'title' => 'Why Every Growing Business in Odisha Needs WhatsApp Automation in 2026',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'whatsapp-automation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -961,7 +961,7 @@ $blogs_catalog = array (
   <li><strong>Automated PDF Brochure Delivery:</strong> When a client asks for your portfolio or rate card, the bot sends it automatically in 2 seconds.</li>
   <li><strong>Team Notification:</strong> Alerts your sales representative on their phone that a warm lead is ready for consultation.</li>
 </ul>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Growing Business Odisha Needs WhatsApp | Web Optimizer',
     'meta_description' => 'If you take hours to reply to leads, customers move on to competitors. Discover how WhatsApp automation turns Odisha inquiries into instant bookings.',
     'faqs' => 
@@ -988,8 +988,8 @@ $blogs_catalog = array (
     'slug' => 'automate-customer-inquiries-without-hiring-staff',
     'title' => 'How to Automate Inquiries, Appointments & Follow-ups on WhatsApp Without Hiring Extra Staff',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'whatsapp-automation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -1005,7 +1005,7 @@ $blogs_catalog = array (
   <li><strong>Automated Payment & Invoice Alerts:</strong> Send payment links and PDF receipts directly into the customer\'s WhatsApp chat.</li>
   <li><strong>Smart 48-Hour Follow-Up:</strong> If a client requested a quote but didn\'t reply, the system politely checks in: <em>"Hello! Just checking if you had any questions regarding the proposal we sent yesterday."</em></li>
 </ol>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'ups on WhatsApp Without Hiring Extra Staff | Web Optimizer',
     'meta_description' => 'You do not need a 5-person call center. Official WhatsApp Business Cloud API tools handle lead collection, appointment reminders, and automated follow-ups.',
     'faqs' => 
@@ -1032,8 +1032,8 @@ $blogs_catalog = array (
     'slug' => 'protect-online-reputation-google-reviews-odisha',
     'title' => 'How to Protect Your Online Reputation and Handle Negative Google Reviews in Odisha',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'online-reputation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -1049,7 +1049,7 @@ $blogs_catalog = array (
   <li><strong>Flagging Inauthentic Reviews:</strong> If a review was left by someone who was never a customer or contains abusive language, we petition Google through official merchant support channels to have it reviewed and removed.</li>
   <li><strong>The Review Dilation Strategy:</strong> The best defense against a 1-star review is fifty 5-star reviews. We set up automated post-service WhatsApp workflows that invite happy clients to leave positive feedback with one tap.</li>
 </ul>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/online-reputation" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'How to Protect Your Online Reputation and | Web Optimizer',
     'meta_description' => 'A single negative Google review can hurt local trust and inquiries. Learn how Odisha businesses handle bad reviews and earn verified 5-star ratings.',
     'faqs' => 
@@ -1076,7 +1076,7 @@ $blogs_catalog = array (
     'slug' => 'multi-location-seo-strategy-odisha-districts',
     'title' => 'The Multi-Location SEO Playbook: Dominating Search Across All 50 Cities in Odisha',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
+    'category_slug' => 'performance-marketing',
     'service_slug' => 'local-seo',
     'read_time' => '5 min read',
     'date' => 'October 2026',
@@ -1121,8 +1121,8 @@ $blogs_catalog = array (
     'slug' => 'why-partner-with-web-optimizer-odisha',
     'title' => 'Why Partner With Web Optimizer: Direct Senior Developer Oversight vs Freelancers',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'strategy-consulting',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '4 min read',
     'date' => 'October 2026',
     'author' => 'Web Optimizer',
@@ -1144,7 +1144,7 @@ $blogs_catalog = array (
   <h4>Ready to Upgrade Your Business Digital Presence?</h4>
   <p>Speak directly with Web Optimizer. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a> or chat on WhatsApp for a personalized 2-hour technical discovery roadmap.</p>
 </div>
-<p>To learn how our team can implement this for your organization, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
+<p>To learn how our team can implement this for your organization, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> solutions or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">contact Web Optimizer</a> for a personalized consultation.</p>',
     'seo_title' => 'Why Partner With Web Optimizer | Web Optimizer',
     'meta_description' => 'Why traditional agency handoffs to junior interns or cheap freelancers fail, and how direct partnership with Web Optimizer delivers verified.',
     'faqs' => 
@@ -4419,8 +4419,8 @@ $blogs_catalog = array (
     'slug' => 'abandoned-cart-whatsapp-recovery-for-woocommerce',
     'title' => 'Recovering 28% of Lost Online Sales Using Automated WhatsApp Cart Recovery Messages',
     'category' => 'E-Commerce',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'whatsapp-automation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '3 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -4443,11 +4443,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Launch and Scale Your Direct-to-Customer Online Store</h2>
-<p>Our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> team builds custom WooCommerce and Shopify storefronts designed for speed, security, and repeat customer orders—integrated directly with <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">GST billing</a> and marketing analytics.</p>
+<p>Our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> team builds custom WooCommerce and Shopify storefronts designed for speed, security, and repeat customer orders—integrated directly with <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">GST billing</a> and marketing analytics.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Recovering 28% of Lost Online Sales Using | Web Optimizer',
     'meta_description' => '70% of online shoppers abandon carts before checkout. Replace low-open emails with automated WhatsApp reminders to recover up to 28% of lost sales.',
@@ -4979,8 +4979,8 @@ $blogs_catalog = array (
     'slug' => 'google-business-profile-suspension-recovery-odisha',
     'title' => 'Why Google Suspends Business Profiles in Odisha (And How to Recover Your Verified Map Listing Safely)',
     'category' => 'SEO & Maps',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'google-my-business',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'local-seo',
     'read_time' => '4 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -5003,11 +5003,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Earning Sustainable, Compounding Search Enquiries</h2>
-<p>With our <a href="service/google-my-business" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> and <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO</a> strategies, every optimization builds long-term equity for your domain—lowering your dependence on paid ads while increasing daily inbound calls.</p>
+<p>With our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> and <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO</a> strategies, every optimization builds long-term equity for your domain—lowering your dependence on paid ads while increasing daily inbound calls.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/google-my-business" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Google Business Profile (GMB) Setup & Management</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Why Google Suspends Business Profiles Odisha | Web Optimizer',
     'meta_description' => 'Keyword stuffing or sudden edits can suspend your Google Business Profile. Follow this safe step-by-step recovery guide for Odisha businesses.',
@@ -5315,8 +5315,8 @@ $blogs_catalog = array (
     'slug' => 'tracking-seo-roi-phone-calls-whatsapp-clicks-ga4',
     'title' => 'How We Track Every Phone Call and WhatsApp Inquiry Generated by Organic SEO in Google Analytics 4',
     'category' => 'SEO & Maps',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'analytics-reporting',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'performance-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -5339,11 +5339,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Earning Sustainable, Compounding Search Enquiries</h2>
-<p>With our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> and <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO</a> strategies, every optimization builds long-term equity for your domain—lowering your dependence on paid ads while increasing daily inbound calls.</p>
+<p>With our <a href="service/performance-marketing" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> and <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Local SEO</a> strategies, every optimization builds long-term equity for your domain—lowering your dependence on paid ads while increasing daily inbound calls.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/performance-marketing" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How We Track Every Phone Call and WhatsApp | Web Optimizer',
     'meta_description' => 'Traffic numbers and keyword charts mean nothing if your phone isn\'t ringing. See how event-based GA4 and Google Tag Manager tracking proves exact revenue ROI.',
@@ -6044,7 +6044,7 @@ $blogs_catalog = array (
     'title' => 'How Feeding Your Closed Quotation & Billing Data Back Into Google Ads Trains the AI to Find Richer Buyers',
     'category' => 'Paid Advertising',
     'category_slug' => 'performance-marketing',
-    'service_slug' => 'analytics-reporting',
+    'service_slug' => 'performance-marketing',
     'read_time' => '5 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6067,11 +6067,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Turn Your Advertising Spend Into Predictable Revenue</h2>
-<p>Through our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> and <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">Lead Generation</a> management, you get complete transparency into every rupee spent and every qualified lead delivered.</p>
+<p>Through our <a href="service/performance-marketing" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> and <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">Lead Generation</a> management, you get complete transparency into every rupee spent and every qualified lead delivered.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/analytics-reporting" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/performance-marketing" style="color:var(--gold-light); text-decoration:underline;">Web Analytics, GA4 Setup & Conversion Tracking</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How Feeding Your Closed Quotation & Billing | Web Optimizer',
     'meta_description' => 'Standard ad tracking stops when a lead fills a form. Offline Conversion Tracking tells Google and Meta which specific leads actually approved a quotation.',
@@ -6100,7 +6100,7 @@ $blogs_catalog = array (
     'title' => 'Data-Driven Public Relations & Digital Outreach Architecture for Leaders & Organizations in Odisha',
     'category' => 'Paid Advertising',
     'category_slug' => 'social-media-marketing',
-    'service_slug' => 'strategy-consulting',
+    'service_slug' => 'digital-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6123,11 +6123,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Turn Your Advertising Spend Into Predictable Revenue</h2>
-<p>Through our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> and <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">Lead Generation</a> management, you get complete transparency into every rupee spent and every qualified lead delivered.</p>
+<p>Through our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> and <a href="service/lead-generation" style="color:var(--gold-light); text-decoration:underline;">Lead Generation</a> management, you get complete transparency into every rupee spent and every qualified lead delivered.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Data-Driven Public Relations & Digital | Web Optimizer',
     'meta_description' => 'How trade associations, industry chambers, public figures, and social organizations in Odisha manage block-level digital communication, vernacular video.',
@@ -6211,8 +6211,8 @@ $blogs_catalog = array (
     'slug' => 'whatsapp-business-api-green-tick-verification-odisha',
     'title' => 'How to Get Official WhatsApp Business API & Green Tick Verification for Your Odisha Company',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'whatsapp-automation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6235,11 +6235,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Streamline Your Sales Pipeline With Smart Automation</h2>
-<p>Discover how our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> and <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
+<p>Discover how our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> and <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'How to Get Official WhatsApp Business API & | Web Optimizer',
     'meta_description' => 'Unofficial bulk WhatsApp senders risk permanent number bans. Learn how Odisha companies set up Official Meta WhatsApp Cloud API & Green Tick.',
@@ -6267,7 +6267,7 @@ $blogs_catalog = array (
     'slug' => 'automated-payment-reminder-quotation-followup-whatsapp',
     'title' => 'How Automated WhatsApp Follow-Ups Increase Quotation Approval Rates by 45% Without Sounding Pushy',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
+    'category_slug' => 'performance-marketing',
     'service_slug' => 'quotation-billing-invoice-software',
     'read_time' => '4 min read',
     'date' => 'November 2026',
@@ -6291,7 +6291,7 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Streamline Your Sales Pipeline With Smart Automation</h2>
-<p>Discover how our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> and <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
+<p>Discover how our <a href="service/quotation-billing-invoice-software" style="color:var(--gold-light); text-decoration:underline;">Custom Quotation, Billing & GST Invoice Software</a> and <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
@@ -6323,8 +6323,8 @@ $blogs_catalog = array (
     'slug' => 'ai-voice-and-chat-agents-for-odisha-customer-support',
     'title' => 'Deploying 24/7 AI Chatbots Trained on Your Own Products, Pricing & Odia/English FAQs',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'whatsapp-automation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '4 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6347,11 +6347,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Streamline Your Sales Pipeline With Smart Automation</h2>
-<p>Discover how our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> and <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
+<p>Discover how our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> and <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API & Chatbot Automation</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Deploying 24/7 AI Chatbots Trained on Your | Web Optimizer',
     'meta_description' => 'Customers often browse your website at 10:30 PM after work. If nobody answers their question until 11 AM the next day, they move on. Meet custom AI sales.',
@@ -6379,8 +6379,8 @@ $blogs_catalog = array (
     'slug' => 'google-review-automation-qr-whatsapp-for-odisha-stores',
     'title' => 'Turning Every Paid Invoice Into a 5-Star Google Review Using Automated WhatsApp Links',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'online-reputation',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'local-seo',
     'read_time' => '3 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6403,11 +6403,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Streamline Your Sales Pipeline With Smart Automation</h2>
-<p>Discover how our <a href="service/online-reputation" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> and <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
+<p>Discover how our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> and <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/online-reputation" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/local-seo" style="color:var(--gold-light); text-decoration:underline;">Online Reputation Management (ORM) & Review Growth</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Turning Every Paid Invoice Into a 5 | Web Optimizer',
     'meta_description' => 'Happy customers rarely remember to leave a Google review unless you make it effortless at the exact moment they receive their bill or delivery.',
@@ -6435,8 +6435,8 @@ $blogs_catalog = array (
     'slug' => 'fmcg-spice-food-packaging-design-fssai-rules-odisha',
     'title' => 'Designing Supermarket-Ready Packaging for Odisha Food, Spice, Cashew & Millet Brands (With FSSAI Compliance)',
     'category' => 'Social & Branding',
-    'category_slug' => 'branding',
-    'service_slug' => 'marketing-collaterals',
+    'category_slug' => 'web-development',
+    'service_slug' => 'digital-marketing',
     'read_time' => '5 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6459,11 +6459,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Elevate How Customers Perceive and Trust Your Business</h2>
-<p>Explore our <a href="service/marketing-collaterals" style="color:var(--gold-light); text-decoration:underline;">Brochures, Pitch Decks & Marketing Collateral Design</a> and <a href="service/branding-design" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
+<p>Explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Brochures, Pitch Decks & Marketing Collateral Design</a> and <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/marketing-collaterals" style="color:var(--gold-light); text-decoration:underline;">Brochures, Pitch Decks & Marketing Collateral Design</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Brochures, Pitch Decks & Marketing Collateral Design</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Designing Supermarket | Web Optimizer',
     'meta_description' => 'Many great Odisha food products fail to get shelf space in Reliance Smart, modern supermarkets, or Amazon because their pouch/box packaging looks homemade.',
@@ -6491,8 +6491,8 @@ $blogs_catalog = array (
     'slug' => 'corporate-company-profile-brochure-pdf-design-odisha',
     'title' => 'Why Your B2B Company Needs an Interactive Digital PDF Profile & Pitch Deck Alongside Your Website',
     'category' => 'Social & Branding',
-    'category_slug' => 'branding',
-    'service_slug' => 'corporate-branding',
+    'category_slug' => 'web-development',
+    'service_slug' => 'website-development',
     'read_time' => '4 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6515,11 +6515,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Elevate How Customers Perceive and Trust Your Business</h2>
-<p>Explore our <a href="service/corporate-branding" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> and <a href="service/branding-design" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
+<p>Explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> and <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/corporate-branding" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Corporate Branding & Brand Guidelines Systems</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'B2B Company Needs an Interactive Digital PDF | Web Optimizer',
     'meta_description' => 'When you message a procurement head, architect, or corporate director on WhatsApp or email, attaching a crisp 12-page interactive PDF Company Profile.',
@@ -6571,7 +6571,7 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Elevate How Customers Perceive and Trust Your Business</h2>
-<p>Explore our <a href="service/linkedin-marketing" style="color:var(--gold-light); text-decoration:underline;">LinkedIn B2B Marketing & Executive Branding</a> and <a href="service/branding-design" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
+<p>Explore our <a href="service/linkedin-marketing" style="color:var(--gold-light); text-decoration:underline;">LinkedIn B2B Marketing & Executive Branding</a> and <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
@@ -6627,7 +6627,7 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Elevate How Customers Perceive and Trust Your Business</h2>
-<p>Explore our <a href="service/instagram-marketing" style="color:var(--gold-light); text-decoration:underline;">Instagram Growth, Reels & Visual Brand Marketing</a> and <a href="service/branding-design" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
+<p>Explore our <a href="service/instagram-marketing" style="color:var(--gold-light); text-decoration:underline;">Instagram Growth, Reels & Visual Brand Marketing</a> and <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
@@ -6659,8 +6659,8 @@ $blogs_catalog = array (
     'slug' => 'rebranding-legacy-family-business-in-odisha',
     'title' => 'Modernizing a 30-Year-Old Family Business in Odisha for the Next Generation Without Losing Legacy Trust',
     'category' => 'Social & Branding',
-    'category_slug' => 'branding',
-    'service_slug' => 'brand-strategy',
+    'category_slug' => 'web-development',
+    'service_slug' => 'digital-marketing',
     'read_time' => '5 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6683,11 +6683,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Elevate How Customers Perceive and Trust Your Business</h2>
-<p>Explore our <a href="service/brand-strategy" style="color:var(--gold-light); text-decoration:underline;">Brand Strategy, Positioning & Messaging Framework</a> and <a href="service/branding-design" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
+<p>Explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Brand Strategy, Positioning & Messaging Framework</a> and <a href="service/website-development" style="color:var(--gold-light); text-decoration:underline;">Branding &amp; Visual Identity</a> services to build a brand that commands respect and wins higher-value clients.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/brand-strategy" style="color:var(--gold-light); text-decoration:underline;">Brand Strategy, Positioning & Messaging Framework</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Brand Strategy, Positioning & Messaging Framework</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'Modernizing a 30-Year-Old Family Business | Web Optimizer',
     'meta_description' => 'Second-generation entrepreneurs in Cuttack, Berhampur, Sambalpur, and Bhubaneswar are taking over established family trading and manufacturing houses.',
@@ -6715,8 +6715,8 @@ $blogs_catalog = array (
     'slug' => 'complete-digital-transformation-roadmap-for-odisha-smes',
     'title' => 'The 90-Day Digital Transformation Blueprint for Odisha SMEs: Website + Billing App + Local SEO + WhatsApp Automation',
     'category' => 'Automation & Growth',
-    'category_slug' => 'allied-services',
-    'service_slug' => 'strategy-consulting',
+    'category_slug' => 'performance-marketing',
+    'service_slug' => 'digital-marketing',
     'read_time' => '6 min read',
     'date' => 'November 2026',
     'author' => 'Web Optimizer',
@@ -6739,11 +6739,11 @@ $blogs_catalog = array (
 </ul>
 
 <h2>Streamline Your Sales Pipeline With Smart Automation</h2>
-<p>Discover how our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> and <a href="service/whatsapp-automation" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
+<p>Discover how our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> and <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">WhatsApp Business API Automation</a> solutions help your team close more deals with less manual effort.</p>
 
 <div class="blog-callout">
   <h4>Need Expert Help Implementing This for Your Business?</h4>
-  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/strategy-consulting" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
+  <p>Speak directly with the <strong>Web Optimizer</strong> team. Call <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/digital-marketing" style="color:var(--gold-light); text-decoration:underline;">Digital Growth Strategy & Technology Consulting</a> page, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free consultation</a> tailored to your business goals.</p>
 </div>',
     'seo_title' => 'The 90-Day Digital Transformation Blueprint | Web Optimizer',
     'meta_description' => 'How to upgrade your traditional Odisha business into a modern, automated growth machine in 90 days without disrupting daily operations.',

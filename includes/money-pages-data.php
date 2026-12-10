@@ -621,7 +621,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             ]
         ],
 
-        // Smart Category Fallbacks so ALL 50 services & ALL 2,450+ location pages have accurate pricing
+        // Smart Category Fallbacks so ALL 37 services & ALL 2,400+ location pages have accurate pricing
         '_cat_web-development' => [
             'heading'   => 'Transparent Web Engineering & Development Pricing',
             'sub'       => 'Clean, hand-engineered WordPress, WooCommerce, Shopify, API integration, and maintenance plans built for speed, security, and conversion.',
@@ -773,108 +773,6 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                     ]
                 ]
             ]
-        ],
-
-        '_cat_branding' => [
-            'heading'   => 'Brand Identity, Logo & Creative Design Investment',
-            'sub'       => 'Build an unmistakable, trust-commanding brand identity with custom vector logos, brand guidelines, pitch decks, and conversion-focused marketing collaterals.',
-            'timeline'  => '5 – 14 Working Days Delivery',
-            'guarantee' => '100% Original Vector Files • Full Commercial Copyright',
-            'tiers'     => [
-                [
-                    'name'     => 'Logo & Identity Kit',
-                    'price'    => '₹2,999',
-                    'unit'     => 'onwards (One-Time)',
-                    'badge'    => 'Startups & Shops',
-                    'featured' => false,
-                    'features' => [
-                        '3 Original Custom Logo Concepts + 3 Revisions',
-                        'Color Palette & Brand Typography Pairing',
-                        'Print & Web Source Files (AI, SVG, EPS, PNG, PDF)',
-                        'Social Media Profile & Cover Kit',
-                        'Full Commercial Copyright Handover'
-                    ]
-                ],
-                [
-                    'name'     => 'Complete Corporate Brand',
-                    'price'    => '₹7,999',
-                    'unit'     => 'onwards (One-Time)',
-                    'badge'    => 'Most Popular',
-                    'featured' => true,
-                    'features' => [
-                        'Full Brand Strategy, Positioning & Logo Suite',
-                        'Visiting Card, Letterhead, Envelope & Invoice Design',
-                        'Company Profile Brochure / Pitch Deck (12 Pages)',
-                        'Brand Usage Guidelines Book (PDF)',
-                        'Social Media & WhatsApp Branded Template Pack'
-                    ]
-                ],
-                [
-                    'name'     => 'Enterprise Rebrand & Campaign',
-                    'price'    => '₹16,999',
-                    'unit'     => 'onwards (Custom Scope)',
-                    'badge'    => 'Multi-Product & D2C',
-                    'featured' => false,
-                    'features' => [
-                        'End-to-End Brand Architecture & Packaging Design',
-                        'Ad Campaign Key Visuals & Hoarding/Print Layouts',
-                        'Website UI/UX Design System Alignment',
-                        'Sales Deck, Catalog & Trade-Show Collaterals',
-                        'Dedicated Brand Consultant Oversight'
-                    ]
-                ]
-            ]
-        ],
-
-        '_cat_allied-services' => [
-            'heading'   => 'Automation, Reputation & Growth Advisory Investment',
-            'sub'       => 'Automate WhatsApp customer replies, safeguard your Google rating, and connect real-time GA4 analytics dashboards for faster sales conversion.',
-            'timeline'  => '5 – 14 Days Implementation',
-            'guarantee' => 'Official Meta / Google APIs • 100% Account Ownership',
-            'tiers'     => [
-                [
-                    'name'     => 'Starter Automation / Setup',
-                    'price'    => '₹4,500',
-                    'unit'     => 'onwards (Setup / Mo)',
-                    'badge'    => 'Quick Win',
-                    'featured' => false,
-                    'features' => [
-                        'Official WhatsApp Cloud API OR GA4/GBP Setup',
-                        'Automated Welcome, Pricing & FAQ Reply Flows',
-                        'Website Form-to-WhatsApp Instant Lead Alert',
-                        'Google Review Collection Link & Response Templates',
-                        'Complete Team Walkthrough & Documentation'
-                    ]
-                ],
-                [
-                    'name'     => 'Growth Automation Suite',
-                    'price'    => '₹8,999',
-                    'unit'     => 'onwards (Custom Scope)',
-                    'badge'    => 'Most Popular',
-                    'featured' => true,
-                    'features' => [
-                        'WhatsApp Cloud API + Green Tick Verification Guidance',
-                        'Automated Follow-Up Sequences & CRM Integration',
-                        'GA4 + Looker Executive ROI Reporting Dashboard',
-                        'Proactive Online Reputation (ORM) Monitoring',
-                        '30 Days Priority Engineering & Support'
-                    ]
-                ],
-                [
-                    'name'     => 'Enterprise Growth Advisory',
-                    'price'    => '₹16,000',
-                    'unit'     => '/ month (Custom Scope)',
-                    'badge'    => 'Multi-Location Brands',
-                    'featured' => false,
-                    'features' => [
-                        'Custom WhatsApp Bots + Payment & Billing Webhooks',
-                        'Multi-Branch ORM, Review Defense & PR Strategy',
-                        'Full Funnel Attribution & Conversion Rate Audits',
-                        'Monthly Executive Strategy & Growth Roadmap',
-                        'Dedicated Senior Engineer & Consultant Access'
-                    ]
-                ]
-            ]
         ]
     ];
 
@@ -891,8 +789,6 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             'ai-seo'                 => 'ai-seo',
             'social-media-marketing' => '_cat_social-media-marketing',
             'performance-marketing'  => '_cat_performance-marketing',
-            'branding'               => '_cat_branding',
-            'allied-services'        => '_cat_allied-services',
             'digital-marketing'      => 'digital-marketing',
         ];
         if ($parent_slug !== '' && isset($cat_map[$parent_slug]) && isset($wo_money_page_packages[$cat_map[$parent_slug]])) {

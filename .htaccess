@@ -97,10 +97,10 @@ ServerSignature Off
   RewriteRule ^bangalore-(services|blog|contact)\.php$ bangalore/$1? [R=301,L]
 
   # ----------------------------------------------------------------------------
-  # Retired & Legacy Stub 301 Permanent Redirects
+  # Retired & Permanently Removed Services — 301 Permanent Redirects -> /services
   # ----------------------------------------------------------------------------
-  RewriteRule ^(production-content|video-production|commercial-photography|audio-production|benefits|deliverables|faqs|metrics)(\.php)?/?$ services [R=301,L]
-  RewriteRule ^branding(\.php)?/?$ service/branding-design [R=301,L]
+  RewriteRule ^(service|services)/(branding|branding-design|brand-identity-logo|brand-strategy|corporate-branding|marketing-collaterals|creative-advertising|brand-consulting|allied-services|whatsapp-automation|google-my-business|analytics-reporting|online-reputation|strategy-consulting)(/.*)?$ services [R=301,L,NC]
+  RewriteRule ^(production-content|video-production|commercial-photography|audio-production|benefits|deliverables|faqs|metrics|branding|branding-design|brand-identity-logo|brand-strategy|corporate-branding|marketing-collaterals|creative-advertising|brand-consulting|allied-services|whatsapp-automation|google-my-business|analytics-reporting|online-reputation|strategy-consulting)(\.php)?/?$ services [R=301,L,NC]
 
   # ----------------------------------------------------------------------------
   # 2. Dynamic XML Sitemap & LLMs.txt AI SEO Rewrites

@@ -70,7 +70,7 @@ $base_path = $base_path ?? './';
           <h4><i class="fa-solid fa-compass"></i> Quick Navigation</h4>
           <ul class="wo-footer-list">
             <li><a href="<?php echo $base_path; ?>"><i class="fa-solid fa-chevron-right link-arrow"></i> Home</a></li>
-            <li><a href="<?php echo $base_path; ?>services"><i class="fa-solid fa-chevron-right link-arrow"></i> All 50 Digital Services</a></li>
+            <li><a href="<?php echo $base_path; ?>services"><i class="fa-solid fa-chevron-right link-arrow"></i> All 37 Digital Services</a></li>
             <li><a href="<?php echo $base_path; ?>locations" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-map-location-dot" style="color:var(--gold-primary); font-size:12px;"></i> Odisha 50 Locations</a></li>
             <li><a href="<?php echo $base_path; ?>blog" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-book-open" style="color:var(--gold-primary); font-size:12px;"></i> Business Guides (128)</a></li>
             <li><a href="<?php echo $base_path; ?>contact" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-paper-plane" style="color:var(--gold-primary); font-size:12px;"></i> Contact Us</a></li>
@@ -107,8 +107,8 @@ $base_path = $base_path ?? './';
             <li><a href="<?php echo $base_path; ?>service/performance-marketing"><i class="fa-solid fa-chevron-right link-arrow"></i> Performance Marketing</a></li>
             <li><a href="<?php echo $base_path; ?>service/google-ads"><i class="fa-solid fa-chevron-right link-arrow"></i> Google Ads &ndash; PPC &amp; PMax</a></li>
             <li><a href="<?php echo $base_path; ?>service/paid-social-media"><i class="fa-solid fa-chevron-right link-arrow"></i> Facebook &amp; Instagram Ads</a></li>
-            <li><a href="<?php echo $base_path; ?>service/brand-identity-logo"><i class="fa-solid fa-chevron-right link-arrow"></i> Brand Identity &amp; Logo Design</a></li>
-            <li><a href="<?php echo $base_path; ?>service/whatsapp-automation"><i class="fa-solid fa-chevron-right link-arrow"></i> Official WhatsApp Automation</a></li>
+            <li><a href="<?php echo $base_path; ?>service/social-media-marketing"><i class="fa-solid fa-chevron-right link-arrow"></i> Social Media Marketing (SMM)</a></li>
+            <li><a href="<?php echo $base_path; ?>service/lead-generation"><i class="fa-solid fa-chevron-right link-arrow"></i> Lead Generation Funnels</a></li>
           </ul>
         </div>
 
@@ -218,7 +218,7 @@ $base_path = $base_path ?? './';
         <div class="wo-footer-bottom-links">
           <a href="<?php echo $base_path; ?>bangalore" style="color:var(--gold-light); font-weight:700;">Bangalore (50 Areas)</a>
           <a href="<?php echo $base_path; ?>bangalore/blog">Bangalore Blogs (48)</a>
-          <a href="<?php echo $base_path; ?>services">Services (50)</a>
+          <a href="<?php echo $base_path; ?>services">Services (37)</a>
           <a href="<?php echo $base_path; ?>locations">Odisha (50)</a>
           <a href="<?php echo $base_path; ?>blog">Guides (128)</a>
           <a href="<?php echo $base_path; ?>contact">Contact Us</a>
@@ -259,7 +259,7 @@ $base_path = $base_path ?? './';
               <i class="fa-solid fa-house me-2" style="color:var(--gold-primary);"></i> Home
             </a>
             <a href="<?php echo $base_path; ?>services" class="badge text-decoration-none" style="background:rgba(212,175,55,0.15); border:1px solid var(--border-gold); color:var(--gold-light); font-size:11px;">
-              <i class="fa-solid fa-layer-group me-1"></i> 50 Services
+              <i class="fa-solid fa-layer-group me-1"></i> 37 Services
             </a>
           </div>
 
@@ -279,7 +279,7 @@ $base_path = $base_path ?? './';
                 <a href="<?php echo $base_path; ?>service/linkedin-marketing" class="offcanvas-sub-link">LinkedIn B2B Marketing</a>
                 <a href="<?php echo $base_path; ?>service/youtube-marketing" class="offcanvas-sub-link">YouTube Video Marketing</a>
                 <a href="<?php echo $base_path; ?>service/influencer-marketing" class="offcanvas-sub-link">Influencer Marketing &amp; UGC</a>
-                <a href="<?php echo $base_path; ?>services" class="offcanvas-sub-link fw-semibold" style="color:var(--gold-primary);">View All 50 Services &rarr;</a>
+                <a href="<?php echo $base_path; ?>services" class="offcanvas-sub-link fw-semibold" style="color:var(--gold-primary);">View All 37 Services &rarr;</a>
               </div>
             </div>
           </div>
@@ -345,44 +345,6 @@ $base_path = $base_path ?? './';
                 <a href="<?php echo $base_path; ?>service/search-engine-marketing" class="offcanvas-sub-link">Search Engine Marketing</a>
                 <a href="<?php echo $base_path; ?>service/email-marketing" class="offcanvas-sub-link">Email Marketing &amp; Klaviyo</a>
                 <a href="<?php echo $base_path; ?>service/affiliate-marketing" class="offcanvas-sub-link">Affiliate Marketing</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Branding & Creative -->
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingMobileBrand">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileBrand" aria-expanded="false" aria-controls="collapseMobileBrand">
-                <i class="fa-solid fa-bezier-curve me-2" style="color:var(--gold-primary);"></i> Branding &amp; Design
-              </button>
-            </h2>
-            <div id="collapseMobileBrand" class="accordion-collapse collapse" aria-labelledby="headingMobileBrand" data-bs-parent="#mobileMenuAccordion">
-              <div class="accordion-body">
-                <a href="<?php echo $base_path; ?>service/branding-design" class="offcanvas-sub-link fw-bold" style="color:var(--gold-light);">Branding Overview</a>
-                <a href="<?php echo $base_path; ?>service/brand-identity-logo" class="offcanvas-sub-link">Brand Identity &amp; Logo Design</a>
-                <a href="<?php echo $base_path; ?>service/brand-strategy" class="offcanvas-sub-link">Brand Strategy &amp; Positioning</a>
-                <a href="<?php echo $base_path; ?>service/corporate-branding" class="offcanvas-sub-link">Corporate Branding Systems</a>
-                <a href="<?php echo $base_path; ?>service/marketing-collaterals" class="offcanvas-sub-link">Marketing Collaterals</a>
-                <a href="<?php echo $base_path; ?>service/creative-advertising" class="offcanvas-sub-link">Creative Advertising</a>
-                <a href="<?php echo $base_path; ?>service/brand-consulting" class="offcanvas-sub-link">Brand Consulting</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Allied Services & Automation -->
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingMobileAllied">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileAllied" aria-expanded="false" aria-controls="collapseMobileAllied">
-                <i class="fa-solid fa-gears me-2" style="color:var(--gold-primary);"></i> Allied Automation &amp; Growth
-              </button>
-            </h2>
-            <div id="collapseMobileAllied" class="accordion-collapse collapse" aria-labelledby="headingMobileAllied" data-bs-parent="#mobileMenuAccordion">
-              <div class="accordion-body">
-                <a href="<?php echo $base_path; ?>service/whatsapp-automation" class="offcanvas-sub-link">WhatsApp Automation</a>
-                <a href="<?php echo $base_path; ?>service/google-my-business" class="offcanvas-sub-link">Google My Business (GMB)</a>
-                <a href="<?php echo $base_path; ?>service/analytics-reporting" class="offcanvas-sub-link">Analytics &amp; Reporting</a>
-                <a href="<?php echo $base_path; ?>service/online-reputation" class="offcanvas-sub-link">Reputation Management (ORM)</a>
-                <a href="<?php echo $base_path; ?>service/strategy-consulting" class="offcanvas-sub-link">Strategy &amp; Consulting</a>
               </div>
             </div>
           </div>

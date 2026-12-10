@@ -26,7 +26,7 @@
 - [Bangalore Blog Guides (48 Articles)](https://www.weboptimizer.in/bangalore/blog): 48 actionable Website, SEO, Social Media, and Performance Marketing guides written for Bangalore businesses.
 - [Bangalore Office Contact](https://www.weboptimizer.in/bangalore/contact): Office map, phone, WhatsApp, and consultation form for Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067.
 - [About Web Optimizer](https://www.weboptimizer.in/about): Company story, mission, vision, engineering standards, and direct access to the Web Optimizer engineering team.
-- [All 50 Digital & Application Services](https://www.weboptimizer.in/services): Complete directory of our 50 custom website, software application, SEO, paid advertising, branding, and automation services.
+- [All 37 Digital & Application Services](https://www.weboptimizer.in/services): Complete directory of our 37 custom website, software application, SEO, social media, and paid advertising services.
 - [50 Odisha Service Locations](https://www.weboptimizer.in/locations): Regional digital engineering and local SEO hubs across all 30 districts and 50 major commercial towns of Odisha.
 - [Business & Technical Guides](https://www.weboptimizer.in/blog): Practical articles on website design, doctor appointment portals, school website maintenance, GST billing applications, SEO, and paid ads.
 - [Contact Us & Request a Quote](https://www.weboptimizer.in/contact): Direct consultation form, phone, WhatsApp, and office details for requesting a custom project roadmap.
@@ -43,7 +43,7 @@
 - [Custom Mobile Application Development Service (Android & iOS)](https://www.weboptimizer.in/service/mobile-application-development): Custom Android, iOS & Flutter mobile app development company in Bhubaneswar & Bangalore. Booking, billing, e-commerce & field-sales apps from ₹14,999.
 - [Custom Web Application & Business Portal Development](https://www.weboptimizer.in/service/custom-web-application): Custom web applications, B2B dealer portals, inventory dashboards & CRM software engineered in Bhubaneswar & Bangalore. Starting ₹14,999. Call +91 7735973818.
 
-## Complete Directory of 50 Custom Services (Grouped by Practice Area)
+## Complete Directory of 37 Custom Services (Grouped by Practice Area)
 
 ### Website Design, E-Commerce & Custom Software
 
@@ -272,90 +272,6 @@
   - **Industries Served**: 
   - **Q: How do you ensure influencers actually have real followers?** A: We perform forensic audits checking audience location distribution, follower growth velocity curves, comment authenticity, and engagement rates before presenting any creator for approval.
   - **Q: What is creator ad whitelisting (Partnership Ads)?** A: Whitelisting allows our media buyers to run targeted paid ads directly through the influencer’s verified social handle. This blends seamlessly into user feeds as a genuine recommendation rather than a corporate ad.
-
-### Brand Identity, Strategy & Corporate Design
-
-- [Custom Logo Design & Brand Mark Creation](https://www.weboptimizer.in/service/brand-identity-logo): Original, custom-crafted business logo design with full vector source files, trademark-ready originality, and versatile variations for web and print.
-  - **Service Summary**: Your logo appears on every invoice, website header, product package, and signboard. We design original, versatile logos crafted from scratch—never copied from clip-art templates.
-  - **Key Deliverables**: Bespoke Logo Mark & Crest Architecture | Custom Typography Pairing & Font Licensing Guidance | Psychological Color Palette & Hierarchy Formulation | Complete Vector Asset Suite (AI, EPS, SVG, PNG) | Clear Space, Minimum Sizing & Logo Usage Rules
-  - **Industries Served**: 
-  - **Q: How many logo concepts do you present initially?** A: We typically present 3 to 5 distinct creative directions, each backed by strategic rationale, typography pairings, and real-world mockups (signage, business cards, website).
-  - **Q: Will we own the full copyright and trademark rights to our new logo?** A: Yes. Upon final approval and handover, you receive 100% full intellectual property ownership and copyright transfer, ready for legal trademark registration.
-- [Brand Strategy, Positioning & Messaging Framework](https://www.weboptimizer.in/service/brand-strategy): Define your competitive advantage, target buyer personas, value proposition, and brand messaging framework with our brand strategy consulting.
-  - **Service Summary**: Before designing visuals or launching ads, your business needs a clear strategic foundation. We help you articulate your unique value proposition, ideal buyer profiles, and core brand message.
-  - **Key Deliverables**: Core Brand Architecture & Positioning Framework | Ideal Customer Profile (ICP) & Persona Archetypes | Irresistible Value Proposition & Elevator Pitch | Competitive Moat & White Space Opportunity Mapping | Brand Tone-of-Voice & Key Messaging Matrix
-  - **Industries Served**: 
-  - **Q: Why do we need brand strategy before designing our website or marketing collateral?** A: Without strategy, design is purely aesthetic guesswork. Brand strategy dictates who we are speaking to, what problem we solve, and why clients should choose you over competitors—informing every design and copy decision.
-  - **Q: How is the brand strategy delivered?** A: We deliver a comprehensive Brand Strategy Deck and Executive Playbook, accompanied by an interactive presentation workshop with your leadership team.
-- [Corporate Branding & Brand Guidelines Systems](https://www.weboptimizer.in/service/corporate-branding): Standardize your company's image across all branches and teams with corporate brand guidelines, stationery suites, and presentation templates.
-  - **Service Summary**: Equip your organization with a comprehensive corporate identity system—from official brand guidelines and executive stationery to standardized presentation decks and signage.
-  - **Key Deliverables**: Comprehensive Corporate Brand Book (PDF & Interactive Digital) | Executive Corporate Stationery Suite | Master Corporate Presentation Deck (PowerPoint & Keynote) | Digital Brand Assets & HTML Email Signatures | Signage & Environmental Branding Specifications
-  - **Industries Served**: 
-  - **Q: What is included in a Corporate Brand Book?** A: Our Brand Book covers brand story, logo anatomy, clear space rules, incorrect logo usage, full color formulas (CMYK/RGB/HEX/Pantone), typography hierarchies, grid systems, iconography, and stationery specs.
-  - **Q: Can our internal team easily edit the PowerPoint presentation templates?** A: Yes. We build master slide layouts with clean placeholder fields so non-designers on your team can create stunning slides in minutes.
-- [Brochures, Pitch Decks & Marketing Collateral Design](https://www.weboptimizer.in/service/marketing-collaterals): Professional company profiles, product catalogs, investor pitch decks, and sales brochures designed to help your sales team close more deals.
-  - **Service Summary**: Give your sales team professional, persuasive marketing materials—whether handing over a printed product catalog at an exhibition or emailing an interactive PDF company profile to a corporate buyer.
-  - **Key Deliverables**: Luxury Corporate Brochures & Product Catalogs | Investor Pitch Decks & Capital-Raise Presentations | Corporate Annual Reports & ESG Disclosures | Trade Show Exhibition Booths & Backdrop Displays | Interactive Digital PDFs & Case Study One-Pagers
-  - **Industries Served**: 
-  - **Q: Do you create both physical print collaterals and digital versions?** A: Yes. We deliver both high-resolution pre-flighted print PDFs (with bleed/crop marks) and lightweight interactive digital PDFs optimized for email and screen viewing.
-  - **Q: Can you write the copywriting for the brochures and pitch decks as well?** A: Yes. Our senior copywriters craft all headline copy, value statements, executive summaries, and product descriptions tailored to your target audience.
-- [Creative Ad Design & Multi-Channel Campaign Assets](https://www.weboptimizer.in/service/creative-advertising): High-impact ad creatives, outdoor hoardings, print advertisements, and digital campaign visuals designed to capture attention and drive response.
-  - **Service Summary**: Great media placement only works if the advertisement itself stops people in their tracks. We conceptualize and design high-impact ad visuals with clear headlines and persuasive calls to action.
-  - **Key Deliverables**: Big-Idea Campaign Concepts & Storyboards | Luxury Outdoor & Billboard Advertising (OOH) | National Print Magazine & Newspaper Advertisements | Disruptive Guerilla & Digital Activation Ideas | Master Copywriting & Headline Crafting
-  - **Industries Served**: 
-  - **Q: How do you develop creative concepts for advertising campaigns?** A: We start by uncovering a deep, unspoken customer truth or industry tension. We then brainstorm around this insight to craft unexpected, memorable visual and verbal connections that subvert expectations.
-  - **Q: Can you adapt creative campaign ideas for digital social ads?** A: Yes. Every big idea we create is designed to translate seamlessly into digital formats: Instagram Reels, YouTube bumpers, interactive web banners, and billboard displays.
-- [Executive Brand Consulting & Rebranding Advisory](https://www.weboptimizer.in/service/brand-consulting): Strategic brand advisory and rebranding guidance for businesses modernizing their identity, entering new markets, or launching new product lines.
-  - **Service Summary**: When your business outgrows its original image or expands into new markets, our brand consulting helps you navigate rebranding smoothly without losing existing customer goodwill.
-  - **Key Deliverables**: Brand Perception & Equity Diagnostic Audit | Corporate Rebranding & Transition Roadmap | Comprehensive Tone-of-Voice & Verbal Identity Guide | Mergers & Acquisitions (M&A) Brand Architecture | Board & Executive Alignment Workshops
-  - **Industries Served**: 
-  - **Q: When is the right time for a company to undergo a strategic rebrand?** A: Key indicators include: outgrowing your original name/logo, pivoting to a higher-end customer demographic, confusing brand architecture after mergers, or suffering from brand fatigue compared to modern competitors.
-  - **Q: How do you ensure our employees embrace the new brand identity?** A: We build internal brand launch kits, culture guides, and town hall presentation decks that inspire employees to become proud ambassadors of the new brand vision.
-- [Branding & Visual Identity Design Systems](https://www.weboptimizer.in/service/branding-design): Cohesive visual identity design including custom logos, color palettes, typography systems, and brand guidelines for growing businesses.
-  - **Service Summary**: We craft distinctive visual identities—combining custom logos, color systems, typography, and graphic patterns—that make your business look professional and recognizable everywhere.
-  - **Key Deliverables**: Bespoke Logo Design & Brand Mark Architecture | Comprehensive Visual Identity & Color Guidelines | Typography, Iconography & Digital Design Systems | Marketing Collateral, Pitch Decks & Corporate Suites | Brand Narrative, Positioning & Tone-of-Voice Strategy
-  - **Industries Served**: 
-  - **Q: What files will I receive upon project completion?** A: You will receive complete vector source files (AI, EPS, SVG, PDF) alongside high-resolution raster formats (PNG transparent, JPG) across light, dark, and monochrome variations.
-  - **Q: Can you help rebrand an established business without losing brand equity?** A: Yes. We specialize in strategic brand evolutions—modernizing outdated visual elements and enhancing luxury perception while preserving the recognizable heritage and customer trust you have built.
-
-### Business Automation, Analytics & Reputation Management
-
-- [Business Automation, Analytics & Growth Consulting](https://www.weboptimizer.in/service/allied-services): Automate customer responses on WhatsApp, dominate Google Maps, track marketing ROI with GA4, and protect your online reputation.
-  - **Service Summary**: Driving website traffic is only half the battle. Our allied automation, analytics, and reputation services ensure that every lead is answered instantly, tracked accurately, and backed by 5-star trust.
-  - **Key Deliverables**: Official WhatsApp Business API & Conversational Chatbots | Google Business Profile (GMB) Rank 1 Domination | Advanced Web Analytics & Looker Studio Dashboards | Online Reputation Management (ORM) & Review Engineering | Executive Digital Transformation Consulting
-  - **Industries Served**: 
-  - **Q: Can WhatsApp automation integrate with our existing website and CRM?** A: Yes. Every incoming WhatsApp lead, consultation request, or form submission automatically synchronizes with your CRM, Google Sheets, and team notifications.
-  - **Q: How does Online Reputation Management protect our company?** A: We monitor the web 24/7 for brand mentions, appeal false or defamatory reviews, and execute search suppression strategies to keep page 1 Google results positive and clean.
-- [WhatsApp Business API & Chatbot Automation](https://www.weboptimizer.in/service/whatsapp-automation): Respond to customer enquiries 24/7 with official WhatsApp Business API setup, automated lead qualification chatbots, and invoice/order notifications.
-  - **Service Summary**: In India, customers prefer messaging on WhatsApp over filling out long forms or waiting on hold. We set up official WhatsApp Business API workflows that qualify leads, send brochures/invoices, and book appointments 24/7.
-  - **Key Deliverables**: Official Meta WhatsApp Business API & Green Tick Application | Interactive Conversational Lead Qualification Chatbots | Bi-Directional CRM & Website Synchronization | Broadcast Campaigns & Promotional Catalogs | Multi-Agent Shared Team Inbox
-  - **Industries Served**: 
-  - **Q: What is the difference between WhatsApp Business App and the official WhatsApp Business API?** A: The free WhatsApp Business app is tied to a single phone and cannot support multi-agent teams or automated webhooks. The official API supports multiple team members, automated chatbots, CRM integrations, and green tick verification.
-  - **Q: Will our WhatsApp number get blocked for sending marketing messages?** A: No. By using official Meta-approved template messages and sending only to opted-in contacts, your phone number remains 100% compliant and protected against bans.
-- [Google Business Profile (GMB) Setup & Management](https://www.weboptimizer.in/service/google-my-business): Optimize and manage your Google Business Profile to rank higher on Google Maps, attract more direct customer calls, and grow verified 5-star reviews.
-  - **Service Summary**: Before visiting your website, local customers check your Google Business Profile for your phone number, directions, photos, and customer reviews. We optimize and manage your profile for maximum visibility.
-  - **Key Deliverables**: Comprehensive Profile Audit & Category Re-Alignment | Weekly Geo-Tagged Photo & Update Publishing | Product & Service Catalog Architecture on Google | Professional Review Response & Sentiment Management | Spam Competitor Listing Takedown
-  - **Industries Served**: 
-  - **Q: How often should a Google Business Profile be updated?** A: Google favors active businesses. We publish new geo-tagged photos and promotional updates every week to maintain maximum algorithmic search freshness.
-  - **Q: Can you help remove fake or malicious negative Google reviews?** A: Yes. While Google does not allow removal of genuine customer feedback, we can flag and successfully appeal reviews that violate Google's prohibited content guidelines (spam, hate speech, competitor attacks).
-- [Web Analytics, GA4 Setup & Conversion Tracking](https://www.weboptimizer.in/service/analytics-reporting): Know exactly which marketing channels drive leads and sales with Google Analytics 4 (GA4), Google Tag Manager, Meta CAPI, and Looker Studio dashboards.
-  - **Service Summary**: Make confident business decisions backed by accurate data. We configure Google Analytics 4 (GA4), Google Tag Manager, server-side tracking, and live Looker Studio executive dashboards.
-  - **Key Deliverables**: Google Analytics 4 (GA4) Custom Event & Funnel Setup | Server-Side Google Tag Manager (GTM) Architecture | Interactive Executive Looker Studio Dashboards | Call Tracking & Dynamic Number Insertion (DNI) | E-Commerce Purchase Funnel & Cart Drop-Off Tracking
-  - **Industries Served**: 
-  - **Q: Why is Google Analytics 4 (GA4) so different from Universal Analytics?** A: GA4 is built on an event-based data model designed for cross-platform mobile and web tracking. It requires custom event configuration to track lead submissions and e-commerce transactions properly.
-  - **Q: Will our team be able to understand the Looker Studio dashboard?** A: Yes. We design dashboards tailored specifically for business executives: clean charts, clear ROI numbers, and no confusing technical jargon.
-- [Online Reputation Management (ORM) & Review Growth](https://www.weboptimizer.in/service/online-reputation): Build 5-star customer trust and protect your brand image across Google, social media, and review platforms with Online Reputation Management (ORM).
-  - **Service Summary**: 90% of buyers read online reviews before choosing a healthcare clinic, hotel, educational institute, or service provider. We help you earn authentic positive reviews and manage your online reputation.
-  - **Key Deliverables**: SERP Suppression of Negative & Defamatory Search Results | Automated 5-Star Customer Review Generation Funnel | Negative Review Mitigation & Legal Removal Filing | 24/7 Real-Time Brand Mention & Crisis Monitoring | Executive Personal Reputation Shield
-  - **Industries Served**: 
-  - **Q: Can negative Google search results be removed completely?** A: If a link violates Google legal terms or contains defamatory content, we can file for direct legal removal. In other cases, we execute "SERP suppression"—building and ranking authoritative positive assets to push negative links off page 1.
-  - **Q: How do you encourage clients to leave 5-star reviews?** A: We build seamless SMS and WhatsApp review funnels triggered when a client has a great experience. By making the review process a one-click experience on their phone, review completion rates jump by over 60%.
-- [Digital Growth Strategy & Technology Consulting](https://www.weboptimizer.in/service/strategy-consulting): Get practical, senior-level guidance on your website architecture, custom software roadmap, and digital marketing budget. Book an advisory session.
-  - **Service Summary**: Not sure whether to rebuild your website, invest in custom billing software, or prioritize SEO vs. paid ads? Work directly with the Web Optimizer team to map out the highest-ROI plan.
-  - **Key Deliverables**: Enterprise Digital Ecosystem & Martech Stack Audit | Full-Funnel Customer Acquisition Architecture | Technology Vendor & Agency Oversight Advisory | Quarterly Strategic Growth Roadmaps & OKR Alignment | Executive Discovery Workshops & Board Presentations
-  - **Industries Served**: 
-  - **Q: How does digital consulting differ from hiring a marketing agency?** A: Marketing agencies focus on running specific campaigns (ads, social media). Our digital consulting evaluates the entire business engine: software infrastructure, data flow, operational bottlenecks, team capabilities, and agency performance.
-  - **Q: Who leads the consulting engagements?** A: Our consulting engagements are led personally by Web Optimizer and senior technology strategists with over a decade of real-world enterprise experience.
 
 ### Full-Funnel Digital Marketing & Cross-Channel Services
 

@@ -99,7 +99,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     'school-website-maintenance', 'quotation-billing-invoice-software', 'google-ads',
     'paid-social-media', 'mobile-application-development', 'custom-web-application',
     'technical-seo', 'performance-marketing', 'social-media-marketing',
-    'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo', 'whatsapp-automation'
+    'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo'
   ];
   foreach ($priority_services as $pSlug):
     if (isset($services_catalog[$pSlug])):

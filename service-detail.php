@@ -97,9 +97,7 @@ $cat_map = [
     'web-development' => 'web',
     'ai-seo' => 'seo',
     'performance-marketing' => 'marketing',
-    'social-media-marketing' => 'marketing',
-    'branding' => 'branding',
-    'allied-services' => 'web'
+    'social-media-marketing' => 'marketing'
 ];
 $target_port_cat = ($slug === 'ecommerce-development' || $slug === 'shopify-development') ? 'ecommerce' : ($cat_map[$parent_key] ?? 'web');
 foreach ($portfolio_cases as $pc) {
