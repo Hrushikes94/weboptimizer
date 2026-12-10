@@ -8,6 +8,7 @@
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/bangalore-data.php';
 require_once __DIR__ . '/includes/bangalore-blogs-data.php';
+require_once __DIR__ . '/includes/money-pages-data.php';
 
 $region_state  = 'karnataka';
 $canonical_url = 'https://www.weboptimizer.in/bangalore';
@@ -36,6 +37,10 @@ $page_faqs = [
     [
         'q' => 'Does Web Optimizer work with Bangalore startups, SaaS companies, clinics, and D2C brands?',
         'a' => 'Yes. From funded Koramangala & HSR Layout startups and Whitefield SaaS enterprises to Indiranagar D2C brands, multi-specialty clinics, real estate developers, and local service businesses, every engagement is 100% custom-engineered for measurable ROI.'
+    ],
+    [
+        'q' => 'How much does website design, AI SEO, or digital marketing cost in Bangalore?',
+        'a' => 'At Web Optimizer Bangalore (KR Puram 560067), custom business website design starts from ₹15,000, AI SEO & Google Maps Top-3 plans start from ₹15,000/month, and Performance Ads (Google & Meta) management starts from ₹18,000/month—with transparent milestone billing, GST invoicing, and 100% ownership.'
     ],
     [
         'q' => 'How quickly can I get a custom quote or meet the Bangalore team?',
@@ -298,6 +303,9 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       </div>
     </div>
   </section>
+  <?php if (function_exists('wo_render_pricing_and_conversion_block')) {
+      wo_render_pricing_and_conversion_block('bangalore-hub', ['service_name' => 'Website Design, SEO & Digital Marketing in Bangalore']);
+  } ?>
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'bangaloreHubFaqs',
       'badge' => 'Bangalore Agency FAQs',

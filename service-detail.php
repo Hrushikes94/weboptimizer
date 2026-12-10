@@ -9,6 +9,7 @@ require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
 require_once __DIR__ . '/includes/portfolio-data.php';
+require_once __DIR__ . '/includes/money-pages-data.php';
 
 // Determine service slug
 $slug = $service_slug ?? $_GET['slug'] ?? '';
@@ -496,6 +497,15 @@ require __DIR__ . '/includes/header.php';
             </div>
           <?php endforeach; ?>
         </div>
+      <?php endif; ?>
+
+      <!-- 9B. TRANSPARENT INVESTMENT & CONVERSION SCOPE GUIDE (TOP MONEY PAGES) -->
+      <?php if (function_exists('wo_get_money_page_packages') && wo_get_money_page_packages($slug)): ?>
+    </div>
+  </section>
+  <?php wo_render_pricing_and_conversion_block($slug, ['service_name' => $service['title']]); ?>
+  <section class="section-wrap pt-4">
+    <div class="container">
       <?php endif; ?>
 
       <!-- 10. RELEVANT FAQS -->

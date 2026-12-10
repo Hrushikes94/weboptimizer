@@ -6,6 +6,7 @@
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/bangalore-data.php';
 require_once __DIR__ . '/includes/bangalore-blogs-data.php';
+require_once __DIR__ . '/includes/money-pages-data.php';
 
 $service_slug = preg_replace('/[^a-z0-9\-]/i', '', strtolower($_GET['slug'] ?? $_GET['service'] ?? 'web-development'));
 $service = wo_get_bangalore_service($service_slug, $services_catalog, $bangalore_services_meta);
@@ -225,6 +226,9 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       <?php endif; ?>
     </div>
   </section>
+  <?php if (function_exists('wo_render_pricing_and_conversion_block')) {
+      wo_render_pricing_and_conversion_block($service_slug, ['city_label' => 'Bangalore', 'service_name' => $svc_label]);
+  } ?>
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'blrServiceFaqs',
       'badge' => $svc_label . ' — Bangalore FAQs',

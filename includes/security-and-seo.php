@@ -293,6 +293,14 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 $kw_parts[] = $service['title'] . ' in Odisha';
                 $kw_parts[] = 'Best ' . ($service['short_title'] ?? $service['title']) . ' Company Bhubaneswar Odisha';
                 $kw_parts[] = 'Custom ' . ($service['short_title'] ?? $service['title']) . ' Services India';
+                if (!empty($service['primary_keyword'])) {
+                    array_unshift($kw_parts, $service['primary_keyword']);
+                }
+                if (!empty($service['secondary_keywords']) && is_array($service['secondary_keywords'])) {
+                    foreach (array_slice($service['secondary_keywords'], 0, 5) as $sk) {
+                        $kw_parts[] = $sk;
+                    }
+                }
             } elseif ($loc) {
                 $kw_parts[] = 'Website Design & Digital Marketing Agency in ' . $city_name . ', Odisha';
                 $kw_parts[] = 'Custom GST Billing Software & AI SEO in ' . $city_name . ' (' . $district . ' District)';
@@ -698,6 +706,29 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                         : ($is_bangalore ? 'Bengaluru, Karnataka, India' : 'Odisha, India')
                 ]
             ];
+            if (file_exists(__DIR__ . '/money-pages-data.php')) {
+                require_once __DIR__ . '/money-pages-data.php';
+                $mp_pkg = function_exists('wo_get_money_page_packages') ? wo_get_money_page_packages((string)($service['slug'] ?? '')) : null;
+                if ($mp_pkg && !empty($mp_pkg['tiers'])) {
+                    $offer_items = [];
+                    foreach ($mp_pkg['tiers'] as $tier) {
+                        $num_price = preg_replace('/[^\d]/', '', (string)($tier['price'] ?? ''));
+                        $offer_items[] = [
+                            '@type' => 'Offer',
+                            'name' => $tier['name'] . ' — ' . $svc_title_display,
+                            'priceCurrency' => 'INR',
+                            'price' => $num_price !== '' ? $num_price : '12000',
+                            'availability' => 'https://schema.org/InStock',
+                            'url' => $canonical_url . '#pricing-guide'
+                        ];
+                    }
+                    $service_node['hasOfferCatalog'] = [
+                        '@type' => 'OfferCatalog',
+                        'name' => $mp_pkg['heading'],
+                        'itemListElement' => $offer_items
+                    ];
+                }
+            }
             $graph[] = $service_node;
 
             if (!empty($service['process']) && is_array($service['process'])) {
