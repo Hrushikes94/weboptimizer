@@ -314,7 +314,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 $kw_parts[] = 'Custom Web Engineering & Digital Marketing Agency Since 2017';
                 $kw_parts[] = '158+ Projects Delivered Web Optimizer Team';
             } elseif ($active_nav === 'services') {
-                $kw_parts[] = 'All 50 Custom Digital Marketing & Web Engineering Services';
+                $kw_parts[] = 'All 40 Custom Digital Marketing & Web Engineering Services';
                 $kw_parts[] = 'Website Design, Mobile Apps, GST Billing, AI SEO & PPC Directory';
                 $kw_parts[] = 'Web Optimizer Complete Services Catalog Odisha';
             } elseif ($active_nav === 'locations') {
@@ -322,7 +322,7 @@ if (!defined('WEBOPTIMIZER_SECURITY_SEO_LOADED')) {
                 $kw_parts[] = 'Bhubaneswar, Cuttack, Rourkela, Sambalpur, Berhampur & Puri Web Agency';
                 $kw_parts[] = 'Odisha Regional Local SEO & Web Design Hubs';
             } elseif ($active_nav === 'blog') {
-                $kw_parts[] = '128 Odisha Business & Technical Digital Growth Guides';
+                $kw_parts[] = '131 Odisha Business & Technical Digital Growth Guides';
                 $kw_parts[] = 'Website Design, SEO, GST Billing & Paid Ads Blog Odisha';
                 $kw_parts[] = 'Web Optimizer Knowledge Hub';
             } elseif ($active_nav === 'contact') {

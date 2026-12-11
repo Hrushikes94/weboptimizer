@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Dedicated Bangalore (Karnataka) Master Hub
  * Clean URL: https://www.weboptimizer.in/bangalore
- * 4 Main Service Pillars (Website -> SEO -> Social Media -> Performance & Growth) + 30 Services + 50 Bangalore Areas (~40 km) + 48 Blogs
+ * 4 Main Service Pillars (Website -> SEO -> Social Media -> Performance & Growth) + 33 Services + 50 Bangalore Areas (~40 km) + 51 Blogs
  * Bangalore Office: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067
  */
 require_once __DIR__ . '/includes/services-data.php';
@@ -66,7 +66,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
 
           <div class="banner-pill-badge mb-3">
             <span class="gold-dot"></span>
-            <span>BENGALURU OFFICE ACTIVE &bull; 50 AREAS (40 KM RADIUS) &bull; 30 CUSTOM SERVICES</span>
+            <span>BENGALURU OFFICE ACTIVE &bull; 50 AREAS (40 KM RADIUS) &bull; 33 CUSTOM SERVICES</span>
           </div>
 
           <h1 class="banner-title">
@@ -83,7 +83,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
               <i class="fa-solid fa-file-signature"></i> Request Free Bangalore Quote
             </button>
             <a href="<?php echo $base_path; ?>bangalore/services" class="btn-luxury-outline" style="padding: 12px 24px; font-size: 14px;">
-              <i class="fa-solid fa-layer-group"></i> Explore All 30 Services
+              <i class="fa-solid fa-layer-group"></i> Explore All 33 Services
             </a>
             <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%20Bangalore%2C%20I%20would%20like%20to%20discuss%20Website%2C%20SEO%2C%20or%20Digital%20Marketing%20in%20Bengaluru." target="_blank" rel="noopener noreferrer" class="btn-luxury-outline" style="border-color:#25d366; color:#25d366; padding: 12px 24px; font-size: 14px;">
               <i class="fa-brands fa-whatsapp"></i> WhatsApp (+91 7735973818)
@@ -92,8 +92,8 @@ require __DIR__ . '/includes/bangalore-subnav.php';
 
           <div class="d-flex flex-wrap justify-content-center gap-2">
             <span class="banner-stat-chip"><i class="fa-solid fa-map-location-dot text-gold"></i> 50 Bangalore Areas (40 km)</span>
-            <span class="banner-stat-chip"><i class="fa-solid fa-cubes text-gold"></i> 30 Core Digital Services</span>
-            <span class="banner-stat-chip"><i class="fa-solid fa-book-open text-gold"></i> 48 Bangalore Growth Guides</span>
+            <span class="banner-stat-chip"><i class="fa-solid fa-cubes text-gold"></i> 33 Core Digital Services</span>
+            <span class="banner-stat-chip"><i class="fa-solid fa-book-open text-gold"></i> 51 Bangalore Growth Guides</span>
             <span class="banner-stat-chip"><i class="fa-solid fa-building text-gold"></i> KR Puram, Bengaluru 560067</span>
           </div>
         </div>
@@ -124,7 +124,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
         <span class="section-tag"><i class="fa-solid fa-layer-group"></i> 4 Main Service Pillars in Bengaluru</span>
         <h2 class="section-title-lg" style="text-align:left !important;">Custom Digital Services Built for Bangalore Businesses</h2>
         <p class="section-desc" style="text-align:left !important; margin-left:0 !important;">
-          Explore all 30 custom services organized across our 4 flagship Bangalore practices—Website &amp; UI/UX, SEO &amp; AI Search, Social Media Marketing, and Performance &amp; Growth.
+          Explore all 33 custom services organized across our 4 flagship Bangalore practices—Website &amp; App Engineering, SEO &amp; AI Search, Social Media Marketing, and Performance &amp; Growth.
         </p>
       </div>
 
@@ -161,7 +161,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
 
       <div class="mt-4">
         <a href="<?php echo $base_path; ?>bangalore/services" class="btn-gold">
-          <i class="fa-solid fa-grid-2"></i> View Detailed Bangalore Services Directory (30 Services) &rarr;
+          <i class="fa-solid fa-grid-2"></i> View Detailed Bangalore Services Directory (33 Services) &rarr;
         </a>
       </div>
     </div>
@@ -225,7 +225,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
               <div class="pt-2 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
                 <span style="font-size:11px; color:var(--text-muted);"><?php echo htmlspecialchars($bLoc['region']); ?></span>
                 <a href="<?php echo $base_path; ?>bangalore/location/<?php echo htmlspecialchars($bLoc['slug']); ?>" style="font-size:12px; color:var(--gold-light); font-weight:700; text-decoration:none;">
-                  All 30 Services <i class="fa-solid fa-arrow-right ms-1"></i>
+                  All 33 Services <i class="fa-solid fa-arrow-right ms-1"></i>
                 </a>
               </div>
             </div>
@@ -235,14 +235,14 @@ require __DIR__ . '/includes/bangalore-subnav.php';
     </div>
   </section>
 
-  <!-- FEATURED BANGALORE BLOG GUIDES (PREVIEW OF 48 ARTICLES) -->
+  <!-- FEATURED BANGALORE BLOG GUIDES (PREVIEW OF 51 ARTICLES) -->
   <section class="section-wrap" style="border-top: 1px solid rgba(255,255,255,0.06);">
     <div class="container">
       <div class="section-header text-start mb-4">
-        <span class="section-tag"><i class="fa-solid fa-book-open"></i> 48 Bangalore Knowledge Guides</span>
+        <span class="section-tag"><i class="fa-solid fa-book-open"></i> 51 Bangalore Knowledge Guides</span>
         <h2 class="section-title-lg" style="text-align:left !important;">Practical Website, SEO, Social &amp; Performance Guides for Bengaluru</h2>
         <p class="section-desc" style="text-align:left !important; margin-left:0 !important;">
-          12 dedicated topics for each main service pillar—written specifically for Bangalore startups, SMEs, clinics, builders, and manufacturers.
+          Dedicated playbooks across Website, CMS, React.js, Laravel, SEO, Social Media, and Performance Ads—written specifically for Bangalore startups, SMEs, clinics, builders, and manufacturers.
         </p>
       </div>
       <div class="row g-4">
@@ -269,7 +269,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       </div>
       <div class="mt-4">
         <a href="<?php echo $base_path; ?>bangalore/blog" class="btn-gold">
-          <i class="fa-solid fa-book-open"></i> Browse All 48 Bangalore Blog Guides &rarr;
+          <i class="fa-solid fa-book-open"></i> Browse All 51 Bangalore Blog Guides &rarr;
         </a>
       </div>
     </div>
@@ -310,7 +310,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       'id' => 'bangaloreHubFaqs',
       'badge' => 'Bangalore Agency FAQs',
       'title' => 'Frequently Asked Questions — <span class="gold-gradient-text">Web Optimizer Bangalore</span>',
-      'subtitle' => 'Everything Bengaluru startups, clinics, and enterprises ask about our 30 services, 50-area coverage, and KR Puram (560067) office.'
+      'subtitle' => 'Everything Bengaluru startups, clinics, and enterprises ask about our 33 services, 50-area coverage, and KR Puram (560067) office.'
   ]); ?>
 </main>
 

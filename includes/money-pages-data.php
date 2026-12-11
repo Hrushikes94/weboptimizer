@@ -621,7 +621,7 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
             ]
         ],
 
-        // Smart Category Fallbacks so ALL 37 services & ALL 2,400+ location pages have accurate pricing
+        // Smart Category Fallbacks so ALL 40 services & ALL 2,600+ location pages have accurate pricing
         '_cat_web-development' => [
             'heading'   => 'Transparent Web Engineering & Development Pricing',
             'sub'       => 'Clean, hand-engineered WordPress, WooCommerce, Shopify, API integration, and maintenance plans built for speed, security, and conversion.',
@@ -773,6 +773,159 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                     ]
                 ]
             ]
+        ],
+
+        'cms-application-development' => [
+            'heading'   => 'Transparent CMS Application Development & Maintenance Cost',
+            'sub'       => 'Custom-engineered CMS dashboards, headless Strapi/Payload APIs, and enterprise WordPress systems with zero bloat, role-based workflows, and 100% source code ownership.',
+            'timeline'  => '10 – 28 Days Custom Build | Monthly Care Available',
+            'guarantee' => '95+ Core Web Vitals • Role-Based Security • 100% Ownership',
+            'tiers'     => [
+                [
+                    'name'     => 'Business CMS Setup & Care',
+                    'price'    => '₹9,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'SMEs & Content Sites',
+                    'featured' => false,
+                    'features' => [
+                        'Custom Lightweight CMS Dashboard & Media Library',
+                        'Structured Content Types (Pages, Blogs, Services)',
+                        'Built-In On-Page SEO Meta, Sitemap & WebP Pipeline',
+                        'SSL Hardening, Daily Cloud Backups & 2FA Admin',
+                        'Staff Editorial Walkthrough + 1 Month Maintenance'
+                    ]
+                ],
+                [
+                    'name'     => 'Custom Role-Based CMS App',
+                    'price'    => '₹19,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'Multi-User RBAC (Author, Editor, Reviewer, Admin)',
+                        'Custom Content Blueprints, Drafts & Scheduled Publish',
+                        'REST API Tokens, Webhooks & Activity Audit Logs',
+                        'Zero-Downtime Legacy CMS Migration + 301 Redirects',
+                        '3 Months Security Patching, Speed & Backup Care'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise Headless CMS',
+                    'price'    => '₹36,999',
+                    'unit'     => 'onwards (Custom Scope)',
+                    'badge'    => 'Omnichannel & High-Scale',
+                    'featured' => false,
+                    'features' => [
+                        'Strapi / Payload / Custom Laravel Headless Architecture',
+                        'Omnichannel REST & GraphQL APIs (Web + Mobile App)',
+                        'Multi-Site / Multi-Language & CDN Edge Caching',
+                        'Automated CI/CD Deployment & Staging Workflow',
+                        'Dedicated Senior Engineer + Priority SLA Maintenance'
+                    ]
+                ]
+            ]
+        ],
+
+        'reactjs-application-maintenance' => [
+            'heading'   => 'React.js Application Maintenance & Support Retainer Plans',
+            'sub'       => 'Keep your production React.js & Next.js apps fast, secure, and regression-free with senior frontend engineers handling bug fixes, React 18/19 upgrades, and ongoing sprints.',
+            'timeline'  => '48-Hour Code Audit | <2 Hr Critical Bug Response',
+            'guarantee' => 'Zero-Downtime Releases • Clean Git PRs • NDA Protected',
+            'tiers'     => [
+                [
+                    'name'     => 'Essential React Care',
+                    'price'    => '₹7,999',
+                    'unit'     => '/ month (Retainer)',
+                    'badge'    => 'Stability & Monitoring',
+                    'featured' => false,
+                    'features' => [
+                        'Production Bug Fixes & UI Regression Resolution',
+                        'Monthly npm Security Audits & Minor Package Updates',
+                        'Sentry Error Tracking & Uptime Alert Monitoring',
+                        'Browser & Mobile Responsiveness Fixes',
+                        'Direct WhatsApp & Git PR Support (Zero Lock-In)'
+                    ]
+                ],
+                [
+                    'name'     => 'Active Growth & Upgrades',
+                    'price'    => '₹15,999',
+                    'unit'     => '/ month (Retainer)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'Everything in Essential + React 18/19 & Vite Upgrades',
+                        'Core Web Vitals (LCP/INP) & Bundle Speed Optimization',
+                        'New UI Components, Dashboard Views & API Wiring',
+                        'TypeScript Refactoring & State Management Cleanup',
+                        'Bi-Weekly Sprint Demos + Priority 2-Hr SLA'
+                    ]
+                ],
+                [
+                    'name'     => 'Dedicated SaaS React SLA',
+                    'price'    => '₹29,999',
+                    'unit'     => '/ month (Custom Scope)',
+                    'badge'    => 'Product & SaaS Teams',
+                    'featured' => false,
+                    'features' => [
+                        'Dedicated Senior React / Next.js Engineer Allocation',
+                        'Full CRA-to-Vite / Next.js App Router Migrations',
+                        'Automated Jest / Playwright Testing & CI/CD Pipelines',
+                        'Full-Stack API Debugging (Laravel / Node / GraphQL)',
+                        'Executive Monthly Performance & Velocity Reporting'
+                    ]
+                ]
+            ]
+        ],
+
+        'laravel-application-development' => [
+            'heading'   => 'Laravel Application Development & Maintenance Cost Guide',
+            'sub'       => 'Clean, OWASP-hardened Laravel 11/12 web applications, custom role-based admin dashboards, REST APIs, and reliable version upgrades — with 100% Git source ownership.',
+            'timeline'  => '14 – 45 Days Custom Build | Fast Maintenance Onboarding',
+            'guarantee' => 'PHP 8.3 & Laravel LTS • Full Git Ownership • GST Billing',
+            'tiers'     => [
+                [
+                    'name'     => 'Laravel Maintenance / API',
+                    'price'    => '₹9,999',
+                    'unit'     => 'onwards (Custom Scope)',
+                    'badge'    => 'Support & Upgrades',
+                    'featured' => false,
+                    'features' => [
+                        'Existing Laravel Bug Fixing & Slow Query Optimization',
+                        'Laravel Version & PHP 8.3 Security Upgrade Path',
+                        'Custom REST API Endpoints (Sanctum / Passport)',
+                        'Razorpay / PhonePe / WhatsApp Webhook Integration',
+                        'Automated DB Backups & Composer Security Patching'
+                    ]
+                ],
+                [
+                    'name'     => 'Custom Laravel Admin & Portal',
+                    'price'    => '₹24,999',
+                    'unit'     => 'onwards (One-Time)',
+                    'badge'    => 'Most Popular',
+                    'featured' => true,
+                    'features' => [
+                        'Bespoke Laravel Admin Panel (Blade / Inertia + React)',
+                        'Granular Roles, Permissions (RBAC) & Audit Logs',
+                        'Real-Time Analytics Charts, Reports & PDF/Excel Export',
+                        'MySQL / PostgreSQL Schema + Redis Queue Caching',
+                        'Staging QA, Cloud Deployment + 3 Months Support'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise Laravel SaaS / ERP',
+                    'price'    => '₹49,999',
+                    'unit'     => 'onwards (Custom Scope)',
+                    'badge'    => 'SaaS & Multi-Branch',
+                    'featured' => false,
+                    'features' => [
+                        'Multi-Tenant SaaS / Custom CRM or ERP Architecture',
+                        'Subscription Billing, Dealer Portals & High-Scale APIs',
+                        'Horizon Queue Workers, Load Testing & Security Audit',
+                        'Zero-Downtime CI/CD Setup on AWS / VPS Cloud',
+                        'Dedicated Senior Laravel Architect + Annual SLA'
+                    ]
+                ]
+            ]
         ]
     ];
 
@@ -788,6 +941,9 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
         'google-ads'                     => ['₹7,999',  '₹14,500', '₹24,999'],
         'mobile-application-development' => ['₹24,999', '₹45,000', '₹85,000'],
         'custom-web-application'         => ['₹24,999', '₹45,000', '₹79,999'],
+        'cms-application-development'    => ['₹14,999', '₹28,999', '₹54,999'],
+        'reactjs-application-maintenance' => ['₹12,999', '₹24,999', '₹45,000'],
+        'laravel-application-development' => ['₹15,999', '₹38,000', '₹74,999'],
         '_cat_web-development'           => ['₹9,999',  '₹18,999', '₹34,999'],
         '_cat_social-media-marketing'    => ['₹8,999',  '₹14,999', '₹26,999'],
         '_cat_performance-marketing'     => ['₹8,999',  '₹15,999', '₹27,999'],

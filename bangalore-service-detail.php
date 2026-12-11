@@ -1,6 +1,6 @@
 <?php
 /**
- * Web Optimizer - Bangalore Service Hub Page (30 Custom Bangalore Services)
+ * Web Optimizer - Bangalore Service Hub Page (33 Custom Bangalore Services)
  * Clean URL: https://www.weboptimizer.in/bangalore/service/{service-slug}
  */
 require_once __DIR__ . '/includes/services-data.php';
@@ -127,6 +127,27 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       </div>
     </div>
   </section>
+
+  <?php
+  $blore_svc_banner = 'assets/images/banners/services/banner-' . $service_slug . '.webp';
+  if (file_exists(__DIR__ . '/' . $blore_svc_banner)):
+  ?>
+  <!-- SERVICE VISUAL BANNER SHOWCASE -->
+  <section class="full-banner-showcase-section">
+    <div class="container">
+      <div class="banner-visual-frame">
+        <img src="<?php echo $base_path . htmlspecialchars($blore_svc_banner); ?>"
+             alt="<?php echo htmlspecialchars($svc_label); ?> in Bangalore (Bengaluru) - Web Optimizer"
+             title="<?php echo htmlspecialchars($svc_label); ?> in Bangalore | Web Optimizer"
+             draggable="false"
+             class="img-fluid">
+        <div class="banner-floating-badge">
+          <span class="gold-dot"></span> <?php echo htmlspecialchars($svc_label); ?> &bull; Bengaluru Office (KR Puram 560067)
+        </div>
+      </div>
+    </div>
+  </section>
+  <?php endif; ?>
 
   <!-- OVERVIEW & DELIVERABLES -->
   <section class="section-wrap" style="padding-top: 15px;">

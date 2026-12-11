@@ -189,14 +189,14 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3 pb-2 border-bottom border-secondary border-opacity-25">
               <div class="d-flex align-items-center gap-2">
                 <i class="fa-solid fa-crown text-gold" style="color:var(--gold-primary);"></i>
-                <span style="font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--gold-primary); font-weight:700;">Full-Service Digital Marketing &amp; Engineering Ecosystem (50 Capabilities)</span>
+                <span style="font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--gold-primary); font-weight:700;">Full-Service Digital Marketing &amp; Engineering Ecosystem (40 Custom Services)</span>
               </div>
               <div class="d-flex align-items-center gap-3">
                 <a href="<?php echo $base_path; ?>service/digital-marketing" style="font-size:12px; color:#cbd5e1; font-weight:600; text-decoration:none;">
                   Digital Marketing Overview <i class="fa-solid fa-arrow-right" style="margin-left:3px;"></i>
                 </a>
                 <a href="<?php echo $base_path; ?>services" style="font-size:12.5px; color:var(--gold-light); font-weight:700; text-decoration:none;">
-                  Explore All 37 Services <i class="fa-solid fa-arrow-right" style="margin-left:4px;"></i>
+                  Explore All 40 Services <i class="fa-solid fa-arrow-right" style="margin-left:4px;"></i>
                 </a>
               </div>
             </div>
@@ -265,6 +265,9 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
                   <li><a href="<?php echo $base_path; ?>service/website-development" class="mega-sub-link"><i class="fa-solid fa-desktop" style="color:var(--gold-primary); width:14px;"></i> UI-UX Website Design</a></li>
                   <li><a href="<?php echo $base_path; ?>service/ecommerce-development" class="mega-sub-link"><i class="fa-solid fa-cart-shopping" style="color:var(--gold-primary); width:14px;"></i> E-Commerce &amp; WooCommerce</a></li>
                   <li><a href="<?php echo $base_path; ?>service/custom-web-application" class="mega-sub-link"><i class="fa-solid fa-cubes" style="color:var(--gold-primary); width:14px;"></i> Custom Web Applications</a></li>
+                  <li><a href="<?php echo $base_path; ?>service/cms-application-development" class="mega-sub-link"><i class="fa-solid fa-layer-group" style="color:var(--gold-primary); width:14px;"></i> CMS App Dev &amp; Maintenance</a></li>
+                  <li><a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="mega-sub-link"><i class="fa-brands fa-react" style="color:var(--gold-primary); width:14px;"></i> React.js Maintenance &amp; Support</a></li>
+                  <li><a href="<?php echo $base_path; ?>service/laravel-application-development" class="mega-sub-link"><i class="fa-brands fa-laravel" style="color:var(--gold-primary); width:14px;"></i> Laravel App Dev &amp; Maintenance</a></li>
                   <li><a href="<?php echo $base_path; ?>service/website-maintenance" class="mega-sub-link"><i class="fa-solid fa-screwdriver-wrench" style="color:var(--gold-primary); width:14px;"></i> Website Maintenance AMC</a></li>
                 </ul>
               </div>
@@ -287,6 +290,9 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
             <a href="<?php echo $base_path; ?>service/ecommerce-development" class="standard-drop-item"><i class="fa-solid fa-bag-shopping"></i> WooCommerce E-Commerce</a>
             <a href="<?php echo $base_path; ?>service/shopify-development" class="standard-drop-item"><i class="fa-brands fa-shopify"></i> Shopify Development</a>
             <a href="<?php echo $base_path; ?>service/custom-web-application" class="standard-drop-item"><i class="fa-solid fa-server"></i> Custom Web Applications</a>
+            <a href="<?php echo $base_path; ?>service/cms-application-development" class="standard-drop-item"><i class="fa-solid fa-layer-group"></i> CMS App Dev &amp; Maintenance</a>
+            <a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="standard-drop-item"><i class="fa-brands fa-react"></i> React.js App Maintenance</a>
+            <a href="<?php echo $base_path; ?>service/laravel-application-development" class="standard-drop-item"><i class="fa-brands fa-laravel"></i> Laravel App Development</a>
             <a href="<?php echo $base_path; ?>service/api-integrations" class="standard-drop-item"><i class="fa-solid fa-network-wired"></i> API Integrations</a>
             <a href="<?php echo $base_path; ?>service/website-maintenance" class="standard-drop-item"><i class="fa-solid fa-screwdriver-wrench"></i> Website Maintenance AMC</a>
           </div>

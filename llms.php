@@ -58,12 +58,12 @@ echo "- **XML Sitemap**: {$baseUrl}/sitemap.xml\n\n";
 
 echo "## Core Website Pages\n\n";
 echo "- [Homepage]({$baseUrl}/): Overview of Web Optimizer's flagship custom services, working process, portfolio case studies, client testimonials, and FAQs.\n";
-echo "- [Bangalore Hub (50 Areas & 30 Services)]({$baseUrl}/bangalore): Dedicated Bengaluru / Karnataka hub covering all 50 major areas within 40 km of Bangalore from our KR Puram (560067) office.\n";
-echo "- [Bangalore Services Directory (30 Services)]({$baseUrl}/bangalore/services): Website & UI/UX, SEO & AI SEO, Social Media Marketing, and Performance & Growth services in Bengaluru.\n";
-echo "- [Bangalore Blog Guides (48 Articles)]({$baseUrl}/bangalore/blog): 48 actionable Website, SEO, Social Media, and Performance Marketing guides written for Bangalore businesses.\n";
+echo "- [Bangalore Hub (50 Areas & 33 Services)]({$baseUrl}/bangalore): Dedicated Bengaluru / Karnataka hub covering all 50 major areas within 40 km of Bangalore from our KR Puram (560067) office.\n";
+echo "- [Bangalore Services Directory (33 Services)]({$baseUrl}/bangalore/services): Website & UI/UX, CMS, React.js Maintenance, Laravel Apps, SEO & AI SEO, Social Media Marketing, and Performance & Growth services in Bengaluru.\n";
+echo "- [Bangalore Blog Guides (51 Articles)]({$baseUrl}/bangalore/blog): 51 actionable Website, App Engineering, SEO, Social Media, and Performance Marketing guides written for Bangalore businesses.\n";
 echo "- [Bangalore Office Contact]({$baseUrl}/bangalore/contact): Office map, phone, WhatsApp, and consultation form for Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067.\n";
 echo "- [About Web Optimizer]({$baseUrl}/about): Company story, mission, vision, engineering standards, and direct access to the Web Optimizer engineering team.\n";
-echo "- [All 37 Digital & Application Services]({$baseUrl}/services): Complete directory of our 37 custom website, software application, SEO, social media, and paid advertising services.\n";
+echo "- [All 40 Digital & Application Services]({$baseUrl}/services): Complete directory of our 40 custom website, CMS, React.js, Laravel, software application, SEO, social media, and paid advertising services.\n";
 echo "- [50 Odisha Service Locations]({$baseUrl}/locations): Regional digital engineering and local SEO hubs across all 30 districts and 50 major commercial towns of Odisha.\n";
 echo "- [Business & Technical Guides]({$baseUrl}/blog): Practical articles on website design, doctor appointment portals, school website maintenance, GST billing applications, SEO, and paid ads.\n";
 echo "- [Contact Us & Request a Quote]({$baseUrl}/contact): Direct consultation form, phone, WhatsApp, and office details for requesting a custom project roadmap.\n\n";
@@ -87,7 +87,7 @@ foreach ($flagship_slugs as $fSlug) {
 }
 echo "\n";
 
-echo "## Complete Directory of 37 Custom Services (Grouped by Practice Area)\n\n";
+echo "## Complete Directory of 40 Custom Services (Grouped by Practice Area)\n\n";
 $listedSlugs = [];
 foreach ($service_parents as $parentSlug => $parentInfo) {
     echo "### {$parentInfo['title']}\n\n";
@@ -139,7 +139,8 @@ echo "\n";
 
 echo "## Priority Hyper-Local Service × City Landing Pages in Major Odisha Hubs\n\n";
 $top_cities = ['bhubaneswar', 'cuttack', 'rourkela', 'sambalpur', 'berhampur', 'puri', 'balasore', 'angul', 'jharsuguda', 'paradeep'];
-foreach ($flagship_slugs as $fSlug) {
+$llms_city_services = array_merge($flagship_slugs, ['cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development']);
+foreach ($llms_city_services as $fSlug) {
     if (!isset($services_catalog[$fSlug])) continue;
     $sTitle = $services_catalog[$fSlug]['short_title'] ?? $services_catalog[$fSlug]['title'];
     $cityLinks = [];
@@ -160,11 +161,11 @@ foreach ($blogSlice as $bSlug => $bPost) {
     echo "- [{$bTitle}]({$baseUrl}/blog/{$bSlug}): {$bDesc}\n";
 }
 if ($mode !== 'full' && count($blogs_catalog) > 40) {
-    echo "- [Browse All " . count($blogs_catalog) . " Business Guides]({$baseUrl}/blog): Full archive of 128 Odisha digital transformation, SEO, software, and marketing guides (see {$baseUrl}/llms-full.txt for the exhaustive list).\n";
+    echo "- [Browse All " . count($blogs_catalog) . " Business Guides]({$baseUrl}/blog): Full archive of 131 Odisha digital transformation, CMS, React.js, Laravel, SEO, software, and marketing guides (see {$baseUrl}/llms-full.txt for the exhaustive list).\n";
 }
 echo "\n";
 
-echo "## Bangalore (Karnataka) — 30 Custom Services & 50 Business Areas (40 km Radius)\n\n";
+echo "## Bangalore (Karnataka) — 33 Custom Services & 50 Business Areas (40 km Radius)\n\n";
 echo "**Bangalore Office**: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067 | Phone: +91 7735973818\n\n";
 foreach ($bangalore_service_pillars as $pKey => $pillar) {
     echo "### Bangalore Pillar 0{$pillar['order']}: {$pillar['name']}\n\n";
@@ -180,7 +181,7 @@ foreach ($bangalore_locations as $bLocSlug => $bLoc) {
     echo "- [{$bLoc['name']} ({$bLoc['pincode']}, {$bLoc['region']})]({$baseUrl}/bangalore/location/{$bLocSlug}): {$bLoc['tier']} — {$bLoc['landmarks']}\n";
 }
 echo "\n";
-echo "### 48 Bangalore Growth Blog Guides\n\n";
+echo "### 51 Bangalore Growth Blog Guides\n\n";
 $bloreBlogList = ($mode === 'full') ? $bangalore_blogs_catalog : array_slice($bangalore_blogs_catalog, 0, 20, true);
 foreach ($bloreBlogList as $bSlug => $bPost) {
     echo "- [{$bPost['title']}]({$baseUrl}/bangalore/blog/{$bSlug}): {$bPost['excerpt']}\n";

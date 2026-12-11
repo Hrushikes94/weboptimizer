@@ -17,13 +17,13 @@ $blore_sub_active = $blore_sub_active ?? 'hub';
             <i class="fa-solid fa-city"></i> Bangalore Hub
           </a>
           <a href="<?php echo $base_path; ?>bangalore/services" class="btn-luxury-outline" style="padding: 5px 12px; font-size: 12px; <?php echo $blore_sub_active === 'services' ? 'background:rgba(212,175,55,0.18); border-color:var(--gold-primary); color:#fff;' : ''; ?>">
-            <i class="fa-solid fa-layer-group"></i> 30 Services
+            <i class="fa-solid fa-layer-group"></i> 33 Services
           </a>
           <a href="<?php echo $base_path; ?>bangalore#bangalore-areas" class="btn-luxury-outline" style="padding: 5px 12px; font-size: 12px; <?php echo $blore_sub_active === 'locations' ? 'background:rgba(212,175,55,0.18); border-color:var(--gold-primary); color:#fff;' : ''; ?>">
             <i class="fa-solid fa-map-location-dot"></i> 50 Areas
           </a>
           <a href="<?php echo $base_path; ?>bangalore/blog" class="btn-luxury-outline" style="padding: 5px 12px; font-size: 12px; <?php echo $blore_sub_active === 'blog' ? 'background:rgba(212,175,55,0.18); border-color:var(--gold-primary); color:#fff;' : ''; ?>">
-            <i class="fa-solid fa-book-open"></i> 48 Bangalore Blogs
+            <i class="fa-solid fa-book-open"></i> 51 Bangalore Blogs
           </a>
           <a href="<?php echo $base_path; ?>bangalore/contact" class="btn-luxury-outline" style="padding: 5px 12px; font-size: 12px; <?php echo $blore_sub_active === 'contact' ? 'background:rgba(212,175,55,0.18); border-color:var(--gold-primary); color:#fff;' : ''; ?>">
             <i class="fa-solid fa-building"></i> Bangalore Office

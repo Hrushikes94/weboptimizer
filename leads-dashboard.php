@@ -2387,6 +2387,9 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
               <option value="Meta Paid Ads (Facebook & Instagram)">Meta Paid Ads (Facebook &amp; Instagram)</option>
               <option value="Mobile Application Development Service">Mobile Application Development Service</option>
               <option value="Web Application Development Service">Web Application Development Service</option>
+              <option value="CMS Application Development & Maintenance">CMS Application Development &amp; Maintenance</option>
+              <option value="React.js Application Maintenance & Support">React.js Application Maintenance &amp; Support</option>
+              <option value="Laravel Application Development & Maintenance">Laravel Application Development &amp; Maintenance</option>
               <option value="SEO & Google Maps Ranking Service">SEO &amp; Google Maps Ranking Service</option>
               <option value="Other Custom Service / Consultation">Other Custom Service / Consultation</option>
             </select>

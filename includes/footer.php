@@ -70,9 +70,9 @@ $base_path = $base_path ?? './';
           <h4><i class="fa-solid fa-compass"></i> Quick Navigation</h4>
           <ul class="wo-footer-list">
             <li><a href="<?php echo $base_path; ?>"><i class="fa-solid fa-chevron-right link-arrow"></i> Home</a></li>
-            <li><a href="<?php echo $base_path; ?>services"><i class="fa-solid fa-chevron-right link-arrow"></i> All 37 Digital Services</a></li>
+            <li><a href="<?php echo $base_path; ?>services"><i class="fa-solid fa-chevron-right link-arrow"></i> All 40 Digital Services</a></li>
             <li><a href="<?php echo $base_path; ?>locations" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-map-location-dot" style="color:var(--gold-primary); font-size:12px;"></i> Odisha 50 Locations</a></li>
-            <li><a href="<?php echo $base_path; ?>blog" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-book-open" style="color:var(--gold-primary); font-size:12px;"></i> Business Guides (128)</a></li>
+            <li><a href="<?php echo $base_path; ?>blog" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-book-open" style="color:var(--gold-primary); font-size:12px;"></i> Business Guides (131)</a></li>
             <li><a href="<?php echo $base_path; ?>contact" style="color:var(--gold-light); font-weight:700;"><i class="fa-solid fa-paper-plane" style="color:var(--gold-primary); font-size:12px;"></i> Contact Us</a></li>
             <li><a href="<?php echo $base_path; ?>#portfolio"><i class="fa-solid fa-chevron-right link-arrow"></i> Client Case Studies</a></li>
             <li><a href="<?php echo $base_path; ?>about"><i class="fa-solid fa-chevron-right link-arrow"></i> About Web Optimizer</a></li>
@@ -92,6 +92,9 @@ $base_path = $base_path ?? './';
             <li><a href="<?php echo $base_path; ?>service/wordpress-development"><i class="fa-solid fa-chevron-right link-arrow"></i> Custom WordPress Dev</a></li>
             <li><a href="<?php echo $base_path; ?>service/ecommerce-development"><i class="fa-solid fa-chevron-right link-arrow"></i> WooCommerce E-Commerce</a></li>
             <li><a href="<?php echo $base_path; ?>service/custom-web-application"><i class="fa-solid fa-chevron-right link-arrow"></i> Web Application Service</a></li>
+            <li><a href="<?php echo $base_path; ?>service/cms-application-development"><i class="fa-solid fa-chevron-right link-arrow"></i> CMS App Dev &amp; Maintenance</a></li>
+            <li><a href="<?php echo $base_path; ?>service/reactjs-application-maintenance"><i class="fa-solid fa-chevron-right link-arrow"></i> React.js Maintenance &amp; Support</a></li>
+            <li><a href="<?php echo $base_path; ?>service/laravel-application-development"><i class="fa-solid fa-chevron-right link-arrow"></i> Laravel App Dev &amp; Maintenance</a></li>
             <li><a href="<?php echo $base_path; ?>service/website-maintenance"><i class="fa-solid fa-chevron-right link-arrow"></i> Website Maintenance AMC</a></li>
           </ul>
         </div>
@@ -217,10 +220,10 @@ $base_path = $base_path ?? './';
         </div>
         <div class="wo-footer-bottom-links">
           <a href="<?php echo $base_path; ?>bangalore" style="color:var(--gold-light); font-weight:700;">Bangalore (50 Areas)</a>
-          <a href="<?php echo $base_path; ?>bangalore/blog">Bangalore Blogs (48)</a>
-          <a href="<?php echo $base_path; ?>services">Services (37)</a>
+          <a href="<?php echo $base_path; ?>bangalore/blog">Bangalore Blogs (51)</a>
+          <a href="<?php echo $base_path; ?>services">Services (40)</a>
           <a href="<?php echo $base_path; ?>locations">Odisha (50)</a>
-          <a href="<?php echo $base_path; ?>blog">Guides (128)</a>
+          <a href="<?php echo $base_path; ?>blog">Guides (131)</a>
           <a href="<?php echo $base_path; ?>contact">Contact Us</a>
           <a href="<?php echo $base_path; ?>sitemap.xml">XML Sitemap</a>
           <a href="<?php echo $base_path; ?>llms.txt" title="AI & LLM Context Index (llms.txt)">LLMs.txt</a>
@@ -259,7 +262,7 @@ $base_path = $base_path ?? './';
               <i class="fa-solid fa-house me-2" style="color:var(--gold-primary);"></i> Home
             </a>
             <a href="<?php echo $base_path; ?>services" class="badge text-decoration-none" style="background:rgba(212,175,55,0.15); border:1px solid var(--border-gold); color:var(--gold-light); font-size:11px;">
-              <i class="fa-solid fa-layer-group me-1"></i> 37 Services
+              <i class="fa-solid fa-layer-group me-1"></i> 40 Services
             </a>
           </div>
 
@@ -279,7 +282,7 @@ $base_path = $base_path ?? './';
                 <a href="<?php echo $base_path; ?>service/linkedin-marketing" class="offcanvas-sub-link">LinkedIn B2B Marketing</a>
                 <a href="<?php echo $base_path; ?>service/youtube-marketing" class="offcanvas-sub-link">YouTube Video Marketing</a>
                 <a href="<?php echo $base_path; ?>service/influencer-marketing" class="offcanvas-sub-link">Influencer Marketing &amp; UGC</a>
-                <a href="<?php echo $base_path; ?>services" class="offcanvas-sub-link fw-semibold" style="color:var(--gold-primary);">View All 37 Services &rarr;</a>
+                <a href="<?php echo $base_path; ?>services" class="offcanvas-sub-link fw-semibold" style="color:var(--gold-primary);">View All 40 Services &rarr;</a>
               </div>
             </div>
           </div>
@@ -302,6 +305,9 @@ $base_path = $base_path ?? './';
                 <a href="<?php echo $base_path; ?>service/ecommerce-development" class="offcanvas-sub-link">WooCommerce E-Commerce</a>
                 <a href="<?php echo $base_path; ?>service/shopify-development" class="offcanvas-sub-link">Shopify Development</a>
                 <a href="<?php echo $base_path; ?>service/custom-web-application" class="offcanvas-sub-link">Custom Web Applications</a>
+                <a href="<?php echo $base_path; ?>service/cms-application-development" class="offcanvas-sub-link">CMS Application Development &amp; Maintenance</a>
+                <a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="offcanvas-sub-link">React.js Application Maintenance &amp; Support</a>
+                <a href="<?php echo $base_path; ?>service/laravel-application-development" class="offcanvas-sub-link">Laravel Application Development &amp; Maintenance</a>
                 <a href="<?php echo $base_path; ?>service/api-integrations" class="offcanvas-sub-link">API &amp; Webhooks</a>
                 <a href="<?php echo $base_path; ?>service/website-maintenance" class="offcanvas-sub-link">Website Maintenance AMC</a>
               </div>
@@ -440,6 +446,9 @@ $base_path = $base_path ?? './';
       'Meta Paid Ads (Facebook & Instagram)',
       'Mobile Application Development Service',
       'Web Application Development Service',
+      'CMS Application Development & Maintenance',
+      'React.js Application Maintenance & Support',
+      'Laravel Application Development & Maintenance',
       'SEO & Google Maps Ranking Service',
       'Other Custom Service / Consultation'
   ];

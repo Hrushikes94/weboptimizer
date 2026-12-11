@@ -106,6 +106,7 @@ $priorityServices = [
     'website-development', 'digital-marketing', 'hospital-doctor-appointment-booking',
     'school-website-maintenance', 'quotation-billing-invoice-software', 'google-ads',
     'paid-social-media', 'mobile-application-development', 'custom-web-application',
+    'cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development',
     'technical-seo', 'performance-marketing', 'social-media-marketing',
     'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo'
 ];
@@ -120,7 +121,7 @@ foreach ($priorityServices as $pSlug) {
 }
 
 // =========================================================================
-// BANGALORE (KARNATAKA) DEDICATED /bangalore/... SILO BUILD (1,632 PAGES)
+// BANGALORE (KARNATAKA) DEDICATED /bangalore/... SILO BUILD (1,788 PAGES)
 // =========================================================================
 echo "Building Bangalore core hub pages (/bangalore, /bangalore/services, /bangalore/blog, /bangalore/contact)...\n";
 writeStaticFile('bangalore/index.html', renderPhpPage('bangalore.php', [], $basePath));

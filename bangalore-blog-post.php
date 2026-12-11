@@ -1,6 +1,6 @@
 <?php
 /**
- * Web Optimizer - Bangalore Blog Article Template (48 Distinct Articles)
+ * Web Optimizer - Bangalore Blog Article Template (51 Distinct Articles)
  * Clean URL: https://www.weboptimizer.in/bangalore/blog/{blog-slug}
  */
 require_once __DIR__ . '/includes/services-data.php';
@@ -77,6 +77,17 @@ require __DIR__ . '/includes/bangalore-subnav.php';
     <div class="container">
       <div class="row g-4 justify-content-center">
         <div class="col-lg-8">
+          <?php if (!empty($post['image'])): ?>
+            <div class="mb-4" style="border-radius: 16px; overflow: hidden; border: 1px solid var(--border-gold); box-shadow: 0 18px 42px rgba(0,0,0,0.5);">
+              <img src="<?php echo $base_path . htmlspecialchars($post['image']); ?>"
+                   alt="<?php echo htmlspecialchars($post['title']); ?> - Web Optimizer Bangalore"
+                   title="<?php echo htmlspecialchars($post['title']); ?> | Web Optimizer"
+                   loading="eager"
+                   class="img-fluid w-100"
+                   style="max-height: 400px; object-fit: cover; display: block;">
+            </div>
+          <?php endif; ?>
+
           <!-- Key Takeaway Callout (AEO Speakable Box) -->
           <div class="deliverable-card p-4 mb-4 blog-callout" style="background: rgba(212,175,55,0.09); border: 1px solid var(--border-gold);">
             <div style="font-size:11.5px; text-transform:uppercase; letter-spacing:1px; color:var(--gold-light); font-weight:700; margin-bottom:6px;">

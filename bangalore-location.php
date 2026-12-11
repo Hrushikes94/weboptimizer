@@ -49,7 +49,7 @@ $page_faqs = [
     ],
     [
         'q' => "What custom digital services does Web Optimizer provide in {$area_name} ({$area_pin})?",
-        'a' => "We deliver all 30 custom services in {$area_name} across 4 pillars: Website & UI/UX (WordPress, Shopify, E-Commerce, Custom Web Apps, APIs, AMC), SEO & AI SEO (Local SEO, Technical SEO, Audits, Link Building, Content), Social Media Marketing (Facebook, Instagram, LinkedIn, YouTube, Influencers), and Performance & Growth (Google Ads PPC, Paid Social, Lead Gen, SEM, Email & Affiliate Marketing)."
+        'a' => "We deliver all 33 custom services in {$area_name} across 4 pillars: Website & App Engineering (WordPress, Shopify, E-Commerce, CMS Apps, React.js Maintenance, Laravel Apps, Custom Web Apps, APIs, AMC), SEO & AI SEO (Local SEO, Technical SEO, Audits, Link Building, Content), Social Media Marketing (Facebook, Instagram, LinkedIn, YouTube, Influencers), and Performance & Growth (Google Ads PPC, Paid Social, Lead Gen, SEM, Email & Affiliate Marketing)."
     ],
     [
         'q' => "How does Web Optimizer help businesses near {$area_land} rank #1 on Google Maps?",
@@ -98,7 +98,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
           </h1>
 
           <p class="banner-lead mx-auto" style="max-width: 800px;">
-            <?php echo htmlspecialchars($loc['profile']); ?> Serving businesses around <strong><?php echo htmlspecialchars($loc['landmarks']); ?></strong> with all 30 custom Website, SEO, Social Media, and Performance Marketing services.
+            <?php echo htmlspecialchars($loc['profile']); ?> Serving businesses around <strong><?php echo htmlspecialchars($loc['landmarks']); ?></strong> with all 33 custom Website, App, SEO, Social Media, and Performance Marketing services.
           </p>
 
           <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
@@ -113,14 +113,14 @@ require __DIR__ . '/includes/bangalore-subnav.php';
           <div class="d-flex flex-wrap justify-content-center gap-2">
             <span class="banner-stat-chip"><i class="fa-solid fa-location-dot text-gold"></i> <?php echo htmlspecialchars($loc['tier']); ?></span>
             <span class="banner-stat-chip"><i class="fa-solid fa-envelopes-bulk text-gold"></i> Pincode: <?php echo htmlspecialchars($loc['pincode']); ?></span>
-            <span class="banner-stat-chip"><i class="fa-solid fa-cubes text-gold"></i> 30 Custom Services Active</span>
+            <span class="banner-stat-chip"><i class="fa-solid fa-cubes text-gold"></i> 33 Custom Services Active</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ALL 30 SERVICES IN THIS BANGALORE AREA (ORDERED: WEBSITE -> SEO -> SOCIAL MEDIA -> PERFORMANCE & GROWTH) -->
+  <!-- ALL 33 SERVICES IN THIS BANGALORE AREA (ORDERED: WEBSITE -> SEO -> SOCIAL MEDIA -> PERFORMANCE & GROWTH) -->
   <section class="section-wrap" style="padding-top: 15px;">
     <div class="container">
       <div class="deliverable-card p-4 mb-5" style="background: rgba(14,21,38,0.86); border: 1px solid var(--border-gold);">

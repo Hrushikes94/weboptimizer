@@ -1,7 +1,7 @@
 <?php
 /**
  * Web Optimizer - Master Bangalore (Karnataka) Data Registry
- * Dedicated /bangalore/... Silo Architecture (50 Areas within ~40 km + 30 Core Services across 4 Main Pillars)
+ * Dedicated /bangalore/... Silo Architecture (50 Areas within ~40 km + 33 Core Services across 4 Main Pillars)
  * Bangalore Office: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru, Karnataka 560067
  * https://www.weboptimizer.in/bangalore | Phone: +91 7735973818 | Email: info@weboptimizer.in
  */
@@ -36,7 +36,7 @@ $bangalore_service_pillars = [
         'name'     => 'Website & UI/UX Engineering',
         'short'    => 'Website',
         'icon'     => 'fa-laptop-code',
-        'tagline'  => 'High-converting custom websites, UI/UX design, WordPress, Shopify, E-Commerce, API integrations, maintenance, and custom web apps in Bengaluru.',
+        'tagline'  => 'High-converting custom websites, UI/UX design, WordPress, Shopify, E-Commerce, CMS apps, React.js maintenance, Laravel apps, APIs, and custom web apps in Bengaluru.',
         'services' => [
             'web-development',
             'website-development',
@@ -45,7 +45,10 @@ $bangalore_service_pillars = [
             'shopify-development',
             'api-integrations',
             'website-maintenance',
-            'custom-web-application'
+            'custom-web-application',
+            'cms-application-development',
+            'reactjs-application-maintenance',
+            'laravel-application-development'
         ]
     ],
     'seo' => [
@@ -103,10 +106,10 @@ $bangalore_service_pillars = [
 ];
 
 /**
- * All 30 Bangalore Services Metadata + High-Intent Customer Search Keywords
+ * All 33 Bangalore Services Metadata + High-Intent Customer Search Keywords
  */
 $bangalore_services_meta = [
-    // 1. WEBSITE (8)
+    // 1. WEBSITE (11)
     'web-development' => [
         'slug'        => 'web-development',
         'pillar'      => 'website',
@@ -170,6 +173,30 @@ $bangalore_services_meta = [
         'seo_title'   => 'Custom Web Application Development',
         'keywords'    => ['custom web application development Bangalore', 'SaaS & CRM portal developers Bengaluru', 'PHP Laravel Node web app agency Bangalore', 'custom business software portal Bengaluru', 'enterprise web app developers near me'],
         'ideal_for'   => 'Enterprises, clinics, EdTech startups, logistics fleets & multi-branch B2B operations'
+    ],
+    'cms-application-development' => [
+        'slug'        => 'cms-application-development',
+        'pillar'      => 'website',
+        'label'       => 'CMS Application Development & Maintenance',
+        'seo_title'   => 'CMS Application Development & Maintenance',
+        'keywords'    => ['CMS application development company in Bangalore', 'headless CMS Strapi developers Bengaluru', 'custom CMS maintenance & support Bangalore', 'enterprise WordPress & Laravel CMS agency Bengaluru', 'content management system developers near me'],
+        'ideal_for'   => 'Tech startups, media publishers, multi-branch enterprises, D2C brands & EdTech platforms in Bengaluru'
+    ],
+    'reactjs-application-maintenance' => [
+        'slug'        => 'reactjs-application-maintenance',
+        'pillar'      => 'website',
+        'label'       => 'React.js Application Maintenance & Support',
+        'seo_title'   => 'React.js Application Maintenance & Support',
+        'keywords'    => ['React.js application maintenance Bangalore', 'React.js support & bug fixing agency Bengaluru', 'Next.js & React 19 upgrade company Bangalore', 'React Core Web Vitals optimization Bengaluru', 'hire React.js maintenance developers Bangalore'],
+        'ideal_for'   => 'SaaS startups, FinTech teams, product companies & e-commerce brands in Whitefield, HSR & Koramangala'
+    ],
+    'laravel-application-development' => [
+        'slug'        => 'laravel-application-development',
+        'pillar'      => 'website',
+        'label'       => 'Laravel Application Development & Maintenance',
+        'seo_title'   => 'Laravel Application Development & Maintenance',
+        'keywords'    => ['Laravel application development company in Bangalore', 'custom Laravel admin panel developers Bengaluru', 'Laravel maintenance & version upgrade Bangalore', 'Laravel REST API & SaaS development Bengaluru', 'hire senior Laravel developers near me'],
+        'ideal_for'   => 'SaaS founders, B2B enterprises, logistics, healthcare & multi-vendor marketplaces across Bengaluru'
     ],
 
     // 2. SEO (8)

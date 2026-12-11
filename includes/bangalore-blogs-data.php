@@ -1,14 +1,14 @@
 <?php
 /**
- * Web Optimizer - Master Bangalore Digital Growth & Engineering Blog Catalog (48 Distinct Guides)
- * 12 Website & UI/UX + 12 SEO & AI Search + 12 Social Media + 12 Performance & Growth
+ * Web Optimizer - Master Bangalore Digital Growth & Engineering Blog Catalog (51 Distinct Guides)
+ * 15 Website & App Engineering + 12 SEO & AI Search + 12 Social Media + 12 Performance & Growth
  * Dedicated /bangalore/blog/{slug} Silo — Zero Thin Content, Customer-Searched Bengaluru Keywords
  * Bangalore Office: Ground Floor, Lemon Leaf Layout, 1st Main Rd, Kodigehalli, Krishnarajapuram, Bengaluru 560067
  */
 
 $bangalore_blog_seeds = [
     // =========================================================================
-    // PILLAR 1: WEBSITE & UI/UX ENGINEERING (12 DISTINCT BANGALORE TOPICS)
+    // PILLAR 1: WEBSITE & UI/UX ENGINEERING (15 DISTINCT BANGALORE TOPICS)
     // =========================================================================
     [
         'slug'         => 'website-design-cost-in-bangalore-2026-guide',
@@ -885,6 +885,63 @@ $bangalore_blog_seeds = [
             ['Month 2: Demand Capture (Google Ads + Meta Lead Funnels)', 'Launch tightly geo-targeted Search and Instagram/Facebook campaigns around your target Bengaluru pin codes to start generating immediate revenue.'],
             ['Month 3: Compounding Scale (AI SEO, Reels, Influencers & Email)', 'Publish weekly Bangalore SEO guides, collaborate with local micro-creators, and automate WhatsApp/Email follow-ups to maximize repeat referrals.']
         ]
+    ],
+    [
+        'slug'         => 'cms-application-development-maintenance-bangalore-guide',
+        'pillar'       => 'website',
+        'category'     => 'Website & UI/UX',
+        'service_slug' => 'cms-application-development',
+        'focus_area'   => 'Whitefield, Indiranagar & Koramangala',
+        'read_time'    => '7 min read',
+        'date'         => '2026-12-11',
+        'title'        => 'CMS Application Development & Maintenance Guide in Bangalore',
+        'keyword'      => 'CMS application development company in Bangalore',
+        'image'        => 'assets/images/blogs/custom-cms-application-development-maintenance-odisha-guide.webp',
+        'excerpt'      => 'Compare custom Laravel CMS, Strapi Headless CMS & WordPress development and maintenance costs in Bangalore. Scalable RBAC, APIs & 99.9% uptime SLA.',
+        'takeaway'     => 'Bengaluru startups and enterprises save 60% of editorial turnaround time by moving from bloated page builders to structured Headless CMS (Strapi/Payload) or Custom Laravel CMS platforms with RBAC and proactive monthly maintenance.',
+        'points'       => [
+            ['Choosing the Right CMS Stack for Bengaluru Growth Teams', 'Fast-moving marketing teams in Koramangala, Indiranagar, and Whitefield need structured content blueprints, multi-author approval queues, and instant landing-page launches without breaking Core Web Vitals or waiting days on engineering tickets.'],
+            ['Headless CMS (Strapi / Payload) vs Custom Laravel CMS vs Hardened WordPress', 'Pair a Headless CMS with React/Next.js and Flutter apps when publishing omnichannel content via REST/GraphQL APIs; choose a Custom Laravel CMS for tight CRM/ERP/billing integration; use hardened WordPress for rapid SEO content hubs.'],
+            ['Transparent Bangalore CMS Pricing & Ongoing Maintenance SLA', 'At Web Optimizer Bengaluru, Business CMS Setup & Care starts at ₹14,999, Custom Role-Based CMS Applications start at ₹28,999, and Enterprise Headless CMS architectures start at ₹54,999—backed by daily cloud backups, WAF security, and 100% code ownership.']
+        ]
+    ],
+    [
+        'slug'         => 'reactjs-application-maintenance-support-bangalore-startups',
+        'pillar'       => 'website',
+        'category'     => 'Website & UI/UX',
+        'service_slug' => 'reactjs-application-maintenance',
+        'focus_area'   => 'HSR Layout, Bellandur & Electronic City',
+        'read_time'    => '6 min read',
+        'date'         => '2026-12-11',
+        'title'        => 'React.js Application Maintenance & Support in Bangalore',
+        'keyword'      => 'React.js application maintenance Bangalore',
+        'image'        => 'assets/images/blogs/reactjs-application-maintenance-performance-support-india.webp',
+        'excerpt'      => 'How Bengaluru SaaS & D2C teams fix React bugs, upgrade CRA to Vite/Next.js & React 19, and hit 95+ Core Web Vitals with monthly React support from ₹12,999.',
+        'takeaway'     => 'Dedicated React.js maintenance retainers give Bengaluru startups senior frontend engineering for bug resolution, React 18/19 & Vite upgrades, and 95+ Lighthouse performance without ₹1.2L/month full-time hiring overhead.',
+        'points'       => [
+            ['Eliminating Production Crashes, Stale npm Packages & Slow Bundles', 'SaaS and D2C apps across HSR Layout, Bellandur, and Electronic City accumulate technical debt fast. We audit your repository within 48 hours, resolve high-severity CVEs, add Sentry crash alerts, and eliminate cascading re-renders.'],
+            ['Zero-Downtime Migrations From CRA & React 16/17 to Vite / Next.js & React 19', 'Deprecated Create React App toolchains stall developer productivity and hurt SEO. Our engineers execute staged migrations to Vite or Next.js with TypeScript safety, React Query caching, and route-level code splitting.'],
+            ['Flexible Bengaluru React Maintenance Retainers With <2-Hour Critical SLA', 'Essential React Care starts at ₹12,999/month, Active Growth & Upgrade sprints start at ₹24,999/month, and Dedicated SaaS React SLA plans start at ₹45,000/month—plus full-stack Laravel/Node API debugging when issues span frontend and backend.']
+        ]
+    ],
+    [
+        'slug'         => 'laravel-application-development-maintenance-bangalore-cost',
+        'pillar'       => 'website',
+        'category'     => 'Website & UI/UX',
+        'service_slug' => 'laravel-application-development',
+        'focus_area'   => 'KR Puram, Whitefield & Outer Ring Road',
+        'read_time'    => '7 min read',
+        'date'         => '2026-12-11',
+        'title'        => 'Laravel Application Development & Maintenance Cost Bangalore',
+        'keyword'      => 'Laravel application development company in Bangalore',
+        'image'        => 'assets/images/blogs/laravel-application-development-admin-panel-cost-odisha.webp',
+        'excerpt'      => 'Transparent Bengaluru pricing for custom Laravel admin panels, Sanctum REST APIs, multi-tenant SaaS portals & Laravel 11/12 maintenance starting ₹15,999.',
+        'takeaway'     => 'Custom Laravel 11/12 engineering with Spatie RBAC, Redis queues, and Sanctum REST APIs delivers secure admin dashboards and SaaS portals in Bengaluru starting ₹15,999 for maintenance/APIs and ₹38,000 for full custom portals.',
+        'points'       => [
+            ['Bespoke Laravel Admin Panels, RBAC & Multi-Tenant SaaS Engineering', 'We architect clean Laravel 11/12 & PHP 8.3 portals featuring granular role-based permissions, real-time analytics dashboards, automated GST PDFs, Razorpay/UPI webhooks, and versioned REST APIs for React.js and Flutter apps.'],
+            ['Rescuing & Upgrading Legacy Laravel 7/8/9/10 Applications Without Downtime', 'Running outdated PHP or unindexed Eloquent queries causes slow dashboards and security exposure. Our KR Puram Bangalore team refactors slow queries, adds Redis caching & Horizon queues, and upgrades smoothly to latest Laravel LTS.'],
+            ['Realistic Bangalore Laravel Development & Maintenance Investment Tiers', 'Laravel Maintenance & API modules start at ₹15,999, Custom Laravel Admin & Business Portals start at ₹38,000, and Enterprise Multi-Tenant SaaS/ERP systems start at ₹74,999—with milestone billing, GST invoices, and 100% Git repository ownership.']
+        ]
     ]
 ];
 
@@ -915,7 +972,7 @@ foreach ($bangalore_blog_seeds as $seed) {
         'keyword'      => $seed['keyword'],
         'excerpt'      => $seed['excerpt'],
         'takeaway'     => $seed['takeaway'],
-        'image'        => 'assets/images/banners/banner-bangalore.webp',
+        'image'        => $seed['image'] ?? 'assets/images/banners/banner-bangalore.webp',
         'sections'     => $sections,
         'faqs'         => [
             [

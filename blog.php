@@ -16,7 +16,7 @@ $canonical_url = 'https://www.weboptimizer.in/blog';
 $page_faqs = [
     [
         'q' => 'What topics are covered in the Web Optimizer Business Growth & SEO Blog?',
-        'a' => 'Our knowledge hub features 128 practical, jargon-free guides covering custom website design costs, mobile Core Web Vitals speed, WordPress vs custom code, Local SEO & Google Maps Top-3 ranking, AI SEO, Google & Meta Paid Ads, WhatsApp automation, and custom GST billing & appointment software.'
+        'a' => 'Our knowledge hub features 131 practical, jargon-free guides covering custom website design costs, CMS, React.js maintenance, Laravel apps, mobile Core Web Vitals speed, Local SEO & Google Maps Top-3 ranking, AI SEO, Google & Meta Paid Ads, and custom GST billing & appointment software.'
     ],
     [
         'q' => 'Are these digital marketing and SEO guides tailored for Indian and Odisha businesses?',

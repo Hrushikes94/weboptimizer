@@ -1,6 +1,6 @@
 <?php
 /**
- * Web Optimizer - Complete Services Catalog (37 Active Custom Services & 4 Core Practice Areas)
+ * Web Optimizer - Complete Services Catalog (40 Active Custom Services & 4 Core Practice Areas)
  * Optimized for SEO, GEO, AEO & High-Intent Commercial Conversion
  * https://www.weboptimizer.in
  * Brand: Web Optimizer (+91 7735973818 | info@weboptimizer.in)
@@ -30,6 +30,9 @@ $service_parents = array (
       10 => 'hospital-doctor-appointment-booking',
       11 => 'school-website-maintenance',
       12 => 'mobile-application-development',
+      13 => 'cms-application-development',
+      14 => 'reactjs-application-maintenance',
+      15 => 'laravel-application-development',
     ),
   ),
   'ai-seo' => 
@@ -9838,6 +9841,828 @@ $services_catalog = array (
       0 => 'custom-web-application',
       1 => 'quotation-billing-invoice-software',
       2 => 'ecommerce-development',
+      3 => 'api-integrations',
+    ),
+  ),
+  'cms-application-development' => 
+  array (
+    'slug' => 'cms-application-development',
+    'title' => 'CMS Application Development & Maintenance',
+    'short_title' => 'CMS Application Development',
+    'seo_title' => 'CMS Application Development & Maintenance India | Web Optimizer',
+    'parent_slug' => 'web-development',
+    'parent_name' => 'Website & UI/UX Engineering',
+    'badge' => 'CUSTOM CMS & AMC',
+    'badge_color' => 'gold',
+    'category' => 'web',
+    'category_name' => 'CMS & Content Engineering',
+    'icon' => 'fa-solid fa-layer-group',
+    'meta_description' => 'Custom CMS application development & maintenance in Bhubaneswar & Bangalore. Headless CMS, Strapi, WordPress & custom admin panels from ₹9,999. +91 7735973818.',
+    'primary_keyword' => 'cms application development and maintenance company',
+    'secondary_keywords' => 
+    array (
+      0 => 'custom cms development services india',
+      1 => 'headless cms development company bangalore',
+      2 => 'cms website maintenance and support odisha',
+      3 => 'strapi wordpress payload cms developers',
+      4 => 'custom content management system admin panel',
+    ),
+    'search_intent' => 'Transactional',
+    'hero_headline' => 'Scalable <span class="gold-gradient-text">CMS Application Development &amp; Maintenance</span>',
+    'hero_lead' => 'Publish pages, manage multi-author workflows, control API tokens, and scale content across web and mobile apps with custom CMS engineering and proactive maintenance.',
+    'overview' => 'Off-the-shelf website builders slow down, break after plugin updates, and limit how your marketing and editorial teams publish content. At Web Optimizer, we engineer custom CMS applications—from bespoke Laravel/PHP and Headless CMS (Strapi, Payload, Sanity) architectures to hardened enterprise WordPress setups—complete with role-based approvals, media libraries, SEO meta controls, API webhooks, and ongoing maintenance. Operating from Bhubaneswar and Bengaluru, our engineers ensure your CMS stays fast, secure, and effortless for non-technical teams to operate daily.',
+    'metrics' => 
+    array (
+      0 => 
+      array (
+        'num' => '99.9%',
+        'label' => 'CMS Uptime & Backup SLA',
+      ),
+      1 => 
+      array (
+        'num' => '3x Faster',
+        'label' => 'Editorial Publishing Speed',
+      ),
+      2 => 
+      array (
+        'num' => '100%',
+        'label' => 'Code & Database Ownership',
+      ),
+    ),
+    'problems_solved' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Slow, Bloated CMS Backends & Broken Plugin Conflicts',
+        'desc' => 'Heavy themes and overlapping plugins crash admin dashboards and tank Core Web Vitals. We build lean, modular CMS architectures with zero bloat.',
+      ),
+      1 => 
+      array (
+        'title' => 'No Approval Workflows or Role-Based Access Control',
+        'desc' => 'We implement granular Author, Editor, Reviewer, and Super Admin permissions with full audit logs so drafts are reviewed before going live.',
+      ),
+      2 => 
+      array (
+        'title' => 'Dependency on Developers for Simple Page or Banner Edits',
+        'desc' => 'Our intuitive visual blueprints and structured content blocks empower your marketing team to launch landing pages, articles, and offers in minutes.',
+      ),
+      3 => 
+      array (
+        'title' => 'Unpatched CMS Security Holes & Missing Cloud Backups',
+        'desc' => 'Our CMS maintenance plans include security patching, WAF hardening, daily off-site cloud backups, database tuning, and instant rollback protection.',
+      ),
+    ),
+    'deliverables' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Custom CMS Dashboard & Blueprint Modeling',
+        'desc' => 'Tailored content types (Articles, Products, Services, Locations, FAQs) with clean visual editors, rich media compression, and draft scheduling.',
+      ),
+      1 => 
+      array (
+        'title' => 'Headless CMS & Omnichannel REST/GraphQL APIs',
+        'desc' => 'Serve structured content simultaneously to your React/Next.js frontend, Android/iOS mobile app, and partner portals via secure API tokens.',
+      ),
+      2 => 
+      array (
+        'title' => 'Role-Based Access Control (RBAC) & Workflow Automation',
+        'desc' => 'Multi-user editorial permissions, approval queues, Slack/WhatsApp publish webhooks, and complete revision activity logs.',
+      ),
+      3 => 
+      array (
+        'title' => 'Built-In Technical SEO, Schema & Redirect Manager',
+        'desc' => 'Automated XML sitemaps, customizable meta titles/descriptions, WebP image optimization, canonical URLs, and 301 redirect controls.',
+      ),
+      4 => 
+      array (
+        'title' => 'Legacy CMS Migration Without Losing SEO Rankings',
+        'desc' => 'Zero-downtime migration from outdated Joomla, Drupal, or slow WordPress sites with URL preservation and full Search Console verification.',
+      ),
+      5 => 
+      array (
+        'title' => 'Ongoing CMS Maintenance, Patching & Performance Care',
+        'desc' => 'Monthly core/dependency updates, malware scanning, database optimization, uptime monitoring, and priority feature enhancements.',
+      ),
+    ),
+    'benefits' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-gauge-high',
+        'title' => 'Sub-Second Speed & 95+ Core Web Vitals',
+        'text' => 'Clean database indexing, edge caching, and automatic WebP media pipelines keep your content pages lightning fast on mobile.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-users-gear',
+        'title' => 'Effortless Multi-Team Content Operations',
+        'text' => 'Writers, SEO specialists, and managers collaborate inside one structured dashboard with drafts, previews, and scheduled publishing.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-shield-halved',
+        'title' => 'Hardened Security & Daily Cloud Backups',
+        'text' => 'Protect business-critical content with 2FA logins, CSRF/XSS sanitization, automated daily backups, and rapid disaster recovery.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-code-branch',
+        'title' => 'Future-Proof API-First Architecture',
+        'text' => 'Add new microsites, regional portals, or mobile apps later without rebuilding your content repository from scratch.',
+      ),
+    ),
+    'tech_stack' => 
+    array (
+      0 => 'Custom Laravel / PHP CMS',
+      1 => 'Strapi / Headless CMS',
+      2 => 'Enterprise WordPress',
+      3 => 'React / Next.js Frontends',
+      4 => 'REST & GraphQL APIs',
+      5 => 'MySQL / PostgreSQL & Redis',
+    ),
+    'process_steps' => 
+    array (
+      0 => 
+      array (
+        'step' => '01',
+        'title' => 'Content Architecture & Workflow Audit',
+        'desc' => 'We map your content types, editorial roles, SEO URL hierarchy, and third-party integrations before designing the CMS schema.',
+      ),
+      1 => 
+      array (
+        'step' => '02',
+        'title' => 'Admin Dashboard UI & Blueprint Setup',
+        'desc' => 'We craft a clean, distraction-free CMS dashboard tailored to how your team creates, previews, and updates pages daily.',
+      ),
+      2 => 
+      array (
+        'step' => '03',
+        'title' => 'CMS Engineering, APIs & SEO Controls',
+        'desc' => 'Our engineers build custom modules, media optimization, RBAC security, webhooks, and automated structured data templates.',
+      ),
+      3 => 
+      array (
+        'step' => '04',
+        'title' => 'Content Migration, QA & Team Training',
+        'desc' => 'We migrate existing articles and assets safely, verify every 301 redirect, and train your staff with video walkthroughs.',
+      ),
+      4 => 
+      array (
+        'step' => '05',
+        'title' => 'Zero-Downtime Launch & Ongoing Maintenance',
+        'desc' => 'We deploy to optimized cloud hosting and provide continuous security patching, backups, and feature maintenance.',
+      ),
+    ),
+    'why_choose' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Built for Both Marketers & Engineers',
+        'desc' => 'Non-technical teams get an intuitive visual editor while developers get clean Git-versioned code and documented APIs.',
+      ),
+      1 => 
+      array (
+        'title' => 'SEO, AEO & GEO Baked Into the CMS Core',
+        'desc' => 'Every page template ships with clean semantic headings, JSON-LD schema, WebP images, and instant sitemap sync.',
+      ),
+      2 => 
+      array (
+        'title' => 'Zero Vendor Lock-In & 100% Ownership',
+        'desc' => 'You own your CMS source code, media storage, and database outright—no expensive per-seat SaaS license surprises.',
+      ),
+      3 => 
+      array (
+        'title' => 'Responsive Odisha & Bangalore Support Team',
+        'desc' => 'Direct WhatsApp and phone support (+91 7735973818) from senior engineers for urgent edits, upgrades, or security care.',
+      ),
+    ),
+    'industries' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-newspaper',
+        'name' => 'Media, News & Publishing Portals',
+        'desc' => 'High-traffic editorial CMS platforms with multi-author approval workflows, breaking alerts, and ad-slot management.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-building',
+        'name' => 'Multi-Branch Corporates & Enterprises',
+        'desc' => 'Centralized CMS powering regional city pages, investor disclosures, career portals, and product catalogs.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-cart-shopping',
+        'name' => 'E-Commerce & D2C Content Hubs',
+        'desc' => 'Headless CMS powering rich lookbooks, buying guides, dynamic landing pages, and omnichannel product storytelling.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-graduation-cap',
+        'name' => 'Universities, Colleges & EdTech',
+        'desc' => 'Department microsites, course catalogs, notice boards, downloadable syllabi, and NAAC/CBSE disclosure management.',
+      ),
+      4 => 
+      array (
+        'icon' => 'fa-hospital',
+        'name' => 'Hospitals & Multi-Specialty Healthcare',
+        'desc' => 'Structured doctor directories, specialty treatment pages, health blogs, and branch-wise clinic information.',
+      ),
+      5 => 
+      array (
+        'icon' => 'fa-house-chimney',
+        'name' => 'Real Estate Developers & Builders',
+        'desc' => 'Property project CMS with floor plans, RERA disclosures, construction progress galleries, and lead capture hooks.',
+      ),
+    ),
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'How much does custom CMS application development and maintenance cost in India?',
+        'a' => 'At Web Optimizer, Business CMS Setup & Maintenance starts at ₹9,999 in Odisha (₹14,999 in Bangalore), Custom Role-Based CMS Applications start at ₹19,999 (₹28,999 in Bangalore), and Enterprise Headless CMS architectures start at ₹36,999 (₹54,999 in Bangalore) with full code ownership and GST invoicing.',
+      ),
+      1 => 
+      array (
+        'q' => 'Should we choose WordPress, a Headless CMS (Strapi/Payload), or a Custom Laravel CMS?',
+        'a' => 'WordPress is great for fast marketing websites and blogs; Headless CMS like Strapi or Payload excels when feeding content to React/Next.js websites and mobile apps simultaneously; a Custom Laravel CMS is ideal when you need bespoke workflows, billing hooks, or strict role permissions. We recommend the best fit after auditing your goals.',
+      ),
+      2 => 
+      array (
+        'q' => 'Can you maintain and fix our existing slow or hacked CMS website?',
+        'a' => 'Yes. We run a complete security, database, and performance audit of your existing WordPress, Strapi, Drupal, or custom PHP CMS, remove malware or plugin bloat, upgrade outdated cores, and take over proactive monthly maintenance.',
+      ),
+      3 => 
+      array (
+        'q' => 'Will our non-technical staff be able to publish pages, blogs, and images easily?',
+        'a' => 'Absolutely. Every CMS we build comes with a clean, visual admin dashboard, structured fields, automatic image compression, and recorded staff training so your team can publish safely in minutes.',
+      ),
+      4 => 
+      array (
+        'q' => 'Do you migrate content from an old CMS without hurting our Google SEO rankings?',
+        'a' => 'Yes. We map every legacy URL with clean 301 redirects, preserve meta titles, descriptions, canonicals, and schema markup, and verify indexing in Google Search Console post-launch.',
+      ),
+      5 => 
+      array (
+        'q' => 'What is included in your ongoing CMS maintenance and support plan?',
+        'a' => 'Our CMS AMC covers scheduled security patches, core/plugin compatibility testing, daily automated cloud backups, uptime monitoring, speed tuning, bug fixes, and priority content or module updates.',
+      ),
+    ),
+    'cta_text' => 'Request a Custom CMS Proposal',
+    'related_services' => 
+    array (
+      0 => 'laravel-application-development',
+      1 => 'reactjs-application-maintenance',
+      2 => 'wordpress-development',
+      3 => 'custom-web-application',
+    ),
+  ),
+  'reactjs-application-maintenance' => 
+  array (
+    'slug' => 'reactjs-application-maintenance',
+    'title' => 'React.js Application Maintenance & Support',
+    'short_title' => 'React.js App Maintenance',
+    'seo_title' => 'React.js Application Maintenance & Support | Web Optimizer',
+    'parent_slug' => 'web-development',
+    'parent_name' => 'Website & UI/UX Engineering',
+    'badge' => 'REACT.JS SLA CARE',
+    'badge_color' => 'cyan',
+    'category' => 'web',
+    'category_name' => 'Frontend & React Engineering',
+    'icon' => 'fa-brands fa-react',
+    'meta_description' => 'Dedicated React.js application maintenance, bug fixes, React 19 upgrades, Next.js & Core Web Vitals speed optimization in Odisha & Bangalore from ₹7,999/mo.',
+    'primary_keyword' => 'reactjs application maintenance and support services',
+    'secondary_keywords' => 
+    array (
+      0 => 'react js support and bug fixing company india',
+      1 => 'react application upgrade migration services bangalore',
+      2 => 'react performance optimization core web vitals',
+      3 => 'hire reactjs maintenance developers odisha',
+      4 => 'nextjs frontend support and amc india',
+    ),
+    'search_intent' => 'Transactional',
+    'hero_headline' => 'Proactive <span class="gold-gradient-text">React.js Application Maintenance &amp; Support</span>',
+    'hero_lead' => 'Keep your production React.js &amp; Next.js applications fast, crash-free, and up to date—with rapid bug resolution, React 18/19 upgrades, bundle optimization, and ongoing feature delivery.',
+    'overview' => 'Modern React.js applications power critical SaaS dashboards, customer portals, and e-commerce storefronts—but without continuous maintenance, npm dependencies go stale, security vulnerabilities pile up, re-renders slow down screens, and minor API changes break user journeys. Web Optimizer provides dedicated React.js Application Maintenance & Support from Bhubaneswar and Bengaluru. Whether your app was built in-house or by a previous agency, our senior frontend engineers audit your codebase, stabilize production bugs, upgrade legacy React/TypeScript/Vite/Next.js stacks, and ship new features smoothly.',
+    'metrics' => 
+    array (
+      0 => 
+      array (
+        'num' => '<2 Hrs',
+        'label' => 'Critical Bug Response SLA',
+      ),
+      1 => 
+      array (
+        'num' => '95+',
+        'label' => 'Lighthouse Speed Score Target',
+      ),
+      2 => 
+      array (
+        'num' => 'Zero',
+        'label' => 'Downtime CI/CD Releases',
+      ),
+    ),
+    'problems_solved' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Sluggish UI, Memory Leaks & Poor Core Web Vitals (INP/LCP)',
+        'desc' => 'Unnecessary component re-renders and bloated JavaScript bundles frustrate users. We profile with React DevTools, add code splitting, and slash load times.',
+      ),
+      1 => 
+      array (
+        'title' => 'Outdated React 16/17, CRA & Vulnerable npm Packages',
+        'desc' => 'Deprecated Create React App setups and high-severity npm audit warnings block new features. We migrate cleanly to Vite/Next.js and React 18/19.',
+      ),
+      2 => 
+      array (
+        'title' => 'Previous Developer Left Without Documentation or Handover',
+        'desc' => 'We step into inherited React repositories, untangle complex Redux/Context state, document the architecture, and restore predictable sprint velocity.',
+      ),
+      3 => 
+      array (
+        'title' => 'Production UI Crashes, Broken API Integrations & Hydration Errors',
+        'desc' => 'We add Error Boundaries, Sentry crash monitoring, TypeScript safety, and automated tests so regressions never reach your live customers.',
+      ),
+    ),
+    'deliverables' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Rapid Production Bug Fixing & Root-Cause Resolution',
+        'desc' => 'Fast turnaround on UI glitches, broken forms, state sync issues, browser compatibility quirks, and REST/GraphQL API mismatches.',
+      ),
+      1 => 
+      array (
+        'title' => 'React 18/19, TypeScript, Vite & Next.js Version Upgrades',
+        'desc' => 'Safe, staged upgrades of React core, React Router, Redux Toolkit, MUI/Tailwind, and npm dependencies with full regression QA.',
+      ),
+      2 => 
+      array (
+        'title' => 'Performance Profiling & Core Web Vitals Optimization',
+        'desc' => 'Bundle tree-shaking, lazy loading, memoization, React Query caching, image optimization, and SSR/ISR tuning for sub-second speed.',
+      ),
+      3 => 
+      array (
+        'title' => 'Security Patching, npm Audits & Auth Hardening',
+        'desc' => 'Eliminate XSS vectors, secure JWT/OAuth token handling, resolve CVE advisories, and enforce strict CSP headers.',
+      ),
+      4 => 
+      array (
+        'title' => 'Ongoing UI/UX Enhancements & New Feature Sprints',
+        'desc' => 'Add new dashboard charts, filters, payment flows, dark mode, responsive mobile views, and third-party SDK integrations.',
+      ),
+      5 => 
+      array (
+        'title' => 'CI/CD Pipeline, Monitoring & Automated Testing',
+        'desc' => 'Set up GitHub Actions deployments, Sentry error tracking, uptime alerts, and Jest/Playwright smoke tests for confident releases.',
+      ),
+    ),
+    'benefits' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-bolt',
+        'title' => '40–65% Faster Frontend Performance',
+        'text' => 'Trimmed JavaScript bundles and optimized state rendering dramatically improve user engagement and Google SEO rankings.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-shield-halved',
+        'title' => 'Predictable Monthly Retainer Without Hiring Overhead',
+        'text' => 'Get senior React engineers on tap at a fraction of the cost of hiring and retaining a full-time frontend specialist.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-code',
+        'title' => 'Clean, Maintainable TypeScript & Component Standards',
+        'text' => 'Every pull request follows strict linting, reusable component patterns, and clean Git commit documentation.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-headset',
+        'title' => 'Direct Slack, WhatsApp & Call Escalation',
+        'text' => 'Communicate directly with the React engineers working on your repo—no layers of slow ticket middlemen.',
+      ),
+    ),
+    'tech_stack' => 
+    array (
+      0 => 'React 18 / 19 & Next.js',
+      1 => 'TypeScript & Vite',
+      2 => 'Redux Toolkit / Zustand',
+      3 => 'TanStack React Query',
+      4 => 'Tailwind CSS / MUI / AntD',
+      5 => 'Jest, Playwright & Sentry',
+    ),
+    'process_steps' => 
+    array (
+      0 => 
+      array (
+        'step' => '01',
+        'title' => 'Codebase, Bundle & Security Health Audit',
+        'desc' => 'We inspect your Git repo, npm dependencies, Lighthouse metrics, and production error logs within 48 hours.',
+      ),
+      1 => 
+      array (
+        'step' => '02',
+        'title' => 'Staging Setup & Priority Issue Triage',
+        'desc' => 'We spin up isolated staging environments and prioritize critical crashes, security vulnerabilities, and UX bottlenecks.',
+      ),
+      2 => 
+      array (
+        'step' => '03',
+        'title' => 'Stabilization, Upgrades & Speed Tuning',
+        'desc' => 'Our engineers resolve root-cause bugs, update outdated packages, optimize bundle size, and add crash monitoring.',
+      ),
+      3 => 
+      array (
+        'step' => '04',
+        'title' => 'Continuous Feature Sprints & PR Reviews',
+        'desc' => 'Every enhancement ships via clean pull requests with responsive mobile/desktop QA before production deployment.',
+      ),
+      4 => 
+      array (
+        'step' => '05',
+        'title' => 'Monthly Health Reports & SLA Monitoring',
+        'desc' => 'Receive clear monthly reports covering resolved tickets, Lighthouse scores, uptime metrics, and upcoming roadmap items.',
+      ),
+    ),
+    'why_choose' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Specialists in Taking Over Existing React Codebases',
+        'desc' => 'We regularly rescue and stabilize complex React/Next.js apps originally built by freelancers or offshore agencies.',
+      ),
+      1 => 
+      array (
+        'title' => 'Full-Stack Context (React + Laravel / Node / APIs)',
+        'desc' => 'When a bug spans frontend state and backend APIs, our full-stack engineers diagnose and fix both sides without finger-pointing.',
+      ),
+      2 => 
+      array (
+        'title' => 'SEO-Friendly React & Next.js Expertise',
+        'desc' => 'We solve client-side rendering SEO issues with SSR, dynamic meta tags, structured data, and Core Web Vitals optimization.',
+      ),
+      3 => 
+      array (
+        'title' => 'Flexible Monthly Plans — Zero Lock-In',
+        'desc' => 'Choose a lightweight monthly care plan or an active feature-sprint retainer tailored to your startup or enterprise cadence.',
+      ),
+    ),
+    'industries' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-cloud',
+        'name' => 'B2B SaaS & Analytics Dashboards',
+        'desc' => 'Data-heavy React dashboards with live charts, role permissions, billing portals, and multi-tenant views.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-bag-shopping',
+        'name' => 'Headless E-Commerce Storefronts',
+        'desc' => 'High-conversion Next.js / React storefronts connected to Shopify, WooCommerce, or custom Laravel APIs.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-building-columns',
+        'name' => 'FinTech & Enterprise Portals',
+        'desc' => 'Secure customer onboarding, KYC flows, transaction ledgers, and compliance-ready React interfaces.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-stethoscope',
+        'name' => 'HealthTech & Telemedicine Apps',
+        'desc' => 'Doctor scheduling portals, patient health dashboards, and real-time consultation booking interfaces.',
+      ),
+      4 => 
+      array (
+        'icon' => 'fa-graduation-cap',
+        'name' => 'EdTech & LMS Platforms',
+        'desc' => 'Interactive student learning portals, live test engines, progress trackers, and instructor dashboards.',
+      ),
+      5 => 
+      array (
+        'icon' => 'fa-truck-fast',
+        'name' => 'Logistics, CRM & Field Ops Apps',
+        'desc' => 'Real-time dispatch maps, order management panels, and Progressive Web Apps (PWAs) for operations teams.',
+      ),
+    ),
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'How much does React.js application maintenance and support cost?',
+        'a' => 'Our monthly React.js maintenance plans start at ₹7,999/month in Odisha (₹12,999/month in Bangalore) for essential bug fixes, monitoring, and security updates. Active Growth & Upgrade retainers start at ₹15,999/month (₹24,999/month in Bangalore), and Dedicated SaaS React SLAs start at ₹29,999/month (₹45,000/month in Bangalore).',
+      ),
+      1 => 
+      array (
+        'q' => 'Can you take over a React.js application built by another agency or developer?',
+        'a' => 'Yes. Most of our React maintenance clients come to us with existing repositories. We sign an NDA, audit the codebase within 48 hours, document key modules, and seamlessly assume bug fixing, upgrades, and ongoing feature delivery.',
+      ),
+      2 => 
+      array (
+        'q' => 'Do you upgrade legacy React 16/17 or Create React App projects to React 18/19 and Vite/Next.js?',
+        'a' => 'Yes. We perform staged, zero-downtime migrations from deprecated Create React App (CRA) or legacy class components to modern functional hooks, React 18/19, Vite, or Next.js with full QA verification.',
+      ),
+      3 => 
+      array (
+        'q' => 'Can you improve our React app’s loading speed and Google Core Web Vitals?',
+        'a' => 'Absolutely. We eliminate unnecessary re-renders, split large JavaScript bundles, optimize API caching with React Query, compress assets, and implement SSR/prerendering where needed to achieve 90–99+ Lighthouse performance scores.',
+      ),
+      4 => 
+      array (
+        'q' => 'Do you also fix backend API issues connected to our React.js frontend?',
+        'a' => 'Yes. Because Web Optimizer is a full-stack engineering team specializing in Laravel, PHP, Node.js, and REST/GraphQL APIs, we diagnose and fix both frontend React components and backend endpoints together.',
+      ),
+      5 => 
+      array (
+        'q' => 'How fast do you respond when a production bug happens?',
+        'a' => 'Critical production issues are acknowledged within 2 hours during working hours via direct WhatsApp/phone escalation (+91 7735973818), with structured hotfix deployment through Git.',
+      ),
+    ),
+    'cta_text' => 'Book a Free React.js Code Audit',
+    'related_services' => 
+    array (
+      0 => 'laravel-application-development',
+      1 => 'cms-application-development',
+      2 => 'custom-web-application',
+      3 => 'api-integrations',
+    ),
+  ),
+  'laravel-application-development' => 
+  array (
+    'slug' => 'laravel-application-development',
+    'title' => 'Laravel Application Development & Maintenance',
+    'short_title' => 'Laravel App Development',
+    'seo_title' => 'Laravel Application Development & Maintenance | Web Optimizer',
+    'parent_slug' => 'web-development',
+    'parent_name' => 'Website & UI/UX Engineering',
+    'badge' => 'LARAVEL EXPERTISE',
+    'badge_color' => 'gold',
+    'category' => 'web',
+    'category_name' => 'Backend & Enterprise PHP Apps',
+    'icon' => 'fa-brands fa-laravel',
+    'meta_description' => 'Custom Laravel application development, admin dashboards, REST APIs, SaaS & maintenance in Bhubaneswar & Bangalore. Secure PHP Laravel builds from ₹9,999.',
+    'primary_keyword' => 'laravel application development and maintenance company',
+    'secondary_keywords' => 
+    array (
+      0 => 'custom laravel admin panel development india',
+      1 => 'laravel web application developers bangalore',
+      2 => 'laravel maintenance upgrade and support services',
+      3 => 'laravel rest api and saas development odisha',
+      4 => 'hire laravel developers bhubaneswar bangalore',
+    ),
+    'search_intent' => 'Transactional',
+    'hero_headline' => 'Enterprise <span class="gold-gradient-text">Laravel Application Development &amp; Maintenance</span>',
+    'hero_lead' => 'We architect secure, high-performance Laravel web applications, custom admin dashboards, SaaS platforms, REST APIs, and provide long-term Laravel version upgrades &amp; maintenance.',
+    'overview' => 'Laravel is the world’s most trusted PHP framework for building scalable business applications, multi-role admin panels, ERP portals, and secure API backends. At Web Optimizer, we deliver end-to-end Laravel Application Development & Maintenance for startups, SMEs, and enterprises across Odisha and Bengaluru. From greenfield SaaS platforms, Filament/Nova admin dashboards, and Razorpay/UPI billing portals to rescuing legacy Laravel 8/9/10 apps and upgrading them cleanly to Laravel 11/12—our senior backend engineers write clean, tested, OWASP-hardened code you own 100%.',
+    'metrics' => 
+    array (
+      0 => 
+      array (
+        'num' => 'Laravel 11/12',
+        'label' => 'Latest LTS & PHP 8.3 Ready',
+      ),
+      1 => 
+      array (
+        'num' => 'OWASP',
+        'label' => 'Security & RBAC Hardened',
+      ),
+      2 => 
+      array (
+        'num' => '100%',
+        'label' => 'Git Source Code Ownership',
+      ),
+    ),
+    'problems_solved' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Disconnected Business Operations Without a Custom Admin Panel',
+        'desc' => 'We engineer bespoke Laravel admin panels with role-based permissions (Spatie RBAC), real-time KPI analytics, activity logs, and exportable reports.',
+      ),
+      1 => 
+      array (
+        'title' => 'Slow Database Queries & Server Timeouts Under Growing Traffic',
+        'desc' => 'N+1 Eloquent queries and unqueued jobs crash growing apps. We implement Redis caching, queue workers (Horizon), and indexed MySQL/PostgreSQL tuning.',
+      ),
+      2 => 
+      array (
+        'title' => 'Outdated Laravel 6/7/8/9 Apps Stuck on Unsupported PHP Versions',
+        'desc' => 'End-of-life PHP and Laravel versions expose your data to security risks. We execute smooth, tested upgrades to PHP 8.3 and the latest Laravel LTS.',
+      ),
+      3 => 
+      array (
+        'title' => 'Unreliable APIs for Mobile Apps & React/Vue Frontends',
+        'desc' => 'We design versioned, Sanctum/Passport-secured REST APIs with OpenAPI documentation, webhook handlers, and strict validation.',
+      ),
+    ),
+    'deliverables' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Custom Laravel Web Apps & Multi-Tenant SaaS Platforms',
+        'desc' => 'End-to-end MVC architecture built around your business rules, subscription billing, tenant isolation, and automated workflows.',
+      ),
+      1 => 
+      array (
+        'title' => 'Bespoke Laravel Admin Panels, RBAC & Analytics Dashboards',
+        'desc' => 'Clean dark/light admin dashboards (Custom Blade, Inertia + React, or Filament) with user roles, permissions, audit trails, and live KPI charts.',
+      ),
+      2 => 
+      array (
+        'title' => 'Secure REST APIs, Payment Gateways & 3rd-Party Integrations',
+        'desc' => 'Laravel Sanctum/Passport APIs powering Flutter/React apps plus Razorpay, PhonePe, Stripe, WhatsApp Cloud API, GST & logistics webhooks.',
+      ),
+      3 => 
+      array (
+        'title' => 'Laravel Version Upgrades & Legacy PHP Refactoring',
+        'desc' => 'Upgrade older Laravel 7/8/9/10 or raw PHP systems to modern Laravel 11/12 & PHP 8.3 without breaking existing business workflows.',
+      ),
+      4 => 
+      array (
+        'title' => 'Database Optimization, Queues, Redis & Cloud DevOps',
+        'desc' => 'Eliminate slow queries, configure background jobs for PDFs/emails/reports, and deploy with zero-downtime CI/CD on AWS, DigitalOcean, or Hostinger VPS.',
+      ),
+      5 => 
+      array (
+        'title' => 'Dedicated Laravel Maintenance, Security Patching & SLA Support',
+        'desc' => 'Ongoing Composer security patches, automated database backups, error log monitoring, bug fixes, and monthly feature iterations.',
+      ),
+    ),
+    'benefits' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-lock',
+        'title' => 'Enterprise Security Out of the Box',
+        'text' => 'Protection against SQL injection, CSRF, XSS, and unauthorized role access backed by audited Laravel middleware and encrypted data.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-gauge-high',
+        'title' => 'High-Concurrency Speed & Queue Scaling',
+        'text' => 'Optimized Eloquent queries, Redis caching, and background workers keep your dashboard instant even with thousands of daily records.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-diagram-project',
+        'title' => 'Seamless Pairing With React.js, Vue & Mobile Apps',
+        'text' => 'Run Laravel seamlessly as a monolith (Blade/Livewire/Inertia) or as a rock-solid API backend for React.js and Flutter mobile apps.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-handshake',
+        'title' => 'Full Source Ownership & Clean Documentation',
+        'text' => 'Structured Git repositories, database migrations, and API docs ensure your application remains an owned company asset forever.',
+      ),
+    ),
+    'tech_stack' => 
+    array (
+      0 => 'Laravel 11 / 12 & PHP 8.3',
+      1 => 'MySQL / PostgreSQL & Redis',
+      2 => 'Laravel Sanctum / Passport',
+      3 => 'Inertia.js + React / Livewire',
+      4 => 'Filament Admin & Spatie RBAC',
+      5 => 'AWS / VPS CI/CD & Queues',
+    ),
+    'process_steps' => 
+    array (
+      0 => 
+      array (
+        'step' => '01',
+        'title' => 'Technical Blueprint & Database Schema Design',
+        'desc' => 'We map every entity, user role, permission matrix, API endpoint, and third-party integration into a clear relational schema.',
+      ),
+      1 => 
+      array (
+        'step' => '02',
+        'title' => 'Admin Dashboard & User Flow Prototyping',
+        'desc' => 'You preview and approve the exact dashboard widgets, tables, forms, and user journeys before core coding starts.',
+      ),
+      2 => 
+      array (
+        'step' => '03',
+        'title' => 'Clean Modular Laravel Development',
+        'desc' => 'Our engineers build versioned migrations, service classes, RBAC middleware, queues, and automated PDF/notification modules.',
+      ),
+      3 => 
+      array (
+        'step' => '04',
+        'title' => 'Security Audit, Load Testing & Staging UAT',
+        'desc' => 'We test edge cases, query performance, payment webhooks, and role restrictions thoroughly on a live staging server.',
+      ),
+      4 => 
+      array (
+        'step' => '05',
+        'title' => 'Production Deployment & Ongoing Maintenance',
+        'desc' => 'Zero-downtime deployment with automated backups, SSL hardening, staff onboarding, and long-term Laravel AMC support.',
+      ),
+    ),
+    'why_choose' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Senior Laravel Architects (Not Template Installers)',
+        'desc' => 'Every Laravel application follows SOLID patterns, clean Eloquent relationships, and secure validation rules.',
+      ),
+      1 => 
+      array (
+        'title' => 'Proven Track Record in Custom Admin & Billing Portals',
+        'desc' => 'With 158+ custom web and software deliveries, we understand Indian GST workflows, UPI gateways, and B2B approval logic deeply.',
+      ),
+      2 => 
+      array (
+        'title' => 'End-to-End Build + Long-Term Maintenance Under One Roof',
+        'desc' => 'Whether launching a new Laravel product or maintaining a 5-year-old codebase, you get consistent engineering continuity.',
+      ),
+      3 => 
+      array (
+        'title' => 'Transparent Milestone Billing & Local Accountability',
+        'desc' => 'Clear phase-wise milestones, GST invoices, and direct communication with our Bhubaneswar & Bangalore teams.',
+      ),
+    ),
+    'industries' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-gauge',
+        'name' => 'Custom CRM, ERP & Admin Portals',
+        'desc' => 'Role-based internal portals for lead pipelines, staff attendance, approvals, commissions, and executive reporting.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-cloud',
+        'name' => 'Multi-Tenant SaaS & Subscription Apps',
+        'desc' => 'Scalable SaaS backends with tenant isolation, Razorpay/Stripe recurring billing, and usage analytics.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-file-invoice-dollar',
+        'name' => 'Billing, Inventory & Dealer Portals',
+        'desc' => 'Multi-warehouse stock management, dealer ordering portals, GST invoice PDFs, and Tally export engines.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-hospital',
+        'name' => 'Healthcare & Diagnostic Management',
+        'desc' => 'HIPAA-aware patient records, doctor slot engines, lab report generation, and multi-clinic billing backends.',
+      ),
+      4 => 
+      array (
+        'icon' => 'fa-store',
+        'name' => 'Multi-Vendor Marketplaces & E-Commerce',
+        'desc' => 'Vendor onboarding, commission splits, order tracking, shipping API integration, and coupon engines.',
+      ),
+      5 => 
+      array (
+        'icon' => 'fa-graduation-cap',
+        'name' => 'EdTech, LMS & Institute Portals',
+        'desc' => 'Course enrollment systems, online fee management, exam modules, certificate PDFs, and parent dashboards.',
+      ),
+    ),
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'What is the cost of Laravel application development and maintenance?',
+        'a' => 'At Web Optimizer, Laravel Maintenance, Bug Fixing & API modules start at ₹9,999 in Odisha (₹15,999 in Bangalore), Custom Laravel Admin Panels & Business Portals start at ₹24,999 (₹38,000 in Bangalore), and Enterprise Laravel SaaS / ERP builds start at ₹49,999 (₹74,999 in Bangalore) with transparent milestones and GST billing.',
+      ),
+      1 => 
+      array (
+        'q' => 'Can you maintain, debug, and upgrade our existing Laravel application?',
+        'a' => 'Yes. We audit existing Laravel 6/7/8/9/10 applications, fix security vulnerabilities and slow MySQL queries, upgrade PHP and Laravel versions cleanly to Laravel 11/12, and provide ongoing monthly maintenance.',
+      ),
+      2 => 
+      array (
+        'q' => 'Can you build a custom Laravel Admin Panel with roles, permissions, and analytics?',
+        'a' => 'Yes. We specialize in clean, fast Laravel Admin Panels featuring granular role-based access control (Super Admin, Manager, Staff, Client), real-time KPI charts, activity logs, and Excel/PDF reporting.',
+      ),
+      3 => 
+      array (
+        'q' => 'Do you combine Laravel backends with React.js or Flutter mobile apps?',
+        'a' => 'Absolutely. We build Laravel with Inertia.js + React for modern SPAs, or expose secure Laravel Sanctum REST APIs to power your React.js web app and Android/iOS mobile applications from one unified database.',
+      ),
+      4 => 
+      array (
+        'q' => 'How long does it take to develop a custom Laravel web application?',
+        'a' => 'A focused Laravel admin portal or API backend typically takes 2 to 4 weeks, while larger multi-module SaaS, CRM, or ERP applications take 5 to 8 weeks with weekly staging demos.',
+      ),
+      5 => 
+      array (
+        'q' => 'Do we get full ownership of the Laravel source code and database?',
+        'a' => 'Yes. You retain 100% ownership of the Git repository, database schema, server environment, and intellectual property upon milestone completion.',
+      ),
+    ),
+    'cta_text' => 'Request a Laravel Architecture Quote',
+    'related_services' => 
+    array (
+      0 => 'cms-application-development',
+      1 => 'reactjs-application-maintenance',
+      2 => 'custom-web-application',
       3 => 'api-integrations',
     ),
   ),

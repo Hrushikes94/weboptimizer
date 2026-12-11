@@ -1,6 +1,6 @@
 <?php
 /**
- * Web Optimizer - Dedicated Bangalore Services Directory (30 Services Across 4 Ordered Pillars)
+ * Web Optimizer - Dedicated Bangalore Services Directory (33 Services Across 4 Ordered Pillars)
  * Clean URL: https://www.weboptimizer.in/bangalore/services
  * Order: 1. Website -> 2. SEO -> 3. Social Media -> 4. Performance & Growth
  */
@@ -10,15 +10,15 @@ require_once __DIR__ . '/includes/bangalore-blogs-data.php';
 
 $region_state     = 'karnataka';
 $canonical_url    = 'https://www.weboptimizer.in/bangalore/services';
-$page_title       = '30 Website, SEO, Social & Growth Services in Bangalore';
-$meta_desc        = 'Explore all 30 custom services in Bengaluru: Website & UI/UX, WordPress, Shopify, AI SEO, Local SEO, Social Media, Google Ads & Lead Gen. Call +91 7735973818.';
+$page_title       = '33 Website, App, SEO & Growth Services in Bangalore';
+$meta_desc        = 'Explore all 33 custom services in Bengaluru: Website, CMS, React.js maintenance, Laravel apps, AI SEO, Local SEO, Social Media & Google Ads. +91 7735973818.';
 $active_nav       = 'bangalore';
 $blore_sub_active = 'services';
 
 $page_faqs = [
     [
-        'q' => 'How are Web Optimizer’s 30 Bangalore services organized?',
-        'a' => 'Our 30 Bengaluru custom services are structured in 4 strategic growth pillars: (1) Website & UI/UX (8 services), (2) SEO & AI SEO (8 services), (3) Social Media Marketing (6 services), and (4) Performance & Growth Marketing (8 services)—so every website, search campaign, and paid ad funnel works together seamlessly.'
+        'q' => 'How are Web Optimizer’s 33 Bangalore services organized?',
+        'a' => 'Our 33 Bengaluru custom services are structured in 4 strategic growth pillars: (1) Website & UI/UX Engineering (11 services including CMS, React.js Maintenance & Laravel), (2) SEO & AI SEO (8 services), (3) Social Media Marketing (6 services), and (4) Performance & Growth Marketing (8 services)—so every website, search campaign, and paid ad funnel works together seamlessly.'
     ],
     [
         'q' => 'Can we combine custom website development with AI SEO and Google Ads in Bangalore?',
@@ -37,8 +37,8 @@ $page_faqs = [
         'a' => 'We optimize simultaneously for Google Top 3 Organic, Google Maps Local Pack across all 50 Bangalore areas, and AI Answer Engines (Google AI Overviews, ChatGPT, Perplexity) using clean schema, topical authority clusters, and conversion-focused content.'
     ],
     [
-        'q' => 'Are all 30 services available across Whitefield, Koramangala, Indiranagar, Electronic City, and KR Puram?',
-        'a' => 'Yes. Every one of our 30 services is delivered across all 50 Bangalore areas within 40 km from our Krishnarajapuram (KR Puram 560067) office with dedicated WhatsApp and call support.'
+        'q' => 'Are all 33 services available across Whitefield, Koramangala, Indiranagar, Electronic City, and KR Puram?',
+        'a' => 'Yes. Every one of our 33 services is delivered across all 50 Bangalore areas within 40 km from our Krishnarajapuram (KR Puram 560067) office with dedicated WhatsApp and call support.'
     ]
 ];
 
@@ -61,7 +61,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
 
           <div class="banner-pill-badge mb-3">
             <span class="gold-dot"></span>
-            <span>30 CUSTOM BANGALORE SERVICES &bull; 4 CORE GROWTH PILLARS</span>
+            <span>33 CUSTOM BANGALORE SERVICES &bull; 4 CORE GROWTH PILLARS</span>
           </div>
 
           <h1 class="banner-title">
@@ -124,7 +124,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
   </section>
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'bangaloreServicesFaqs',
-      'badge' => 'Bangalore 30 Services FAQs',
+      'badge' => 'Bangalore 33 Services FAQs',
       'title' => 'Bangalore <span class="gold-gradient-text">Website, SEO, Social &amp; Growth FAQs</span>',
       'subtitle' => 'Clear answers on combining custom Website Engineering, AI SEO, Social Media Marketing, and Google/Meta Performance Ads in Bengaluru.'
   ]); ?>

@@ -8,7 +8,7 @@ require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
 
 $page_title = 'Web Design, Custom Apps & Marketing Services | Web Optimizer';
-$meta_desc = "Explore Web Optimizer's 37 custom services: website design, doctor appointment booking, school AMC, quotation & billing apps, Google/Meta ads & mobile apps.";
+$meta_desc = "Explore Web Optimizer's 40 custom services: website design, CMS, React.js maintenance, Laravel apps, doctor booking, billing apps, AI SEO & paid ads.";
 $canonical_url = 'https://www.weboptimizer.in/services';
 $active_nav = 'services';
 $base_path = './';
@@ -16,7 +16,7 @@ $base_path = './';
 $page_faqs = [
     [
         'q' => 'What are the main digital and web development services offered by Web Optimizer?',
-        'a' => 'Web Optimizer offers 37 specialized custom services across 4 core pillars: Website & UI/UX Engineering (WordPress, Shopify, E-Commerce, Custom Web & Mobile Apps, Quotation & GST Billing Apps, Hospital Appointment Systems, School AMC), AI SEO & Local Google Maps SEO, Social Media Marketing, and Performance Ads (Google PPC & Meta Ads).'
+        'a' => 'Web Optimizer offers 40 specialized custom services across 4 core pillars: Website & UI/UX Engineering (WordPress, Shopify, E-Commerce, CMS Apps, React.js Maintenance, Laravel Apps, Custom Web & Mobile Apps, Quotation & GST Billing Apps, Hospital Appointment Systems, School AMC), AI SEO & Local Google Maps SEO, Social Media Marketing, and Performance Ads (Google PPC & Meta Ads).'
     ],
     [
         'q' => 'How much do website design, custom software, or digital marketing services cost?',
@@ -57,7 +57,7 @@ require __DIR__ . '/includes/header.php';
 
           <div class="banner-pill-badge mb-3">
             <span class="gold-dot"></span>
-            <span>100% CUSTOM SERVICES &bull; 37 SPECIALIZED CAPABILITIES</span>
+            <span>100% CUSTOM SERVICES &bull; 40 SPECIALIZED CAPABILITIES</span>
           </div>
 
           <h1 class="banner-title">
@@ -83,7 +83,7 @@ require __DIR__ . '/includes/header.php';
           </div>
 
           <div class="d-flex flex-wrap justify-content-center gap-2">
-            <span class="banner-stat-chip"><i class="fa-solid fa-laptop-code text-gold"></i> 37 Custom Services</span>
+            <span class="banner-stat-chip"><i class="fa-solid fa-laptop-code text-gold"></i> 40 Custom Services</span>
             <span class="banner-stat-chip"><i class="fa-solid fa-file-invoice-dollar text-gold"></i> Custom Billing &amp; Booking Apps</span>
             <span class="banner-stat-chip"><i class="fa-solid fa-bolt text-gold"></i> Sub-Second Speed</span>
             <span class="banner-stat-chip"><i class="fa-solid fa-phone text-gold"></i> +91 7735973818</span>
@@ -98,12 +98,12 @@ require __DIR__ . '/includes/header.php';
     <div class="container">
       <div class="banner-visual-frame">
         <img src="<?php echo $base_path; ?>assets/images/banners/banner-services.webp" 
-             alt="Web Optimizer Full 37 Digital Services & Custom Application Engineering Ecosystem in Odisha" 
-             title="Web Optimizer | 37 Custom Digital Engineering & Marketing Services"
+             alt="Web Optimizer Full 40 Digital Services & Custom Application Engineering Ecosystem in Odisha" 
+             title="Web Optimizer | 40 Custom Digital Engineering & Marketing Services"
              draggable="false"
              class="img-fluid">
         <div class="banner-floating-badge">
-          <span class="gold-dot"></span> 37 Custom Services Active &bull; All Odisha &amp; Global Clients
+          <span class="gold-dot"></span> 40 Custom Services Active &bull; All Odisha &amp; Global Clients
         </div>
       </div>
     </div>
@@ -408,7 +408,7 @@ require __DIR__ . '/includes/header.php';
   <?php wo_render_faq_section($page_faqs, [
       'id' => 'servicesFaqs',
       'badge' => 'Services & Pricing FAQs',
-      'title' => 'Frequently Asked Questions About Our <span class="gold-gradient-text">37 Custom Services</span>',
+      'title' => 'Frequently Asked Questions About Our <span class="gold-gradient-text">40 Custom Services</span>',
       'subtitle' => 'Clear answers on service scope, pricing transparency, website speed, AI SEO, paid ads, and ongoing AMC support.'
   ]); ?>
 </main>

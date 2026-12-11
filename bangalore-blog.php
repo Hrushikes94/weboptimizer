@@ -1,8 +1,8 @@
 <?php
 /**
- * Web Optimizer - Dedicated Bangalore Blog Hub (48 Distinct Growth Guides)
+ * Web Optimizer - Dedicated Bangalore Blog Hub (51 Distinct Growth Guides)
  * Clean URL: https://www.weboptimizer.in/bangalore/blog
- * 12 Website + 12 SEO + 12 Social Media + 12 Performance & Growth
+ * 15 Website & App Engineering + 12 SEO + 12 Social Media + 12 Performance & Growth
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/bangalore-data.php';
@@ -10,15 +10,15 @@ require_once __DIR__ . '/includes/bangalore-blogs-data.php';
 
 $region_state     = 'karnataka';
 $canonical_url    = 'https://www.weboptimizer.in/bangalore/blog';
-$page_title       = '48 Bangalore Website, SEO & Marketing Guides | Web Optimizer';
-$meta_desc        = 'Read 48 in-depth Bangalore digital growth guides covering Website UI/UX, AI SEO, Social Media Marketing, and Google Ads PPC for Bengaluru businesses.';
+$page_title       = '51 Bangalore Website, SEO & Marketing Guides | Web Optimizer';
+$meta_desc        = 'Read 51 in-depth Bangalore digital growth guides covering Website UI/UX, CMS, React.js, Laravel, AI SEO, Social Media & Google Ads PPC for Bengaluru firms.';
 $active_nav       = 'bangalore';
 $blore_sub_active = 'blog';
 
 $page_faqs = [
     [
-        'q' => 'What topics are covered in the 48 Bangalore Digital Growth Guides?',
-        'a' => 'Our Bengaluru knowledge hub covers 48 actionable playbooks—12 dedicated guides for each of our 4 pillars: Website & UI/UX Engineering, SEO & AI SEO, Social Media Marketing, and Performance & Growth Marketing.'
+        'q' => 'What topics are covered in the 51 Bangalore Digital Growth Guides?',
+        'a' => 'Our Bengaluru knowledge hub covers 51 actionable playbooks across our 4 pillars: Website, CMS, React.js & Laravel Engineering (15 guides), SEO & AI SEO (12), Social Media Marketing (12), and Performance & Growth Marketing (12).'
     ],
     [
         'q' => 'Are these SEO, Google Ads, and Website guides written specifically for the Bangalore market?',
@@ -30,7 +30,7 @@ $page_faqs = [
     ],
     [
         'q' => 'Do you publish guides on AI SEO, Technical SEO, and Instagram/YouTube marketing?',
-        'a' => 'Yes. You can filter our 48 Bangalore blogs by pillar—Website, SEO, Social Media, or Performance & Growth—to read step-by-step frameworks on AI Overviews, Technical SEO audits, Instagram Reels, YouTube ads, and LinkedIn B2B lead generation.'
+        'a' => 'Yes. You can filter our 51 Bangalore blogs by pillar—Website, SEO, Social Media, or Performance & Growth—to read step-by-step frameworks on CMS, React.js, Laravel, AI Overviews, Technical SEO audits, Instagram Reels, YouTube ads, and LinkedIn B2B lead generation.'
     ],
     [
         'q' => 'Can Web Optimizer’s Bangalore team implement these strategies for our business?',
@@ -57,7 +57,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
 
           <div class="banner-pill-badge mb-3">
             <span class="gold-dot"></span>
-            <span>48 BANGALORE GROWTH GUIDES &bull; 12 PER MAIN SERVICE PILLAR</span>
+            <span>51 BANGALORE GROWTH GUIDES &bull; 4 CORE ENGINEERING &amp; MARKETING PILLARS</span>
           </div>
 
           <h1 class="banner-title">
@@ -85,7 +85,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
         <div class="col-lg-8">
           <div class="portfolio-filter-nav justify-content-lg-end justify-content-start m-0">
             <button class="port-filter-btn active blore-blog-tab" data-pillar="all">All (<?php echo count($bangalore_blogs_catalog); ?>)</button>
-            <button class="port-filter-btn blore-blog-tab" data-pillar="website">Website (12)</button>
+            <button class="port-filter-btn blore-blog-tab" data-pillar="website">Website &amp; Apps (15)</button>
             <button class="port-filter-btn blore-blog-tab" data-pillar="seo">SEO (12)</button>
             <button class="port-filter-btn blore-blog-tab" data-pillar="social-media">Social Media (12)</button>
             <button class="port-filter-btn blore-blog-tab" data-pillar="performance-growth">Performance &amp; Growth (12)</button>
@@ -119,7 +119,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
       'id' => 'bangaloreBlogFaqs',
       'badge' => 'Bangalore Growth Guides FAQs',
       'title' => 'Frequently Asked Questions About <span class="gold-gradient-text">Bangalore SEO &amp; Marketing Guides</span>',
-      'subtitle' => 'How Bengaluru brands apply our 48 playbooks to win AI Overviews, Google Maps Top 3, and profitable ad scale.'
+      'subtitle' => 'How Bengaluru brands apply our 51 playbooks to win AI Overviews, Google Maps Top 3, and scalable web & app growth.'
   ]); ?>
 </main>
 

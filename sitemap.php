@@ -98,6 +98,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     'website-development', 'digital-marketing', 'hospital-doctor-appointment-booking',
     'school-website-maintenance', 'quotation-billing-invoice-software', 'google-ads',
     'paid-social-media', 'mobile-application-development', 'custom-web-application',
+    'cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development',
     'technical-seo', 'performance-marketing', 'social-media-marketing',
     'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo'
   ];
@@ -125,7 +126,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     </url>
   <?php endforeach; ?>
 
-  <!-- Bangalore: All 30 Custom Services -->
+  <!-- Bangalore: All 33 Custom Services -->
   <?php foreach ($bangalore_services_meta as $bSvcSlug => $bSvcMeta): ?>
     <url>
       <loc><?php echo $baseUrl . '/bangalore/service/' . $bSvcSlug; ?></loc>
@@ -143,7 +144,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     </url>
   <?php endforeach; ?>
 
-  <!-- Bangalore: All 48 Dedicated Blog Guides -->
+  <!-- Bangalore: All 51 Dedicated Blog Guides -->
   <?php foreach ($bangalore_blogs_catalog as $bBlogSlug => $bPost): ?>
     <url>
       <loc><?php echo $baseUrl . '/bangalore/blog/' . $bBlogSlug; ?></loc>
@@ -152,7 +153,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     </url>
   <?php endforeach; ?>
 
-  <!-- Bangalore: All 1,500 Hyper-Local Service + Area Landing Pages (30 Services x 50 Areas) -->
+  <!-- Bangalore: All 1,650 Hyper-Local Service + Area Landing Pages (33 Services x 50 Areas) -->
   <?php foreach ($bangalore_services_meta as $bSvcSlug => $bSvcMeta):
     foreach ($bangalore_locations as $bLocSlug => $bLocItem):
   ?>

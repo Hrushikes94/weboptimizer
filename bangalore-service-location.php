@@ -2,7 +2,7 @@
 /**
  * Web Optimizer - Hyper-Local Bangalore Service + Area Programmatic Landing Page
  * Clean URL: https://www.weboptimizer.in/bangalore/service/{service-slug}/{area-slug}
- * 30 Custom Services x 50 Bangalore Areas = 1,500 High-Intent SEO/AEO/GEO Landing Pages
+ * 33 Custom Services x 50 Bangalore Areas = 1,650 High-Intent SEO/AEO/GEO Landing Pages
  */
 require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/bangalore-data.php';
@@ -262,7 +262,7 @@ require __DIR__ . '/includes/bangalore-subnav.php';
                 <?php echo htmlspecialchars($oMeta['label']); ?>
               </a>
             <?php endforeach; ?>
-            <a href="<?php echo $base_path; ?>bangalore/location/<?php echo htmlspecialchars($city_slug); ?>" class="btn-gold" style="padding:6px 12px; font-size:12px;">All 30 Services in <?php echo htmlspecialchars($area_name); ?> &rarr;</a>
+            <a href="<?php echo $base_path; ?>bangalore/location/<?php echo htmlspecialchars($city_slug); ?>" class="btn-gold" style="padding:6px 12px; font-size:12px;">All 33 Services in <?php echo htmlspecialchars($area_name); ?> &rarr;</a>
           </div>
         </div>
       </div>
