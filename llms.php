@@ -139,7 +139,7 @@ echo "\n";
 
 echo "## Priority Hyper-Local Service × City Landing Pages in Major Odisha Hubs\n\n";
 $top_cities = ['bhubaneswar', 'cuttack', 'rourkela', 'sambalpur', 'berhampur', 'puri', 'balasore', 'angul', 'jharsuguda', 'paradeep'];
-$llms_city_services = array_merge($flagship_slugs, ['cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development']);
+$llms_city_services = array_merge($flagship_slugs, ['cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development', 'nodejs-application-development', 'lms-application-development']);
 foreach ($llms_city_services as $fSlug) {
     if (!isset($services_catalog[$fSlug])) continue;
     $sTitle = $services_catalog[$fSlug]['short_title'] ?? $services_catalog[$fSlug]['title'];

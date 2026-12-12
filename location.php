@@ -384,6 +384,47 @@ require __DIR__ . '/includes/header.php';
         </div>
       </div>
 
+      <!-- LOCAL BLOG GUIDES FOR THIS CITY -->
+      <?php
+      $city_blogs = function_exists('wo_get_odisha_blogs_for_city') ? wo_get_odisha_blogs_for_city($city_slug, $city_name, 3) : [];
+      if (!empty($city_blogs)):
+      ?>
+      <div class="section-header text-start mt-5 pt-4 mb-3">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-2">
+          <div>
+            <span class="section-tag"><i class="fa-solid fa-book-open"></i> <?php echo htmlspecialchars($city_name); ?> Growth Guides</span>
+            <h2 class="section-title-lg" style="font-size: clamp(1.5rem, 2.4vw, 2.1rem); margin-bottom: 0;">
+              Local Website, Billing &amp; SEO Blogs for <?php echo htmlspecialchars($city_name); ?>
+            </h2>
+          </div>
+          <a href="<?php echo $base_path; ?>blog?city=<?php echo urlencode($city_slug); ?>" class="btn-luxury-outline" style="padding: 8px 16px; font-size: 12.5px;">
+            View All <?php echo htmlspecialchars($city_name); ?> Guides &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <?php foreach ($city_blogs as $cbSlug => $cb): ?>
+          <div class="col-lg-4 col-md-6">
+            <a href="<?php echo $base_path; ?>blog/<?php echo htmlspecialchars($cbSlug); ?>" class="deliverable-card h-100 d-flex flex-column justify-content-between p-4 text-decoration-none" style="background: rgba(14, 21, 38, 0.78);">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge" style="background:rgba(212,175,55,0.14); color:var(--gold-light); border:1px solid var(--border-gold); font-size:10px;"><?php echo htmlspecialchars($cb['category'] ?? 'Guide'); ?></span>
+                  <span style="font-size:11px; color:var(--text-muted);"><?php echo htmlspecialchars($cb['read_time'] ?? '5 min read'); ?></span>
+                </div>
+                <h3 style="font-family:var(--font-display); font-size:1.05rem; color:#fff; font-weight:700; line-height:1.4; margin-bottom:8px;"><?php echo htmlspecialchars($cb['title']); ?></h3>
+                <p style="font-size:12.5px; color:var(--text-muted); line-height:1.55; margin-bottom:12px;"><?php echo htmlspecialchars($cb['excerpt']); ?></p>
+              </div>
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span style="font-size:11px; color:#94a3b8;"><i class="fa-solid fa-location-dot text-gold me-1"></i><?php echo htmlspecialchars($city_name); ?>, Odisha</span>
+                <span style="font-size:12px; color:var(--gold-light); font-weight:700;">Read Guide &rarr;</span>
+              </div>
+            </a>
+          </div>
+        <?php endforeach; ?>
+      </div>
+      <?php endif; ?>
+
       <!-- ADJACENT CITIES NAVIGATION -->
       <div class="section-header text-start mt-5 pt-4 mb-3">
         <span class="section-tag"><i class="fa-solid fa-map"></i> Regional Coverage</span>

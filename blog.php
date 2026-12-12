@@ -6,10 +6,17 @@
  * Brand: Web Optimizer (+91 7735973818)
  */
 require_once __DIR__ . '/includes/services-data.php';
+require_once __DIR__ . '/includes/locations-data.php';
 require_once __DIR__ . '/includes/blogs-data.php';
 
+$selected_city = preg_replace('/[^a-z0-9\-]/i', '', strtolower($_GET['city'] ?? ''));
+if ($selected_city && !isset($odisha_locations[$selected_city])) {
+    $selected_city = '';
+}
+$total_odisha_blogs = count($blogs_catalog);
+
 $page_title = 'Business Growth, Web & SEO Blog | Web Optimizer';
-$meta_desc = 'Read 125 practical guides on website design, custom GST billing software, local SEO, Google Ads, and business growth for Odisha companies.';
+$meta_desc = "Read {$total_odisha_blogs} practical guides on website design, Node.js/Laravel apps, custom GST billing software, local SEO, Google Ads, and business growth across all 50 Odisha cities.";
 $active_nav = 'blog';
 $canonical_url = 'https://www.weboptimizer.in/blog';
 
@@ -109,33 +116,52 @@ require __DIR__ . '/includes/header.php';
   <section class="section-wrap" style="padding-top: 10px;">
     <div class="container">
 
-      <!-- Controls: Category Filters & Search -->
-      <div class="row align-items-center justify-content-between g-3 mb-4">
-        <div class="col-lg-4">
+      <!-- Controls: Category Filters, Location Filter & Search -->
+      <div class="row align-items-center justify-content-between g-3 mb-3">
+        <div class="col-lg-5">
           <div class="position-relative">
-            <input type="text" id="blogSearchInput" class="luxury-form-input w-100" placeholder="Search guides (e.g. speed, SEO, cost, WhatsApp...)" style="padding-left: 42px;">
+            <input type="text" id="blogSearchInput" class="luxury-form-input w-100" placeholder="Search guides (e.g. Node.js, speed, SEO, Cuttack, Puri...)" style="padding-left: 42px;">
             <i class="fa-solid fa-magnifying-glass position-absolute" style="left: 15px; top: 50%; transform: translateY(-50%); color: var(--gold-primary);"></i>
           </div>
         </div>
-        <div class="col-lg-8">
-          <div class="portfolio-filter-nav justify-content-lg-end justify-content-center m-0 flex-wrap">
-            <button class="port-filter-btn active blog-filter-btn" data-filter="all">All (<?php echo count($blogs_catalog); ?>)</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="Billing & Quotation Apps">Billing &amp; Quotation Apps</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="Web & Mobile Apps">Web &amp; Mobile Apps</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="Web Design">Web Design</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="E-Commerce">E-Commerce</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="SEO & Maps">SEO &amp; Maps</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="Paid Advertising">Paid Ads</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="Social & Branding">Social &amp; Brand</button>
-            <button class="port-filter-btn blog-filter-btn" data-filter="Automation & Growth">WhatsApp &amp; Growth</button>
-          </div>
+        <div class="col-lg-4">
+          <select id="blogCityFilter" class="luxury-form-input w-100" aria-label="Filter blogs by Odisha City" style="background: #080d1a; color: #f8fafc;">
+            <option value="">All 50 Odisha Locations (<?php echo count($blogs_catalog); ?> Guides)</option>
+            <?php foreach ($odisha_locations as $cSlug => $cLoc): ?>
+              <option value="<?php echo htmlspecialchars(strtolower($cLoc['name'])); ?>" data-slug="<?php echo htmlspecialchars($cSlug); ?>" <?php echo ($selected_city === $cSlug) ? 'selected' : ''; ?>>
+                <?php echo htmlspecialchars($cLoc['name'] . ' (' . $cLoc['district'] . ')'); ?>
+              </option>
+            <?php endforeach; ?>
+          </select>
+        </div>
+        <div class="col-lg-3 text-lg-end">
+          <span id="blogMatchCounter" style="font-family:var(--font-mono); font-size:12px; color:var(--gold-light); font-weight:700;">
+            Showing <?php echo count($blogs_catalog); ?> Guides
+          </span>
         </div>
       </div>
 
-      <!-- 25 Guides Grid -->
+      <div class="portfolio-filter-nav justify-content-start mb-4 flex-wrap">
+        <button class="port-filter-btn active blog-filter-btn" data-filter="all">All (<?php echo count($blogs_catalog); ?>)</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="Billing & Quotation Apps">Billing &amp; Quotation Apps</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="Web & Mobile Apps">Web &amp; Mobile Apps</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="Web Design">Web Design</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="E-Commerce">E-Commerce</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="SEO & Maps">SEO &amp; Maps</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="Paid Advertising">Paid Ads</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="Social & Branding">Social &amp; Brand</button>
+        <button class="port-filter-btn blog-filter-btn" data-filter="Automation & Growth">WhatsApp &amp; Growth</button>
+      </div>
+
+      <!-- Location-Wise Guides Grid -->
       <div class="row g-4" id="blogsGrid">
-        <?php foreach ($blogs_catalog as $slug => $post): ?>
-          <div class="col-lg-4 col-md-6 blog-card-item" data-category="<?php echo htmlspecialchars($post['category']); ?>" data-title="<?php echo strtolower(htmlspecialchars($post['title'])); ?>">
+        <?php foreach ($blogs_catalog as $slug => $post):
+          $blog_search_hay = strtolower($slug . ' ' . ($post['title'] ?? '') . ' ' . ($post['excerpt'] ?? '') . ' ' . ($post['location_name'] ?? '') . ' ' . ($post['location_slug'] ?? '') . ' ' . ($post['category'] ?? ''));
+        ?>
+          <div class="col-lg-4 col-md-6 blog-card-item"
+               data-category="<?php echo htmlspecialchars($post['category']); ?>"
+               data-location="<?php echo htmlspecialchars(strtolower($post['location_slug'] ?? '')); ?>"
+               data-title="<?php echo htmlspecialchars($blog_search_hay); ?>">
             <article class="deliverable-card h-100 d-flex flex-column justify-content-between p-0 overflow-hidden" style="background: rgba(14, 21, 38, 0.7); border: 1px solid var(--border-gold); transition: var(--transition-luxury);">
               
               <!-- Blog Featured Image -->
@@ -244,35 +270,47 @@ require __DIR__ . '/includes/header.php';
 </main>
 
 <script>
-  // Filter & Search Functionality for Blog Guides
+  // Filter, City Location & Search Functionality for Blog Guides
   document.addEventListener('DOMContentLoaded', function() {
     const searchInput = document.getElementById('blogSearchInput');
+    const cityFilter = document.getElementById('blogCityFilter');
+    const counterEl = document.getElementById('blogMatchCounter');
     const filterBtns = document.querySelectorAll('.blog-filter-btn');
     const cards = document.querySelectorAll('.blog-card-item');
 
     function filterBlogs() {
-      const query = (searchInput.value || '').toLowerCase().trim();
+      const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+      const cityVal = (cityFilter ? cityFilter.value : '').toLowerCase().trim();
+      const selectedOpt = cityFilter && cityFilter.selectedOptions ? cityFilter.selectedOptions[0] : null;
+      const citySlug = selectedOpt ? (selectedOpt.getAttribute('data-slug') || '').toLowerCase() : '';
       const activeBtn = document.querySelector('.blog-filter-btn.active');
       const activeFilter = activeBtn ? activeBtn.getAttribute('data-filter') : 'all';
 
+      let visibleCount = 0;
       cards.forEach(card => {
-        const title = card.getAttribute('data-title');
-        const cat = card.getAttribute('data-category');
+        const hay = card.getAttribute('data-title') || '';
+        const cat = card.getAttribute('data-category') || '';
+        const locSlug = card.getAttribute('data-location') || '';
 
-        const matchesQuery = !query || title.includes(query) || cat.toLowerCase().includes(query);
+        const matchesQuery = !query || hay.includes(query) || cat.toLowerCase().includes(query);
+        const matchesCity = !cityVal || locSlug === citySlug || hay.includes(cityVal) || (citySlug && hay.includes(citySlug));
         const matchesFilter = activeFilter === 'all' || cat.includes(activeFilter) || activeFilter.includes(cat);
 
-        if (matchesQuery && matchesFilter) {
+        if (matchesQuery && matchesCity && matchesFilter) {
           card.style.display = 'block';
+          visibleCount++;
         } else {
           card.style.display = 'none';
         }
       });
+
+      if (counterEl) {
+        counterEl.textContent = 'Showing ' + visibleCount + ' of ' + cards.length + ' Guides';
+      }
     }
 
-    if (searchInput) {
-      searchInput.addEventListener('input', filterBlogs);
-    }
+    if (searchInput) searchInput.addEventListener('input', filterBlogs);
+    if (cityFilter) cityFilter.addEventListener('change', filterBlogs);
 
     filterBtns.forEach(btn => {
       btn.addEventListener('click', function() {
@@ -281,6 +319,9 @@ require __DIR__ . '/includes/header.php';
         filterBlogs();
       });
     });
+
+    // Apply initial city query param filter if present
+    filterBlogs();
   });
 </script>
 

@@ -33,6 +33,8 @@ $service_parents = array (
       13 => 'cms-application-development',
       14 => 'reactjs-application-maintenance',
       15 => 'laravel-application-development',
+      16 => 'nodejs-application-development',
+      17 => 'lms-application-development',
     ),
   ),
   'ai-seo' => 
@@ -10664,6 +10666,554 @@ $services_catalog = array (
       1 => 'reactjs-application-maintenance',
       2 => 'custom-web-application',
       3 => 'api-integrations',
+    ),
+  ),
+  'nodejs-application-development' => 
+  array (
+    'slug' => 'nodejs-application-development',
+    'title' => 'Node.js Project Development & Maintenance',
+    'short_title' => 'Node.js Dev & Maintenance',
+    'seo_title' => 'Node.js Project Development & Maintenance Company | Web Optimizer',
+    'parent_slug' => 'web-development',
+    'parent_name' => 'Website & UI/UX Engineering',
+    'badge' => 'NODE.JS ENGINEERING',
+    'badge_color' => 'green',
+    'category' => 'web',
+    'category_name' => 'Backend, APIs & Real-Time Apps',
+    'icon' => 'fa-brands fa-node-js',
+    'meta_description' => 'New Node.js project development, Express/NestJS REST & GraphQL APIs, real-time apps, and ongoing Node.js maintenance in Bhubaneswar & Bangalore from ₹10,999.',
+    'primary_keyword' => 'nodejs project development and maintenance company',
+    'secondary_keywords' => 
+    array (
+      0 => 'node js application development services india',
+      1 => 'nodejs maintenance bug fixing and upgrade bangalore',
+      2 => 'express nestjs rest api backend developers odisha',
+      3 => 'mern stack web application development bhubaneswar',
+      4 => 'hire senior nodejs developers bangalore odisha',
+    ),
+    'search_intent' => 'Transactional',
+    'hero_headline' => 'High-Speed <span class="gold-gradient-text">Node.js Project Development &amp; Maintenance</span>',
+    'hero_lead' => 'We architect new Node.js backends, Express/NestJS REST &amp; GraphQL APIs, real-time Socket.io platforms, and deliver reliable Node.js maintenance, LTS upgrades, and bug fixing.',
+    'overview' => 'Node.js powers fast, non-blocking backend APIs, SaaS products, real-time dashboards, and full-stack MERN/Next.js applications. At Web Optimizer, we handle both greenfield Node.js project development and long-term Node.js application maintenance for startups and businesses across Odisha and Bengaluru. Whether you need a new Express.js/NestJS API backend, MongoDB/PostgreSQL data layer, real-time chat/tracking via WebSockets, or need senior engineers to stabilize, patch, and upgrade an existing Node.js production server—we deliver clean TypeScript/JavaScript code with 100% Git ownership.',
+    'metrics' => 
+    array (
+      0 => 
+      array (
+        'num' => 'Node 22 LTS',
+        'label' => 'TypeScript, Express & NestJS',
+      ),
+      1 => 
+      array (
+        'num' => '99.95%',
+        'label' => 'PM2 / Docker Production Uptime',
+      ),
+      2 => 
+      array (
+        'num' => '100%',
+        'label' => 'Git Source Code Ownership',
+      ),
+    ),
+    'problems_solved' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Slow, Unscalable Backends Struggling Under Concurrent Users',
+        'desc' => 'We engineer asynchronous, event-driven Node.js APIs backed by Redis caching, connection pooling, and indexed PostgreSQL/MongoDB schemas.',
+      ),
+      1 => 
+      array (
+        'title' => 'Legacy Node.js Projects With Memory Leaks, Crashes & Vulnerable NPM Packages',
+        'desc' => 'Outdated Node 14/16/18 servers and unpatched npm dependencies cause silent memory leaks and security breaches. We audit, patch, and upgrade safely to Node 20/22 LTS.',
+      ),
+      2 => 
+      array (
+        'title' => 'Missing Real-Time Features Like Live Order Tracking, Chat & Instant Alerts',
+        'desc' => 'We build production Socket.io / WebSocket channels and webhook workers for real-time notifications, live dashboards, and WhatsApp/UPI callbacks.',
+      ),
+      3 => 
+      array (
+        'title' => 'Fragmented APIs Between React/Next.js Web & Flutter Mobile Apps',
+        'desc' => 'We unify web, admin, and mobile backends into one clean, JWT/OAuth2-secured REST or GraphQL API with Swagger/OpenAPI documentation.',
+      ),
+    ),
+    'deliverables' => 
+    array (
+      0 => 
+      array (
+        'title' => 'New Node.js Web Apps, SaaS Backends & Microservices',
+        'desc' => 'Greenfield TypeScript + Express.js or NestJS architecture tailored to your business logic, authentication, and multi-tenant scaling needs.',
+      ),
+      1 => 
+      array (
+        'title' => 'REST & GraphQL API Engineering With Swagger Docs',
+        'desc' => 'Versioned, rate-limited APIs with JWT/OAuth2 auth, Zod/Joi validation, and clean payloads for React.js, Next.js, Android, and iOS apps.',
+      ),
+      2 => 
+      array (
+        'title' => 'Real-Time Socket.io Dashboards, Chat & Live Tracking',
+        'desc' => 'Low-latency WebSocket event systems for live order status, booking slots, field-team tracking, and instant in-app notifications.',
+      ),
+      3 => 
+      array (
+        'title' => 'Payment Gateways, WhatsApp Cloud API & Cloud Integrations',
+        'desc' => 'Verified Razorpay, PhonePe, Stripe webhook engines, AWS S3 file storage, BullMQ background jobs, and automated PDF/email workers.',
+      ),
+      4 => 
+      array (
+        'title' => 'Node.js Maintenance, Bug Fixing & Node 20/22 LTS Upgrades',
+        'desc' => 'Resolve production crashes, memory leaks, slow queries, and broken npm dependencies without disrupting active users.',
+      ),
+      5 => 
+      array (
+        'title' => 'PM2, Docker, Nginx & CI/CD Production DevOps Support',
+        'desc' => 'Zero-downtime deployment pipelines on AWS EC2, DigitalOcean, Render, or Hostinger VPS with SSL, log monitoring, and daily DB backups.',
+      ),
+    ),
+    'benefits' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-bolt',
+        'title' => 'Ultra-Fast Non-Blocking Concurrency',
+        'text' => 'Handle thousands of simultaneous API requests, webhooks, and real-time updates efficiently on lean cloud servers.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-code',
+        'title' => 'Unified JavaScript / TypeScript Full-Stack Velocity',
+        'text' => 'Share types and validation seamlessly across Node.js backends and React.js/Next.js frontends for faster feature shipping.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-shield-halved',
+        'title' => 'Hardened Security & Automated Backups',
+        'text' => 'Helmet headers, rate limiting, strict input sanitization, secret rotation, and encrypted automated database backups included.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-handshake',
+        'title' => 'Build + Long-Term Maintenance From One Senior Team',
+        'text' => 'Launch your new Node.js project or hand over an existing codebase for predictable monthly SLA maintenance and upgrades.',
+      ),
+    ),
+    'tech_stack' => 
+    array (
+      0 => 'Node.js 20/22 LTS & TypeScript',
+      1 => 'Express.js / NestJS / Fastify',
+      2 => 'PostgreSQL / MongoDB / Prisma',
+      3 => 'Redis, BullMQ & Socket.io',
+      4 => 'JWT / OAuth2 & Swagger OpenAPI',
+      5 => 'Docker, PM2, Nginx & AWS CI/CD',
+    ),
+    'process_steps' => 
+    array (
+      0 => 
+      array (
+        'step' => '01',
+        'title' => 'Requirement Discovery & Code/Architecture Audit',
+        'desc' => 'For new projects we design the API & database schema; for existing apps we audit logs, npm packages, memory usage, and slow queries.',
+      ),
+      1 => 
+      array (
+        'step' => '02',
+        'title' => 'API Contract, Data Modeling & Milestone Plan',
+        'desc' => 'You receive a clear endpoint map, PostgreSQL/MongoDB schema, milestone schedule, and transparent itemized quote.',
+      ),
+      2 => 
+      array (
+        'step' => '03',
+        'title' => 'Modular TypeScript / Node.js Development',
+        'desc' => 'Clean controllers, service layers, validation schemas, background queues, and payment/WhatsApp integrations committed to Git.',
+      ),
+      3 => 
+      array (
+        'step' => '04',
+        'title' => 'Automated Testing, Load Profiling & Security Audit',
+        'desc' => 'We benchmark response times, verify webhook signatures, audit npm vulnerabilities, and run full staging UAT.',
+      ),
+      4 => 
+      array (
+        'step' => '05',
+        'title' => 'Zero-Downtime Launch & Ongoing Maintenance SLA',
+        'desc' => 'PM2/Docker production deployment with uptime monitoring, crash alerts, security patching, and monthly feature support.',
+      ),
+    ),
+    'why_choose' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Senior Full-Stack Node.js & React/Next.js Engineers',
+        'desc' => 'We engineer clean TypeScript APIs and pair them seamlessly with React.js, Next.js, and Flutter mobile apps.',
+      ),
+      1 => 
+      array (
+        'title' => 'Experienced in Both New Builds & Legacy Rescue',
+        'desc' => 'Whether starting from scratch or fixing an unstable Node.js server built by a previous vendor, we stabilize and scale fast.',
+      ),
+      2 => 
+      array (
+        'title' => 'Production DevOps & Database Optimization Built In',
+        'desc' => 'We don’t just push code—we configure Nginx, PM2 clusters, Redis caching, SSL, and automated database backups properly.',
+      ),
+      3 => 
+      array (
+        'title' => 'Transparent Pricing & Direct Local Support',
+        'desc' => 'Milestone-based GST billing with direct WhatsApp/call access to senior engineers in Bhubaneswar & Bangalore.',
+      ),
+    ),
+    'industries' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-cloud',
+        'name' => 'SaaS Platforms & B2B APIs',
+        'desc' => 'Multi-tenant Node.js SaaS backends, role-based dashboards, subscription webhooks, and usage metering.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-cart-shopping',
+        'name' => 'Headless E-Commerce & Marketplaces',
+        'desc' => 'High-speed inventory APIs, checkout engines, Razorpay/UPI webhooks, and real-time order tracking.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-truck-fast',
+        'name' => 'Logistics, Delivery & Fleet Tracking',
+        'desc' => 'Socket.io live GPS telemetry, dispatch engines, driver mobile app APIs, and automated WhatsApp ETA alerts.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-hospital',
+        'name' => 'HealthTech & Appointment Systems',
+        'desc' => 'Real-time OPD slot availability, encrypted patient APIs, diagnostic report delivery, and clinic dashboards.',
+      ),
+      4 => 
+      array (
+        'icon' => 'fa-graduation-cap',
+        'name' => 'EdTech, Live Classes & LMS',
+        'desc' => 'Interactive student portals, test engines, live notification streams, and automated fee receipt generation.',
+      ),
+      5 => 
+      array (
+        'icon' => 'fa-building',
+        'name' => 'FinTech, CRM & Automation Portals',
+        'desc' => 'Secure lead ingestion pipelines, quotation/billing microservices, and third-party ERP/CRM sync workers.',
+      ),
+    ),
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'What is the cost of Node.js project development and maintenance?',
+        'a' => 'At Web Optimizer, Node.js Maintenance, Bug Fixing & API Care starts at ₹10,999 in Odisha (₹16,999 in Bangalore), New Custom Node.js Backend / MERN Web Applications start at ₹26,999 (₹39,999 in Bangalore), and Enterprise Real-Time SaaS / Microservices builds start at ₹54,999 (₹79,999 in Bangalore) with GST invoicing.',
+      ),
+      1 => 
+      array (
+        'q' => 'Can you take over maintenance of our existing Node.js project built by another team?',
+        'a' => 'Yes. We run a thorough codebase, dependency, database, and server audit first—fixing critical crashes, memory leaks, and security vulnerabilities before starting structured monthly maintenance and feature upgrades.',
+      ),
+      2 => 
+      array (
+        'q' => 'Which Node.js frameworks and databases do you work with?',
+        'a' => 'We work with Express.js, NestJS, Fastify, Next.js API routes, TypeScript, Socket.io, PostgreSQL (Prisma/TypeORM), MySQL, MongoDB (Mongoose), and Redis/BullMQ.',
+      ),
+      3 => 
+      array (
+        'q' => 'Can you upgrade our older Node 14/16/18 project to Node 20 or 22 LTS safely?',
+        'a' => 'Absolutely. We set up an isolated staging environment, audit breaking npm dependencies, refactor deprecated packages, run regression tests, and migrate your production server with zero downtime.',
+      ),
+      4 => 
+      array (
+        'q' => 'Do you handle VPS/AWS deployment, PM2 clustering, and SSL configuration too?',
+        'a' => 'Yes. Every Node.js build or maintenance plan includes proper Nginx reverse proxy setup, PM2/Docker process management, automated backups, and CI/CD deployment pipelines.',
+      ),
+      5 => 
+      array (
+        'q' => 'Do we get 100% ownership of the Node.js source code and cloud infrastructure?',
+        'a' => 'Yes. You own 100% of the Git repository, TypeScript/JavaScript source code, database, API documentation, and cloud accounts from day one.',
+      ),
+    ),
+    'cta_text' => 'Request a Node.js Project Quote',
+    'related_services' => 
+    array (
+      0 => 'reactjs-application-maintenance',
+      1 => 'laravel-application-development',
+      2 => 'custom-web-application',
+      3 => 'api-integrations',
+    ),
+  ),
+  'lms-application-development' => 
+  array (
+    'slug' => 'lms-application-development',
+    'title' => 'Custom LMS Application Development & Maintenance',
+    'short_title' => 'Custom LMS Application',
+    'seo_title' => 'Custom LMS Application Development Company | Web Optimizer',
+    'parent_slug' => 'web-development',
+    'parent_name' => 'Website & UI/UX Engineering',
+    'badge' => 'EDTECH & LMS',
+    'badge_color' => 'purple',
+    'category' => 'web',
+    'category_name' => 'EdTech, LMS & Learning Platforms',
+    'icon' => 'fa-solid fa-chalkboard-user',
+    'meta_description' => 'Custom LMS application development for coaching institutes, colleges, EdTech startups & corporate training in Odisha & Bangalore. Branded web + mobile LMS from ₹18,999.',
+    'primary_keyword' => 'custom lms application development company',
+    'secondary_keywords' => 
+    array (
+      0 => 'learning management system development india',
+      1 => 'custom lms software for coaching institutes odisha',
+      2 => 'edtech lms web and mobile app developers bangalore',
+      3 => 'online exam test series and video course portal development',
+      4 => 'corporate training lms application development india',
+    ),
+    'search_intent' => 'Transactional',
+    'hero_headline' => 'Branded <span class="gold-gradient-text">Custom LMS Application Development &amp; Maintenance</span>',
+    'hero_lead' => 'Launch your own white-label Learning Management System with protected video courses, online mock tests, live classes, UPI fee collection, and QR-verified certificates—with zero per-student commission.',
+    'overview' => 'Off-the-shelf LMS subscriptions charge heavy per-student fees, display third-party branding, and restrict how you run batches, exams, and fee installments. At Web Optimizer, we engineer 100% custom Learning Management System (LMS) web and mobile applications tailored for coaching institutes, schools, colleges, EdTech startups, and corporate L&D teams across Odisha and Bengaluru. From secure DRM video streaming, Zoom/Google Meet live class integration, and timed CBT mock tests to Razorpay/UPI fee installments, parent progress dashboards, and automated WhatsApp alerts—you own your entire LMS platform and student database forever.',
+    'metrics' => 
+    array (
+      0 => 
+      array (
+        'num' => '₹0 Fee',
+        'label' => 'Per-Student SaaS Commission',
+      ),
+      1 => 
+      array (
+        'num' => 'Web + App',
+        'label' => 'Student, Teacher & Admin Portals',
+      ),
+      2 => 
+      array (
+        'num' => '100%',
+        'label' => 'White-Label Code Ownership',
+      ),
+    ),
+    'problems_solved' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Expensive Per-Student SaaS Fees Eating Coaching & EdTech Margins',
+        'desc' => 'Renting generic LMS tools costs lakhs per year as enrollments grow. Our custom-built LMS gives you unlimited students and courses with zero recurring revenue sharing.',
+      ),
+      1 => 
+      array (
+        'title' => 'Video Piracy, Screen Recording & Uncontrolled PDF Sharing',
+        'desc' => 'We implement tokenized video streaming, dynamic student watermarks, single-device login limits, and secure view-only study notes.',
+      ),
+      2 => 
+      array (
+        'title' => 'Manual Fee Tracking, Attendance Registers & Paper Exam Grading',
+        'desc' => 'Automate Razorpay/UPI fee installments, GST fee receipts, auto-graded MCQ/CBT mock tests with negative marking, and instant rank cards.',
+      ),
+      3 => 
+      array (
+        'title' => 'Disconnected Live Classes, Assignments & Parent Communication',
+        'desc' => 'Unify Zoom/Google Meet live classes, recorded lectures, homework uploads, and automated WhatsApp exam/fee reminders inside one branded portal.',
+      ),
+    ),
+    'deliverables' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Course, Batch & Protected Video/PDF Content Engine',
+        'desc' => 'Organize courses by batch, subject, and chapter with drip scheduling, tokenized video playback, dynamic student watermarks, and study materials.',
+      ),
+      1 => 
+      array (
+        'title' => 'Online Exam, CBT Mock Test & Auto-Grading Portal',
+        'desc' => 'Timed MCQ and descriptive exams with negative marking, question banks, randomized sets, instant scorecards, and percentile leaderboards.',
+      ),
+      2 => 
+      array (
+        'title' => 'Student, Instructor, Parent & Super-Admin Dashboards',
+        'desc' => 'Dedicated role-based portals for tracking lecture completion, attendance, assignments, doubt clearing, and batch performance analytics.',
+      ),
+      3 => 
+      array (
+        'title' => 'Live Class Integration (Zoom / Google Meet / WebRTC)',
+        'desc' => 'Schedule and launch live interactive batches directly inside the LMS with automated attendance capture and recording archives.',
+      ),
+      4 => 
+      array (
+        'title' => 'UPI / Razorpay Fee Collection, Installments & GST Receipts',
+        'desc' => 'Accept course fees, coupon discounts, and EMI installments via UPI/cards with instant branded PDF invoices and WhatsApp due reminders.',
+      ),
+      5 => 
+      array (
+        'title' => 'QR-Verified Auto-Certificates & Ongoing LMS Maintenance',
+        'desc' => 'Issue tamper-proof PDF completion certificates with public QR verification, backed by cloud scaling, backups, and long-term technical AMC.',
+      ),
+    ),
+    'benefits' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-crown',
+        'title' => '100% Your Brand, Your Domain & Your Student Data',
+        'text' => 'Run on your own domain and Play Store/App Store branding without promoting a third-party EdTech aggregator.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-indian-rupee-sign',
+        'title' => 'Zero Per-Student Commission or Hidden Seat Limits',
+        'text' => 'Scale from 100 to 50,000+ learners smoothly without paying escalating per-user SaaS license fees.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-mobile-screen-button',
+        'title' => 'Fast Mobile-First Learning on 4G/5G Smartphones',
+        'text' => 'Engineered for smooth video playback, offline-friendly study notes, and lag-free online tests on budget Android phones.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-shield-halved',
+        'title' => 'Anti-Piracy Security & Automated Cloud Backups',
+        'text' => 'Protect proprietary lectures with single-session locks, encrypted video links, role permissions, and daily backups.',
+      ),
+    ),
+    'tech_stack' => 
+    array (
+      0 => 'React.js / Next.js + Node.js / Laravel',
+      1 => 'PostgreSQL / MySQL & Redis',
+      2 => 'HLS / Vimeo / Bunny Stream Video DRM',
+      3 => 'Zoom / Google Meet Live APIs',
+      4 => 'Razorpay / PhonePe UPI & GST PDFs',
+      5 => 'WhatsApp Cloud API & PWA / Mobile App',
+    ),
+    'process_steps' => 
+    array (
+      0 => 
+      array (
+        'step' => '01',
+        'title' => 'Learning Workflow & Role Architecture Discovery',
+        'desc' => 'We map your courses, batch rules, exam formats, fee installment plans, and Student/Teacher/Admin roles.',
+      ),
+      1 => 
+      array (
+        'step' => '02',
+        'title' => 'Interactive LMS UI/UX Prototyping',
+        'desc' => 'Review and approve the student learning screen, test-taking interface, and admin analytics dashboard before coding starts.',
+      ),
+      2 => 
+      array (
+        'step' => '03',
+        'title' => 'Custom LMS Engineering & Video/Payment Setup',
+        'desc' => 'We build the course engine, CBT exam module, protected video delivery, Razorpay/UPI fees, and WhatsApp notification workflows.',
+      ),
+      3 => 
+      array (
+        'step' => '04',
+        'title' => 'Load Testing, Anti-Piracy Check & Faculty UAT',
+        'desc' => 'Stress-test simultaneous exam submissions, video streaming speed, and role permissions on a live staging link.',
+      ),
+      4 => 
+      array (
+        'step' => '05',
+        'title' => 'Launch, Faculty Training & Ongoing Maintenance',
+        'desc' => 'Deploy on your cloud server, train your teachers and admin staff, and support smooth scaling for every admission season.',
+      ),
+    ),
+    'why_choose' => 
+    array (
+      0 => 
+      array (
+        'title' => 'Tailored to Indian Coaching, College & Corporate Workflows',
+        'desc' => 'Built specifically around Indian exam patterns (NEET/JEE/OPSC/UPSC/Banking), UPI installment fees, and WhatsApp student alerts.',
+      ),
+      1 => 
+      array (
+        'title' => 'Full-Stack Web + Mobile App Expertise Under One Roof',
+        'desc' => 'Run your LMS as a fast web + PWA app today and seamlessly extend to branded Android & iOS apps sharing the same database.',
+      ),
+      2 => 
+      array (
+        'title' => 'Zero Lock-In & Complete Intellectual Property Ownership',
+        'desc' => 'You own the entire Git codebase, student database, question banks, and payment gateway accounts forever.',
+      ),
+      3 => 
+      array (
+        'title' => 'Dedicated Senior Engineering & Exam-Day SLA Support',
+        'desc' => 'Direct phone and WhatsApp access to senior engineers in Bhubaneswar & Bangalore so major test days run flawlessly.',
+      ),
+    ),
+    'industries' => 
+    array (
+      0 => 
+      array (
+        'icon' => 'fa-graduation-cap',
+        'name' => 'Coaching Institutes & Test-Prep Academies',
+        'desc' => 'NEET, JEE, OPSC, UPSC, SSC, Banking & competitive exam batches with CBT mock tests and rank leaderboards.',
+      ),
+      1 => 
+      array (
+        'icon' => 'fa-school',
+        'name' => 'Schools, Colleges & Universities',
+        'desc' => 'Digital classrooms, syllabus portals, attendance tracking, online assignments, parent dashboards, and fee receipts.',
+      ),
+      2 => 
+      array (
+        'icon' => 'fa-laptop-code',
+        'name' => 'Skill Training & IT Bootcamps',
+        'desc' => 'Cohort-based courses, project submissions, mentor reviews, placement tracking, and QR-verified certificates.',
+      ),
+      3 => 
+      array (
+        'icon' => 'fa-building',
+        'name' => 'Corporate L&D & Employee Onboarding',
+        'desc' => 'Internal compliance training, role-based SOP modules, completion quizzes, and HR department tracking reports.',
+      ),
+      4 => 
+      array (
+        'icon' => 'fa-rocket',
+        'name' => 'EdTech Startups & Course Creators',
+        'desc' => 'Monetize multi-instructor courses, subscriptions, affiliate referrals, and bundled test series at 0% commission.',
+      ),
+      5 => 
+      array (
+        'icon' => 'fa-stethoscope',
+        'name' => 'Medical, CA & Professional Certification Bodies',
+        'desc' => 'Structured CPE/CME video modules, proctored assessments, and verifiable digital credentials.',
+      ),
+    ),
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'What is the cost of Custom LMS Application Development?',
+        'a' => 'At Web Optimizer, a Coaching Starter LMS (Courses, Video Player, UPI Fees & Student Portal) starts at ₹18,999 in Odisha (₹26,999 in Bangalore), a Full Multi-Batch Institute & CBT Mock Test LMS starts at ₹34,999 (₹48,000 in Bangalore), and an Enterprise White-Label EdTech / Corporate LMS with Mobile App & DRM starts at ₹64,999 (₹89,999 in Bangalore).',
+      ),
+      1 => 
+      array (
+        'q' => 'Do we have to pay monthly per-student fees like Classplus or Teachable?',
+        'a' => 'No! Because we build and hand over your own custom LMS application, you pay ₹0 per-student commission and keep 100% of your course fees directly in your Razorpay/bank account.',
+      ),
+      2 => 
+      array (
+        'q' => 'Can the LMS handle online mock tests with timers, negative marking, and instant ranks?',
+        'a' => 'Yes. Our CBT exam engine supports MCQ, multi-select, and descriptive tests with section timers, custom negative marking, question-bank Excel import, instant solutions, and batch rank cards.',
+      ),
+      3 => 
+      array (
+        'q' => 'How do you protect our recorded course videos from being downloaded or pirated?',
+        'a' => 'We integrate signed/tokenized HLS streaming (Bunny Stream / Vimeo / AWS CloudFront), disable direct downloads, enforce single-device login locks, and overlay dynamic student phone/email watermarks.',
+      ),
+      4 => 
+      array (
+        'q' => 'Can we get both a web portal and an Android/iOS mobile app for our LMS?',
+        'a' => 'Yes. Every custom LMS is responsive and PWA-ready out of the box, and we can also package and publish branded Android & iOS apps connected to the exact same backend.',
+      ),
+      5 => 
+      array (
+        'q' => 'How long does it take to launch a Custom LMS Application?',
+        'a' => 'A starter coaching LMS typically launches in 2 to 3 weeks, while a full multi-batch institute LMS with CBT exams, live classes, and custom certificates takes 4 to 6 weeks.',
+      ),
+    ),
+    'cta_text' => 'Request a Custom LMS Demo & Quote',
+    'related_services' => 
+    array (
+      0 => 'nodejs-application-development',
+      1 => 'laravel-application-development',
+      2 => 'school-website-maintenance',
+      3 => 'mobile-application-development',
     ),
   ),
 );

@@ -7103,4 +7103,226 @@ $blogs_catalog = array (
       ),
     ),
   ),
+  'nodejs-project-development-maintenance-cost-odisha-india' => 
+  array (
+    'slug' => 'nodejs-project-development-maintenance-cost-odisha-india',
+    'title' => 'Node.js Project Development & Maintenance Guide: New Builds, APIs & LTS Upgrade Costs',
+    'seo_title' => 'Node.js Project Development & Maintenance Guide | Web Optimizer',
+    'meta_description' => 'Complete guide to new Node.js project development, Express/NestJS REST APIs, real-time Socket.io apps, and ongoing Node.js maintenance in Odisha & India from ₹10,999.',
+    'category' => 'Web & Mobile Apps',
+    'category_slug' => 'web-development',
+    'service_slug' => 'nodejs-application-development',
+    'read_time' => '6 min read',
+    'date' => '2026-12-12',
+    'author' => 'Web Optimizer',
+    'author_role' => 'Founder & Senior Web Developer',
+    'image' => 'assets/images/banners/services/banner-custom-web-application.webp',
+    'excerpt' => 'Complete guide to new Node.js project development, Express/NestJS REST APIs, real-time Socket.io apps, and ongoing Node.js maintenance in Odisha & India from ₹10,999.',
+    'takeaway' => 'Node.js 20/22 LTS with TypeScript, Express/NestJS, PostgreSQL/MongoDB, and PM2/Docker DevOps lets businesses launch fast real-time apps and maintain legacy servers securely from ₹10,999.',
+    'content' => '<p class="lead">From real-time booking engines and SaaS dashboards to mobile app REST APIs and WhatsApp/Razorpay webhook workers, Node.js has become the preferred backend runtime for fast-moving Indian businesses. Here is what you need to know about launching a new Node.js project or maintaining an existing one reliably.</p>
+
+<h2>When to Choose Node.js for Your New Business Application</h2>
+<ul>
+  <li><strong>Real-Time Features &amp; High Concurrency:</strong> Live order tracking, doctor OPD slot updates, chat, and instant push notifications run effortlessly with Node.js and Socket.io.</li>
+  <li><strong>Unified Full-Stack Velocity With React.js &amp; Next.js:</strong> Sharing TypeScript models across your frontend and backend speeds up feature delivery and reduces bugs.</li>
+  <li><strong>Fast API Backends for Android, iOS &amp; Admin Portals:</strong> Express.js and NestJS power clean JWT/OAuth2 REST &amp; GraphQL APIs with Swagger documentation.</li>
+  <li><strong>Lean Cloud Hosting Efficiency:</strong> Non-blocking I/O handles thousands of concurrent API requests smoothly on affordable AWS, DigitalOcean, or VPS instances.</li>
+</ul>
+
+<h2>Node.js Maintenance, Memory-Leak Fixes &amp; LTS Upgrades</h2>
+<p>Many businesses inherit Node 14, 16, or 18 servers suffering from high CPU spikes, unhandled promise rejections, slow MongoDB/PostgreSQL queries, or critical <code>npm audit</code> vulnerabilities. Through our <a href="service/nodejs-application-development" style="color:var(--gold-light); text-decoration:underline;">Node.js Project Development &amp; Maintenance</a> service, our senior engineers audit production logs, resolve memory leaks, upgrade safely to Node 20/22 LTS, and configure PM2 clusters with automated daily database backups.</p>
+
+<h2>Transparent Node.js Development &amp; Maintenance Investment (2026)</h2>
+<ul>
+  <li><strong>Node.js Maintenance, Bug Fixing &amp; API Care:</strong> From <strong>₹10,999</strong> in Odisha (<strong>₹16,999</strong> in Bangalore) — crash debugging, Node 20/22 LTS upgrades, security patches &amp; DevOps care.</li>
+  <li><strong>New Custom Node.js Backend / MERN Web App:</strong> From <strong>₹26,999</strong> in Odisha (<strong>₹39,999</strong> in Bangalore) — TypeScript + Express/NestJS, PostgreSQL/MongoDB, Razorpay/WhatsApp APIs &amp; 100% Git ownership.</li>
+  <li><strong>Enterprise Real-Time SaaS &amp; Microservices:</strong> From <strong>₹54,999</strong> in Odisha (<strong>₹79,999</strong> in Bangalore) — Socket.io live tracking, Redis/BullMQ queues, Docker CI/CD &amp; SLA support.</li>
+</ul>
+
+<div class="blog-callout">
+  <h4>Building a New Node.js Project or Need Maintenance for an Existing Server?</h4>
+  <p>Call or WhatsApp <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a>, explore our <a href="service/nodejs-application-development" style="color:var(--gold-light); text-decoration:underline;">Node.js Project Development &amp; Maintenance</a> deliverables, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a free technical audit</a>.</p>
+</div>',
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'How much does new Node.js project development and maintenance cost?',
+        'a' => 'Node.js maintenance and API care starts at ₹10,999 in Odisha (₹16,999 in Bangalore), custom new Node.js/MERN applications start at ₹26,999 (₹39,999 in Bangalore), and enterprise real-time SaaS platforms start at ₹54,999 (₹79,999 in Bangalore).',
+      ),
+      1 => 
+      array (
+        'q' => 'Can you maintain and upgrade an existing Node.js app built by another agency?',
+        'a' => 'Yes. We audit your Git repo, server logs, npm dependencies, and database indexes within 48 hours, fix crashes and security flaws, and provide predictable monthly maintenance.',
+      ),
+      2 => 
+      array (
+        'q' => 'Do you support Express.js, NestJS, PostgreSQL, MongoDB, and Socket.io?',
+        'a' => 'Yes. Our engineers work across TypeScript, Express.js, NestJS, Fastify, PostgreSQL/Prisma, MongoDB/Mongoose, Redis, BullMQ, Socket.io, PM2, and Docker.',
+      ),
+    ),
+  ),
+  'custom-lms-application-development-cost-features-india' => 
+  array (
+    'slug' => 'custom-lms-application-development-cost-features-india',
+    'title' => 'Custom LMS Application Development Cost & Features Guide for Coaching, Colleges & EdTech',
+    'seo_title' => 'Custom LMS Application Development Cost Guide | Web Optimizer',
+    'meta_description' => 'Complete guide to building a custom white-label LMS application in Odisha & India: DRM videos, CBT mock tests, UPI fees, QR certificates & zero per-student fees from ₹18,999.',
+    'category' => 'Web & Mobile Apps',
+    'category_slug' => 'web-development',
+    'service_slug' => 'lms-application-development',
+    'read_time' => '6 min read',
+    'date' => '2026-12-12',
+    'author' => 'Web Optimizer',
+    'author_role' => 'Founder & Senior Web Developer',
+    'image' => 'assets/images/banners/services/banner-school-website-maintenance.webp',
+    'excerpt' => 'Complete guide to building a custom white-label LMS application in Odisha & India: DRM videos, CBT mock tests, UPI fees, QR certificates & zero per-student fees from ₹18,999.',
+    'takeaway' => 'Owning a custom white-label LMS eliminates ongoing per-student SaaS commissions while giving institutes protected video courses, CBT mock tests, Razorpay/UPI installments, and WhatsApp student alerts.',
+    'content' => '<p class="lead">Coaching institutes, colleges, skill-training academies, and corporate HR teams across Odisha and India are moving away from expensive per-student SaaS platforms toward 100% owned Custom LMS Applications. Here is what a modern LMS includes and what it realistically costs in 2026.</p>
+
+<h2>Why Institutes &amp; EdTech Brands Build a Custom LMS Instead of Renting SaaS</h2>
+<ul>
+  <li><strong>Zero Per-Student Commission:</strong> Keep 100% of your course enrollments directly in your bank account via Razorpay or PhonePe UPI.</li>
+  <li><strong>Protected Video &amp; Notes Delivery:</strong> Tokenized HLS streaming, single-device login locks, and dynamic student watermarks stop piracy.</li>
+  <li><strong>Indian Exam-Ready CBT Test Engine:</strong> Timed MCQ mock tests with negative marking, Excel question-bank uploads, instant solutions, and batch rank cards.</li>
+  <li><strong>Student, Teacher, Parent &amp; Admin Portals:</strong> Attendance, live Zoom/Google Meet classes, EMI fee reminders on WhatsApp, and QR-verified PDF certificates in one unified system.</li>
+</ul>
+
+<h2>Transparent Custom LMS Development Pricing (2026)</h2>
+<ul>
+  <li><strong>Coaching &amp; Creator Starter LMS:</strong> From <strong>₹18,999</strong> in Odisha (<strong>₹26,999</strong> in Bangalore) — branded student portal, video courses, notes, quizzes &amp; UPI fee checkout.</li>
+  <li><strong>Institute &amp; CBT Exam LMS Pro:</strong> From <strong>₹34,999</strong> in Odisha (<strong>₹48,000</strong> in Bangalore) — multi-batch CBT exams, live Zoom/Meet sync, parent tracking, installments &amp; QR certificates.</li>
+  <li><strong>Enterprise EdTech / Corporate LMS:</strong> From <strong>₹64,999</strong> in Odisha (<strong>₹89,999</strong> in Bangalore) — multi-instructor/corporate L&amp;D, HLS DRM security, mobile app APIs &amp; annual SLA.</li>
+</ul>
+
+<div class="blog-callout">
+  <h4>Want to Launch Your Own Branded LMS Application?</h4>
+  <p>Call or WhatsApp <a href="tel:+917735973818" style="color:var(--gold-light); font-weight:700;">+91 7735973818</a> for a live demo, explore our <a href="service/lms-application-development" style="color:var(--gold-light); text-decoration:underline;">Custom LMS Application Development</a> deliverables, or <a href="contact" style="color:var(--gold-light); text-decoration:underline;">request a tailored LMS quotation</a>.</p>
+</div>',
+    'faqs' => 
+    array (
+      0 => 
+      array (
+        'q' => 'How much does a Custom LMS Application cost in India?',
+        'a' => 'A starter coaching LMS starts at ₹18,999 in Odisha (₹26,999 in Bangalore), a full multi-batch institute & CBT mock test LMS starts at ₹34,999 (₹48,000 in Bangalore), and enterprise EdTech/corporate LMS platforms start at ₹64,999 (₹89,999 in Bangalore).',
+      ),
+      1 => 
+      array (
+        'q' => 'Will we own 100% of our LMS source code and student database?',
+        'a' => 'Yes. You get complete Git code ownership, your own domain/hosting, and zero per-student commission.',
+      ),
+    ),
+  ),
 );
+
+// =============================================================================
+// COMPLETE 50/50 ODISHA LOCATION-WISE BLOG COVERAGE
+// Ensures every Odisha city hub has a dedicated hyper-local growth & SEO guide
+// =============================================================================
+if (!isset($odisha_locations) && file_exists(__DIR__ . '/locations-data.php')) {
+    require_once __DIR__ . '/locations-data.php';
+}
+if (!empty($odisha_locations) && is_array($odisha_locations)) {
+    // Check which cities already have a dedicated city-mentioning blog
+    $existing_city_hits = [];
+    foreach ($blogs_catalog as $bSlug => $bItem) {
+        $hay = strtolower($bSlug . ' ' . ($bItem['title'] ?? '') . ' ' . ($bItem['excerpt'] ?? ''));
+        foreach ($odisha_locations as $cSlug => $cData) {
+            if (strpos($hay, strtolower($cData['name'])) !== false || strpos($hay, $cSlug) !== false) {
+                $existing_city_hits[$cSlug] = true;
+            }
+        }
+    }
+
+    foreach ($odisha_locations as $cSlug => $cData) {
+        if (!empty($existing_city_hits[$cSlug])) {
+            continue;
+        }
+        $cName = $cData['name'];
+        $cDist = $cData['district'] ?? $cName;
+        $cReg  = $cData['region'] ?? 'Odisha';
+        $cTier = $cData['tier'] ?? 'Commercial Hub';
+        $cProf = $cData['profile'] ?? "Growing commercial center in {$cDist} district, Odisha.";
+        $locBanner = 'assets/images/banners/locations/banner-' . $cSlug . '.webp';
+        if (!file_exists(dirname(__DIR__) . '/' . $locBanner)) {
+            $locBanner = 'assets/images/banners/banner-locations.webp';
+        }
+        $blogSlug = "website-design-local-seo-growth-guide-{$cSlug}-odisha";
+        $blogs_catalog[$blogSlug] = [
+            'slug'             => $blogSlug,
+            'location_slug'    => $cSlug,
+            'location_name'    => $cName,
+            'title'            => "Website Design, Billing Software & Local SEO Growth Guide for {$cName} ({$cDist}) Businesses",
+            'seo_title'        => "Website Design & Local SEO Guide for {$cName}, Odisha | Web Optimizer",
+            'meta_description' => "Practical digital growth guide for {$cName} ({$cDist} District) businesses: fast mobile websites, GST billing software, Google Maps Top-3 SEO & lead generation.",
+            'category'         => 'SEO & Maps',
+            'category_slug'    => 'ai-seo',
+            'service_slug'     => 'local-seo',
+            'read_time'        => '5 min read',
+            'date'             => '2026-12-12',
+            'author'           => 'Web Optimizer',
+            'author_role'      => 'Senior Digital & Engineering Team',
+            'image'            => $locBanner,
+            'excerpt'          => "How local businesses, clinics, showrooms, schools, and traders in {$cName} ({$cDist} District, {$cReg}) can capture #1 Google Maps calls and automate sales with fast websites and GST billing apps.",
+            'takeaway'         => "Businesses in {$cName} win daily local enquiries by combining a sub-second mobile website, an optimized Google Business Profile targeting {$cDist} searches, and 1-click WhatsApp/GST quotation workflows.",
+            'content'          => "<p class=\"lead\">{$cName} ({$cDist} District) is an important {$cTier} in {$cReg}: {$cProf} Yet most local businesses in {$cName} still lose ready-to-buy customers to slow websites or missing Google Maps profiles.</p>
+<h2>1. Why Mobile-First Website Speed Matters in {$cName}</h2>
+<p>Over 85% of local buyers across {$cName} and {$cDist} search on 4G/5G smartphones. A heavy template that takes 6+ seconds to load loses callers immediately. Our <a href=\"service/website-development/{$cSlug}\" style=\"color:var(--gold-light); text-decoration:underline;\">Website Design Service in {$cName}</a> engineers clean, sub-second websites with instant Click-to-Call and WhatsApp buttons.</p>
+<h2>2. Ranking #1 on Google Maps &amp; Local Search in {$cDist} District</h2>
+<p>When customers search for hospitals, schools, hardware dealers, hotels, or contractors in {$cName}, the top 3 Google Maps results capture over 70% of calls. Combining LocalBusiness JSON-LD schema, verified NAP citations, and localized landing pages via our <a href=\"service/local-seo/{$cSlug}\" style=\"color:var(--gold-light); text-decoration:underline;\">Local SEO in {$cName}</a> puts your business ahead of competitors.</p>
+<h2>3. Replacing Manual Excel With Custom GST Billing &amp; Booking Apps</h2>
+<p>Wholesalers, retailers, clinics, and service enterprises in {$cName} save 2–3 hours daily by moving to custom web or mobile apps for <a href=\"service/quotation-billing-invoice-software/{$cSlug}\" style=\"color:var(--gold-light); text-decoration:underline;\">Quotation &amp; GST Billing in {$cName}</a>—complete with HSN/SAC tax slabs and 1-click WhatsApp PDF delivery.</p>
+<div class=\"blog-callout\">
+  <h4>Grow Your Business in {$cName}, {$cDist} With Web Optimizer</h4>
+  <p>Explore all localized services on our <a href=\"location/{$cSlug}\" style=\"color:var(--gold-light); text-decoration:underline;\">{$cName} Service Hub</a>, call/WhatsApp <a href=\"tel:+917735973818\" style=\"color:var(--gold-light); font-weight:700;\">+91 7735973818</a>, or <a href=\"contact\" style=\"color:var(--gold-light); text-decoration:underline;\">request a free {$cName} digital audit</a>.</p>
+</div>",
+            'faqs'             => [
+                [
+                    'q' => "How much does a business website or Local SEO plan cost in {$cName}, Odisha?",
+                    'a' => "Custom mobile-first business websites for {$cName} companies start at ₹5,999, Local Google Maps SEO plans start at ₹4,999/month, and custom Quotation & GST Billing apps start at ₹11,999 with 100% ownership."
+                ],
+                [
+                    'q' => "Does Web Optimizer serve businesses directly across {$cName} and {$cDist} District?",
+                    'a' => "Yes. From our Bhubaneswar HQ we support hospitals, schools, retailers, manufacturers, and service firms across {$cName} and all of {$cDist} District via WhatsApp, calls, and scheduled consultations."
+                ],
+                [
+                    'q' => "How fast can we rank on Google Maps for searches in {$cName}?",
+                    'a' => "Most {$cName} businesses see measurable increases in Google Maps visibility and direct phone calls within 30 to 60 days once technical SEO, local schema, and review velocity are optimized."
+                ]
+            ]
+        ];
+    }
+}
+
+if (!function_exists('wo_get_odisha_blogs_for_city')) {
+    /**
+     * Return location-matched blogs for an Odisha city hub page (exact city matches first, then top Odisha guides).
+     */
+    function wo_get_odisha_blogs_for_city(string $city_slug, string $city_name, int $limit = 6): array {
+        global $blogs_catalog;
+        if (empty($blogs_catalog)) return [];
+        $exact = [];
+        $fallback = [];
+        $slugLow = strtolower($city_slug);
+        $nameLow = strtolower($city_name);
+
+        foreach ($blogs_catalog as $bSlug => $b) {
+            if (($b['location_slug'] ?? '') === $city_slug) {
+                $exact[$bSlug] = $b;
+                continue;
+            }
+            $hay = strtolower($bSlug . ' ' . ($b['title'] ?? '') . ' ' . ($b['excerpt'] ?? ''));
+            if (strpos($hay, $nameLow) !== false || strpos($hay, $slugLow) !== false) {
+                $exact[$bSlug] = $b;
+            } elseif (count($fallback) < $limit) {
+                $fallback[$bSlug] = $b;
+            }
+        }
+        $merged = $exact;
+        foreach ($fallback as $k => $v) {
+            if (count($merged) >= $limit) break;
+            if (!isset($merged[$k])) $merged[$k] = $v;
+        }
+        return array_slice($merged, 0, $limit, true);
+    }
+}

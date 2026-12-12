@@ -54,20 +54,20 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
   <style>
     :root {
-      --bg-canvas: #04070f;
-      --bg-sidebar: #070c18;
-      --bg-surface: #0d1527;
+      --bg-canvas: #04070e;
+      --bg-sidebar: #080d1a;
+      --bg-surface: #0f1629;
       --bg-surface-2: #121c33;
-      --bg-elevated: #17233f;
-      --bg-glass: rgba(13, 21, 39, 0.86);
+      --bg-elevated: #161f38;
+      --bg-glass: rgba(15, 22, 41, 0.86);
       --border-subtle: rgba(148, 163, 184, 0.14);
       --border-strong: rgba(148, 163, 184, 0.24);
       --border-gold: rgba(212, 175, 55, 0.34);
       --gold: #d4af37;
-      --gold-light: #f5d87e;
+      --gold-light: #f7d774;
       --gold-dim: rgba(212, 175, 55, 0.14);
-      --text-white: #f8fafc;
-      --text-soft: #cbd5e1;
+      --text-white: #ffffff;
+      --text-soft: #f1f5f9;
       --text-muted: #94a3b8;
       --text-dim: #64748b;
       --blue: #38bdf8;
@@ -81,8 +81,8 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       --radius-lg: 18px;
       --radius-md: 14px;
       --radius-sm: 10px;
-      --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.32);
-      --shadow-gold: 0 8px 26px rgba(212, 175, 55, 0.16);
+      --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.34);
+      --shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.14);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -706,78 +706,412 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     }
 
     /* =========================================================================
-       EXECUTIVE REPORT BANNER & KPI CARDS
+       EXECUTIVE REPORT BANNER & KPI CARDS (UPGRADED INFORMATION ARCHITECTURE)
        ========================================================================= */
     .report-header-strip {
-      display: flex;
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr);
       align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      background: linear-gradient(135deg, rgba(16, 26, 51, 0.85), rgba(9, 14, 29, 0.95));
+      gap: 20px;
+      background-color: var(--bg-sidebar);
+      background-image:
+        radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px),
+        linear-gradient(135deg, rgba(22, 31, 56, 0.82), rgba(8, 13, 26, 0.96));
+      background-size: 24px 24px, 100% 100%;
       border: 1px solid var(--border-gold);
       border-radius: var(--radius-lg);
-      padding: 16px 22px;
+      padding: 20px 24px;
       margin-bottom: 20px;
       box-shadow: var(--shadow-gold);
+      overflow: hidden;
+    }
+
+    .report-header-strip::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold-light), var(--gold), var(--blue));
     }
 
     .report-header-left {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 14px;
     }
 
     .report-emblem {
-      width: 44px;
-      height: 44px;
-      border-radius: 13px;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
       background: linear-gradient(135deg, rgba(212, 175, 55, 0.24), rgba(56, 189, 248, 0.12));
       border: 1px solid var(--border-gold);
       display: flex;
       align-items: center;
       justify-content: center;
       color: var(--gold-light);
-      font-size: 18px;
+      font-size: 19px;
       flex-shrink: 0;
     }
 
     .report-header-title {
-      font-size: 14.5px;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.05rem;
       font-weight: 800;
       color: #fff;
+      line-height: 1.25;
+      letter-spacing: 0.3px;
     }
 
     .report-header-meta {
       font-size: 12px;
       color: var(--text-muted);
-      margin-top: 2px;
+      margin-top: 4px;
+    }
+
+    .report-health-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 9px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.36);
+      color: #6ee7b7;
+    }
+
+    .report-health-pill.alert {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(245, 158, 11, 0.42);
+      color: #fcd34d;
     }
 
     .report-quick-stats {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
     }
 
     .report-mini-stat {
-      text-align: right;
+      background: rgba(4, 7, 14, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 13px;
+      padding: 12px 13px;
+      text-align: left;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .report-mini-stat:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-2px);
     }
 
     .report-mini-label {
-      font-size: 10.5px;
+      font-size: 10px;
       text-transform: uppercase;
-      letter-spacing: 0.7px;
+      letter-spacing: 0.75px;
       color: var(--text-muted);
       font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 5px;
     }
 
     .report-mini-val {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 15px;
-      font-weight: 700;
+      font-size: 1.15rem;
+      font-weight: 800;
       color: var(--gold-light);
+      line-height: 1.15;
+    }
+
+    /* NEW: PRIORITY ACTION RADAR & INTELLIGENCE LAYER */
+    .radar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .radar-card {
+      background: linear-gradient(165deg, rgba(15, 22, 41, 0.94), rgba(8, 13, 26, 0.98));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .radar-card.radar-urgent {
+      border-color: rgba(56, 189, 248, 0.34);
+    }
+
+    .radar-card.radar-deals {
+      border-color: rgba(212, 175, 55, 0.36);
+    }
+
+    .radar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 13px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    .radar-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .radar-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+    }
+
+    .radar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
+    }
+
+    .radar-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 11px;
+      border-radius: 11px;
+      background: rgba(4, 7, 14, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .radar-item:hover {
+      border-color: var(--border-gold);
+      transform: translateX(2px);
+    }
+
+    .radar-item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .lead-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.24), rgba(22, 31, 56, 0.95));
+      border: 1px solid rgba(212, 175, 55, 0.38);
+      color: var(--gold-light);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .radar-item-name {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .radar-item-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .radar-insight-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 11px;
+      border-radius: 11px;
+      background: rgba(4, 7, 14, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      font-size: 12px;
+      color: var(--text-soft);
+      line-height: 1.45;
+    }
+
+    .radar-insight-row i {
+      margin-top: 2px;
+      flex-shrink: 0;
+      font-size: 13px;
+    }
+
+    .age-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .age-pill.fresh {
+      background: rgba(16, 185, 129, 0.14);
+      color: #6ee7b7;
+    }
+
+    .age-pill.stale {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+    }
+
+    /* VISUAL KANBAN PIPELINE BOARD */
+    .kanban-board {
+      display: none;
+      grid-template-columns: repeat(6, minmax(230px, 1fr));
+      gap: 12px;
+      padding: 16px;
+      overflow-x: auto;
+      background: rgba(4, 7, 14, 0.52);
+    }
+
+    .kanban-board.active {
+      display: grid;
+    }
+
+    .kanban-col {
+      background: rgba(15, 22, 41, 0.72);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      max-height: 620px;
+    }
+
+    .kanban-col-head {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-top: 3px solid var(--col-accent, var(--gold));
+      border-radius: 14px 14px 0 0;
+    }
+
+    .kanban-col-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kanban-col-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .kanban-col-body {
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .kanban-card {
+      background: rgba(4, 7, 14, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 11px;
+      padding: 11px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .kanban-card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-2px);
+    }
+
+    .kanban-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .kanban-card-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .kanban-card-name:hover {
+      color: var(--gold-light);
+    }
+
+    .kanban-card-svc {
+      font-size: 11px;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.11);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 7px;
+      padding: 3px 7px;
+      margin-bottom: 7px;
+      display: inline-block;
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .kanban-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
     }
 
     /* Executive KPI Grid */
@@ -1714,6 +2048,8 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     @media (max-width: 1320px) {
       .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .report-grid-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .report-header-strip { grid-template-columns: 1fr; }
+      .radar-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 1040px) {
@@ -1743,8 +2079,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .report-grid-secondary { grid-template-columns: 1fr; }
       .form-grid-2 { grid-template-columns: 1fr; }
-      .report-quick-stats { width: 100%; justify-content: space-between; }
-      .report-mini-stat { text-align: left; }
+      .report-quick-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     /* =========================================================================
@@ -2043,31 +2378,35 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
           </button>
         </div>
 
-        <!-- EXECUTIVE REPORT SUMMARY STRIP -->
+        <!-- EXECUTIVE REPORT SUMMARY STRIP (COMMAND HERO) -->
         <section id="secReportBanner" class="view-section report-header-strip" aria-label="Executive Report Summary">
           <div class="report-header-left">
-            <div class="report-emblem"><i class="fa-solid fa-file-chart-column"></i></div>
+            <div class="report-emblem"><i class="fa-solid fa-crown"></i></div>
             <div>
-              <div class="report-header-title">Web Optimizer — Executive Lead Performance Report</div>
+              <div class="report-header-title">Executive Lead &amp; Revenue Command</div>
               <div class="report-header-meta" id="reportGeneratedMeta">Generated dynamically from live CRM records &bull; Bhubaneswar HQ &amp; Bangalore Office</div>
+              <div class="report-health-pill" id="reportHealthPill">
+                <i class="fa-solid fa-circle-check"></i>
+                <span id="reportHealthText">Pipeline Ready</span>
+              </div>
             </div>
           </div>
           <div class="report-quick-stats">
             <div class="report-mini-stat">
-              <div class="report-mini-label">Won Revenue</div>
+              <div class="report-mini-label"><span>Won Revenue</span><i class="fa-solid fa-trophy" style="color:var(--emerald-light);"></i></div>
               <div class="report-mini-val" id="repWonRevenue" style="color:var(--emerald-light);">₹0</div>
             </div>
             <div class="report-mini-stat">
-              <div class="report-mini-label">Active Pipeline Value</div>
+              <div class="report-mini-label"><span>Active Pipeline</span><i class="fa-solid fa-coins" style="color:var(--gold-light);"></i></div>
               <div class="report-mini-val" id="repPipelineValue">₹0</div>
             </div>
             <div class="report-mini-stat">
-              <div class="report-mini-label">Win Rate</div>
+              <div class="report-mini-label"><span>Win Rate</span><i class="fa-solid fa-bullseye" style="color:var(--blue);"></i></div>
               <div class="report-mini-val" id="repWinRate" style="color:var(--blue);">0%</div>
             </div>
             <div class="report-mini-stat">
-              <div class="report-mini-label">Avg Deal Size</div>
-              <div class="report-mini-val" id="repAvgDeal">₹0</div>
+              <div class="report-mini-label"><span>Avg Deal Size</span><i class="fa-solid fa-chart-line" style="color:var(--purple);"></i></div>
+              <div class="report-mini-val" id="repAvgDeal" style="color:#fff;">₹0</div>
             </div>
           </div>
         </section>
@@ -2086,7 +2425,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
           <div class="kpi-card" style="--kpi-accent: var(--blue);" data-kpi-status="New" onclick="filterByKpi('New')">
             <div class="kpi-top">
-              <span class="kpi-title">New Leads</span>
+              <span class="kpi-title">01 &bull; New Leads</span>
               <span class="kpi-icon-box" style="color:var(--blue);"><i class="fa-solid fa-bolt"></i></span>
             </div>
             <div class="kpi-val" id="kpiNew" style="color:var(--blue);">0</div>
@@ -2096,7 +2435,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
           <div class="kpi-card" style="--kpi-accent: var(--amber);" data-kpi-status="Contacted" onclick="filterByKpi('Contacted')">
             <div class="kpi-top">
-              <span class="kpi-title">Contacted</span>
+              <span class="kpi-title">02 &bull; Contacted</span>
               <span class="kpi-icon-box" style="color:var(--amber);"><i class="fa-solid fa-phone-volume"></i></span>
             </div>
             <div class="kpi-val" id="kpiContacted" style="color:var(--amber);">0</div>
@@ -2106,7 +2445,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
           <div class="kpi-card" style="--kpi-accent: var(--purple);" data-kpi-status="Proposal Sent" onclick="filterByKpi('Proposal Sent')">
             <div class="kpi-top">
-              <span class="kpi-title">Proposals</span>
+              <span class="kpi-title">03 &bull; Proposals</span>
               <span class="kpi-icon-box" style="color:var(--purple);"><i class="fa-solid fa-file-invoice-dollar"></i></span>
             </div>
             <div class="kpi-val" id="kpiProposal" style="color:var(--purple);">0</div>
@@ -2116,7 +2455,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
           <div class="kpi-card" style="--kpi-accent: var(--indigo);" data-kpi-status="Negotiation" onclick="filterByKpi('Negotiation')">
             <div class="kpi-top">
-              <span class="kpi-title">Negotiation</span>
+              <span class="kpi-title">04 &bull; Negotiation</span>
               <span class="kpi-icon-box" style="color:var(--indigo);"><i class="fa-solid fa-handshake"></i></span>
             </div>
             <div class="kpi-val" id="kpiNegotiation" style="color:var(--indigo);">0</div>
@@ -2126,12 +2465,42 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
 
           <div class="kpi-card" style="--kpi-accent: var(--green);" data-kpi-status="Won" onclick="filterByKpi('Won')">
             <div class="kpi-top">
-              <span class="kpi-title">Won Deals</span>
+              <span class="kpi-title">05 &bull; Won Deals</span>
               <span class="kpi-icon-box" style="color:var(--green);"><i class="fa-solid fa-trophy"></i></span>
             </div>
             <div class="kpi-val" id="kpiWon" style="color:var(--green);">0</div>
             <div class="kpi-sub"><span id="kpiWonSub">0% conv</span><span id="kpiWonPct">0%</span></div>
             <div class="kpi-bar"><div class="kpi-bar-fill" id="kpiBarWon" style="width:0%;"></div></div>
+          </div>
+        </section>
+
+        <!-- PRIORITY ACTION RADAR (HIGH-SIGNAL DECISION LAYER) -->
+        <section id="secActionRadar" class="view-section radar-grid" aria-label="Priority Follow-Up Radar and Insights">
+          <!-- Card 1: Uncontacted New Leads Queue -->
+          <div class="radar-card radar-urgent">
+            <div class="radar-head">
+              <div class="radar-title"><i class="fa-solid fa-bolt" style="color:var(--blue);"></i> Needs First Response</div>
+              <span class="radar-badge" id="radarNewBadge" style="color:var(--blue); border-color:rgba(56,189,248,0.4); background:rgba(56,189,248,0.12);">0 waiting</span>
+            </div>
+            <div id="radarNewQueue" class="radar-list"></div>
+          </div>
+
+          <!-- Card 2: Closing Deals Focus -->
+          <div class="radar-card radar-deals">
+            <div class="radar-head">
+              <div class="radar-title"><i class="fa-solid fa-fire" style="color:var(--gold-light);"></i> Hot Deals to Close</div>
+              <span class="radar-badge" id="radarDealsBadge">₹0</span>
+            </div>
+            <div id="radarClosingQueue" class="radar-list"></div>
+          </div>
+
+          <!-- Card 3: Executive Intelligence Pulse -->
+          <div class="radar-card">
+            <div class="radar-head">
+              <div class="radar-title"><i class="fa-solid fa-sparkles" style="color:var(--emerald-light);"></i> Executive Insights Pulse</div>
+              <span class="radar-badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.35); background:rgba(16,185,129,0.12);">LIVE BI</span>
+            </div>
+            <div id="radarInsightsList" class="radar-list"></div>
           </div>
         </section>
 
@@ -2297,21 +2666,27 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
             <button type="button" class="btn-ghost" onclick="resetAllFilters()" title="Reset filters"><i class="fa-solid fa-filter-circle-xmark"></i> Reset</button>
           </div>
 
-          <!-- Leads Data Table -->
+          <!-- Leads Data Table & Kanban Pipeline Board -->
           <div class="table-card">
             <div class="table-card-header">
               <div class="table-card-title"><i class="fa-solid fa-address-book" style="color:var(--gold);"></i> Client Enquiries &amp; Follow-Up Pipeline</div>
-              <span id="visibleCountLabel" style="font-size:12px; color:var(--text-muted); font-weight:700; font-family:'JetBrains Mono', monospace;">0 leads</span>
+              <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+                <span id="visibleCountLabel" style="font-size:12px; color:var(--text-muted); font-weight:700; font-family:'JetBrains Mono', monospace;">0 leads</span>
+                <div class="seg-toggle" role="group" aria-label="Pipeline display layout">
+                  <button type="button" class="seg-btn active" data-layout-btn="table" onclick="setPipelineLayout('table')"><i class="fa-solid fa-table-list"></i> Table</button>
+                  <button type="button" class="seg-btn" data-layout-btn="board" onclick="setPipelineLayout('board')"><i class="fa-solid fa-columns"></i> Board</button>
+                </div>
+              </div>
             </div>
-            <div class="table-responsive">
+            <div id="leadsTableWrap" class="table-responsive">
               <table class="leads-table">
                 <thead>
                   <tr>
-                    <th>Ref ID &amp; Date</th>
+                    <th>Ref ID &amp; Age</th>
                     <th>Client Details</th>
                     <th>Location / Area</th>
                     <th>Service &amp; Requirement</th>
-                    <th>Upgrade Status</th>
+                    <th>Pipeline Stage</th>
                     <th>Value &amp; Notes</th>
                     <th>Quick Actions</th>
                   </tr>
@@ -2319,6 +2694,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
                 <tbody id="leadsTableBody"></tbody>
               </table>
             </div>
+            <div id="leadsKanbanBoard" class="kanban-board" aria-label="Visual Pipeline Board"></div>
             <div id="emptyStateBox" class="empty-state" style="display:none;">
               <i class="fa-solid fa-inbox"></i>
               <h3 style="color:#fff; margin-bottom:6px;">No matching leads found</h3>
@@ -2383,6 +2759,8 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
               <option value="Hospital & Doctor Appointment Booking with Payment">Hospital &amp; Doctor Appointment Booking with Payment</option>
               <option value="School Website Design & Maintenance">School Website Design &amp; Maintenance</option>
               <option value="Quotation & Billing Application Service">Quotation &amp; Billing Application Service</option>
+              <option value="Node.js Project Development & Maintenance">Node.js Project Development &amp; Maintenance</option>
+              <option value="Custom LMS Application Development">Custom LMS Application Development</option>
               <option value="Paid Google Ads Service">Paid Google Ads Service</option>
               <option value="Meta Paid Ads (Facebook & Instagram)">Meta Paid Ads (Facebook &amp; Instagram)</option>
               <option value="Mobile Application Development Service">Mobile Application Development Service</option>
@@ -2593,6 +2971,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     let activeMode = 'local';
     let allLeads = [];
     let activeView = 'overview'; // 'overview' | 'leads' | 'reports' | 'geo'
+    let pipelineLayout = 'table'; // 'table' | 'board'
     let trendMode = 'daily'; // 'daily' | 'weekly' | 'monthly'
     let trendChartInstance = null;
     let statusChartInstance = null;
@@ -2647,10 +3026,10 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       document.getElementById('viewSubtitleText').textContent = meta.sub;
 
       const showMap = {
-        overview: { secReportBanner: true, secKpis: true, secChartsPrimary: true, secChartsSecondary: true, secMonthlyReport: false, secLeadsTable: true },
-        leads:    { secReportBanner: false, secKpis: true, secChartsPrimary: false, secChartsSecondary: false, secMonthlyReport: false, secLeadsTable: true },
-        reports:  { secReportBanner: true, secKpis: true, secChartsPrimary: true, secChartsSecondary: true, secMonthlyReport: true, secLeadsTable: false },
-        geo:      { secReportBanner: true, secKpis: false, secChartsPrimary: false, secChartsSecondary: true, secMonthlyReport: true, secLeadsTable: true }
+        overview: { secReportBanner: true, secKpis: true, secActionRadar: true, secChartsPrimary: true, secChartsSecondary: true, secMonthlyReport: false, secLeadsTable: true },
+        leads:    { secReportBanner: false, secKpis: true, secActionRadar: true, secChartsPrimary: false, secChartsSecondary: false, secMonthlyReport: false, secLeadsTable: true },
+        reports:  { secReportBanner: true, secKpis: true, secActionRadar: false, secChartsPrimary: true, secChartsSecondary: true, secMonthlyReport: true, secLeadsTable: false },
+        geo:      { secReportBanner: true, secKpis: false, secActionRadar: false, secChartsPrimary: false, secChartsSecondary: true, secMonthlyReport: true, secLeadsTable: true }
       };
 
       const cfg = showMap[activeView];
@@ -3102,6 +3481,7 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
     function refreshUI() {
       const scoped = getDateScopedLeads();
       updateKpisAndReportHeader(scoped);
+      renderActionRadar(scoped);
       renderTrendChart(scoped);
       renderPipelineFunnel(scoped);
       renderStatusDonut(scoped);
@@ -3178,8 +3558,23 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       document.getElementById('repWinRate').textContent = conv + '%';
       document.getElementById('repAvgDeal').textContent = formatInr(avgDeal);
       document.getElementById('reportGeneratedMeta').textContent =
-        'Report updated ' + new Date().toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) +
+        'Updated ' + new Date().toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) +
         ' • Showing ' + total + ' leads';
+
+      const healthPill = document.getElementById('reportHealthPill');
+      const healthText = document.getElementById('reportHealthText');
+      if (healthPill && healthText) {
+        if (counts.New > 0) {
+          healthPill.className = 'report-health-pill alert';
+          healthPill.innerHTML = '<i class="fa-solid fa-bolt"></i><span>' + counts.New + ' New Lead' + (counts.New > 1 ? 's' : '') + ' Awaiting First Response</span>';
+        } else if (total > 0) {
+          healthPill.className = 'report-health-pill';
+          healthPill.innerHTML = '<i class="fa-solid fa-circle-check"></i><span>All Incoming Leads Responded • ' + conv + '% Win Rate</span>';
+        } else {
+          healthPill.className = 'report-health-pill';
+          healthPill.innerHTML = '<i class="fa-solid fa-signal"></i><span>Pipeline Ready for Incoming Enquiries</span>';
+        }
+      }
 
       // Sidebar Live Badges
       document.getElementById('navTotalBadge').textContent = total;
@@ -3745,25 +4140,250 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
       return 'status-' + String(status || 'New').replace(/\s+/g, '-');
     }
 
+    function getInitials(name) {
+      const parts = String(name || 'WO').trim().split(/\s+/).filter(Boolean);
+      if (parts.length === 0) return 'WO';
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+
+    function getRelativeAgeInfo(iso, status) {
+      const d = parseLeadDate(iso);
+      if (!d) return { label: '—', cls: '' };
+      const diffMs = Date.now() - d.getTime();
+      const mins = Math.max(0, Math.floor(diffMs / 60000));
+      const hrs = Math.floor(mins / 60);
+      const days = Math.floor(hrs / 24);
+      let label = '';
+      if (mins < 5) label = 'Just now';
+      else if (mins < 60) label = mins + 'm ago';
+      else if (hrs < 24) label = hrs + 'h ago';
+      else label = days + 'd ago';
+
+      let cls = '';
+      if (hrs < 24) cls = 'fresh';
+      else if ((status === 'New' || status === 'Contacted') && days >= 2) cls = 'stale';
+      return { label, cls };
+    }
+
+    function renderActionRadar(leads) {
+      const newBox = document.getElementById('radarNewQueue');
+      const newBadge = document.getElementById('radarNewBadge');
+      const closeBox = document.getElementById('radarClosingQueue');
+      const dealsBadge = document.getElementById('radarDealsBadge');
+      const insBox = document.getElementById('radarInsightsList');
+      if (!newBox || !closeBox || !insBox) return;
+
+      // 1. Uncontacted New Leads
+      const newLeads = leads.filter(l => (l.status || 'New') === 'New');
+      if (newBadge) newBadge.textContent = newLeads.length + ' waiting';
+      if (newLeads.length === 0) {
+        newBox.innerHTML = `
+          <div class="radar-insight-row" style="border-color:rgba(16,185,129,0.28);">
+            <i class="fa-solid fa-circle-check" style="color:var(--emerald-light);"></i>
+            <div><strong>Zero uncontacted leads!</strong> Every enquiry in this period has been picked up by your team.</div>
+          </div>`;
+      } else {
+        newBox.innerHTML = newLeads.slice(0, 3).map(l => {
+          const age = getRelativeAgeInfo(l.created_at, 'New');
+          const loc = parseLeadLocation(l);
+          return `
+            <div class="radar-item">
+              <div class="radar-item-left">
+                <span class="lead-avatar">${escHtml(getInitials(l.name))}</span>
+                <div style="min-width:0;">
+                  <div class="radar-item-name">${escHtml(l.name)} <span class="age-pill ${age.cls}" style="margin:0 0 0 4px;">${escHtml(age.label)}</span></div>
+                  <div class="radar-item-meta">${escHtml(l.service || 'Enquiry')} &bull; ${escHtml(loc.area)}</div>
+                </div>
+              </div>
+              <div style="display:flex; gap:5px; flex-shrink:0;">
+                <a href="${escHtml(buildWhatsAppUrl(l))}" target="_blank" rel="noopener noreferrer" class="icon-btn wa" style="width:28px; height:28px; font-size:12px;" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <button type="button" class="icon-btn" style="width:28px; height:28px; font-size:11px;" title="Open Lead" onclick="openEditLeadModal('${escHtml(l.ref_id)}')"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>`;
+        }).join('');
+      }
+
+      // 2. Hot Closing Deals (Negotiation & Proposal Sent)
+      const hotDeals = leads
+        .filter(l => l.status === 'Negotiation' || l.status === 'Proposal Sent')
+        .sort((a, b) => parseDealAmount(b.deal_value) - parseDealAmount(a.deal_value));
+      const hotTotal = hotDeals.reduce((sum, l) => sum + parseDealAmount(l.deal_value), 0);
+      if (dealsBadge) dealsBadge.textContent = hotDeals.length + ' • ' + formatInr(hotTotal);
+
+      if (hotDeals.length === 0) {
+        closeBox.innerHTML = `
+          <div class="radar-insight-row">
+            <i class="fa-solid fa-handshake" style="color:var(--gold-light);"></i>
+            <div>No leads in <strong>Proposal Sent</strong> or <strong>Negotiation</strong> yet. Upgrade contacted leads to track closing value here.</div>
+          </div>`;
+      } else {
+        closeBox.innerHTML = hotDeals.slice(0, 3).map(l => {
+          const val = parseDealAmount(l.deal_value);
+          return `
+            <div class="radar-item" style="cursor:pointer;" onclick="openEditLeadModal('${escHtml(l.ref_id)}')">
+              <div class="radar-item-left">
+                <span class="lead-avatar" style="border-color:rgba(167,139,250,0.45); color:#ddd6fe;">${escHtml(getInitials(l.name))}</span>
+                <div style="min-width:0;">
+                  <div class="radar-item-name">${escHtml(l.name)}</div>
+                  <div class="radar-item-meta">${escHtml(l.status)} &bull; ${escHtml(l.service || 'Project')}</div>
+                </div>
+              </div>
+              <div style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--gold-light); flex-shrink:0;">
+                ${val > 0 ? formatInr(val) : 'Add ₹'}
+              </div>
+            </div>`;
+        }).join('');
+      }
+
+      // 3. Executive Insights Pulse (Auto-Computed Signals)
+      const svcMap = {};
+      const regMap = { Bangalore: 0, Odisha: 0, Other: 0 };
+      let activeVal = 0;
+      leads.forEach(l => {
+        const s = (l.service || 'General Consultation').trim();
+        svcMap[s] = (svcMap[s] || 0) + 1;
+        const loc = parseLeadLocation(l);
+        if (regMap[loc.region] !== undefined) regMap[loc.region]++; else regMap.Other++;
+        if (['New', 'Contacted', 'Proposal Sent', 'Negotiation'].includes(l.status || 'New')) {
+          activeVal += parseDealAmount(l.deal_value);
+        }
+      });
+      const topSvc = Object.entries(svcMap).sort((a, b) => b[1] - a[1])[0];
+      const topReg = Object.entries(regMap).sort((a, b) => b[1] - a[1])[0];
+      const staleCnt = leads.filter(l => getRelativeAgeInfo(l.created_at, l.status || 'New').cls === 'stale').length;
+
+      if (leads.length === 0) {
+        insBox.innerHTML = `
+          <div class="radar-insight-row">
+            <i class="fa-solid fa-lightbulb" style="color:var(--gold-light);"></i>
+            <div>Add your first enquiry or connect live MySQL sync to generate real-time service demand and regional velocity insights.</div>
+          </div>`;
+      } else {
+        const topSvcPct = topSvc ? Math.round((topSvc[1] / leads.length) * 100) : 0;
+        const topRegPct = topReg ? Math.round((topReg[1] / leads.length) * 100) : 0;
+        insBox.innerHTML = `
+          <div class="radar-insight-row">
+            <i class="fa-solid fa-ranking-star" style="color:var(--gold-light);"></i>
+            <div><strong>Top Demand:</strong> ${escHtml(topSvc ? topSvc[0] : 'General')} leads with <strong>${topSvcPct}%</strong> of all enquiries.</div>
+          </div>
+          <div class="radar-insight-row">
+            <i class="fa-solid fa-earth-asia" style="color:var(--blue);"></i>
+            <div><strong>Primary Market:</strong> ${escHtml(topReg ? topReg[0] : 'General')} drives <strong>${topRegPct}%</strong> (${topReg ? topReg[1] : 0} leads) of current pipeline.</div>
+          </div>
+          <div class="radar-insight-row">
+            <i class="fa-solid ${staleCnt > 0 ? 'fa-clock' : 'fa-coins'}" style="color:${staleCnt > 0 ? 'var(--amber)' : 'var(--emerald-light)'};"></i>
+            <div>${staleCnt > 0
+              ? `<strong>Follow-Up Alert:</strong> ${staleCnt} open lead${staleCnt > 1 ? 's are' : ' is'} older than 48 hours without proposal progression.`
+              : `<strong>Pipeline Potential:</strong> ${formatInr(activeVal)} in active opportunities ready to close.`}</div>
+          </div>`;
+      }
+    }
+
+    function setPipelineLayout(mode) {
+      pipelineLayout = (mode === 'board') ? 'board' : 'table';
+      document.querySelectorAll('[data-layout-btn]').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-layout-btn') === pipelineLayout);
+      });
+      renderLeadsTable();
+    }
+
+    function renderKanbanBoard(filtered) {
+      const board = document.getElementById('leadsKanbanBoard');
+      if (!board) return;
+      const stages = [
+        { key: 'New', color: '#38bdf8', icon: 'fa-bolt' },
+        { key: 'Contacted', color: '#f59e0b', icon: 'fa-phone-volume' },
+        { key: 'Proposal Sent', color: '#a78bfa', icon: 'fa-file-invoice-dollar' },
+        { key: 'Negotiation', color: '#818cf8', icon: 'fa-handshake' },
+        { key: 'Won', color: '#10b981', icon: 'fa-trophy' },
+        { key: 'Lost', color: '#f43f5e', icon: 'fa-circle-xmark' }
+      ];
+      const statuses = stages.map(s => s.key);
+
+      board.innerHTML = stages.map(st => {
+        const items = filtered.filter(l => (l.status || 'New') === st.key);
+        const colVal = items.reduce((s, l) => s + parseDealAmount(l.deal_value), 0);
+        const cardsHtml = items.length === 0
+          ? '<div style="text-align:center; font-size:11.5px; color:var(--text-dim); padding:18px 8px;">No leads in this stage</div>'
+          : items.map(l => {
+              const loc = parseLeadLocation(l);
+              const age = getRelativeAgeInfo(l.created_at, st.key);
+              const optsHtml = statuses.map(s => `<option value="${s}" ${s === st.key ? 'selected' : ''}>${s}</option>`).join('');
+              return `
+                <div class="kanban-card">
+                  <div class="kanban-card-top">
+                    <div class="kanban-card-name" onclick="openEditLeadModal('${escHtml(l.ref_id)}')">${escHtml(l.name)}</div>
+                    <span class="age-pill ${age.cls}" style="margin:0;">${escHtml(age.label)}</span>
+                  </div>
+                  <div class="kanban-card-svc" title="${escHtml(l.service)}">${escHtml(l.service || 'General Consultation')}</div>
+                  <div style="font-size:11.5px; color:var(--text-muted); display:flex; align-items:center; justify-content:space-between; gap:6px;">
+                    <span><i class="fa-solid fa-location-dot" style="color:var(--gold); font-size:10px;"></i> ${escHtml(loc.area)}</span>
+                    ${l.deal_value ? `<span style="font-family:'JetBrains Mono',monospace; font-weight:700; color:#6ee7b7;">₹${escHtml(l.deal_value)}</span>` : ''}
+                  </div>
+                  <div class="kanban-card-foot">
+                    <select class="status-select ${statusCssClass(st.key)}" style="padding:3px 8px; font-size:11px; max-width:128px;" onchange="quickUpgradeStatus('${escHtml(l.ref_id)}', this)">
+                      ${optsHtml}
+                    </select>
+                    <div style="display:flex; gap:4px;">
+                      <a href="${escHtml(buildWhatsAppUrl(l))}" target="_blank" rel="noopener noreferrer" class="icon-btn wa" style="width:26px; height:26px; font-size:11px;" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                      <button type="button" class="icon-btn" style="width:26px; height:26px; font-size:11px;" title="Edit" onclick="openEditLeadModal('${escHtml(l.ref_id)}')"><i class="fa-solid fa-pen"></i></button>
+                    </div>
+                  </div>
+                </div>`;
+            }).join('');
+
+        return `
+          <div class="kanban-col">
+            <div class="kanban-col-head" style="--col-accent:${st.color};">
+              <div class="kanban-col-title"><i class="fa-solid ${st.icon}" style="color:${st.color};"></i> ${st.key}</div>
+              <div class="kanban-col-meta">${items.length}${colVal > 0 ? ' • ' + formatInr(colVal) : ''}</div>
+            </div>
+            <div class="kanban-col-body">${cardsHtml}</div>
+          </div>`;
+      }).join('');
+    }
+
     function renderLeadsTable() {
       const scoped = getDateScopedLeads();
       const filtered = getFilteredLeads();
       const tbody = document.getElementById('leadsTableBody');
+      const tableWrap = document.getElementById('leadsTableWrap');
+      const kanbanBoard = document.getElementById('leadsKanbanBoard');
       const emptyBox = document.getElementById('emptyStateBox');
       document.getElementById('visibleCountLabel').textContent = filtered.length + ' of ' + scoped.length + ' leads';
 
       if (filtered.length === 0) {
         tbody.innerHTML = '';
+        if (kanbanBoard) {
+          kanbanBoard.innerHTML = '';
+          kanbanBoard.classList.remove('active');
+        }
+        if (tableWrap) tableWrap.style.display = 'none';
         emptyBox.style.display = 'block';
         return;
       }
 
       emptyBox.style.display = 'none';
+
+      if (pipelineLayout === 'board') {
+        if (tableWrap) tableWrap.style.display = 'none';
+        if (kanbanBoard) {
+          kanbanBoard.classList.add('active');
+          renderKanbanBoard(filtered);
+        }
+        return;
+      }
+
+      if (kanbanBoard) kanbanBoard.classList.remove('active');
+      if (tableWrap) tableWrap.style.display = 'block';
+
       const statuses = ['New', 'Contacted', 'Proposal Sent', 'Negotiation', 'Won', 'Lost'];
 
       tbody.innerHTML = filtered.map(l => {
         const st = l.status || 'New';
         const loc = parseLeadLocation(l);
+        const age = getRelativeAgeInfo(l.created_at, st);
         const optsHtml = statuses.map(s => `<option value="${s}" ${s === st ? 'selected' : ''}>${s}</option>`).join('');
         const dealBadge = l.deal_value ? `<div style="font-weight:700; color:#6ee7b7; font-size:12.5px; margin-bottom:3px; font-family:'JetBrains Mono',monospace;">₹ ${escHtml(l.deal_value)}</div>` : '';
         const notesHtml = l.notes ? `<div class="notes-preview"><i class="fa-regular fa-note-sticky"></i> ${escHtml(l.notes)}</div>` : '<span style="font-size:11.5px; color:#64748b;">No notes yet</span>';
@@ -3777,12 +4397,18 @@ if (!empty($odisha_locations) && is_array($odisha_locations)) {
             <td>
               <div class="ref-code">${escHtml(l.ref_id)}</div>
               <div class="lead-date">${escHtml(formatDate(l.created_at))}</div>
+              <span class="age-pill ${age.cls}"><i class="fa-regular fa-clock" style="font-size:9px;"></i> ${escHtml(age.label)}</span>
             </td>
             <td>
-              <div class="client-name">${escHtml(l.name)}</div>
-              <div class="client-contact">
-                <a href="tel:${escHtml(String(l.phone || '').replace(/\s+/g,''))}"><i class="fa-solid fa-phone" style="color:var(--gold); font-size:11px;"></i> ${escHtml(l.phone)}</a>
-                ${l.email && l.email !== 'Not provided' ? `<a href="mailto:${escHtml(l.email)}"><i class="fa-regular fa-envelope" style="color:var(--blue); font-size:11px;"></i> ${escHtml(l.email)}</a>` : ''}
+              <div style="display:flex; align-items:flex-start; gap:10px;">
+                <span class="lead-avatar">${escHtml(getInitials(l.name))}</span>
+                <div>
+                  <div class="client-name" style="cursor:pointer;" onclick="openEditLeadModal('${escHtml(l.ref_id)}')">${escHtml(l.name)}</div>
+                  <div class="client-contact">
+                    <a href="tel:${escHtml(String(l.phone || '').replace(/\s+/g,''))}"><i class="fa-solid fa-phone" style="color:var(--gold); font-size:11px;"></i> ${escHtml(l.phone)}</a>
+                    ${l.email && l.email !== 'Not provided' ? `<a href="mailto:${escHtml(l.email)}"><i class="fa-regular fa-envelope" style="color:var(--blue); font-size:11px;"></i> ${escHtml(l.email)}</a>` : ''}
+                  </div>
+                </div>
               </div>
             </td>
             <td>

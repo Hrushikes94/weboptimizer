@@ -135,8 +135,8 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
-    <!-- Web Optimizer Shared Stylesheet (Browser-Cached) -->
-  <link rel="stylesheet" href="<?php echo htmlspecialchars($base_path); ?>assets/css/site.css?v=20261211">
+  <!-- Web Optimizer Shared Stylesheet (Browser-Cached) -->
+  <link rel="stylesheet" href="<?php echo htmlspecialchars($base_path); ?>assets/css/site.css?v=20261212d">
 </head>
 <body>
 
@@ -179,169 +179,130 @@ $canonical_url = $canonical_url ?? 'https://www.weboptimizer.in/';
 
       <ul class="nav-menu" id="navMenu">
         <li><a href="<?php echo $base_path; ?>" class="<?php echo ($active_nav === 'home') ? 'active' : ''; ?>">Home</a></li>
-        
-        <!-- 1. DIGITAL MARKETING MEGA MENU (6-Column Complete Ecosystem) -->
-        <li class="nav-mega-item">
-          <a href="<?php echo $base_path; ?>service/digital-marketing" class="js-dropdown-trigger <?php echo ($active_nav === 'services') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false">
-            Digital Marketing <i class="fa-solid fa-chevron-down" style="font-size:10px; margin-left:3px;"></i>
-          </a>
-          <div class="mega-menu-full" role="menu">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3 pb-2 border-bottom border-secondary border-opacity-25">
-              <div class="d-flex align-items-center gap-2">
-                <i class="fa-solid fa-crown text-gold" style="color:var(--gold-primary);"></i>
-                <span style="font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--gold-primary); font-weight:700;">Full-Service Digital Marketing &amp; Engineering Ecosystem (40 Custom Services)</span>
-              </div>
-              <div class="d-flex align-items-center gap-3">
-                <a href="<?php echo $base_path; ?>service/digital-marketing" style="font-size:12px; color:#cbd5e1; font-weight:600; text-decoration:none;">
-                  Digital Marketing Overview <i class="fa-solid fa-arrow-right" style="margin-left:3px;"></i>
-                </a>
-                <a href="<?php echo $base_path; ?>services" style="font-size:12.5px; color:var(--gold-light); font-weight:700; text-decoration:none;">
-                  Explore All 40 Services <i class="fa-solid fa-arrow-right" style="margin-left:4px;"></i>
-                </a>
-              </div>
-            </div>
 
-            <div class="mega-grid-6">
-              <!-- Col 1: Social Media Marketing -->
-              <div class="mega-col-box">
-                <div class="mega-col-title">
-                  <i class="fa-solid fa-share-nodes"></i>
-                  <a href="<?php echo $base_path; ?>service/social-media-marketing">Social Media (SMM)</a>
-                </div>
-                <ul class="mega-sub-list">
-                  <li><a href="<?php echo $base_path; ?>service/facebook-marketing" class="mega-sub-link"><i class="fa-brands fa-facebook" style="color:var(--gold-primary); width:14px;"></i> Facebook Marketing &amp; Ads</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/instagram-marketing" class="mega-sub-link"><i class="fa-brands fa-instagram" style="color:var(--gold-primary); width:14px;"></i> Instagram Marketing &amp; Reels</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/linkedin-marketing" class="mega-sub-link"><i class="fa-brands fa-linkedin" style="color:var(--gold-primary); width:14px;"></i> LinkedIn B2B Marketing</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/youtube-marketing" class="mega-sub-link"><i class="fa-brands fa-youtube" style="color:var(--gold-primary); width:14px;"></i> YouTube Video Marketing</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/influencer-marketing" class="mega-sub-link"><i class="fa-solid fa-users-rays" style="color:var(--gold-primary); width:14px;"></i> Influencer Marketing &amp; UGC</a></li>
-                </ul>
-              </div>
-
-              <!-- Col 2: AI SEO & Growth -->
-              <div class="mega-col-box">
-                <div class="mega-col-title">
-                  <i class="fa-solid fa-chart-line"></i>
-                  <a href="<?php echo $base_path; ?>service/ai-seo">AI SEO &amp; Growth</a>
-                </div>
-                <ul class="mega-sub-list">
-                  <li><a href="<?php echo $base_path; ?>service/seo-audit" class="mega-sub-link"><i class="fa-solid fa-magnifying-glass-chart" style="color:var(--gold-primary); width:14px;"></i> SEO Audit Services</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/local-seo" class="mega-sub-link"><i class="fa-solid fa-location-dot" style="color:var(--gold-primary); width:14px;"></i> Local SEO &amp; Google Maps</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/technical-seo" class="mega-sub-link"><i class="fa-solid fa-microchip" style="color:var(--gold-primary); width:14px;"></i> Key Technical SEO</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/on-page-seo" class="mega-sub-link"><i class="fa-solid fa-file-code" style="color:var(--gold-primary); width:14px;"></i> On-Page SEO Optimization</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/off-page-seo" class="mega-sub-link"><i class="fa-solid fa-globe" style="color:var(--gold-primary); width:14px;"></i> Off-Page SEO Outreach</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/link-building" class="mega-sub-link"><i class="fa-solid fa-link" style="color:var(--gold-primary); width:14px;"></i> Link Building Services</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/content-writing" class="mega-sub-link"><i class="fa-solid fa-pen-nib" style="color:var(--gold-primary); width:14px;"></i> Content Writing Agency</a></li>
-                </ul>
-              </div>
-
-              <!-- Col 3: Performance Marketing -->
-              <div class="mega-col-box">
-                <div class="mega-col-title">
-                  <i class="fa-solid fa-bullseye"></i>
-                  <a href="<?php echo $base_path; ?>service/performance-marketing">Performance Ads</a>
-                </div>
-                <ul class="mega-sub-list">
-                  <li><a href="<?php echo $base_path; ?>service/google-ads" class="mega-sub-link"><i class="fa-brands fa-google" style="color:var(--gold-primary); width:14px;"></i> Google Ads &ndash; PPC &amp; PMax</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/paid-social-media" class="mega-sub-link"><i class="fa-solid fa-rectangle-ad" style="color:var(--gold-primary); width:14px;"></i> Paid Social Media Ads</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/lead-generation" class="mega-sub-link"><i class="fa-solid fa-filter-circle-dollar" style="color:var(--gold-primary); width:14px;"></i> High-Intent Lead Gen</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/search-engine-marketing" class="mega-sub-link"><i class="fa-solid fa-bolt" style="color:var(--gold-primary); width:14px;"></i> Search Engine Marketing</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/content-marketing" class="mega-sub-link"><i class="fa-solid fa-newspaper" style="color:var(--gold-primary); width:14px;"></i> Content Marketing</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/email-marketing" class="mega-sub-link"><i class="fa-solid fa-envelope-open-text" style="color:var(--gold-primary); width:14px;"></i> Lifecycle Email Marketing</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/affiliate-marketing" class="mega-sub-link"><i class="fa-solid fa-handshake" style="color:var(--gold-primary); width:14px;"></i> Affiliate Marketing</a></li>
-                </ul>
-              </div>
-
-              <!-- Col 4: Website & Billing Apps -->
-              <div class="mega-col-box">
-                <div class="mega-col-title">
-                  <i class="fa-solid fa-laptop-code"></i>
-                  <a href="<?php echo $base_path; ?>service/web-development">Website &amp; Billing Apps</a>
-                </div>
-                <ul class="mega-sub-list">
-                  <li><a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="mega-sub-link" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-file-invoice-dollar" style="color:var(--gold-primary); width:14px;"></i> Quotation, Billing &amp; GST App</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/hospital-doctor-appointment-booking" class="mega-sub-link"><i class="fa-solid fa-user-doctor" style="color:var(--gold-primary); width:14px;"></i> Doctor Appointment Booking</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/school-website-maintenance" class="mega-sub-link"><i class="fa-solid fa-graduation-cap" style="color:var(--gold-primary); width:14px;"></i> School Website Maintenance</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/mobile-application-development" class="mega-sub-link"><i class="fa-solid fa-mobile-screen-button" style="color:var(--gold-primary); width:14px;"></i> Mobile Application Service</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/website-development" class="mega-sub-link"><i class="fa-solid fa-desktop" style="color:var(--gold-primary); width:14px;"></i> UI-UX Website Design</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/ecommerce-development" class="mega-sub-link"><i class="fa-solid fa-cart-shopping" style="color:var(--gold-primary); width:14px;"></i> E-Commerce &amp; WooCommerce</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/custom-web-application" class="mega-sub-link"><i class="fa-solid fa-cubes" style="color:var(--gold-primary); width:14px;"></i> Custom Web Applications</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/cms-application-development" class="mega-sub-link"><i class="fa-solid fa-layer-group" style="color:var(--gold-primary); width:14px;"></i> CMS App Dev &amp; Maintenance</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="mega-sub-link"><i class="fa-brands fa-react" style="color:var(--gold-primary); width:14px;"></i> React.js Maintenance &amp; Support</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/laravel-application-development" class="mega-sub-link"><i class="fa-brands fa-laravel" style="color:var(--gold-primary); width:14px;"></i> Laravel App Dev &amp; Maintenance</a></li>
-                  <li><a href="<?php echo $base_path; ?>service/website-maintenance" class="mega-sub-link"><i class="fa-solid fa-screwdriver-wrench" style="color:var(--gold-primary); width:14px;"></i> Website Maintenance AMC</a></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </li>
-
-        <!-- 2. WEBSITE & UI/UX DROPDOWN -->
+        <!-- 1. WEB & CUSTOM APPS (Category 1: Websites, E-Commerce & Custom Software — 2-Column) -->
         <li class="nav-dropdown">
-          <a href="<?php echo $base_path; ?>service/web-development" class="js-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
-            Web &amp; UI/UX <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
+          <a href="<?php echo $base_path; ?>service/web-development" class="js-dropdown-trigger <?php echo ($active_nav === 'services') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false">
+            Web &amp; Apps <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
           </a>
-          <div class="nav-dropdown-menu-standard" role="menu">
-            <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-file-invoice-dollar"></i> Quotation, Billing &amp; Invoice App</a>
-            <a href="<?php echo $base_path; ?>service/hospital-doctor-appointment-booking" class="standard-drop-item"><i class="fa-solid fa-user-doctor"></i> Hospital &amp; Doctor Booking App</a>
-            <a href="<?php echo $base_path; ?>service/school-website-maintenance" class="standard-drop-item"><i class="fa-solid fa-graduation-cap"></i> School Website Maintenance</a>
-            <a href="<?php echo $base_path; ?>service/mobile-application-development" class="standard-drop-item"><i class="fa-solid fa-mobile-screen-button"></i> Mobile Application Service</a>
-            <a href="<?php echo $base_path; ?>service/website-development" class="standard-drop-item"><i class="fa-solid fa-laptop-code"></i> UI-UX Website Design</a>
-            <a href="<?php echo $base_path; ?>service/wordpress-development" class="standard-drop-item"><i class="fa-brands fa-wordpress"></i> WordPress Development</a>
-            <a href="<?php echo $base_path; ?>service/ecommerce-development" class="standard-drop-item"><i class="fa-solid fa-bag-shopping"></i> WooCommerce E-Commerce</a>
-            <a href="<?php echo $base_path; ?>service/shopify-development" class="standard-drop-item"><i class="fa-brands fa-shopify"></i> Shopify Development</a>
-            <a href="<?php echo $base_path; ?>service/custom-web-application" class="standard-drop-item"><i class="fa-solid fa-server"></i> Custom Web Applications</a>
-            <a href="<?php echo $base_path; ?>service/cms-application-development" class="standard-drop-item"><i class="fa-solid fa-layer-group"></i> CMS App Dev &amp; Maintenance</a>
-            <a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="standard-drop-item"><i class="fa-brands fa-react"></i> React.js App Maintenance</a>
-            <a href="<?php echo $base_path; ?>service/laravel-application-development" class="standard-drop-item"><i class="fa-brands fa-laravel"></i> Laravel App Development</a>
-            <a href="<?php echo $base_path; ?>service/api-integrations" class="standard-drop-item"><i class="fa-solid fa-network-wired"></i> API Integrations</a>
-            <a href="<?php echo $base_path; ?>service/website-maintenance" class="standard-drop-item"><i class="fa-solid fa-screwdriver-wrench"></i> Website Maintenance AMC</a>
+          <div class="nav-dropdown-menu-standard nav-dropdown-2col" role="menu">
+            <div>
+              <div class="nav-drop-group-label"><i class="fa-solid fa-laptop-code"></i> Websites &amp; E-Commerce</div>
+              <a href="<?php echo $base_path; ?>service/website-development" class="standard-drop-item"><i class="fa-solid fa-desktop"></i> UI-UX Website Design</a>
+              <a href="<?php echo $base_path; ?>service/wordpress-development" class="standard-drop-item"><i class="fa-brands fa-wordpress"></i> WordPress Development</a>
+              <a href="<?php echo $base_path; ?>service/ecommerce-development" class="standard-drop-item"><i class="fa-solid fa-bag-shopping"></i> WooCommerce E-Commerce</a>
+              <a href="<?php echo $base_path; ?>service/shopify-development" class="standard-drop-item"><i class="fa-brands fa-shopify"></i> Shopify Store Development</a>
+              <a href="<?php echo $base_path; ?>service/school-website-maintenance" class="standard-drop-item"><i class="fa-solid fa-graduation-cap"></i> School Website &amp; AMC</a>
+              <a href="<?php echo $base_path; ?>service/website-maintenance" class="standard-drop-item"><i class="fa-solid fa-screwdriver-wrench"></i> Website Maintenance AMC</a>
+            </div>
+            <div>
+              <div class="nav-drop-group-label"><i class="fa-solid fa-cubes"></i> Custom Software &amp; Apps</div>
+              <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-file-invoice-dollar"></i> Quotation, Billing &amp; GST App</a>
+              <a href="<?php echo $base_path; ?>service/hospital-doctor-appointment-booking" class="standard-drop-item"><i class="fa-solid fa-user-doctor"></i> Hospital &amp; Doctor Booking</a>
+              <a href="<?php echo $base_path; ?>service/mobile-application-development" class="standard-drop-item"><i class="fa-solid fa-mobile-screen-button"></i> Mobile Apps (Android &amp; iOS)</a>
+              <a href="<?php echo $base_path; ?>service/custom-web-application" class="standard-drop-item"><i class="fa-solid fa-server"></i> Custom Web Applications</a>
+              <a href="<?php echo $base_path; ?>service/cms-application-development" class="standard-drop-item"><i class="fa-solid fa-layer-group"></i> CMS App Dev &amp; Maintenance</a>
+              <a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="standard-drop-item"><i class="fa-brands fa-react"></i> React.js App Maintenance</a>
+              <a href="<?php echo $base_path; ?>service/laravel-application-development" class="standard-drop-item"><i class="fa-brands fa-laravel"></i> Laravel App Development</a>
+              <a href="<?php echo $base_path; ?>service/nodejs-application-development" class="standard-drop-item"><i class="fa-brands fa-node-js"></i> Node.js Dev &amp; Maintenance</a>
+              <a href="<?php echo $base_path; ?>service/lms-application-development" class="standard-drop-item"><i class="fa-solid fa-chalkboard-user"></i> Custom LMS Application</a>
+              <a href="<?php echo $base_path; ?>service/api-integrations" class="standard-drop-item"><i class="fa-solid fa-network-wired"></i> API &amp; WhatsApp Integrations</a>
+            </div>
           </div>
         </li>
 
-        <!-- 3. AI SEO DROPDOWN -->
+        <!-- 2. AI SEO & ORGANIC GROWTH (Category 2) -->
         <li class="nav-dropdown">
           <a href="<?php echo $base_path; ?>service/ai-seo" class="js-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
             AI SEO <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
           </a>
           <div class="nav-dropdown-menu-standard" role="menu">
-            <a href="<?php echo $base_path; ?>service/ai-seo" class="standard-drop-item"><i class="fa-solid fa-brain"></i> AI SEO &amp; Search Overview</a>
+            <div class="nav-drop-group-label"><i class="fa-solid fa-chart-line"></i> Search &amp; Organic Growth</div>
+            <a href="<?php echo $base_path; ?>service/ai-seo" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-brain"></i> AI SEO &amp; Search Overview</a>
             <a href="<?php echo $base_path; ?>service/local-seo" class="standard-drop-item"><i class="fa-solid fa-map-location-dot"></i> Local SEO &amp; Google Maps</a>
-            <a href="<?php echo $base_path; ?>service/technical-seo" class="standard-drop-item"><i class="fa-solid fa-microchip"></i> Technical SEO &amp; CWV Speed</a>
+            <a href="<?php echo $base_path; ?>service/technical-seo" class="standard-drop-item"><i class="fa-solid fa-microchip"></i> Technical SEO &amp; Speed</a>
             <a href="<?php echo $base_path; ?>service/seo-audit" class="standard-drop-item"><i class="fa-solid fa-magnifying-glass-chart"></i> Comprehensive SEO Audit</a>
             <a href="<?php echo $base_path; ?>service/on-page-seo" class="standard-drop-item"><i class="fa-solid fa-file-code"></i> On-Page SEO Optimization</a>
-            <a href="<?php echo $base_path; ?>service/off-page-seo" class="standard-drop-item"><i class="fa-solid fa-globe"></i> Off-Page SEO &amp; PR</a>
+            <a href="<?php echo $base_path; ?>service/off-page-seo" class="standard-drop-item"><i class="fa-solid fa-globe"></i> Off-Page SEO &amp; Outreach</a>
             <a href="<?php echo $base_path; ?>service/link-building" class="standard-drop-item"><i class="fa-solid fa-link"></i> High-Authority Link Building</a>
             <a href="<?php echo $base_path; ?>service/content-writing" class="standard-drop-item"><i class="fa-solid fa-pen-nib"></i> SEO Content Writing</a>
           </div>
         </li>
 
-        <!-- 4. PERFORMANCE ADS DROPDOWN -->
+        <!-- 3. PERFORMANCE ADS & LEAD GEN (Category 3) -->
         <li class="nav-dropdown">
           <a href="<?php echo $base_path; ?>service/performance-marketing" class="js-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
-            Performance Ads <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
+            Paid Ads <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
           </a>
           <div class="nav-dropdown-menu-standard" role="menu">
+            <div class="nav-drop-group-label"><i class="fa-solid fa-bullseye"></i> Paid Acquisition &amp; Leads</div>
+            <a href="<?php echo $base_path; ?>service/performance-marketing" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-rocket"></i> Performance Marketing Hub</a>
             <a href="<?php echo $base_path; ?>service/google-ads" class="standard-drop-item"><i class="fa-brands fa-google"></i> Google Ads &ndash; PPC &amp; PMax</a>
             <a href="<?php echo $base_path; ?>service/paid-social-media" class="standard-drop-item"><i class="fa-brands fa-meta"></i> Meta (FB &amp; Instagram) Ads</a>
             <a href="<?php echo $base_path; ?>service/lead-generation" class="standard-drop-item"><i class="fa-solid fa-filter-circle-dollar"></i> B2B &amp; B2C Lead Generation</a>
-            <a href="<?php echo $base_path; ?>service/search-engine-marketing" class="standard-drop-item"><i class="fa-solid fa-bullseye"></i> Search Engine Marketing</a>
+            <a href="<?php echo $base_path; ?>service/search-engine-marketing" class="standard-drop-item"><i class="fa-solid fa-bolt"></i> Search Engine Marketing</a>
+            <a href="<?php echo $base_path; ?>service/content-marketing" class="standard-drop-item"><i class="fa-solid fa-newspaper"></i> Content Marketing</a>
             <a href="<?php echo $base_path; ?>service/email-marketing" class="standard-drop-item"><i class="fa-solid fa-envelope-open-text"></i> Email Marketing Automation</a>
+            <a href="<?php echo $base_path; ?>service/affiliate-marketing" class="standard-drop-item"><i class="fa-solid fa-handshake"></i> Affiliate Marketing</a>
           </div>
         </li>
 
-        <!-- 5. BANGALORE (KARNATAKA) HUB DROPDOWN -->
+        <!-- 4. SOCIAL MEDIA & DIGITAL MARKETING (Category 4) -->
         <li class="nav-dropdown">
-          <a href="<?php echo $base_path; ?>bangalore" class="js-dropdown-trigger <?php echo ($active_nav === 'bangalore') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false" style="color: var(--gold-light) !important;">
-            Bangalore <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
+          <a href="<?php echo $base_path; ?>service/social-media-marketing" class="js-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Social Media <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
           </a>
           <div class="nav-dropdown-menu-standard" role="menu">
-            <a href="<?php echo $base_path; ?>bangalore" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-city"></i> Bangalore Hub (50 Areas)</a>
-            <a href="<?php echo $base_path; ?>bangalore/services" class="standard-drop-item"><i class="fa-solid fa-layer-group"></i> Bangalore Services (30)</a>
-            <a href="<?php echo $base_path; ?>bangalore/blog" class="standard-drop-item"><i class="fa-solid fa-book-open"></i> Bangalore Blogs (48)</a>
-            <a href="<?php echo $base_path; ?>bangalore/contact" class="standard-drop-item"><i class="fa-solid fa-building"></i> Bangalore Office (KR Puram)</a>
-            <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Whitefield &amp; ITPL</a>
-            <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Koramangala &amp; HSR</a>
-            <a href="<?php echo $base_path; ?>bangalore/location/electronic-city" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Electronic City</a>
+            <div class="nav-drop-group-label"><i class="fa-solid fa-share-nodes"></i> Social &amp; Full-Suite Growth</div>
+            <a href="<?php echo $base_path; ?>service/digital-marketing" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-bullhorn"></i> Full-Suite Digital Marketing</a>
+            <a href="<?php echo $base_path; ?>service/social-media-marketing" class="standard-drop-item"><i class="fa-solid fa-share-nodes"></i> Social Media Marketing (SMM)</a>
+            <a href="<?php echo $base_path; ?>service/facebook-marketing" class="standard-drop-item"><i class="fa-brands fa-facebook"></i> Facebook Marketing</a>
+            <a href="<?php echo $base_path; ?>service/instagram-marketing" class="standard-drop-item"><i class="fa-brands fa-instagram"></i> Instagram Marketing &amp; Reels</a>
+            <a href="<?php echo $base_path; ?>service/linkedin-marketing" class="standard-drop-item"><i class="fa-brands fa-linkedin"></i> LinkedIn B2B Marketing</a>
+            <a href="<?php echo $base_path; ?>service/youtube-marketing" class="standard-drop-item"><i class="fa-brands fa-youtube"></i> YouTube Video Marketing</a>
+            <a href="<?php echo $base_path; ?>service/influencer-marketing" class="standard-drop-item"><i class="fa-solid fa-users-rays"></i> Influencer Marketing &amp; UGC</a>
+          </div>
+        </li>
+
+        <!-- 5. LOCATIONS HUB (Category 5: Bangalore 50 Areas + Odisha 50 Cities — 2-Column) -->
+        <li class="nav-dropdown nav-dropdown-right">
+          <a href="<?php echo $base_path; ?>locations" class="js-dropdown-trigger <?php echo ($active_nav === 'bangalore' || $active_nav === 'locations') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false" style="color: var(--gold-light) !important;">
+            Locations <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
+          </a>
+          <div class="nav-dropdown-menu-standard nav-dropdown-2col" role="menu">
+            <div>
+              <div class="nav-drop-group-label"><i class="fa-solid fa-city"></i> Bangalore (50 Areas)</div>
+              <a href="<?php echo $base_path; ?>bangalore" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-city"></i> Bangalore Hub (50 Areas)</a>
+              <a href="<?php echo $base_path; ?>bangalore/services" class="standard-drop-item"><i class="fa-solid fa-layer-group"></i> Bangalore Services (30)</a>
+              <a href="<?php echo $base_path; ?>bangalore/blog" class="standard-drop-item"><i class="fa-solid fa-book-open"></i> Bangalore Blogs</a>
+              <a href="<?php echo $base_path; ?>bangalore/contact" class="standard-drop-item"><i class="fa-solid fa-building"></i> Bangalore Office (KR Puram)</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/whitefield" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Whitefield &amp; ITPL</a>
+              <a href="<?php echo $base_path; ?>bangalore/location/koramangala" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Koramangala &amp; HSR</a>
+            </div>
+            <div>
+              <div class="nav-drop-group-label"><i class="fa-solid fa-map-location-dot"></i> Odisha (50 Cities)</div>
+              <a href="<?php echo $base_path; ?>locations" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-globe"></i> All 50 Odisha Cities</a>
+              <a href="<?php echo $base_path; ?>location/bhubaneswar" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Bhubaneswar (HQ)</a>
+              <a href="<?php echo $base_path; ?>location/cuttack" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Cuttack</a>
+              <a href="<?php echo $base_path; ?>location/rourkela" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Rourkela</a>
+              <a href="<?php echo $base_path; ?>location/berhampur" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Berhampur</a>
+              <a href="<?php echo $base_path; ?>location/sambalpur" class="standard-drop-item"><i class="fa-solid fa-location-dot"></i> Sambalpur</a>
+            </div>
+          </div>
+        </li>
+
+        <!-- 6. COMPANY & RESOURCES (Category 6) -->
+        <li class="nav-dropdown nav-dropdown-right">
+          <a href="<?php echo $base_path; ?>services" class="js-dropdown-trigger <?php echo ($active_nav === 'blog' || $active_nav === 'about' || $active_nav === 'contact') ? 'active' : ''; ?>" aria-haspopup="true" aria-expanded="false">
+            Company <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:2px;"></i>
+          </a>
+          <div class="nav-dropdown-menu-standard" role="menu">
+            <div class="nav-drop-group-label"><i class="fa-solid fa-compass"></i> Agency &amp; Resources</div>
+            <a href="<?php echo $base_path; ?>services" class="standard-drop-item" style="color:var(--gold-light) !important; font-weight:700 !important;"><i class="fa-solid fa-list-check"></i> All <?php echo count($services_catalog); ?> Services Directory</a>
+            <a href="<?php echo $base_path; ?>about" class="standard-drop-item"><i class="fa-solid fa-building-user"></i> About Web Optimizer</a>
+            <a href="<?php echo $base_path; ?>#portfolio" class="standard-drop-item"><i class="fa-solid fa-briefcase"></i> Client Case Studies (50)</a>
+            <a href="<?php echo $base_path; ?>blog" class="standard-drop-item"><i class="fa-solid fa-book-open"></i> Business Guides &amp; Blog</a>
+            <a href="<?php echo $base_path; ?>contact" class="standard-drop-item"><i class="fa-solid fa-envelope"></i> Contact Us</a>
           </div>
         </li>
       </ul>

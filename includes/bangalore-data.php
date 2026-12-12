@@ -198,6 +198,22 @@ $bangalore_services_meta = [
         'keywords'    => ['Laravel application development company in Bangalore', 'custom Laravel admin panel developers Bengaluru', 'Laravel maintenance & version upgrade Bangalore', 'Laravel REST API & SaaS development Bengaluru', 'hire senior Laravel developers near me'],
         'ideal_for'   => 'SaaS founders, B2B enterprises, logistics, healthcare & multi-vendor marketplaces across Bengaluru'
     ],
+    'nodejs-application-development' => [
+        'slug'        => 'nodejs-application-development',
+        'pillar'      => 'website',
+        'label'       => 'Node.js Project Development & Maintenance',
+        'seo_title'   => 'Node.js Project Development & Maintenance',
+        'keywords'    => ['Node.js development company in Bangalore', 'Node.js maintenance & bug fixing agency Bengaluru', 'Express NestJS REST API developers Bangalore', 'MERN stack backend development Bengaluru', 'hire senior Node.js developers near me'],
+        'ideal_for'   => 'SaaS startups, FinTech teams, logistics platforms, real-time apps & e-commerce brands across Bengaluru'
+    ],
+    'lms-application-development' => [
+        'slug'        => 'lms-application-development',
+        'pillar'      => 'website',
+        'label'       => 'Custom LMS Application Development',
+        'seo_title'   => 'Custom LMS Application Development & Maintenance',
+        'keywords'    => ['custom LMS development company in Bangalore', 'EdTech LMS web & mobile app developers Bengaluru', 'corporate training LMS software Bangalore', 'online exam & coaching LMS portal Bengaluru', 'white label LMS application developers near me'],
+        'ideal_for'   => 'EdTech startups, IT training institutes, colleges, coaching academies & corporate L&D teams in Bengaluru'
+    ],
 
     // 2. SEO (8)
     'ai-seo' => [

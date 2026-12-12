@@ -162,6 +162,46 @@ require __DIR__ . '/includes/bangalore-subnav.php';
         </div>
       <?php endforeach; ?>
 
+      <!-- LOCAL BANGALORE AREA GROWTH GUIDES -->
+      <?php
+      $area_blogs = function_exists('wo_get_bangalore_blogs_for_area') ? wo_get_bangalore_blogs_for_area($city_slug, $area_name, 3) : [];
+      if (!empty($area_blogs)):
+      ?>
+        <div class="pt-4 mt-4" style="border-top: 1px solid rgba(255,255,255,0.08);">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+            <div>
+              <span class="section-tag"><i class="fa-solid fa-book-open"></i> <?php echo htmlspecialchars($area_name); ?> Knowledge Hub</span>
+              <h3 style="font-family:var(--font-display); font-size:1.35rem; color:#fff; margin: 6px 0 0;">
+                Local SEO, Website &amp; Marketing Blogs for <?php echo htmlspecialchars($area_name); ?>, Bangalore
+              </h3>
+            </div>
+            <a href="<?php echo $base_path; ?>bangalore/blog?area=<?php echo urlencode($city_slug); ?>" class="btn-luxury-outline" style="padding:7px 14px; font-size:12px;">
+              Explore All <?php echo htmlspecialchars($area_name); ?> Blogs &rarr;
+            </a>
+          </div>
+          <div class="row g-3 mb-2">
+            <?php foreach ($area_blogs as $abSlug => $ab): ?>
+              <div class="col-lg-4 col-md-6">
+                <a href="<?php echo $base_path; ?>bangalore/blog/<?php echo htmlspecialchars($abSlug); ?>" class="deliverable-card h-100 d-flex flex-column justify-content-between p-4 text-decoration-none" style="background: rgba(14,21,38,0.84);">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge" style="background:rgba(212,175,55,0.14); color:var(--gold-light); border:1px solid var(--border-gold); font-size:10px;"><?php echo htmlspecialchars($ab['category']); ?></span>
+                      <span style="font-size:11px; color:var(--text-muted);"><?php echo htmlspecialchars($ab['read_time']); ?></span>
+                    </div>
+                    <h4 style="font-size:15px; color:#fff; font-weight:700; line-height:1.4; margin-bottom:8px;"><?php echo htmlspecialchars($ab['title']); ?></h4>
+                    <p style="font-size:12.5px; color:var(--text-muted); margin-bottom:10px;"><?php echo htmlspecialchars($ab['excerpt']); ?></p>
+                  </div>
+                  <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                    <span style="font-size:11px; color:#94a3b8;"><i class="fa-solid fa-location-dot text-gold me-1"></i><?php echo htmlspecialchars($ab['focus_area']); ?></span>
+                    <span style="font-size:12px; color:var(--gold-light); font-weight:700;">Read Guide &rarr;</span>
+                  </div>
+                </a>
+              </div>
+            <?php endforeach; ?>
+          </div>
+        </div>
+      <?php endif; ?>
+
       <!-- NEARBY BANGALORE AREAS -->
       <?php if (!empty($nearby_areas)): ?>
         <div class="pt-4 mt-4" style="border-top: 1px solid rgba(255,255,255,0.08);">

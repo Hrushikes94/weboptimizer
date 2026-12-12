@@ -44,757 +44,507 @@ $homepage_faqs = [
     ],
     [
         'q' => 'Which locations and industries do you serve?',
-        'a' => 'We are headquartered in Bhubaneswar and serve businesses across all 30 districts and 50 major commercial hubs of Odisha (including Cuttack, Rourkela, Sambalpur, Berhampur, Puri, Paradeep, Balasore, and Angul), as well as corporate and e-commerce clients across India and international markets.'
+        'a' => 'We are headquartered in Bhubaneswar with a dedicated Bangalore office, serving businesses across all 30 districts and 50 major commercial hubs of Odisha, 50 commercial belts of Bengaluru, as well as corporate and e-commerce clients across India and international markets.'
     ],
     [
         'q' => 'How do we get started or request a quotation?',
-        'a' => 'Simply click "Get a Free Consultation" or "Request a Quote", call/WhatsApp us directly at +91 7735973818, or fill out our contact form. The Web Optimizer team will review your requirements and provide a clear project roadmap and transparent quotation within 24 hours.'
+        'a' => 'Simply book a 30-minute strategy call, call/WhatsApp us directly at +91 7735973818, or fill out the enquiry form alongside these FAQs. The Web Optimizer senior team will review your requirements and provide a clear project roadmap and itemized quotation within 24 hours.'
     ]
 ];
 $page_faqs = $homepage_faqs;
+
+// 9 Flagship Custom Services for Hero 3x3 Visual Showcase Mosaic
+$flagship_services = [
+    [
+        'num' => '01',
+        'label' => 'Website Design',
+        'icon' => 'fa-solid fa-laptop-code',
+        'url' => $base_path . 'service/website-development',
+        'image' => $base_path . 'assets/images/banners/services/banner-website-development.webp',
+        'caption' => 'Custom UI/UX • 99+ Core Web Vitals • Mobile-First Speed'
+    ],
+    [
+        'num' => '02',
+        'label' => 'Digital Marketing',
+        'icon' => 'fa-solid fa-bullhorn',
+        'url' => $base_path . 'service/digital-marketing',
+        'image' => $base_path . 'assets/images/banners/services/banner-digital-marketing.webp',
+        'caption' => '360° Growth Strategy • Verified Enquiries • Clear ROI'
+    ],
+    [
+        'num' => '03',
+        'label' => 'Doctor Booking',
+        'icon' => 'fa-solid fa-user-doctor',
+        'url' => $base_path . 'service/hospital-doctor-appointment-booking',
+        'image' => $base_path . 'assets/images/banners/services/banner-hospital-doctor-appointment-booking.webp',
+        'caption' => 'Live OPD Slots • Instant UPI Payment • WhatsApp Alerts'
+    ],
+    [
+        'num' => '04',
+        'label' => 'School AMC',
+        'icon' => 'fa-solid fa-graduation-cap',
+        'url' => $base_path . 'service/school-website-maintenance',
+        'image' => $base_path . 'assets/images/banners/services/banner-school-website-maintenance.webp',
+        'caption' => 'CBSE/ICSE Disclosures • Same-Day Notices • Admissions'
+    ],
+    [
+        'num' => '05',
+        'label' => 'GST Billing App',
+        'icon' => 'fa-solid fa-file-invoice-dollar',
+        'url' => $base_path . 'service/quotation-billing-invoice-software',
+        'image' => $base_path . 'assets/images/banners/services/banner-quotation-billing-invoice-software.webp',
+        'caption' => '1-Click Quote-to-Invoice • HSN/SAC GST • WhatsApp PDF'
+    ],
+    [
+        'num' => '06',
+        'label' => 'Paid Google Ads',
+        'icon' => 'fa-brands fa-google',
+        'url' => $base_path . 'service/google-ads',
+        'image' => $base_path . 'assets/images/banners/services/banner-google-ads.webp',
+        'caption' => 'High-Intent Search PPC • Call & Lead Conversion Tracking'
+    ],
+    [
+        'num' => '07',
+        'label' => 'Meta Paid Ads',
+        'icon' => 'fa-brands fa-meta',
+        'url' => $base_path . 'service/paid-social-media',
+        'image' => $base_path . 'assets/images/banners/services/banner-paid-social-media.webp',
+        'caption' => 'Click-to-WhatsApp Ads • Retargeting Funnels • Meta CAPI'
+    ],
+    [
+        'num' => '08',
+        'label' => 'Mobile Apps',
+        'icon' => 'fa-solid fa-mobile-screen-button',
+        'url' => $base_path . 'service/mobile-application-development',
+        'image' => $base_path . 'assets/images/banners/services/banner-mobile-application-development.webp',
+        'caption' => 'Custom Android & iOS • UPI Integration • Push Alerts'
+    ],
+    [
+        'num' => '09',
+        'label' => 'Web Apps',
+        'icon' => 'fa-solid fa-cubes',
+        'url' => $base_path . 'service/custom-web-application',
+        'image' => $base_path . 'assets/images/banners/services/banner-custom-web-application.webp',
+        'caption' => 'Cloud Dashboards • CRM Workflows • Enterprise Security'
+    ]
+];
 
 require __DIR__ . '/includes/header.php';
 ?>
 
 <main>
-    <?php
-    // 9 Flagship Service Slides for the Homepage Hero Slider (100% Custom Services — Not Off-the-Shelf Products)
-    $hero_slides = [
-        [
-            'num' => '01',
-            'tab_label' => 'Website Design',
-            'icon' => 'fa-solid fa-laptop-code',
-            'badge' => 'CUSTOM WEBSITE DESIGN & DEVELOPMENT SERVICE',
-            'slogan_main' => 'Turn Every Visitor Into a Customer With ',
-            'slogan_highlight' => 'Fast, Custom Website Design',
-            'lead' => 'We provide bespoke website design and engineering services tailored to your brand—delivering mobile-first responsiveness, sub-second page speeds, and conversion-focused layouts that generate daily business enquiries.',
-            'cta_text' => 'Explore Website Design Service',
-            'cta_url' => $base_path . 'service/website-development',
-            'image' => $base_path . 'assets/images/banners/services/banner-website-development.webp',
-            'image_alt' => 'Custom Website Design and Development Service by Web Optimizer in Bhubaneswar, Odisha',
-            'image_title' => 'Website Design Service | Fast, Mobile-First Custom Business Websites',
-            'caption' => 'Custom UI/UX • 99+ Core Web Vitals • SEO-Ready Architecture'
-        ],
-        [
-            'num' => '02',
-            'tab_label' => 'Digital Marketing',
-            'icon' => 'fa-solid fa-bullhorn',
-            'badge' => 'FULL-FUNNEL DIGITAL MARKETING SERVICE',
-            'slogan_main' => 'Attract High-Intent Buyers & Scale Sales With ',
-            'slogan_highlight' => 'Data-Driven Digital Marketing',
-            'lead' => 'Our managed digital marketing services combine search engine ranking, local Google Business optimization, performance campaigns, and conversion tracking to bring qualified leads directly to your sales team.',
-            'cta_text' => 'Explore Digital Marketing Service',
-            'cta_url' => $base_path . 'service/digital-marketing',
-            'image' => $base_path . 'assets/images/banners/services/banner-digital-marketing.webp',
-            'image_alt' => 'Full-Funnel Digital Marketing Service for Business Lead Generation by Web Optimizer',
-            'image_title' => 'Digital Marketing Service | SEO, Paid Ads & Conversion Growth',
-            'caption' => '360° Growth Strategy • Verified Enquiries • Transparent ROI Reporting'
-        ],
-        [
-            'num' => '03',
-            'tab_label' => 'Hospital & Doctor Booking',
-            'icon' => 'fa-solid fa-user-doctor',
-            'badge' => 'HEALTHCARE APPOINTMENT & PAYMENT INTEGRATION SERVICE',
-            'slogan_main' => 'Simplify Patient Care With Custom ',
-            'slogan_highlight' => 'Hospital & Doctor Appointment Booking + Payment',
-            'lead' => 'We design and integrate custom online OPD slot scheduling, multi-specialty doctor calendars, instant UPI/card fee payment gateways, and automated WhatsApp patient reminders for clinics and hospitals.',
-            'cta_text' => 'Explore Doctor Booking Service',
-            'cta_url' => $base_path . 'service/hospital-doctor-appointment-booking',
-            'image' => $base_path . 'assets/images/banners/services/banner-hospital-doctor-appointment-booking.webp',
-            'image_alt' => 'Custom Hospital and Doctor Appointment Booking with Online Payment Service by Web Optimizer',
-            'image_title' => 'Hospital & Doctor Appointment Booking with Payment Service',
-            'caption' => 'Live OPD Slot Calendar • Instant UPI/Card Payment • WhatsApp Patient Alerts'
-        ],
-        [
-            'num' => '04',
-            'tab_label' => 'School Website Maintenance',
-            'icon' => 'fa-solid fa-Graduation-cap fa-graduation-cap',
-            'badge' => 'EDUCATIONAL PORTAL & ANNUAL AMC SERVICE',
-            'slogan_main' => 'Keep Your Institution Updated & Compliant With ',
-            'slogan_highlight' => 'School Website Design & Maintenance Service',
-            'lead' => 'Dedicated website development and year-round annual maintenance services for schools and colleges—covering CBSE/ICSE mandatory disclosures, notice boards, admission forms, event galleries, and security backups.',
-            'cta_text' => 'Explore School Website Service',
-            'cta_url' => $base_path . 'service/school-website-maintenance',
-            'image' => $base_path . 'assets/images/banners/services/banner-school-website-maintenance.webp',
-            'image_alt' => 'School Website Design and Annual Maintenance Service in Odisha by Web Optimizer',
-            'image_title' => 'School Website Design & Annual Maintenance (AMC) Service',
-            'caption' => 'CBSE/ICSE Mandatory Disclosure • Same-Day Notice Updates • Admission Portal'
-        ],
-        [
-            'num' => '05',
-            'tab_label' => 'Quotation & Billing App',
-            'icon' => 'fa-solid fa-file-invoice-dollar',
-            'badge' => 'CUSTOM QUOTATION & GST BILLING APPLICATION SERVICE',
-            'slogan_main' => 'Send Branded Quotes & GST Invoices in Seconds With ',
-            'slogan_highlight' => 'Custom Quotation & Billing Application Service',
-            'lead' => 'We build custom web and mobile quotation, billing, and GST invoicing applications tailored to your exact pricing rules, HSN/SAC tax slabs, and inventory workflow—with one-click WhatsApp PDF delivery.',
-            'cta_text' => 'Explore Quotation & Billing Service',
-            'cta_url' => $base_path . 'service/quotation-billing-invoice-software',
-            'image' => $base_path . 'assets/images/banners/services/banner-quotation-billing-invoice-software.webp',
-            'image_alt' => 'Custom Quotation, Billing and GST Invoicing Application Development Service by Web Optimizer',
-            'image_title' => 'Custom Quotation & GST Billing Application Development Service',
-            'caption' => '1-Click Quote-to-Invoice • HSN/SAC GST Engine • Direct WhatsApp PDF Share'
-        ],
-        [
-            'num' => '06',
-            'tab_label' => 'Paid Google Ads',
-            'icon' => 'fa-brands fa-google',
-            'badge' => 'CERTIFIED PAID GOOGLE ADS MANAGEMENT SERVICE',
-            'slogan_main' => 'Capture Ready-to-Buy Customers Instantly With ',
-            'slogan_highlight' => 'High-ROI Paid Google Ads Service',
-            'lead' => 'Our Google Ads management service puts your business at the top of Google Search the exact moment customers look for your services—maximizing phone calls and qualified form leads while eliminating wasted click spend.',
-            'cta_text' => 'Explore Paid Google Ads Service',
-            'cta_url' => $base_path . 'service/google-ads',
-            'image' => $base_path . 'assets/images/banners/services/banner-google-ads.webp',
-            'image_alt' => 'Paid Google Ads PPC Campaign Management Service by Web Optimizer',
-            'image_title' => 'Paid Google Ads Service | Search, Call-Only & Lead Generation PPC',
-            'caption' => 'High-Intent Search Keywords • Negative Keyword Shield • Call & Lead Tracking'
-        ],
-        [
-            'num' => '07',
-            'tab_label' => 'Meta Paid Ads',
-            'icon' => 'fa-brands fa-meta',
-            'badge' => 'FACEBOOK & INSTAGRAM META PAID ADS SERVICE',
-            'slogan_main' => 'Turn Social Scrolling Into Daily Enquiries With ',
-            'slogan_highlight' => 'Targeted Meta Paid Ads Service',
-            'lead' => 'We plan, design, and manage high-converting Facebook and Instagram ad campaigns—including Click-to-WhatsApp ads, instant lead forms, and retargeting funnels that connect your business with local and national buyers.',
-            'cta_text' => 'Explore Meta Paid Ads Service',
-            'cta_url' => $base_path . 'service/paid-social-media',
-            'image' => $base_path . 'assets/images/banners/services/banner-paid-social-media.webp',
-            'image_alt' => 'Meta Paid Ads Management Service for Facebook and Instagram Lead Generation by Web Optimizer',
-            'image_title' => 'Meta Paid Ads Service | Facebook & Instagram Ad Campaigns',
-            'caption' => 'Click-to-WhatsApp Ads • Precision Audience Targeting • Server-Side CAPI'
-        ],
-        [
-            'num' => '08',
-            'tab_label' => 'Mobile Application',
-            'icon' => 'fa-solid fa-mobile-screen-button',
-            'badge' => 'CUSTOM ANDROID & iOS MOBILE APP SERVICE',
-            'slogan_main' => 'Put Your Business Directly in Customers’ Hands With ',
-            'slogan_highlight' => 'Custom Mobile Application Service',
-            'lead' => 'End-to-end mobile application design, development, API integration, and Play Store / App Store deployment services—building fast, secure Android and iOS apps for booking, ordering, field teams, and customer loyalty.',
-            'cta_text' => 'Explore Mobile Application Service',
-            'cta_url' => $base_path . 'service/mobile-application-development',
-            'image' => $base_path . 'assets/images/banners/services/banner-mobile-application-development.webp',
-            'image_alt' => 'Custom Android and iOS Mobile Application Development Service by Web Optimizer',
-            'image_title' => 'Mobile Application Development Service | Custom Android & iOS Apps',
-            'caption' => 'Android & iOS Engineering • UPI & Push Notifications • Full Code Ownership'
-        ],
-        [
-            'num' => '09',
-            'tab_label' => 'Web Application',
-            'icon' => 'fa-solid fa-cubes',
-            'badge' => 'BESPOKE CLOUD WEB APPLICATION SERVICE',
-            'slogan_main' => 'Automate Complex Business Operations With ',
-            'slogan_highlight' => 'Custom Web Application Service',
-            'lead' => 'Replace disconnected spreadsheets with a secure, custom-engineered web application built around your exact business rules—featuring role-based dashboards, automated reporting, CRM workflows, and API integrations.',
-            'cta_text' => 'Explore Web Application Service',
-            'cta_url' => $base_path . 'service/custom-web-application',
-            'image' => $base_path . 'assets/images/banners/services/banner-custom-web-application.webp',
-            'image_alt' => 'Custom Cloud Web Application Development Service for Business Automation by Web Optimizer',
-            'image_title' => 'Web Application Development Service | Custom Portals & Dashboards',
-            'caption' => 'Role-Based Cloud Portals • Automated Workflows • Enterprise Security'
-        ]
-    ];
-    ?>
 
-    <!-- 1. INTERACTIVE 9-SERVICE HERO SLIDER (IMAGE + SLOGAN + ONE CLEAR CTA PER SLIDE) -->
-    <section class="hero hero-slider-section" id="hero">
+    <!-- =======================================================================
+         SECTION 1: ASYMMETRIC EXECUTIVE HERO + 3x3 SERVICE MOSAIC
+         ======================================================================= -->
+    <section class="wo-hero-section" id="hero">
       <div class="container" style="position: relative; z-index: 2;">
-        
-        <!-- Quick Service Selector Tabs (All 9 Core Services) -->
-        <div class="hero-service-tabs-bar" role="tablist" aria-label="Featured Digital and Application Services">
-          <?php foreach ($hero_slides as $s_idx => $slide): ?>
-            <button type="button"
-                    class="hero-service-tab <?php echo $s_idx === 0 ? 'active' : ''; ?>"
-                    data-hero-slide="<?php echo $s_idx; ?>"
-                    role="tab"
-                    aria-selected="<?php echo $s_idx === 0 ? 'true' : 'false'; ?>">
-              <i class="<?php echo htmlspecialchars($slide['icon']); ?>"></i>
-              <span><?php echo htmlspecialchars($slide['tab_label']); ?></span>
-            </button>
-          <?php endforeach; ?>
+        <div class="row align-items-center g-4 g-xl-5">
+
+          <!-- Left Column (~58%): Value Prop, Partner Tiles & Dual Contrast CTAs -->
+          <div class="col-lg-7">
+            <div class="wo-eyebrow">
+              <span class="wo-eyebrow-sq"></span>
+              <span>Web Engineering &bull; Custom Software &bull; Growth Marketing</span>
+            </div>
+
+            <h1 class="wo-hero-title">
+              Your Business Has Potential. We Engineer It <span class="wo-hl-gold">Unstoppable.</span>
+            </h1>
+
+            <p class="wo-hero-sub">
+              Over the last <strong>8+ years</strong>, we have helped <strong>448+ businesses</strong> across Odisha, Bengaluru, and India scale faster with sub-second websites, custom GST billing &amp; booking software, and data-led SEO &amp; paid ads.
+            </p>
+
+            <!-- 4 Crisp Platform & Capability Credibility Tiles -->
+            <div class="wo-partner-tiles" aria-label="Core Technology and Marketing Ecosystems">
+              <a href="<?php echo $base_path; ?>service/ai-seo" class="wo-partner-tile" title="Explore Google Ads, Local Maps &amp; AI SEO Services">
+                <div class="wo-partner-tile-top">
+                  <i class="fa-brands fa-google"></i>
+                  <span>Google Ads &amp; SEO</span>
+                </div>
+                <div class="wo-partner-tile-sub">Search &bull; Maps &bull; AI SEO</div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/paid-social-media" class="wo-partner-tile" title="Explore Facebook, Instagram &amp; WhatsApp Paid Ads">
+                <div class="wo-partner-tile-top">
+                  <i class="fa-brands fa-meta"></i>
+                  <span>Meta Growth</span>
+                </div>
+                <div class="wo-partner-tile-sub">FB &bull; IG &bull; WhatsApp Ads</div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/website-development" class="wo-partner-tile" title="Explore Custom Website, WordPress &amp; Shopify Development">
+                <div class="wo-partner-tile-top">
+                  <i class="fa-brands fa-wordpress"></i>
+                  <span>Web &amp; Stores</span>
+                </div>
+                <div class="wo-partner-tile-sub">WP &bull; Woo &bull; Shopify</div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="wo-partner-tile" title="Explore Custom GST Billing, OPD Booking &amp; CRM Applications">
+                <div class="wo-partner-tile-top">
+                  <i class="fa-solid fa-file-invoice-dollar"></i>
+                  <span>Custom Apps</span>
+                </div>
+                <div class="wo-partner-tile-sub">GST Billing &bull; OPD &bull; CRM</div>
+              </a>
+            </div>
+
+            <!-- Dual High-Contrast CTA Row -->
+            <div class="wo-hero-ctas">
+              <a href="#contact" class="wo-cta-primary">
+                <span>Book 30 Mins Strategy Call</span>
+                <i class="fa-solid fa-caret-right"></i>
+              </a>
+              <a href="#portfolio" class="wo-cta-secondary">
+                <span>Check Case Studies</span>
+                <i class="fa-solid fa-caret-right"></i>
+              </a>
+            </div>
+
+            <!-- Direct Senior Credibility Note -->
+            <div class="wo-hero-trust-note">
+              <span><i class="fa-solid fa-circle-check" style="color: var(--accent-emerald);"></i> 100% Code &amp; Account Ownership</span>
+              <span><i class="fa-solid fa-circle-check" style="color: var(--gold-primary);"></i> Direct Senior Team (+91 7735973818)</span>
+              <span><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> 24-Hr Itemized Quote</span>
+            </div>
+          </div>
+
+          <!-- Right Column (~42%): 3x3 Interactive Flagship Service Mosaic -->
+          <div class="col-lg-5">
+            <div class="wo-hero-mosaic-shell">
+              <div class="wo-hero-mosaic-grid" id="heroMosaicGrid">
+                <?php foreach ($flagship_services as $f_idx => $fs): ?>
+                  <a href="<?php echo htmlspecialchars($fs['url']); ?>"
+                     class="wo-mosaic-tile <?php echo $f_idx === 0 ? 'is-featured' : ''; ?>"
+                     data-mosaic-title="<?php echo htmlspecialchars($fs['label']); ?>"
+                     data-mosaic-cap="<?php echo htmlspecialchars($fs['caption']); ?>"
+                     data-mosaic-url="<?php echo htmlspecialchars($fs['url']); ?>">
+                    <img src="<?php echo htmlspecialchars($fs['image']); ?>"
+                         alt="<?php echo htmlspecialchars($fs['label'] . ' by Web Optimizer'); ?>"
+                         width="420" height="315"
+                         <?php echo $f_idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'; ?>
+                         draggable="false">
+                    <span class="wo-mosaic-num"><?php echo $fs['num']; ?></span>
+                    <span class="wo-mosaic-label">
+                      <i class="<?php echo htmlspecialchars($fs['icon']); ?>"></i>
+                      <span><?php echo htmlspecialchars($fs['label']); ?></span>
+                    </span>
+                  </a>
+                <?php endforeach; ?>
+              </div>
+
+              <!-- Live Hovered/Selected Service Strip -->
+              <div class="wo-mosaic-preview-bar">
+                <div style="min-width: 0;">
+                  <div class="wo-mosaic-preview-title" id="mosaicPreviewTitle"><?php echo htmlspecialchars($flagship_services[0]['label']); ?> Service</div>
+                  <div class="wo-mosaic-preview-cap" id="mosaicPreviewCap"><?php echo htmlspecialchars($flagship_services[0]['caption']); ?></div>
+                </div>
+                <a href="<?php echo htmlspecialchars($flagship_services[0]['url']); ?>" class="wo-mosaic-preview-link" id="mosaicPreviewLink">
+                  Explore <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
         </div>
 
-        <!-- Slides Stage -->
-        <div class="hero-slides-stage" id="heroSlidesStage">
-          <?php foreach ($hero_slides as $s_idx => $slide): ?>
-            <div class="hero-slide-item <?php echo $s_idx === 0 ? 'active' : ''; ?>" data-slide-index="<?php echo $s_idx; ?>">
-              <div class="row align-items-center g-4 g-lg-5">
-                
-                <!-- Left Column: Service Badge, Slogan, Description & Single CTA -->
-                <div class="col-lg-6">
-                  <div class="hero-badge-gold mb-3">
-                    <span class="gold-dot"></span>
-                    <span><?php echo $slide['num']; ?> / 09 &bull; <?php echo htmlspecialchars($slide['badge']); ?></span>
+        <!-- Executive Credibility Metrics Bar -->
+        <div class="wo-hero-metrics-bar" aria-label="Web Optimizer Performance Proof">
+          <a href="#portfolio" class="wo-hero-metric-item">
+            <div class="wo-hero-metric-icon"><i class="fa-solid fa-rocket"></i></div>
+            <div>
+              <div class="wo-hero-metric-val">158+</div>
+              <div class="wo-hero-metric-lbl">Production Deployments</div>
+            </div>
+          </a>
+          <a href="<?php echo $base_path; ?>about" class="wo-hero-metric-item">
+            <div class="wo-hero-metric-icon"><i class="fa-solid fa-building-user"></i></div>
+            <div>
+              <div class="wo-hero-metric-val">448+</div>
+              <div class="wo-hero-metric-lbl">Businesses Empowered</div>
+            </div>
+          </a>
+          <a href="<?php echo $base_path; ?>service/technical-seo" class="wo-hero-metric-item">
+            <div class="wo-hero-metric-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <div>
+              <div class="wo-hero-metric-val">&lt;800ms</div>
+              <div class="wo-hero-metric-lbl">Avg Mobile Load Speed</div>
+            </div>
+          </a>
+          <a href="<?php echo $base_path; ?>locations" class="wo-hero-metric-item">
+            <div class="wo-hero-metric-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div>
+              <div class="wo-hero-metric-val">100 Hubs</div>
+              <div class="wo-hero-metric-lbl">50 Odisha + 50 Bangalore</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 2: STRATEGY COMPARISON CONTRAST BAND (DOTTED-GRID MIDNIGHT)
+         Brandshark Reference: Scattered Effort vs. Clear Direction
+         ======================================================================= -->
+    <section class="wo-band-dotted" id="what-we-do">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+
+          <!-- Left Column (~33%): Thesis Headline -->
+          <div class="col-lg-4">
+            <div class="wo-eyebrow">
+              <span class="wo-eyebrow-sq"></span>
+              <span>Why Businesses Switch to Us</span>
+            </div>
+            <h2 class="wo-sec-title">
+              The Right Engineering &amp; Strategy Changes <span class="wo-hl-gold">Everything.</span>
+            </h2>
+            <p class="wo-sec-sub mb-4">
+              Most businesses stay stuck paying for disconnected freelancers—slow websites, manual Excel billing, and ad campaigns that burn budget without verified sales enquiries. We replace guesswork with one unified growth engine.
+            </p>
+            <a href="#contact" class="wo-cta-primary">
+              <span>Book 30 Mins Strategy Call</span>
+              <i class="fa-solid fa-caret-right"></i>
+            </a>
+          </div>
+
+          <!-- Right Column (~67%): 2-Card Contrast with Floating Gold Arrow -->
+          <div class="col-lg-8">
+            <div class="wo-compare-wrap">
+              <div class="wo-compare-arrow" aria-hidden="true">
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+
+              <!-- Card 1: Scattered Effort -->
+              <div class="wo-compare-card-chaos">
+                <div>
+                  <div class="wo-compare-kicker">
+                    <span class="wo-eyebrow-sq"></span>
+                    <span>More Activity</span>
                   </div>
+                  <h3 class="wo-compare-title">Scattered Effort</h3>
 
-                  <?php if ($s_idx === 0): ?>
-                    <h1 class="hero-title hero-slide-slogan">
-                      <?php echo htmlspecialchars($slide['slogan_main']); ?>
-                      <span class="gradient-text-agency"><?php echo htmlspecialchars($slide['slogan_highlight']); ?></span>
-                    </h1>
-                  <?php else: ?>
-                    <h2 class="hero-title hero-slide-slogan">
-                      <?php echo htmlspecialchars($slide['slogan_main']); ?>
-                      <span class="gradient-text-agency"><?php echo htmlspecialchars($slide['slogan_highlight']); ?></span>
-                    </h2>
-                  <?php endif; ?>
+                  <div class="wo-chaos-pills">
+                    <a href="<?php echo $base_path; ?>service/website-development" class="wo-chaos-pill" title="Fix slow templates with custom sub-second websites">Slow Templates</a>
+                    <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="wo-chaos-pill" title="Replace Excel with custom GST Quotation &amp; Billing software">Manual Excel Billing</a>
+                    <a href="<?php echo $base_path; ?>service/google-ads" class="wo-chaos-pill" title="Stop wasted clicks with ROI-tracked Google Ads">Wasted Ad Spend</a>
+                    <a href="<?php echo $base_path; ?>service/local-seo" class="wo-chaos-pill" title="Rank #1 on Google Maps with Local SEO">Zero Local SEO</a>
+                    <a href="<?php echo $base_path; ?>service/website-maintenance" class="wo-chaos-pill" title="Fix broken mobile UX and speed bottlenecks">Broken Mobile UX</a>
+                    <a href="<?php echo $base_path; ?>service/lead-generation" class="wo-chaos-pill" title="Automate WhatsApp &amp; high-intent lead generation">No WhatsApp Leads</a>
+                    <a href="<?php echo $base_path; ?>about" class="wo-chaos-pill" title="Work directly with senior engineers — no junior delays">Junior Delays</a>
+                    <a href="<?php echo $base_path; ?>about" class="wo-chaos-pill" title="100% full ownership of domain, code &amp; accounts">Vendor Lock-In</a>
+                    <a href="<?php echo $base_path; ?>service/digital-marketing" class="wo-chaos-pill" title="Turn traffic into verified enquiries">Low Conversion</a>
+                    <a href="<?php echo $base_path; ?>service/api-integrations" class="wo-chaos-pill" title="Connect CRM, payments, WhatsApp &amp; website APIs">Disconnected Tools</a>
+                  </div>
+                </div>
 
-                  <p class="hero-lead mb-4">
-                    <?php echo htmlspecialchars($slide['lead']); ?>
-                  </p>
+                <a href="<?php echo $base_path; ?>contact" class="wo-compare-result-bar">
+                  RESULT : BUSY, NOT PROFITABLE &rarr; FIX THIS WITH US
+                </a>
+              </div>
 
-                  <!-- Strictly ONE Focused CTA Per Slide -->
-                  <div class="hero-actions mb-3">
-                    <a href="<?php echo htmlspecialchars($slide['cta_url']); ?>" class="btn-gold hero-single-cta">
-                      <span><?php echo htmlspecialchars($slide['cta_text']); ?></span>
-                      <i class="fa-solid fa-arrow-right ms-2"></i>
+              <!-- Card 2: Clear Direction -->
+              <div class="wo-compare-card-clear">
+                <div>
+                  <div class="wo-compare-kicker">
+                    <span class="wo-eyebrow-sq"></span>
+                    <span>Clear Direction</span>
+                  </div>
+                  <h3 class="wo-compare-title">Engineered Growth</h3>
+
+                  <div class="wo-clear-stack">
+                    <a href="<?php echo $base_path; ?>service/website-development" class="wo-clear-row">
+                      <div class="wo-clear-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                      <div>
+                        <h4>Sub-Second Websites &amp; Stores</h4>
+                        <p>Mobile-first custom architecture built to convert visitors into calls.</p>
+                      </div>
+                    </a>
+
+                    <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="wo-clear-row">
+                      <div class="wo-clear-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                      <div>
+                        <h4>Custom GST Billing &amp; Ops Apps</h4>
+                        <p>Tailored quoting, invoicing, OPD booking, and WhatsApp PDF delivery.</p>
+                      </div>
+                    </a>
+
+                    <a href="<?php echo $base_path; ?>service/ai-seo" class="wo-clear-row">
+                      <div class="wo-clear-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                      <div>
+                        <h4>Google, Maps &amp; AI Search SEO</h4>
+                        <p>Rank #1 where high-intent local and national buyers search first.</p>
+                      </div>
+                    </a>
+
+                    <a href="<?php echo $base_path; ?>service/performance-marketing" class="wo-clear-row">
+                      <div class="wo-clear-icon"><i class="fa-solid fa-bullseye"></i></div>
+                      <div>
+                        <h4>ROI Paid Ads &amp; Lead CRM</h4>
+                        <p>Tracked Google &amp; Meta enquiries routed straight to your sales team.</p>
+                      </div>
                     </a>
                   </div>
-
-                  <div class="hero-service-note">
-                    <i class="fa-solid fa-circle-check" style="color: var(--gold-primary);"></i>
-                    <span>100% Custom-Engineered Service Tailored to Your Business &bull; Direct Senior Support (+91 7735973818)</span>
-                  </div>
                 </div>
-
-                <!-- Right Column: Visual Service Banner Image Frame -->
-                <div class="col-lg-6">
-                  <div class="hero-slide-image-card">
-                    <div class="hero-slide-img-wrapper">
-                      <img src="<?php echo htmlspecialchars($slide['image']); ?>"
-                           alt="<?php echo htmlspecialchars($slide['image_alt']); ?>"
-                           title="<?php echo htmlspecialchars($slide['image_title']); ?>"
-                           width="1280"
-                           height="720"
-                           <?php echo $s_idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'; ?>
-                           draggable="false"
-                           class="img-fluid hero-slide-img">
-                      <div class="hero-slide-caption-bar">
-                        <span class="gold-dot"></span>
-                        <span><?php echo htmlspecialchars($slide['caption']); ?></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
               </div>
             </div>
-          <?php endforeach; ?>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 3: CONNECTED GROWTH PLATFORMS + 5-STEP METHODOLOGY FLYWHEEL
+         ======================================================================= -->
+    <section class="wo-band-obsidian" id="methodology">
+      <div class="container">
+
+        <!-- Part 3A: Connected Growth & Technology Platforms Card -->
+        <div class="wo-platforms-card">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <div class="wo-eyebrow mb-2">
+                <span class="wo-eyebrow-sq"></span>
+                <span>Integrated Ecosystem</span>
+              </div>
+              <h2 class="wo-sec-title mb-2" style="font-size: clamp(1.45rem, 2.3vw, 2rem);">
+                Connected to the World’s Most Powerful <span class="wo-hl-gold">Growth &amp; Tech Platforms.</span>
+              </h2>
+              <p class="wo-sec-sub" style="font-size: 14px;">
+                We engineer seamless connections between your storefront, billing software, ad channels, payment gateways, and WhatsApp CRM.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <div class="wo-platform-tiles-row">
+                <a href="<?php echo $base_path; ?>service/google-ads" class="wo-platform-tile" title="Explore Google Search &amp; Paid Ads Management">
+                  <i class="fa-brands fa-google"></i>
+                  <span>Google Search &amp; Ads</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/paid-social-media" class="wo-platform-tile" title="Explore Meta Facebook &amp; Instagram Paid Ads">
+                  <i class="fa-brands fa-meta"></i>
+                  <span>Meta FB &amp; IG Ads</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/wordpress-development" class="wo-platform-tile" title="Explore Custom WordPress &amp; WooCommerce Development">
+                  <i class="fa-brands fa-wordpress"></i>
+                  <span>WordPress &amp; Woo</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/shopify-development" class="wo-platform-tile" title="Explore Shopify E-Commerce Store Development">
+                  <i class="fa-brands fa-shopify"></i>
+                  <span>Shopify Commerce</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/api-integrations" class="wo-platform-tile" title="Explore WhatsApp Business API &amp; Custom Integrations">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>WhatsApp API</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/ecommerce-development" class="wo-platform-tile" title="Explore Razorpay, UPI &amp; E-Commerce Payment Integration">
+                  <i class="fa-solid fa-indian-rupee-sign"></i>
+                  <span>Razorpay &amp; UPI</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/nodejs-application-development" class="wo-platform-tile" title="Explore Node.js, React.js &amp; Laravel Application Development &amp; Maintenance">
+                  <i class="fa-brands fa-node-js"></i>
+                  <span>Node, React &amp; Laravel</span>
+                </a>
+                <a href="<?php echo $base_path; ?>service/lead-generation" class="wo-platform-tile" title="Explore GA4 Conversion Tracking &amp; Lead Generation Funnels">
+                  <i class="fa-solid fa-chart-line"></i>
+                  <span>GA4 &amp; Lead CRM</span>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- Slider Controls Bar: Prev/Next Arrows, Dots & Progress Bar -->
-        <div class="hero-slider-controls-bar">
-          <div class="d-flex align-items-center gap-2">
-            <button type="button" class="hero-nav-arrow" id="heroPrevBtn" aria-label="Previous Service Slide">
-              <i class="fa-solid fa-chevron-left"></i>
-            </button>
-            <button type="button" class="hero-nav-arrow" id="heroNextBtn" aria-label="Next Service Slide">
-              <i class="fa-solid fa-chevron-right"></i>
-            </button>
-            <span class="hero-slide-counter ms-2" id="heroSlideCounter">Slide 01 of 09</span>
+        <!-- Part 3B: Simple, Crystal-Clear 4-Step Working Process -->
+        <div class="wo-process-block" id="our-process">
+          <div class="wo-sec-head centered mb-4">
+            <div class="wo-eyebrow">
+              <span class="wo-eyebrow-sq"></span>
+              <span>How We Work</span>
+            </div>
+            <h2 class="wo-sec-title">
+              Our Simple 4-Step <span class="wo-hl-gold">Working Process.</span>
+            </h2>
+            <p class="wo-sec-sub">
+              Clear milestones, zero technical confusion, and transparent delivery—from your first call to launch and ongoing support.
+            </p>
           </div>
 
-          <div class="hero-slider-dots" id="heroSliderDots">
-            <?php foreach ($hero_slides as $s_idx => $slide): ?>
-              <button type="button"
-                      class="hero-dot <?php echo $s_idx === 0 ? 'active' : ''; ?>"
-                      data-hero-dot="<?php echo $s_idx; ?>"
-                      aria-label="Go to slide <?php echo ($s_idx + 1) . ': ' . htmlspecialchars($slide['tab_label']); ?>"></button>
-            <?php endforeach; ?>
+          <div class="wo-process-grid">
+            <div class="wo-process-card">
+              <div class="wo-process-top">
+                <span class="wo-process-step-num">01</span>
+                <div class="wo-process-icon"><i class="fa-solid fa-comments"></i></div>
+              </div>
+              <h3>Free Consultation &amp; Clear Quote</h3>
+              <p>We listen to your goals, audit your existing website or workflow, and share a transparent roadmap, timeline, and itemized quotation within 24 hours.</p>
+              <div class="wo-process-deliverable"><i class="fa-solid fa-check"></i> Clear Scope &amp; Fixed Quote</div>
+            </div>
+
+            <div class="wo-process-card">
+              <div class="wo-process-top">
+                <span class="wo-process-step-num">02</span>
+                <div class="wo-process-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              </div>
+              <h3>Design &amp; Approval First</h3>
+              <p>We craft clean, mobile-friendly UI/UX layouts, database blueprints, and persuasive copy so you see and approve the exact look before coding begins.</p>
+              <div class="wo-process-deliverable"><i class="fa-solid fa-check"></i> Approved Design Preview</div>
+            </div>
+
+            <div class="wo-process-card">
+              <div class="wo-process-top">
+                <span class="wo-process-step-num">03</span>
+                <div class="wo-process-icon"><i class="fa-solid fa-code"></i></div>
+              </div>
+              <h3>Development, SEO &amp; QA Testing</h3>
+              <p>Our senior engineers build your website, Node.js/Laravel/React app, GST billing software, or ad funnel—tested thoroughly for speed, mobile UX &amp; security.</p>
+              <div class="wo-process-deliverable"><i class="fa-solid fa-check"></i> Staging Link &amp; Speed Test</div>
+            </div>
+
+            <div class="wo-process-card">
+              <div class="wo-process-top">
+                <span class="wo-process-step-num">04</span>
+                <div class="wo-process-icon"><i class="fa-solid fa-rocket"></i></div>
+              </div>
+              <h3>Launch, Ownership &amp; Support</h3>
+              <p>We go live smoothly with SSL, backups &amp; WhatsApp lead tracking, hand over 100% code/account ownership, and stay with you for ongoing maintenance &amp; growth.</p>
+              <div class="wo-process-deliverable"><i class="fa-solid fa-check"></i> 100% Ownership + Ongoing Care</div>
+            </div>
           </div>
 
-          <div class="hero-autoplay-progress">
-            <div class="hero-autoplay-fill" id="heroAutoplayFill"></div>
-          </div>
-        </div>
-
-        <!-- Key Agency Credibility Metrics Strip -->
-        <div class="row g-3 mt-3 pt-3 border-top border-secondary border-opacity-25">
-          <div class="col-6 col-md-3">
-            <div class="stat-card text-center py-3">
-              <div class="stat-num" style="font-size: 1.55rem;">158+</div>
-              <div class="stat-desc">Projects Delivered</div>
-            </div>
-          </div>
-          <div class="col-6 col-md-3">
-            <div class="stat-card text-center py-3">
-              <div class="stat-num" style="font-size: 1.55rem;">448+</div>
-              <div class="stat-desc">Business Clients</div>
-            </div>
-          </div>
-          <div class="col-6 col-md-3">
-            <div class="stat-card text-center py-3">
-              <div class="stat-num" style="font-size: 1.55rem;">&lt;800ms</div>
-              <div class="stat-desc">Avg Page Speed</div>
-            </div>
-          </div>
-          <div class="col-6 col-md-3">
-            <div class="stat-card text-center py-3">
-              <div class="stat-num" style="font-size: 1.55rem;">8+ Yrs</div>
-              <div class="stat-desc">Service Excellence</div>
-            </div>
+          <div class="text-center mt-4 pt-2">
+            <a href="#contact" class="wo-cta-primary">
+              <span>Start Step 01 — Book Free Call</span>
+              <i class="fa-solid fa-caret-right"></i>
+            </a>
           </div>
         </div>
 
       </div>
     </section>
 
-    <style>
-      .hero-slider-section {
-        padding-top: 32px;
-        padding-bottom: 44px;
-        position: relative;
-        overflow: hidden;
-      }
-      .hero-service-tabs-bar {
-        display: flex;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        gap: 8px;
-        padding-bottom: 12px;
-        margin-bottom: 24px;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        scrollbar-width: thin;
-      }
-      .hero-service-tabs-bar::-webkit-scrollbar {
-        height: 4px;
-      }
-      .hero-service-tabs-bar::-webkit-scrollbar-thumb {
-        background: rgba(212, 175, 55, 0.35);
-        border-radius: 99px;
-      }
-      .hero-service-tab {
-        flex: 0 0 auto;
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        padding: 8px 14px;
-        border-radius: 999px;
-        font-size: 12.5px;
-        font-weight: 600;
-        color: #cbd5e1;
-        background: rgba(15, 23, 42, 0.75);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        cursor: pointer;
-        transition: all 0.25s ease;
-        white-space: nowrap;
-      }
-      .hero-service-tab i {
-        color: var(--gold-primary);
-        font-size: 12px;
-      }
-      .hero-service-tab:hover {
-        color: #ffffff;
-        border-color: rgba(212, 175, 55, 0.5);
-        background: rgba(30, 41, 59, 0.9);
-      }
-      .hero-service-tab.active {
-        color: #090d16;
-        background: linear-gradient(135deg, #f5d061 0%, #d4af37 100%);
-        border-color: #f5d061;
-        font-weight: 700;
-        box-shadow: 0 4px 16px rgba(212, 175, 55, 0.3);
-      }
-      .hero-service-tab.active i {
-        color: #090d16;
-      }
-      .hero-slides-stage {
-        position: relative;
-        min-height: 410px;
-      }
-      .hero-slide-item {
-        display: none;
-      }
-      .hero-slide-item.active {
-        display: block;
-        opacity: 1;
-      }
-      .hero-slide-item.active.is-animating {
-        animation: heroSlideFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-      }
-      @keyframes heroSlideFadeIn {
-        from {
-          opacity: 0;
-          transform: translateY(10px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      .hero-slide-slogan {
-        font-size: clamp(1.85rem, 3.3vw, 2.85rem);
-        line-height: 1.18;
-        margin-bottom: 16px;
-        font-weight: 800;
-      }
-      .hero-single-cta {
-        display: inline-flex;
-        align-items: center;
-        padding: 14px 28px;
-        font-size: 15px;
-        font-weight: 700;
-        border-radius: 10px;
-        box-shadow: 0 10px 25px rgba(212, 175, 55, 0.28);
-      }
-      .hero-service-note {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        font-size: 12.5px;
-        color: #94a3b8;
-        margin-top: 6px;
-      }
-      .hero-slide-image-card {
-        position: relative;
-        padding: 10px;
-        border-radius: 18px;
-        background: linear-gradient(145deg, rgba(30, 41, 59, 0.75), rgba(15, 23, 42, 0.92));
-        border: 1px solid rgba(212, 175, 55, 0.32);
-        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-      }
-      .hero-slide-img-wrapper {
-        position: relative;
-        border-radius: 12px;
-        overflow: hidden;
-        aspect-ratio: 16 / 9;
-        background: #090d16;
-      }
-      .hero-slide-img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        transition: transform 0.6s ease;
-      }
-      .hero-slide-image-card:hover .hero-slide-img {
-        transform: scale(1.02);
-      }
-      .hero-slide-caption-bar {
-        position: absolute;
-        left: 12px;
-        right: 12px;
-        bottom: 12px;
-        padding: 8px 14px;
-        border-radius: 10px;
-        background: rgba(9, 13, 22, 0.88);
-        backdrop-filter: blur(8px);
-        border: 1px solid rgba(212, 175, 55, 0.3);
-        color: #f8fafc;
-        font-size: 12px;
-        font-weight: 600;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .hero-slider-controls-bar {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 14px;
-        margin-top: 24px;
-        padding-top: 16px;
-        border-top: 1px solid rgba(255, 255, 255, 0.08);
-      }
-      .hero-nav-arrow {
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        border: 1px solid rgba(212, 175, 55, 0.4);
-        background: rgba(15, 23, 42, 0.85);
-        color: #f8fafc;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        transition: all 0.2s ease;
-      }
-      .hero-nav-arrow:hover {
-        background: var(--gold-primary);
-        color: #090d16;
-        border-color: var(--gold-primary);
-      }
-      .hero-slide-counter {
-        font-size: 12.5px;
-        font-weight: 700;
-        color: #cbd5e1;
-        letter-spacing: 0.5px;
-      }
-      .hero-slider-dots {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .hero-dot {
-        width: 10px;
-        height: 10px;
-        border-radius: 99px;
-        border: none;
-        background: rgba(255, 255, 255, 0.22);
-        cursor: pointer;
-        transition: all 0.25s ease;
-        padding: 0;
-      }
-      .hero-dot.active {
-        width: 28px;
-        background: var(--gold-primary);
-      }
-      .hero-autoplay-progress {
-        width: 140px;
-        height: 5px;
-        border-radius: 99px;
-        background: rgba(255, 255, 255, 0.12);
-        overflow: hidden;
-      }
-      .hero-autoplay-fill {
-        height: 100%;
-        width: 0%;
-        background: linear-gradient(90deg, var(--gold-primary), #38bdf8);
-        transition: width 0.1s linear;
-      }
-      @media (max-width: 991.98px) {
-        .hero-slides-stage {
-          min-height: auto;
-        }
-        .hero-slide-slogan {
-          font-size: 1.75rem;
-        }
-      }
-      @media (max-width: 575.98px) {
-        .hero-single-cta {
-          width: 100%;
-          justify-content: center;
-        }
-        .hero-autoplay-progress {
-          display: none;
-        }
-      }
-    </style>
-
-    <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        var slides = document.querySelectorAll('.hero-slide-item');
-        var tabs = document.querySelectorAll('.hero-service-tab');
-        var dots = document.querySelectorAll('.hero-dot');
-        var prevBtn = document.getElementById('heroPrevBtn');
-        var nextBtn = document.getElementById('heroNextBtn');
-        var counterEl = document.getElementById('heroSlideCounter');
-        var progressFill = document.getElementById('heroAutoplayFill');
-        var stage = document.getElementById('heroSlidesStage');
-        if (!slides.length) return;
-
-        var currentIndex = 0;
-        var totalSlides = slides.length;
-        var intervalMs = 6500;
-        var isPaused = false;
-        var autoTimer = null;
-
-        function pad2(n) {
-          return n < 10 ? '0' + n : '' + n;
-        }
-
-        function resetProgressAnim() {
-          if (!progressFill) return;
-          progressFill.style.transition = 'none';
-          progressFill.style.width = '0%';
-          requestAnimationFrame(function () {
-            requestAnimationFrame(function () {
-              progressFill.style.transition = 'width ' + intervalMs + 'ms linear';
-              progressFill.style.width = '100%';
-            });
-          });
-        }
-
-        function goToSlide(idx) {
-          currentIndex = (idx + totalSlides) % totalSlides;
-          slides.forEach(function (s, i) {
-            var isAct = i === currentIndex;
-            s.classList.toggle('active', isAct);
-            s.classList.toggle('is-animating', isAct);
-          });
-          tabs.forEach(function (t, i) {
-            var active = i === currentIndex;
-            t.classList.toggle('active', active);
-            t.setAttribute('aria-selected', active ? 'true' : 'false');
-          });
-          dots.forEach(function (d, i) {
-            d.classList.toggle('active', i === currentIndex);
-          });
-          if (counterEl) {
-            counterEl.textContent = 'Slide ' + pad2(currentIndex + 1) + ' of ' + pad2(totalSlides);
-          }
-          if (autoTimer) resetProgressAnim();
-        }
-
-        tabs.forEach(function (tab) {
-          tab.addEventListener('click', function () {
-            var target = parseInt(tab.getAttribute('data-hero-slide'), 10);
-            if (!isNaN(target)) goToSlide(target);
-          });
-        });
-
-        dots.forEach(function (dot) {
-          dot.addEventListener('click', function () {
-            var target = parseInt(dot.getAttribute('data-hero-dot'), 10);
-            if (!isNaN(target)) goToSlide(target);
-          });
-        });
-
-        if (prevBtn) {
-          prevBtn.addEventListener('click', function () {
-            goToSlide(currentIndex - 1);
-          });
-        }
-        if (nextBtn) {
-          nextBtn.addEventListener('click', function () {
-            goToSlide(currentIndex + 1);
-          });
-        }
-
-        // Touch swipe support on mobile/tablet
-        var touchStartX = 0;
-        if (stage) {
-          stage.addEventListener('touchstart', function (e) {
-            if (e.changedTouches && e.changedTouches.length) {
-              touchStartX = e.changedTouches[0].screenX;
-            }
-          }, { passive: true });
-          stage.addEventListener('touchend', function (e) {
-            if (e.changedTouches && e.changedTouches.length) {
-              var diff = e.changedTouches[0].screenX - touchStartX;
-              if (Math.abs(diff) > 45) {
-                if (diff < 0) goToSlide(currentIndex + 1);
-                else goToSlide(currentIndex - 1);
-              }
-            }
-          }, { passive: true });
-          stage.addEventListener('mouseenter', function () { isPaused = true; });
-          stage.addEventListener('mouseleave', function () { isPaused = false; });
-        }
-
-        // Start gentle auto-advance after initial LCP paint settles (zero 55ms polling churn, zero NO_LCP)
-        window.addEventListener('load', function () {
-          setTimeout(function () {
-            resetProgressAnim();
-            autoTimer = setInterval(function () {
-              if (!isPaused) goToSlide(currentIndex + 1);
-            }, intervalMs);
-          }, 12000);
-        });
-      });
-    </script>
-
-    <!-- 2. WHAT WE DO & HOW WE HELP BUSINESSES -->
-    <section class="section-wrap" id="what-we-do" style="padding-bottom: 20px;">
+    <!-- =======================================================================
+         SECTION 4: CORE SERVICES ECOSYSTEM EXPLORER
+         ======================================================================= -->
+    <section class="wo-band-surface" id="specialties">
       <div class="container">
-        <div class="section-header text-center mb-5">
-          <span class="section-tag"><i class="fa-solid fa-compass"></i> What We Do &amp; How We Help</span>
-          <h2 class="section-title-lg">Practical Technology &amp; Marketing Solutions That Solve Real Business Problems</h2>
-          <p class="section-desc mx-auto" style="max-width: 840px;">
-            Many businesses struggle with slow websites that generate zero enquiries, manual spreadsheet billing that wastes staff hours, or advertising campaigns that burn budget without bringing qualified buyers. Here is how Web Optimizer solves those challenges:
+        <div class="wo-sec-head centered">
+          <div class="wo-eyebrow">
+            <span class="wo-eyebrow-sq"></span>
+            <span>Complete Service Catalog</span>
+          </div>
+          <h2 class="wo-sec-title">
+            Explore Our <?php echo count($services_catalog); ?> Specialized Digital &amp; <span class="wo-hl-gold">Engineering Services.</span>
+          </h2>
+          <p class="wo-sec-sub">
+            Filter by strategic pillar below or switch to Grid view to scan our full web, software, SEO, paid ads, and automation capabilities.
           </p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
-              <div>
-                <div class="dropdown-item-icon mb-3" style="width:46px; height:46px; font-size:19px;">
-                  <i class="fa-solid fa-laptop-code"></i>
-                </div>
-                <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">
-                  1. High-Converting Websites &amp; Stores
-                </h3>
-                <p style="font-size: 13.5px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px;">
-                  We design and develop fast, mobile-first corporate websites, WordPress platforms, and WooCommerce/Shopify online stores that build instant customer trust and make inquiring or buying effortless.
-                </p>
-              </div>
-              <a href="<?php echo $base_path; ?>service/website-development" style="font-size: 12.5px; color: var(--gold-light); font-weight: 700; text-decoration: none;">
-                Explore Website Design &rarr;
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
-              <div>
-                <div class="dropdown-item-icon mb-3" style="width:46px; height:46px; font-size:19px;">
-                  <i class="fa-solid fa-file-invoice-dollar"></i>
-                </div>
-                <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">
-                  2. Custom Quotation &amp; GST Billing Apps
-                </h3>
-                <p style="font-size: 13.5px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px;">
-                  We replace manual Excel sheets with custom web and mobile software for instant quotation creation, one-click GST invoicing, inventory tracking, customer ledger management, and WhatsApp PDF sharing.
-                </p>
-              </div>
-              <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" style="font-size: 12.5px; color: var(--gold-light); font-weight: 700; text-decoration: none;">
-                Explore Billing Software &rarr;
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
-              <div>
-                <div class="dropdown-item-icon mb-3" style="width:46px; height:46px; font-size:19px;">
-                  <i class="fa-solid fa-magnifying-glass-chart"></i>
-                </div>
-                <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">
-                  3. Google &amp; AI Search Visibility (SEO)
-                </h3>
-                <p style="font-size: 13.5px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px;">
-                  We help customers find your business first on Google Search, Google Maps Local 3-Pack, and AI search engines through technical SEO, local optimization, and authoritative buyer-focused content.
-                </p>
-              </div>
-              <a href="<?php echo $base_path; ?>service/ai-seo" style="font-size: 12.5px; color: var(--gold-light); font-weight: 700; text-decoration: none;">
-                Explore SEO Services &rarr;
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
-              <div>
-                <div class="dropdown-item-icon mb-3" style="width:46px; height:46px; font-size:19px;">
-                  <i class="fa-solid fa-bullseye"></i>
-                </div>
-                <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">
-                  4. Paid Leads, Social &amp; Automation
-                </h3>
-                <p style="font-size: 13.5px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px;">
-                  We generate immediate, qualified sales enquiries through targeted Google Ads, Meta &amp; LinkedIn campaigns, cohesive brand design, and 24/7 WhatsApp Business API lead qualification.
-                </p>
-              </div>
-              <a href="<?php echo $base_path; ?>service/performance-marketing" style="font-size: 12.5px; color: var(--gold-light); font-weight: 700; text-decoration: none;">
-                Explore Lead Generation &rarr;
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. OUR CORE SERVICES (6 STRATEGIC PILLARS + 47 SPECIALIZED SERVICES) -->
-    <section class="section-wrap" id="specialties">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Our Core Services</span>
-          <h2 class="section-title-lg">Explore Our <?php echo count($services_catalog); ?> Specialized Digital &amp; Technology Services</h2>
-          <p class="section-desc">
-            Filter by category below or browse our complete directory of website engineering, custom software, SEO, paid advertising, social media, branding, and automation services.
-          </p>
-        </div>
-
-        <!-- Service Category Filter Tabs (Dynamic from $service_parents) -->
+        <!-- Service Category Filter Tabs -->
         <div class="portfolio-filter-nav" id="skillsFilterNav" style="margin-bottom: 28px;">
           <button class="port-filter-btn active skills-filter-btn" data-filter="all">
             <i class="fa-solid fa-layer-group"></i> All Services <span class="count-badge"><?php echo count($services_catalog); ?></span>
           </button>
-          <?php foreach ($service_parents as $parent_key => $p): 
+          <?php foreach ($service_parents as $parent_key => $p):
             $cat_count = 0;
             foreach ($services_catalog as $sc) {
               if (($sc['parent_slug'] ?? '') === $parent_key) $cat_count++;
@@ -813,22 +563,22 @@ require __DIR__ . '/includes/header.php';
           </button>
 
           <div class="slider-track" id="skillsTrack">
-            <?php 
-            foreach ($services_catalog as $svc_slug => $svc): 
+            <?php
+            foreach ($services_catalog as $svc_slug => $svc):
               $cat_slug = $svc['parent_slug'] ?? 'web-development';
               $badge_color = !empty($svc['badge_color']) ? $svc['badge_color'] : 'gold';
-              $badge_style = ($badge_color === 'blue' || $badge_color === '#38bdf8') 
-                ? 'color:#38bdf8; border-color:#38bdf8;' 
-                : (($badge_color === 'purple' || $badge_color === '#c084fc') 
-                    ? 'color:#c084fc; border-color:#c084fc;' 
-                    : (($badge_color === 'green' || $badge_color === '#34d399') 
-                        ? 'color:#34d399; border-color:#34d399;' 
+              $badge_style = ($badge_color === 'blue' || $badge_color === '#38bdf8')
+                ? 'color:#38bdf8; border-color:#38bdf8;'
+                : (($badge_color === 'purple' || $badge_color === '#c084fc')
+                    ? 'color:#c084fc; border-color:#c084fc;'
+                    : (($badge_color === 'green' || $badge_color === '#34d399')
+                        ? 'color:#34d399; border-color:#34d399;'
                         : ''));
               $subtitle = $svc['meta_description'] ?? $svc['hero_lead'] ?? '';
               if (function_exists('mb_strimwidth')) {
-                $subtitle = mb_strimwidth($subtitle, 0, 110, '...');
-              } else if (strlen($subtitle) > 110) {
-                $subtitle = substr($subtitle, 0, 107) . '...';
+                $subtitle = mb_strimwidth($subtitle, 0, 108, '...');
+              } else if (strlen($subtitle) > 108) {
+                $subtitle = substr($subtitle, 0, 105) . '...';
               }
             ?>
               <div class="capability-card" data-category="<?php echo htmlspecialchars($cat_slug); ?>">
@@ -843,9 +593,9 @@ require __DIR__ . '/includes/header.php';
                 <h3 class="card-title"><?php echo htmlspecialchars($svc['title']); ?></h3>
                 <div class="card-subtitle"><?php echo htmlspecialchars($subtitle); ?></div>
                 <ul class="numbered-features">
-                  <?php 
-                  $delivs = array_slice($svc['deliverables'] ?? [], 0, 5);
-                  foreach ($delivs as $d_idx => $deliv): 
+                  <?php
+                  $delivs = array_slice($svc['deliverables'] ?? [], 0, 4);
+                  foreach ($delivs as $d_idx => $deliv):
                   ?>
                     <li>
                       <span class="num-pill"><?php echo ($d_idx + 1); ?></span>
@@ -886,13 +636,13 @@ require __DIR__ . '/includes/header.php';
           </div>
         </div>
 
-        <!-- CONNECTING BRIDGE: EXPLORE FULL SERVICES DIRECTORY -->
-        <div class="service-ecosystem-bar mt-4 p-4 rounded-3" style="background: linear-gradient(135deg, rgba(14, 21, 38, 0.95) 0%, rgba(8, 13, 26, 0.98) 100%); border: 1px solid var(--border-gold); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        <!-- Services Ecosystem Bridge Bar -->
+        <div class="service-ecosystem-bar mt-4 p-4 rounded-3" style="background: linear-gradient(135deg, rgba(15, 22, 41, 0.95) 0%, rgba(8, 13, 26, 0.98) 100%); border: 1px solid var(--border-gold); box-shadow: 0 10px 30px rgba(0,0,0,0.45);">
           <div class="row align-items-center g-3">
             <div class="col-lg-7">
               <div class="d-flex align-items-center gap-2 mb-2">
                 <span class="badge" style="background: rgba(212, 175, 55, 0.15); color: var(--gold-light); border: 1px solid var(--border-gold); font-size: 11px;">
-                  <i class="fa-solid fa-network-wired me-1"></i> TAILORED SOLUTIONS
+                  <i class="fa-solid fa-network-wired me-1"></i> TAILORED ROADMAPS
                 </span>
                 <span style="font-size: 12px; color: var(--text-dim);">
                   <?php echo count($services_catalog); ?> Dedicated Services &bull; Custom Proposals Within 24 Hours
@@ -917,260 +667,38 @@ require __DIR__ . '/includes/header.php';
             </div>
           </div>
 
-          <!-- Quick Service Pills Jump Bar -->
           <div class="pt-3 mt-3 border-top border-secondary border-opacity-25 d-flex flex-wrap align-items-center gap-2">
-            <span style="font-size: 11px; color: var(--gold-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Featured Services:</span>
-            <a href="<?php echo $base_path; ?>service/website-development" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Website Design Service</a>
-            <a href="<?php echo $base_path; ?>service/digital-marketing" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Digital Marketing Service</a>
-            <a href="<?php echo $base_path; ?>service/hospital-doctor-appointment-booking" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Hospital &amp; Doctor Appointment Booking</a>
-            <a href="<?php echo $base_path; ?>service/school-website-maintenance" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">School Website Maintenance</a>
-            <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Quotation &amp; Billing Application Service</a>
-            <a href="<?php echo $base_path; ?>service/google-ads" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Paid Google Ads Service</a>
-            <a href="<?php echo $base_path; ?>service/paid-social-media" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Meta Paid Ads Service</a>
-            <a href="<?php echo $base_path; ?>service/mobile-application-development" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Mobile Application Service</a>
-            <a href="<?php echo $base_path; ?>service/custom-web-application" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;">Web Application Service</a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 4. WHY CHOOSE WEB OPTIMIZER & OUR WORKING PROCESS -->
-    <section class="section-wrap section-about-luminous" id="about">
-      <div class="container">
-        <div class="section-header text-start mb-5">
-          <span class="about-luminous-tag"><i class="fa-solid fa-award"></i> Why Choose Web Optimizer</span>
-          <h2 class="about-luminous-title" style="text-align: left !important;">Built on Clean Engineering, Honest Advice &amp; Measurable Business Results</h2>
-          <p class="about-luminous-desc" style="text-align: left !important; margin-left: 0 !important; max-width: 860px;">
-            Since 2017, <strong>Web Optimizer</strong> has helped over 448 businesses replace slow, ineffective templates with custom-engineered websites, automated billing software, and transparent digital marketing campaigns.
-          </p>
-        </div>
-
-        <div class="row g-4 align-items-center">
-          <!-- Left Column: Why Choose Us Pillars & Founder Credibility -->
-          <div class="col-lg-6">
-            <div class="row g-3 mb-4">
-              <div class="col-sm-6">
-                <div class="about-card-white h-100">
-                  <div class="about-icon-orb orb-blue">
-                    <i class="fa-solid fa-bolt"></i>
-                  </div>
-                  <h4>Fast, Mobile-First Websites</h4>
-                  <p>We write clean, lightweight code with zero template bloat—achieving sub-second loading speeds and 95–100 Core Web Vitals scores.</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="about-card-white h-100">
-                  <div class="about-icon-orb orb-emerald">
-                    <i class="fa-solid fa-shield-halved"></i>
-                  </div>
-                  <h4>100% Ownership &amp; Security</h4>
-                  <p>You retain full ownership of your domain, source code, database, and ad accounts, protected by enterprise WAF security and daily backups.</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="about-card-white h-100">
-                  <div class="about-icon-orb orb-purple">
-                    <i class="fa-solid fa-chart-line"></i>
-                  </div>
-                  <h4>Focused on Real Enquiries</h4>
-                  <p>Every design decision, SEO keyword, and ad campaign is built to increase qualified phone calls, WhatsApp chats, and customer orders.</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="about-card-white h-100">
-                  <div class="about-icon-orb orb-amber">
-                    <i class="fa-solid fa-user-tie"></i>
-                  </div>
-                  <h4>Direct Senior Specialist Access</h4>
-                  <p>Communicate directly with the <strong>Web Optimizer</strong> senior engineering &amp; growth team—no junior account-manager delays or miscommunication.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Brand Credibility Card -->
-            <div class="founder-seal-card">
-              <div class="founder-seal-avatar">
-                <i class="fa-solid fa-award"></i>
-              </div>
-              <div class="founder-seal-info">
-                <h5>Web Optimizer &bull; Digital Engineering &amp; Growth</h5>
-                <p>8+ Years Experience &bull; 158+ Projects Delivered Across Odisha, Bangalore &amp; Global Markets</p>
-                <div class="founder-seal-badges">
-                  <a href="<?php echo $base_path; ?>about" class="badge-google-verified" style="text-decoration:none;"><i class="fa-solid fa-building-user"></i> Read Full About Us Story &rarr;</a>
-                  <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20would%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer" style="color:#15803d; font-size:11.5px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px; margin-left:8px;">
-                    <i class="fa-brands fa-whatsapp"></i> Chat Direct (+91 7735973818)
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Column: Our 4-Step Working Process -->
-          <div class="col-lg-6">
-            <div class="protocol-steps-container">
-              <div class="protocol-step-item">
-                <div class="protocol-step-num">01</div>
-                <div class="protocol-step-card">
-                  <h5>Discovery, Audit &amp; Clear Project Roadmap</h5>
-                  <p>We review your business objectives, target customers, and existing digital presence to provide an itemized scope, timeline, and transparent quotation.</p>
-                </div>
-              </div>
-
-              <div class="protocol-step-item">
-                <div class="protocol-step-num">02</div>
-                <div class="protocol-step-card">
-                  <h5>Customer-Focused UI/UX Design &amp; Copywriting</h5>
-                  <p>We design clean, mobile-responsive layouts paired with persuasive, easy-to-read business content that guides visitors toward contacting you.</p>
-                </div>
-              </div>
-
-              <div class="protocol-step-item">
-                <div class="protocol-step-num">03</div>
-                <div class="protocol-step-card">
-                  <h5>Custom Development, SEO &amp; System Integration</h5>
-                  <p>Our engineers build your website, e-commerce store, or custom GST billing application with fast code, technical SEO schema, and WhatsApp/CRM connectivity.</p>
-                </div>
-              </div>
-
-              <div class="protocol-step-item">
-                <div class="protocol-step-num">04</div>
-                <div class="protocol-step-card">
-                  <h5>Thorough QA Testing, Launch &amp; Ongoing Support</h5>
-                  <p>After multi-device speed and security testing, we launch your project smoothly, train your staff, and support your ongoing lead generation growth.</p>
-                </div>
-              </div>
-            </div>
+            <span style="font-size: 11px; color: var(--gold-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Flagship Services:</span>
+            <?php foreach ($flagship_services as $fs): ?>
+              <a href="<?php echo htmlspecialchars($fs['url']); ?>" class="badge text-decoration-none" style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: #cbd5e1; font-size: 11px; padding: 6px 10px;"><?php echo htmlspecialchars($fs['label']); ?></a>
+            <?php endforeach; ?>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. INDUSTRIES WE SERVE -->
-    <section class="section-wrap" id="industries">
+    <!-- =======================================================================
+         SECTION 5: FEATURED WORK / CASE STUDIES WITH 2-COLUMN KPI FOOTER
+         Brandshark Reference: High-Scannability Case Study Cards
+         ======================================================================= -->
+    <section class="wo-band-obsidian" id="portfolio">
       <div class="container">
-        <div class="section-header text-center mb-5">
-          <span class="section-tag"><i class="fa-solid fa-industry"></i> Industries We Serve</span>
-          <h2 class="section-title-lg">Tailored Digital &amp; Software Solutions for Key Industries</h2>
-          <p class="section-desc mx-auto" style="max-width: 820px;">
-            Every industry has different buyer expectations and operational workflows. We customize our websites, billing applications, and marketing campaigns to fit your sector:
+        <div class="wo-sec-head centered">
+          <div class="wo-eyebrow">
+            <span class="wo-eyebrow-sq"></span>
+            <span>Portfolio &amp; Verified Outcomes</span>
+          </div>
+          <h2 class="wo-sec-title">
+            Systems That Create Momentum. Results That Make Their Own <span class="wo-hl-gold">Statement.</span>
+          </h2>
+          <p class="wo-sec-sub">
+            Explore 50 website engineering deployments, e-commerce platforms, custom billing portals, and local SEO growth campaigns across Odisha and India.
           </p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-hospital"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Healthcare, Hospitals &amp; Clinics</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Patient appointment booking websites, doctor profile directories, diagnostic billing software, and Local Google Maps SEO for hospitals and specialty clinics.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-gears"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Manufacturing, Steel &amp; Industrial B2B</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Technical product catalog portals, B2B RFQ enquiry systems, custom GST quotation/invoicing software, and national B2B search optimization.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-bag-shopping"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Retail, Wholesale &amp; E-Commerce</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                WooCommerce and Shopify stores, barcode &amp; GST billing POS web apps, UPI payment integration, and ROI-focused Google Shopping &amp; Meta Ads.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-hotel"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Hotels, Resorts &amp; Hospitality</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Direct room &amp; tour booking engines that eliminate third-party OTA commissions, Instagram visual marketing, and Google review growth.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-building"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Real Estate, Builders &amp; Interiors</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Project showcase portals, interactive floor-plan brochures, custom square-foot interior quotation software, and qualified buyer site-visit lead campaigns.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-graduation-cap"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Education, Colleges &amp; Coaching</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Student admission portals, online fee &amp; receipt management, course landing pages, and seasonal student enrollment advertising across Odisha.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-truck-fast"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">Logistics, Ports &amp; Supply Chain</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Consignment tracking portals, fleet and contractor billing web applications, and corporate B2B positioning for transport and maritime enterprises.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6">
-            <div class="deliverable-card h-100 p-4">
-              <div class="dropdown-item-icon mb-3" style="width:44px; height:44px; font-size:18px;">
-                <i class="fa-solid fa-scale-balanced"></i>
-              </div>
-              <h3 style="font-size: 1.15rem; color: #fff; font-weight: 700; margin-bottom: 8px;">CA, Legal &amp; Consulting Firms</h3>
-              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.65; margin: 0;">
-                Authoritative corporate websites, client document portals, recurring retainer invoicing systems, and LinkedIn executive branding.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. PORTFOLIO & SUCCESS STORIES (50 PROVEN DEPLOYMENTS) -->
-    <section class="section-wrap" id="portfolio">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Portfolio &amp; Success Stories</span>
-          <h2 class="section-title-lg">Featured Client Projects &amp; Verified Outcomes</h2>
-          <p class="section-desc">
-            Explore 50 website engineering deployments, e-commerce stores, custom business portals, and local SEO growth campaigns delivered across Odisha and India.
-          </p>
-        </div>
-
-        <!-- Filter Buttons & Instant Search Bar -->
+        <!-- Category Filters + Instant Search -->
         <div class="portfolio-filter-nav" id="portfolioFilterNav">
-          <?php foreach ($portfolio_categories as $pKey => $pCat): 
+          <?php foreach ($portfolio_categories as $pKey => $pCat):
             $cCount = ($pKey === 'all') ? count($portfolio_cases) : 0;
             if ($pKey !== 'all') {
               foreach ($portfolio_cases as $pc) {
@@ -1196,51 +724,60 @@ require __DIR__ . '/includes/header.php';
           </button>
 
           <div class="slider-track" id="portfolioTrack">
-            <?php foreach ($portfolio_cases as $cs): 
+            <?php foreach ($portfolio_cases as $cs_idx => $cs):
               $badge_class = 'badge-dev';
               if ($cs['category'] === 'ecommerce') $badge_class = 'badge-digital';
               else if ($cs['category'] === 'seo') $badge_class = 'badge-biz';
               else if ($cs['category'] === 'marketing') $badge_class = 'badge-service';
               else if ($cs['category'] === 'branding') $badge_class = 'badge-biz';
+
+              // Split metrics string into 2 scannable Brandshark-style KPI stat cells
+              $raw_metrics = html_entity_decode(strip_tags((string)$cs['metrics']), ENT_QUOTES, 'UTF-8');
+              $metric_parts = array_values(array_filter(array_map('trim', preg_split('/\s*[•|]\s*/u', $raw_metrics))));
+              $kpi1 = $metric_parts[0] ?? '99+ Core Web Vitals';
+              $kpi2 = $metric_parts[1] ?? 'Verified Growth Outcome';
             ?>
-              <div class="project-card" 
-                   data-category="<?php echo htmlspecialchars($cs['category']); ?>" 
-                   data-title="<?php echo htmlspecialchars(strtolower($cs['title'] . ' ' . $cs['client'] . ' ' . $cs['city'] . ' ' . implode(' ', $cs['tags']))); ?>" 
+              <div class="project-card"
+                   data-category="<?php echo htmlspecialchars($cs['category']); ?>"
+                   data-title="<?php echo htmlspecialchars(strtolower($cs['title'] . ' ' . $cs['client'] . ' ' . $cs['city'] . ' ' . implode(' ', $cs['tags']))); ?>"
                    data-domain="<?php echo htmlspecialchars($cs['client']); ?>">
                 <div class="project-card-thumb">
-                  <img src="<?php echo $base_path . $cs['image']; ?>" 
-                       alt="<?php echo htmlspecialchars($cs['title'] . ' - ' . $cs['client'] . ' (' . $cs['city'] . ', Odisha)'); ?>" 
+                  <img src="<?php echo $base_path . $cs['image']; ?>"
+                       alt="<?php echo htmlspecialchars($cs['title'] . ' - ' . $cs['client'] . ' (' . $cs['city'] . ', Odisha)'); ?>"
                        title="<?php echo htmlspecialchars($cs['title'] . ' | Case Study by Web Optimizer'); ?>"
                        draggable="false"
-                       loading="lazy">
+                       <?php echo $cs_idx < 3 ? '' : 'loading="lazy"'; ?>>
                 </div>
                 <div class="project-card-header">
                   <span class="sector-badge <?php echo $badge_class; ?>">
                     <i class="fa-solid fa-award"></i> <?php echo htmlspecialchars($cs['badge']); ?>
                   </span>
                   <span class="badge" style="background: rgba(212, 175, 55, 0.12); color: var(--gold-light); font-size: 10px; border: 1px solid var(--border-gold);">
-                    <i class="fa-solid fa-location-dot me-1"></i> <?php echo htmlspecialchars($cs['city']); ?>, Odisha
+                    <i class="fa-solid fa-location-dot me-1"></i> <?php echo htmlspecialchars($cs['city']); ?>
                   </span>
                 </div>
                 <div class="project-card-body d-flex flex-column justify-content-between flex-grow-1">
                   <div>
-                    <h3 class="project-card-title"><?php echo htmlspecialchars($cs['title']); ?></h3>
-                    <div class="project-card-domain text-gold" style="font-size: 11.5px; font-weight: 600; margin-bottom: 8px;">
-                      <i class="fa-solid fa-building me-1"></i> Client: <?php echo htmlspecialchars($cs['client']); ?>
+                    <div class="project-card-domain text-gold" style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 5px;">
+                      <i class="fa-solid fa-building me-1"></i> <?php echo htmlspecialchars($cs['client']); ?>
                     </div>
-                    <p class="project-card-desc"><?php echo htmlspecialchars($cs['desc']); ?></p>
+                    <h3 class="project-card-title"><?php echo htmlspecialchars($cs['title']); ?></h3>
+                    <p class="project-card-desc" style="margin-bottom: 14px;"><?php echo htmlspecialchars($cs['desc']); ?></p>
 
-                    <div class="p-2 mb-3 rounded-2" style="background: rgba(8, 13, 26, 0.85); border-left: 3px solid var(--gold-primary);">
-                      <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-primary); font-weight: 700;">
-                        <i class="fa-solid fa-chart-line me-1"></i> Business Outcome:
+                    <!-- Brandshark-style 2-Column Scannable KPI Outcome Footer -->
+                    <div class="wo-case-kpi-grid">
+                      <div class="wo-case-kpi-box">
+                        <div class="wo-case-kpi-val"><?php echo htmlspecialchars($kpi1); ?></div>
+                        <div class="wo-case-kpi-lbl">Primary Result</div>
                       </div>
-                      <div style="font-size: 12px; color: #fff; font-weight: 600; margin-top: 2px;">
-                        <?php echo $cs['metrics']; ?>
+                      <div class="wo-case-kpi-box">
+                        <div class="wo-case-kpi-val" style="color: var(--accent-emerald);"><?php echo htmlspecialchars($kpi2); ?></div>
+                        <div class="wo-case-kpi-lbl">Business Impact</div>
                       </div>
                     </div>
 
                     <div class="project-tech-tags">
-                      <?php foreach ($cs['tags'] as $tag): ?>
+                      <?php foreach (array_slice($cs['tags'], 0, 3) as $tag): ?>
                         <span class="tech-pill"><?php echo htmlspecialchars($tag); ?></span>
                       <?php endforeach; ?>
                     </div>
@@ -1284,28 +821,254 @@ require __DIR__ . '/includes/header.php';
           </div>
         </div>
 
+        <div class="text-center mt-5">
+          <a href="#contact" class="wo-cta-primary">
+            <span>Book 30 Mins Strategy Call</span>
+            <i class="fa-solid fa-caret-right"></i>
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- 7. CLIENT TESTIMONIALS SECTION -->
-    <section class="section-wrap" id="testimonials" style="background: rgba(8, 13, 26, 0.45);">
+    <!-- =======================================================================
+         SECTION 6: INDUSTRIES & LIVE WORK COLLAGE BAND (DOTTED-GRID)
+         Brandshark Reference: 55% Industry Tile Grid | 45% 3x3 Visual Collage
+         ======================================================================= -->
+    <section class="wo-band-dotted" id="industries">
       <div class="container">
-        <div class="section-header text-center mb-5">
-          <span class="section-tag"><i class="fa-solid fa-quote-left"></i> Client Feedback</span>
-          <h2 class="section-title-lg">What Business Owners Say About Working With Us</h2>
-          <p class="section-desc mx-auto" style="max-width: 800px;">
-            We measure our work by the speed of our websites, the reliability of our software, and the growth of our clients' daily enquiries.
+        <div class="row align-items-center g-4 g-lg-5">
+
+          <!-- Left Column (~55%): Headline + 2x4 Industry Tile Matrix -->
+          <div class="col-lg-7">
+            <div class="wo-eyebrow">
+              <span class="wo-eyebrow-sq"></span>
+              <span>Sector Expertise</span>
+            </div>
+            <h2 class="wo-sec-title">
+              Different Industries. One Growth <span class="wo-hl-gold">Mindset.</span>
+            </h2>
+            <p class="wo-sec-sub mb-4">
+              Every sector has distinct buyer expectations and billing or booking workflows. We tailor our websites, custom apps, and ad funnels to match how your customers actually buy.
+            </p>
+
+            <div class="wo-ind-grid">
+              <a href="<?php echo $base_path; ?>service/hospital-doctor-appointment-booking" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-hospital"></i></div>
+                <div>
+                  <div class="wo-ind-name">Healthcare &amp; Clinics</div>
+                  <div class="wo-ind-sub">OPD booking, UPI &amp; Maps SEO</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/quotation-billing-invoice-software" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-gears"></i></div>
+                <div>
+                  <div class="wo-ind-name">Manufacturing &amp; B2B</div>
+                  <div class="wo-ind-sub">RFQ portals &amp; GST quoting apps</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/ecommerce-development" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-bag-shopping"></i></div>
+                <div>
+                  <div class="wo-ind-name">Retail &amp; E-Commerce</div>
+                  <div class="wo-ind-sub">WooCommerce, Shopify &amp; POS</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/website-development" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-hotel"></i></div>
+                <div>
+                  <div class="wo-ind-name">Hotels &amp; Hospitality</div>
+                  <div class="wo-ind-sub">Direct bookings, ₹0 OTA fees</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/lead-generation" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-building"></i></div>
+                <div>
+                  <div class="wo-ind-name">Real Estate &amp; Interiors</div>
+                  <div class="wo-ind-sub">Sq-ft quoting &amp; buyer lead ads</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/school-website-maintenance" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                  <div class="wo-ind-name">Schools &amp; Education</div>
+                  <div class="wo-ind-sub">CBSE/ICSE sites, AMC &amp; fees</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/custom-web-application" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-truck-fast"></i></div>
+                <div>
+                  <div class="wo-ind-name">Logistics &amp; Supply Chain</div>
+                  <div class="wo-ind-sub">Tracking portals &amp; fleet billing</div>
+                </div>
+              </a>
+              <a href="<?php echo $base_path; ?>service/digital-marketing" class="wo-ind-pill-card">
+                <div class="wo-ind-icon-tile"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div>
+                  <div class="wo-ind-name">CA, Legal &amp; Consulting</div>
+                  <div class="wo-ind-sub">Authority sites &amp; client portals</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column (~45%): 3x3 Real Deployment Visual Mosaic -->
+          <div class="col-lg-5">
+            <div class="wo-collage-3x3">
+              <?php foreach (array_slice($portfolio_cases, 0, 9) as $c_item): ?>
+                <a href="#portfolio" class="wo-collage-tile" title="<?php echo htmlspecialchars($c_item['title']); ?>">
+                  <img src="<?php echo $base_path . htmlspecialchars($c_item['image']); ?>"
+                       alt="<?php echo htmlspecialchars($c_item['title']); ?>"
+                       loading="lazy" draggable="false">
+                  <span class="wo-collage-badge"><?php echo htmlspecialchars($c_item['badge']); ?></span>
+                </a>
+              <?php endforeach; ?>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 7: AGENCY PEDIGREE, VALUE PILLARS & CREDIBILITY STATS PANEL
+         Brandshark Reference: Built on Thinking. Defined by Business Impact.
+         ======================================================================= -->
+    <section class="wo-band-obsidian" id="about">
+      <div class="container">
+        <div class="wo-sec-head centered">
+          <div class="wo-eyebrow">
+            <span class="wo-eyebrow-sq"></span>
+            <span>Why Choose Web Optimizer</span>
+          </div>
+          <h2 class="wo-sec-title">
+            Built on Clean Engineering. Powered by Strategy. Defined by <span class="wo-hl-gold">Business Impact.</span>
+          </h2>
+          <p class="wo-sec-sub">
+            Since 2017, we have partnered directly with founders and business owners to deliver fast digital platforms with zero vendor lock-in.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Left: 4 Value Pillars + Direct Brand Seal -->
+          <div class="col-lg-6 d-flex flex-column justify-content-between gap-3">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <a href="<?php echo $base_path; ?>service/technical-seo" class="wo-pillar-mini-card">
+                  <div class="wo-clear-icon"><i class="fa-solid fa-bolt"></i></div>
+                  <h4>Sub-Second Mobile Speed</h4>
+                  <p>Lightweight custom code hitting 95–100 Core Web Vitals without bloated builders.</p>
+                </a>
+              </div>
+              <div class="col-sm-6">
+                <a href="<?php echo $base_path; ?>about" class="wo-pillar-mini-card">
+                  <div class="wo-clear-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                  <h4>100% Ownership &amp; WAF</h4>
+                  <p>You keep full ownership of your domain, code, database, and ad accounts forever.</p>
+                </a>
+              </div>
+              <div class="col-sm-6">
+                <a href="<?php echo $base_path; ?>service/lead-generation" class="wo-pillar-mini-card">
+                  <div class="wo-clear-icon"><i class="fa-solid fa-chart-line"></i></div>
+                  <h4>Engineered for Enquiries</h4>
+                  <p>Every layout, SEO page, and ad campaign is built to multiply calls and WhatsApp leads.</p>
+                </a>
+              </div>
+              <div class="col-sm-6">
+                <a href="<?php echo $base_path; ?>contact" class="wo-pillar-mini-card">
+                  <div class="wo-clear-icon"><i class="fa-solid fa-user-tie"></i></div>
+                  <h4>Direct Senior Access</h4>
+                  <p>Work directly with senior engineers &amp; growth strategists—no junior handoffs.</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="p-3 rounded-4 d-flex flex-wrap align-items-center justify-content-between gap-3" style="background: rgba(15, 22, 41, 0.9); border: 1px solid rgba(212, 175, 55, 0.3);">
+              <div class="d-flex align-items-center gap-3">
+                <div class="wo-hero-metric-icon"><i class="fa-solid fa-crown"></i></div>
+                <div>
+                  <div style="font-weight: 800; color: #fff; font-size: 14px;">Web Optimizer &bull; Bhubaneswar &amp; Bengaluru</div>
+                  <div style="font-size: 12px; color: var(--text-muted);">Senior Digital Engineering &amp; Growth Practice</div>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="<?php echo $base_path; ?>about" class="btn-luxury-outline" style="padding: 8px 14px; font-size: 12px;">Our Story &rarr;</a>
+                <a href="https://wa.me/917735973818?text=Hello%20Web%20Optimizer%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn-gold" style="padding: 8px 14px; font-size: 12px;">
+                  <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Brandshark-Style Dark Hairline Pedigree & Credentials Stats Panel -->
+          <div class="col-lg-6">
+            <div class="wo-pedigree-panel">
+              <a href="<?php echo $base_path; ?>about" class="wo-pedigree-row">
+                <div>
+                  <div class="wo-pedigree-stat">8+ Years</div>
+                  <div class="wo-pedigree-label">Digital Engineering Track Record</div>
+                </div>
+                <div class="wo-pedigree-context">Founded in Bhubaneswar, expanded with dedicated Bengaluru operations</div>
+              </a>
+
+              <a href="#portfolio" class="wo-pedigree-row">
+                <div>
+                  <div class="wo-pedigree-stat">158+</div>
+                  <div class="wo-pedigree-label">Live Production Deployments</div>
+                </div>
+                <div class="wo-pedigree-context">Websites, WooCommerce/Shopify stores, OPD systems &amp; GST billing apps</div>
+              </a>
+
+              <a href="#testimonials" class="wo-pedigree-row">
+                <div>
+                  <div class="wo-pedigree-stat">448+</div>
+                  <div class="wo-pedigree-label">Business Clients Served</div>
+                </div>
+                <div class="wo-pedigree-context">Hospitals, manufacturers, resorts, schools, retailers &amp; B2B firms</div>
+              </a>
+
+              <a href="<?php echo $base_path; ?>services" class="wo-pedigree-row">
+                <div>
+                  <div class="wo-pedigree-stat">One Plan</div>
+                  <div class="wo-pedigree-label">Code + Software + Growth Aligned</div>
+                </div>
+                <div class="wo-pedigree-context">Engineered for measurable daily leads and full client ownership</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 8: CLIENT FEEDBACK WITH PUNCHY PULL-QUOTE HEADLINES
+         ======================================================================= -->
+    <section class="wo-band-surface" id="testimonials">
+      <div class="container">
+        <div class="wo-sec-head centered">
+          <div class="wo-eyebrow">
+            <span class="wo-eyebrow-sq"></span>
+            <span>Client Voices</span>
+          </div>
+          <h2 class="wo-sec-title">
+            Our Greatest Work Begins With a Shared Vision for <span class="wo-hl-gold">Growth.</span>
+          </h2>
+          <p class="wo-sec-sub">
+            Real feedback from business owners who upgraded their website speed, billing automation, and Google lead flow with Web Optimizer.
           </p>
         </div>
 
         <div class="row g-4">
           <div class="col-lg-4 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
+            <div class="wo-testi-card">
               <div>
-                <div class="mb-3" style="color: var(--gold-primary); font-size: 13px;">
-                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div style="color: var(--gold-primary); font-size: 13px;">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span style="font-family: var(--font-mono); font-size: 10.5px; color: var(--accent-emerald); font-weight: 700;">HEALTHCARE</span>
                 </div>
-                <p style="font-size: 14px; color: var(--text-cream); line-height: 1.75; font-style: italic; margin-bottom: 18px;">
+                <div class="wo-testi-headline">“SUB-SECOND LOAD SPEED &amp; DAILY PATIENT CALLS.”</div>
+                <p class="wo-testi-body">
                   "Our previous website took over 6 seconds to open on mobile and barely brought any patient enquiries. Web Optimizer rebuilt our entire portal and optimized our Google Business Profile. The site now opens in under a second and our daily appointment calls have grown steadily."
                 </p>
               </div>
@@ -1317,13 +1080,17 @@ require __DIR__ . '/includes/header.php';
           </div>
 
           <div class="col-lg-4 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
+            <div class="wo-testi-card">
               <div>
-                <div class="mb-3" style="color: var(--gold-primary); font-size: 13px;">
-                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div style="color: var(--gold-primary); font-size: 13px;">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span style="font-family: var(--font-mono); font-size: 10.5px; color: var(--accent-cyan); font-weight: 700;">MANUFACTURING</span>
                 </div>
-                <p style="font-size: 14px; color: var(--text-cream); line-height: 1.75; font-style: italic; margin-bottom: 18px;">
-                  "Preparing B2B quotations and GST invoices in Excel used to take our sales team hours every day. The Web Optimizer team built a custom quotation and billing web application tailored to our exact steel and fabrication items. Now we send branded WhatsApp PDF quotes in two minutes."
+                <div class="wo-testi-headline">“BRANDED WHATSAPP PDF QUOTES IN TWO MINUTES.”</div>
+                <p class="wo-testi-body">
+                  "Preparing B2B quotations and GST invoices in Excel used to take our sales team hours every day. Web Optimizer built a custom quotation and billing web application tailored to our exact steel and fabrication items. Now we send branded WhatsApp PDF quotes in two minutes."
                 </p>
               </div>
               <div class="pt-3 border-top border-secondary border-opacity-25">
@@ -1334,12 +1101,16 @@ require __DIR__ . '/includes/header.php';
           </div>
 
           <div class="col-lg-4 col-md-6">
-            <div class="deliverable-card h-100 p-4 d-flex flex-column justify-content-between">
+            <div class="wo-testi-card">
               <div>
-                <div class="mb-3" style="color: var(--gold-primary); font-size: 13px;">
-                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div style="color: var(--gold-primary); font-size: 13px;">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span style="font-family: var(--font-mono); font-size: 10.5px; color: var(--gold-light); font-weight: 700;">HOSPITALITY</span>
                 </div>
-                <p style="font-size: 14px; color: var(--text-cream); line-height: 1.75; font-style: italic; margin-bottom: 18px;">
+                <div class="wo-testi-headline">“DIRECT ROOM BOOKINGS WITH ZERO OTA FEES.”</div>
+                <p class="wo-testi-body">
                   "What sets Web Optimizer apart is that you speak directly to a senior developer who understands both technical code and business ROI. They redesigned our hospitality booking website and set up local SEO, helping us drive direct room bookings without paying heavy OTA commissions."
                 </p>
               </div>
@@ -1353,30 +1124,44 @@ require __DIR__ . '/includes/header.php';
       </div>
     </section>
 
-    <!-- 8. ODISHA 50 LOCATIONS NETWORK -->
-    <section class="section-wrap" id="locations-coverage">
+    <!-- =======================================================================
+         SECTION 9: DUAL-MARKET REGIONAL REACH (ODISHA 50 CITIES + BANGALORE 50 AREAS)
+         ======================================================================= -->
+    <section class="wo-band-obsidian" id="locations-coverage">
       <div class="container">
-        <div class="section-header text-center mb-5">
-          <span class="section-tag"><i class="fa-solid fa-map-location-dot"></i> Local &amp; Regional Reach</span>
-          <h2 class="section-title-lg">Serving Businesses Across All 50 Locations in Odisha &amp; Beyond</h2>
-          <p class="section-desc mx-auto" style="max-width: 800px;">
-            Headquartered in Bhubaneswar, Web Optimizer supports businesses, hospitals, manufacturers, retailers, and institutions across all 30 districts of Odisha as well as national and international markets.
+        <div class="wo-sec-head centered">
+          <div class="wo-eyebrow">
+            <span class="wo-eyebrow-sq"></span>
+            <span>Local &amp; Regional Reach</span>
+          </div>
+          <h2 class="wo-sec-title">
+            Serving Businesses Across <span class="wo-hl-gold">Odisha &amp; Bengaluru.</span>
+          </h2>
+          <p class="wo-sec-sub">
+            From our Bhubaneswar HQ across all 50 Odisha commercial hubs to our dedicated 50-area Bengaluru (Karnataka) network—plus Pan-India &amp; global delivery.
           </p>
         </div>
 
-        <!-- 6 Featured Regional Capitals -->
+        <!-- Dual Market Highlight Strip (6 Odisha Hubs + Bangalore Hub Link) -->
         <div class="row g-3 justify-content-center text-center mb-4">
           <div class="col-6 col-lg-2 col-md-4">
             <a href="<?php echo $base_path; ?>location/bhubaneswar" class="city-capsule-card">
               <div class="city-capsule-name">Bhubaneswar</div>
-              <div class="city-capsule-tag">Capital &bull; IT HQ</div>
+              <div class="city-capsule-tag">Odisha HQ &bull; IT</div>
               <span class="city-live-status"><span class="gold-dot" style="width:6px;height:6px;display:inline-block;background:#10b981;border-radius:50%;"></span> Active Hub</span>
+            </a>
+          </div>
+          <div class="col-6 col-lg-2 col-md-4">
+            <a href="<?php echo $base_path; ?>bangalore" class="city-capsule-card" style="border-color: rgba(16, 185, 129, 0.45);">
+              <div class="city-capsule-name">Bengaluru</div>
+              <div class="city-capsule-tag">50 Areas &bull; KA</div>
+              <span class="city-live-status"><span class="gold-dot" style="width:6px;height:6px;display:inline-block;background:#10b981;border-radius:50%;"></span> 50-Area Hub</span>
             </a>
           </div>
           <div class="col-6 col-lg-2 col-md-4">
             <a href="<?php echo $base_path; ?>location/cuttack" class="city-capsule-card">
               <div class="city-capsule-name">Cuttack</div>
-              <div class="city-capsule-tag">Commercial Capital</div>
+              <div class="city-capsule-tag">Commercial Hub</div>
               <span class="city-live-status"><span class="gold-dot" style="width:6px;height:6px;display:inline-block;background:#10b981;border-radius:50%;"></span> Active Hub</span>
             </a>
           </div>
@@ -1401,13 +1186,6 @@ require __DIR__ . '/includes/header.php';
               <span class="city-live-status"><span class="gold-dot" style="width:6px;height:6px;display:inline-block;background:#10b981;border-radius:50%;"></span> Active Hub</span>
             </a>
           </div>
-          <div class="col-6 col-lg-2 col-md-4">
-            <a href="<?php echo $base_path; ?>location/puri" class="city-capsule-card">
-              <div class="city-capsule-name">Puri</div>
-              <div class="city-capsule-tag">Tourism &amp; Hospitality</div>
-              <span class="city-live-status"><span class="gold-dot" style="width:6px;height:6px;display:inline-block;background:#10b981;border-radius:50%;"></span> Active Hub</span>
-            </a>
-          </div>
         </div>
 
         <!-- Statewide 50 Locations Interactive Cloud -->
@@ -1417,48 +1195,55 @@ require __DIR__ . '/includes/header.php';
               <h3 style="font-family: var(--font-display); font-size: 19px; color: #fff; margin: 0 0 4px 0;">All 50 Service Locations Across Odisha</h3>
               <p style="font-size: 12.5px; color: var(--text-dim); margin: 0;">Select your city below to view localized web development, custom billing software, and SEO services.</p>
             </div>
-            <div style="min-width: 260px;">
-              <input type="text" id="locationCloudFilter" class="form-control-luxury" placeholder="Quick find city (e.g. Balasore, Paradeep)..." style="padding: 8px 16px; font-size: 12.5px; border-radius: 9999px;">
+            <div style="min-width: 310px;">
+              <input type="text" id="locationCloudFilter" class="form-input" placeholder="Quick find city (e.g. Balasore, Paradeep)..." style="padding: 9px 18px; font-size: 12.5px; border-radius: 9999px; background: rgba(4, 7, 14, 0.85);">
             </div>
           </div>
 
           <div class="d-flex flex-wrap justify-content-center" id="locationsCloudContainer">
-            <?php 
+            <?php
             if (!empty($odisha_locations)):
-              foreach ($odisha_locations as $cSlug => $cData): 
+              foreach ($odisha_locations as $cSlug => $cData):
             ?>
-              <a href="<?php echo $base_path; ?>location/<?php echo htmlspecialchars($cSlug); ?>" 
-                 class="location-pill-link" 
+              <a href="<?php echo $base_path; ?>location/<?php echo htmlspecialchars($cSlug); ?>"
+                 class="location-pill-link"
                  data-city="<?php echo strtolower($cData['name'] . ' ' . ($cData['district'] ?? '') . ' ' . ($cData['region'] ?? '')); ?>">
                 <i class="fa-solid fa-location-dot" style="color:var(--accent-cyan); font-size:10px; margin-right:4px;"></i>
                 <?php echo htmlspecialchars($cData['name']); ?>
               </a>
-            <?php 
-              endforeach; 
+            <?php
+              endforeach;
             endif;
             ?>
           </div>
 
           <div class="mt-4 pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-center gap-3 flex-wrap">
             <a href="<?php echo $base_path; ?>locations" class="btn-gold" style="padding: 10px 24px; font-size: 13px; text-decoration: none;">
-              <i class="fa-solid fa-globe"></i> View Full 50-City Directory
+              <i class="fa-solid fa-globe"></i> View 50 Odisha Cities
             </a>
-            <a href="<?php echo $base_path; ?>services" class="btn-luxury-outline" style="padding: 10px 22px; font-size: 13px;">
-              <i class="fa-solid fa-layer-group"></i> Explore All <?php echo count($services_catalog); ?> Services
+            <a href="<?php echo $base_path; ?>bangalore" class="btn-luxury-outline" style="padding: 10px 22px; font-size: 13px;">
+              <i class="fa-solid fa-city"></i> Explore 50 Bangalore Areas
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 9. BLOG & BUSINESS KNOWLEDGE HUB -->
-    <section class="section-wrap" id="insights">
+    <!-- =======================================================================
+         SECTION 10: BUSINESS KNOWLEDGE HUB (BLOGS & PRACTICAL GUIDES)
+         ======================================================================= -->
+    <section class="wo-band-surface" id="insights">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag"><i class="fa-solid fa-book-open"></i> Business Knowledge Hub</span>
-          <h2 class="section-title-lg">Practical Digital Growth &amp; Software Guides for Business Owners</h2>
-          <p class="section-desc">
-            Read straightforward, jargon-free articles on website ROI, custom GST billing software, local Google rankings, and lead generation.
+        <div class="wo-sec-head centered">
+          <div class="wo-eyebrow">
+            <span class="wo-eyebrow-sq"></span>
+            <span>Business Knowledge Hub</span>
+          </div>
+          <h2 class="wo-sec-title">
+            Practical Digital Growth &amp; Software <span class="wo-hl-gold">Playbooks.</span>
+          </h2>
+          <p class="wo-sec-sub">
+            Jargon-free guides on website conversion ROI, custom GST billing software, local Google rankings, and lead generation.
           </p>
         </div>
 
@@ -1468,15 +1253,13 @@ require __DIR__ . '/includes/header.php';
           </button>
 
           <div class="slider-track" id="blogTrack">
-            <?php 
-            foreach ($blogs_catalog as $bSlug => $guide): 
-            ?>
+            <?php foreach ($blogs_catalog as $bSlug => $guide): ?>
               <div class="capability-card" data-category="<?php echo htmlspecialchars($guide['category_slug'] ?? 'web'); ?>" style="padding: 22px;">
                 <div class="d-flex flex-column h-100 justify-content-between">
                   <div>
                     <a href="<?php echo $base_path; ?>blog/<?php echo $bSlug; ?>" class="d-block blog-card-thumb" style="height: 185px;">
-                      <img src="<?php echo $base_path . $guide['image']; ?>" 
-                           alt="<?php echo htmlspecialchars($guide['title']); ?>" 
+                      <img src="<?php echo $base_path . $guide['image']; ?>"
+                           alt="<?php echo htmlspecialchars($guide['title']); ?>"
                            title="<?php echo htmlspecialchars($guide['title'] . ' | Web Optimizer Guide'); ?>"
                            draggable="false"
                            loading="lazy">
@@ -1490,7 +1273,7 @@ require __DIR__ . '/includes/header.php';
                         <i class="fa-regular fa-clock me-1"></i> <?php echo htmlspecialchars($guide['read_time']); ?>
                       </span>
                     </div>
-                    <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: #fff; font-weight: 700; line-height: 1.35; margin-bottom: 10px;">
+                    <h3 style="font-family: var(--font-display); font-size: 1.12rem; color: #fff; font-weight: 700; line-height: 1.35; margin-bottom: 10px;">
                       <a href="<?php echo $base_path; ?>blog/<?php echo $bSlug; ?>" style="color: #fff; text-decoration: none;">
                         <?php echo htmlspecialchars($guide['title']); ?>
                       </a>
@@ -1535,7 +1318,7 @@ require __DIR__ . '/includes/header.php';
           </div>
         </div>
 
-        <div class="p-4 rounded-3 text-center mt-4" style="background: linear-gradient(135deg, rgba(14, 21, 38, 0.9) 0%, rgba(8, 13, 26, 0.95) 100%); border: 1px solid var(--border-gold);">
+        <div class="p-4 rounded-3 text-center mt-4" style="background: linear-gradient(135deg, rgba(15, 22, 41, 0.9) 0%, rgba(8, 13, 26, 0.95) 100%); border: 1px solid var(--border-gold);">
           <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 text-start">
             <div>
               <h3 style="font-family: var(--font-display); font-size: 1.2rem; color: #fff; margin: 0 0 4px 0;">
@@ -1546,43 +1329,54 @@ require __DIR__ . '/includes/header.php';
               </p>
             </div>
             <a href="<?php echo $base_path; ?>blog" class="btn-gold" style="padding: 11px 24px; font-size: 13.5px; text-decoration: none; white-space: nowrap;">
-              <i class="fa-solid fa-book-open me-1"></i> Visit Blog &amp; Knowledge Hub &rarr;
+              <i class="fa-solid fa-book-open me-1"></i> Visit Blog Hub &rarr;
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 10. HOMEPAGE FREQUENTLY ASKED QUESTIONS (FAQS) -->
-    <section class="section-wrap" id="faqs" style="padding-top: 10px;">
-      <div class="container">
-        <div class="section-header text-center mb-4">
-          <span class="section-tag"><i class="fa-solid fa-circle-question"></i> Frequently Asked Questions</span>
-          <h2 class="section-title-lg">Common Questions About Our Services, Process &amp; Pricing</h2>
-          <p class="section-desc mx-auto" style="max-width: 780px;">
-            Everything you need to know before starting your website, custom software, or digital marketing project with Web Optimizer.
-          </p>
-        </div>
+    <!-- =======================================================================
+         SECTION 11: CLOSING CONVERSION BAND — 50/50 SPLIT: FAQs LEFT | LEAD FORM RIGHT
+         ======================================================================= -->
+    <section class="wo-band-dotted wo-closing-band" id="contact">
+      <div class="container" id="faqs">
+        <div class="row g-4 g-xl-5 align-items-start">
 
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="accordion accordion-luxury" id="homeFaqAccordion">
+          <!-- Left Column (50%): Closing Headline + Minimalist Hairline FAQs + Direct Channels -->
+          <div class="col-lg-6">
+            <div class="wo-eyebrow mb-3">
+              <span class="wo-eyebrow-sq"></span>
+              <span>Start Your Growth Chapter</span>
+            </div>
+            <h2 class="wo-closing-title">
+              Ready to Build a Faster System for Your <span class="wo-hl-gold">Business Growth?</span>
+            </h2>
+            <p class="wo-closing-sub">
+              Get straight answers on timelines, custom GST billing software, full ownership, and SEO ROI—or connect with our senior team right away.
+            </p>
+
+            <div class="wo-faq-kicker">
+              <span class="wo-eyebrow-sq"></span>
+              <span>Frequently Asked Questions</span>
+            </div>
+
+            <div class="accordion wo-faq-minimal" id="homeFaqAccordion">
               <?php foreach ($homepage_faqs as $hfIdx => $hFaq): ?>
                 <div class="accordion-item">
                   <h3 class="accordion-header" id="homeFaqHeading<?php echo $hfIdx; ?>">
-                    <button class="accordion-button <?php echo ($hfIdx === 0) ? '' : 'collapsed'; ?>" 
-                            type="button" 
-                            data-bs-toggle="collapse" 
-                            data-bs-target="#homeFaqCollapse<?php echo $hfIdx; ?>" 
-                            aria-expanded="<?php echo ($hfIdx === 0) ? 'true' : 'false'; ?>" 
+                    <button class="accordion-button <?php echo ($hfIdx === 0) ? '' : 'collapsed'; ?>"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#homeFaqCollapse<?php echo $hfIdx; ?>"
+                            aria-expanded="<?php echo ($hfIdx === 0) ? 'true' : 'false'; ?>"
                             aria-controls="homeFaqCollapse<?php echo $hfIdx; ?>">
-                      <i class="fa-solid fa-circle-dot me-2 text-gold" style="font-size:12px;"></i>
-                      <?php echo htmlspecialchars($hFaq['q']); ?>
+                      <span><?php echo htmlspecialchars($hFaq['q']); ?></span>
                     </button>
                   </h3>
-                  <div id="homeFaqCollapse<?php echo $hfIdx; ?>" 
-                       class="accordion-collapse collapse <?php echo ($hfIdx === 0) ? 'show' : ''; ?>" 
-                       aria-labelledby="homeFaqHeading<?php echo $hfIdx; ?>" 
+                  <div id="homeFaqCollapse<?php echo $hfIdx; ?>"
+                       class="accordion-collapse collapse <?php echo ($hfIdx === 0) ? 'show' : ''; ?>"
+                       aria-labelledby="homeFaqHeading<?php echo $hfIdx; ?>"
                        data-bs-parent="#homeFaqAccordion">
                     <div class="accordion-body">
                       <?php echo htmlspecialchars($hFaq['a']); ?>
@@ -1591,173 +1385,213 @@ require __DIR__ . '/includes/header.php';
                 </div>
               <?php endforeach; ?>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- 11. CONVERSION-OPTIMIZED ENQUIRY & CONTACT SECTION -->
-    <section class="section-wrap" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag"><i class="fa-solid fa-envelope-open-text"></i> Start Your Project</span>
-          <h2 class="section-title-lg">Request a Free Consultation or Project Quote</h2>
-          <p class="section-desc">
-            Tell us about your business goals. Whether you need a new website, custom billing software, or more customer enquiries from Google and social media, our team will get back to you within 24 hours.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Contact Info Left -->
-          <div class="contact-info-card">
-            <h3>Talk Directly With Our Experts</h3>
-            <p>
-              Speak directly with our senior engineering and digital strategy team in Bhubaneswar. We review your requirements and provide practical recommendations with a clear, itemized quote.
-            </p>
-
-            <div class="contact-links-list">
-              <a href="tel:+917735973818" class="contact-link-row">
-                <div class="contact-row-icon"><i class="fa-solid fa-phone"></i></div>
-                <div class="contact-row-text">
-                  <div class="label">Phone Hotline</div>
-                  <div class="val">+91 7735973818</div>
+            <!-- Quick Direct Contact Channels -->
+            <div class="wo-direct-contact-grid">
+              <a href="tel:+917735973818" class="wo-direct-pill">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <div class="wo-direct-pill-lbl">Phone Hotline</div>
+                  <div class="wo-direct-pill-val">+91 77359 73818</div>
                 </div>
               </a>
-
-              <a href="https://wa.me/917735973818" target="_blank" rel="noopener noreferrer" class="contact-link-row">
-                <div class="contact-row-icon" style="color:#25d366; background:rgba(37,211,102,0.12); border-color:rgba(37,211,102,0.3);"><i class="fa-brands fa-whatsapp"></i></div>
-                <div class="contact-row-text">
-                  <div class="label">WhatsApp Direct</div>
-                  <div class="val">+91 7735973818 (Instant Chat)</div>
+              <a href="https://wa.me/917735973818" target="_blank" rel="noopener noreferrer" class="wo-direct-pill">
+                <i class="fa-brands fa-whatsapp" style="color: #25d366;"></i>
+                <div>
+                  <div class="wo-direct-pill-lbl">WhatsApp Direct</div>
+                  <div class="wo-direct-pill-val">Instant Senior Chat</div>
                 </div>
               </a>
-
-              <a href="mailto:info@weboptimizer.in" class="contact-link-row">
-                <div class="contact-row-icon"><i class="fa-solid fa-envelope"></i></div>
-                <div class="contact-row-text">
-                  <div class="label">Email Address</div>
-                  <div class="val">info@weboptimizer.in</div>
+              <a href="mailto:info@weboptimizer.in" class="wo-direct-pill">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <div class="wo-direct-pill-lbl">Official Email</div>
+                  <div class="wo-direct-pill-val">info@weboptimizer.in</div>
                 </div>
               </a>
-
-              <div class="contact-link-row" style="cursor:default;">
-                <div class="contact-row-icon"><i class="fa-solid fa-location-dot"></i></div>
-                <div class="contact-row-text">
-                  <div class="label">Office Location</div>
-                  <div class="val">Bhubaneswar, Odisha, India</div>
+              <a href="<?php echo $base_path; ?>contact" class="wo-direct-pill">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <div class="wo-direct-pill-lbl">Offices</div>
+                  <div class="wo-direct-pill-val">Bhubaneswar &amp; Bengaluru</div>
                 </div>
-              </div>
+              </a>
             </div>
           </div>
 
-          <!-- Contact Form Right -->
-          <div class="contact-form-wrap">
-            <h3>Quick Enquiry / Get a Free Quote</h3>
-            <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:20px;">
-              Share your name and phone number below and our team will call or WhatsApp you shortly.
-            </p>
-
-            <?php if ($form_status === 'success'): ?>
-              <div class="form-alert form-alert-success" style="background:rgba(16,185,129,0.15); border:1px solid #10b981; color:#10b981; padding:14px 20px; border-radius:12px; margin-bottom:20px; display:flex; align-items:center; gap:12px; font-weight:600;">
-                <i class="fa-solid fa-circle-check" style="font-size:20px;"></i>
-                <span>Thank you! Your enquiry has been received. Our team will contact you shortly.</span>
-              </div>
-            <?php elseif ($form_status === 'error'): ?>
-              <div class="form-alert form-alert-error" style="background:rgba(244,63,94,0.15); border:1px solid #f43f5e; color:#f43f5e; padding:14px 20px; border-radius:12px; margin-bottom:20px; display:flex; align-items:center; gap:12px; font-weight:600;">
-                <i class="fa-solid fa-circle-exclamation" style="font-size:20px;"></i>
-                <span>Please enter your Name and Phone / WhatsApp Number.</span>
-              </div>
-            <?php endif; ?>
-
-            <div id="leadFormFeedback" style="display:none; margin-bottom:18px;"></div>
-
-            <form id="leadContactForm" method="POST" action="#contact" onsubmit="handleLeadSubmit(event)" novalidate>
-              <!-- Anti-Bot Honeypot Field -->
-              <div style="position:absolute; left:-9999px; top:-9999px; opacity:0; pointer-events:none;" aria-hidden="true">
-                <label for="leadWebsiteHp">Leave this field blank</label>
-                <input type="text" id="leadWebsiteHp" name="website_url_hp" tabindex="-1" autocomplete="off">
-              </div>
-
-              <div class="form-field">
-                <label for="leadName">Your Name *</label>
-                <input type="text" id="leadName" name="lead_name" autocomplete="name" class="form-input" placeholder="Enter your full name" maxlength="120" required>
-              </div>
-
-              <div class="form-field">
-                <label for="leadPhone">Phone / WhatsApp Number (10 Digits) *</label>
-                <div class="d-flex gap-2">
-                  <select id="leadPhoneCode" name="lead_phone_code" aria-label="Country Code" class="form-input" style="width:120px; flex-shrink:0; background:#080d1a; padding-left:10px; padding-right:8px; font-weight:600;">
-                    <option value="+91" selected>🇮🇳 +91</option>
-                    <option value="+1">🇺🇸 +1</option>
-                    <option value="+44">🇬🇧 +44</option>
-                    <option value="+971">🇦🇪 +971</option>
-                    <option value="+61">🇦🇺 +61</option>
-                    <option value="+65">🇸🇬 +65</option>
-                    <option value="+966">🇸🇦 +966</option>
-                    <option value="+974">🇶🇦 +974</option>
-                    <option value="+49">🇩🇪 +49</option>
-                    <option value="+33">🇫🇷 +33</option>
-                  </select>
-                  <input type="tel" id="leadPhone" name="lead_phone" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" class="form-input w-100 js-phone-10digit" placeholder="Enter 10-digit mobile number" required>
+          <!-- Right Column (50%): Sticky Elevated Lead-Capture Form Card -->
+          <div class="col-lg-6">
+            <div class="wo-closing-form-card">
+              <div class="wo-closing-form-head">
+                <div class="wo-eyebrow mb-2" style="padding: 4px 11px; font-size: 10px;">
+                  <span class="wo-eyebrow-sq"></span>
+                  <span>Free Strategy Audit &amp; Itemized Quote</span>
                 </div>
+                <h3>Let’s Talk Growth.</h3>
+                <p>Share your details below—our senior engineering &amp; marketing team responds within 24 hours.</p>
               </div>
 
-              <div class="form-field">
-                <label for="leadEmail">Email ID *</label>
-                <input type="email" id="leadEmail" name="lead_email" autocomplete="email" inputmode="email" list="woGmailSuggestions" class="form-input js-smart-gmail-input" placeholder="yourname@gmail.com" maxlength="150" required>
-              </div>
-
-              <div class="form-field">
-                <div class="d-flex align-items-center justify-content-between mb-1">
-                  <label for="leadLocation" class="mb-0"><i class="fa-solid fa-location-dot me-1" style="color:var(--gold-primary);"></i>Your Live Area / City</label>
-                  <button type="button" onclick="woDetectExactGpsArea('leadLocation', this)" class="wo-gps-detect-btn" title="Pinpoint your exact live locality">
-                    <i class="fa-solid fa-location-crosshairs"></i> Detect Exact Area
-                  </button>
+              <?php if ($form_status === 'success'): ?>
+                <div class="form-alert form-alert-success" style="background:rgba(16,185,129,0.15); border:1px solid #10b981; color:#10b981; padding:12px 16px; border-radius:11px; margin-bottom:16px; display:flex; align-items:center; gap:10px; font-size:13px; font-weight:600;">
+                  <i class="fa-solid fa-circle-check" style="font-size:18px;"></i>
+                  <span>Thank you! Your enquiry has been received. Our team will contact you shortly.</span>
                 </div>
-                <input type="text" id="leadLocation" name="lead_location" autocomplete="address-level2" data-page-fallback="" class="form-input js-auto-live-location" placeholder="Detecting your live area..." maxlength="100">
-              </div>
-
-              <div class="form-field">
-                <label for="leadService">Select Service *</label>
-                <select id="leadService" name="lead_service" class="form-input" style="background:#080d1a;">
-                  <option value="Website Design Service">Website Design Service</option>
-                  <option value="Digital Marketing Service">Digital Marketing Service</option>
-                  <option value="Hospital & Doctor Appointment Booking with Payment">Hospital &amp; Doctor Appointment Booking with Payment</option>
-                  <option value="School Website Design & Maintenance">School Website Design &amp; Maintenance</option>
-                  <option value="Quotation & Billing Application Service">Quotation &amp; Billing Application Service</option>
-                  <option value="Paid Google Ads Service">Paid Google Ads Service</option>
-                  <option value="Meta Paid Ads (Facebook & Instagram)">Meta Paid Ads (Facebook &amp; Instagram)</option>
-                  <option value="Mobile Application Development Service">Mobile Application Development Service</option>
-                  <option value="Web Application Development Service">Web Application Development Service</option>
-                  <option value="SEO & Google Maps Ranking Service">SEO &amp; Google Maps Ranking Service</option>
-                  <option value="Other Custom Service / Consultation">Other Custom Service / Consultation</option>
-                </select>
-              </div>
-
-              <div class="form-field">
-                <label for="leadMessage">Your Requirement (Optional)</label>
-                <textarea id="leadMessage" name="lead_message" rows="3" class="form-input" maxlength="1000" placeholder="Briefly tell us how we can help your business..."></textarea>
-              </div>
-
-              <div class="form-field">
-                <div class="wo-recaptcha-wrap">
-                  <div id="leadRecaptchaWidget" class="wo-recaptcha-slot" aria-label="Google reCAPTCHA verification"></div>
+              <?php elseif ($form_status === 'error'): ?>
+                <div class="form-alert form-alert-error" style="background:rgba(244,63,94,0.15); border:1px solid #f43f5e; color:#f43f5e; padding:12px 16px; border-radius:11px; margin-bottom:16px; display:flex; align-items:center; gap:10px; font-size:13px; font-weight:600;">
+                  <i class="fa-solid fa-circle-exclamation" style="font-size:18px;"></i>
+                  <span>Please enter your Name and Phone / WhatsApp Number.</span>
                 </div>
-              </div>
+              <?php endif; ?>
 
-              <button type="submit" id="leadSubmitBtn" name="lead_submit" class="btn-gold w-100 justify-content-center" style="padding:14px; font-size:14.5px; font-weight:700;">
-                <i class="fa-solid fa-paper-plane me-1"></i> Submit Enquiry
-              </button>
-            </form>
+              <div id="leadFormFeedback" style="display:none; margin-bottom:16px;"></div>
+
+              <form id="leadContactForm" method="POST" action="#contact" onsubmit="handleLeadSubmit(event)" novalidate>
+                <!-- Anti-Bot Honeypot Field -->
+                <div style="position:absolute; left:-9999px; top:-9999px; opacity:0; pointer-events:none;" aria-hidden="true">
+                  <label for="leadWebsiteHp">Leave this field blank</label>
+                  <input type="text" id="leadWebsiteHp" name="website_url_hp" tabindex="-1" autocomplete="off">
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="wo-field-group">
+                      <div class="wo-field-label-row">
+                        <label for="leadName">Your Name *</label>
+                      </div>
+                      <input type="text" id="leadName" name="lead_name" autocomplete="name" class="form-input wo-input-clean" placeholder="Enter your full name" maxlength="120" required>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="wo-field-group">
+                      <div class="wo-field-label-row">
+                        <label for="leadEmail">Business Email ID *</label>
+                      </div>
+                      <input type="email" id="leadEmail" name="lead_email" autocomplete="email" inputmode="email" list="woGmailSuggestions" class="form-input wo-input-clean js-smart-gmail-input" placeholder="yourname@gmail.com" maxlength="150" required>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="wo-field-group">
+                      <div class="wo-field-label-row">
+                        <label for="leadPhone">Phone / WhatsApp Number (10 Digits) *</label>
+                      </div>
+                      <div class="d-flex gap-2">
+                        <select id="leadPhoneCode" name="lead_phone_code" aria-label="Country Code" class="form-input wo-input-clean" style="width:116px; flex-shrink:0; padding-left:10px; padding-right:8px; font-weight:600;">
+                          <option value="+91" selected>🇮🇳 +91</option>
+                          <option value="+1">🇺🇸 +1</option>
+                          <option value="+44">🇬🇧 +44</option>
+                          <option value="+971">🇦🇪 +971</option>
+                          <option value="+61">🇦🇺 +61</option>
+                          <option value="+65">🇸🇬 +65</option>
+                          <option value="+966">🇸🇦 +966</option>
+                          <option value="+974">🇶🇦 +974</option>
+                          <option value="+49">🇩🇪 +49</option>
+                          <option value="+33">🇫🇷 +33</option>
+                        </select>
+                        <input type="tel" id="leadPhone" name="lead_phone" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" class="form-input wo-input-clean w-100 js-phone-10digit" placeholder="Enter 10-digit mobile number" required>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="wo-field-group">
+                      <div class="wo-field-label-row">
+                        <label for="leadLocation"><i class="fa-solid fa-location-dot me-1" style="color:var(--gold-primary);"></i>Live Area / City</label>
+                        <button type="button" onclick="woDetectExactGpsArea('leadLocation', this)" class="wo-gps-detect-btn" title="Pinpoint your exact live locality">
+                          <i class="fa-solid fa-location-crosshairs"></i> Detect
+                        </button>
+                      </div>
+                      <input type="text" id="leadLocation" name="lead_location" autocomplete="address-level2" data-page-fallback="" class="form-input wo-input-clean js-auto-live-location" placeholder="Detecting your live area..." maxlength="100">
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="wo-field-group">
+                      <div class="wo-field-label-row">
+                        <label for="leadService">Select Service *</label>
+                      </div>
+                      <select id="leadService" name="lead_service" class="form-input wo-input-clean">
+                        <option value="Website Design Service">Website Design Service</option>
+                        <option value="Digital Marketing Service">Digital Marketing Service</option>
+                        <option value="Hospital & Doctor Appointment Booking with Payment">Hospital &amp; Doctor Appointment Booking with Payment</option>
+                        <option value="School Website Design & Maintenance">School Website Design &amp; Maintenance</option>
+                        <option value="Quotation & Billing Application Service">Quotation &amp; Billing Application Service</option>
+                        <option value="Paid Google Ads Service">Paid Google Ads Service</option>
+                        <option value="Meta Paid Ads (Facebook & Instagram)">Meta Paid Ads (Facebook &amp; Instagram)</option>
+                        <option value="Mobile Application Development Service">Mobile Application Development Service</option>
+                        <option value="Web Application Development Service">Web Application Development Service</option>
+                        <option value="Node.js Project Development & Maintenance">Node.js Project Development &amp; Maintenance</option>
+                        <option value="Custom LMS Application Development">Custom LMS Application Development</option>
+                        <option value="SEO & Google Maps Ranking Service">SEO &amp; Google Maps Ranking Service</option>
+                        <option value="Other Custom Service / Consultation">Other Custom Service / Consultation</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="wo-field-group">
+                      <div class="wo-field-label-row">
+                        <label for="leadMessage">Your Requirement (Optional)</label>
+                      </div>
+                      <textarea id="leadMessage" name="lead_message" rows="3" class="form-input wo-textarea-clean" maxlength="1000" placeholder="Briefly tell us about your business goals, timeline, or software needs..."></textarea>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="wo-recaptcha-wrap">
+                      <div id="leadRecaptchaWidget" class="wo-recaptcha-slot" aria-label="Google reCAPTCHA verification"></div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" id="leadSubmitBtn" name="lead_submit" class="wo-cta-primary w-100">
+                      <span>Submit Strategy Enquiry</span>
+                      <i class="fa-solid fa-caret-right"></i>
+                    </button>
+                    <div class="wo-form-trust-foot">
+                      <span><i class="fa-solid fa-clock"></i> Fast Callback</span>
+                      <span><i class="fa-solid fa-lock"></i> 100% Confidential</span>
+                      <span><i class="fa-solid fa-ban"></i> Zero Spam</span>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
-  </main>
 
-<!-- Home Specific JS: Sliders (Capabilities, 50 Case Studies Portfolio, and Blog Guides) -->
+</main>
+
+<!-- Home Specific JS: Hero Mosaic Preview, 5-Step Methodology Flywheel, and Section Sliders -->
 <script>
 document.addEventListener('DOMContentLoaded', function() {
+
+  // ==========================================
+  // 0A. HERO 3x3 SERVICE MOSAIC LIVE PREVIEW
+  // ==========================================
+  (function() {
+    const tiles = document.querySelectorAll('#heroMosaicGrid .wo-mosaic-tile');
+    const titleEl = document.getElementById('mosaicPreviewTitle');
+    const capEl = document.getElementById('mosaicPreviewCap');
+    const linkEl = document.getElementById('mosaicPreviewLink');
+    if (!tiles.length || !titleEl) return;
+
+    function activateTile(tile) {
+      tiles.forEach(t => t.classList.remove('is-featured'));
+      tile.classList.add('is-featured');
+      titleEl.textContent = (tile.getAttribute('data-mosaic-title') || '') + ' Service';
+      if (capEl) capEl.textContent = tile.getAttribute('data-mosaic-cap') || '';
+      if (linkEl) linkEl.setAttribute('href', tile.getAttribute('data-mosaic-url') || '#specialties');
+    }
+
+    tiles.forEach(tile => {
+      tile.addEventListener('mouseenter', () => activateTile(tile));
+      tile.addEventListener('focus', () => activateTile(tile));
+    });
+  })();
 
   // ==========================================
   // 1. CAPABILITIES SLIDER CONTROLLER
@@ -1804,13 +1638,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     if (prevBtn && nextBtn && track) {
-      prevBtn.addEventListener('click', () => {
-        track.scrollBy({ left: -380, behavior: 'smooth' });
-      });
-      nextBtn.addEventListener('click', () => {
-        track.scrollBy({ left: 380, behavior: 'smooth' });
-      });
-
+      prevBtn.addEventListener('click', () => track.scrollBy({ left: -380, behavior: 'smooth' }));
+      nextBtn.addEventListener('click', () => track.scrollBy({ left: 380, behavior: 'smooth' }));
       track.addEventListener('scroll', () => {
         const maxScroll = track.scrollWidth - track.clientWidth;
         if (maxScroll > 0 && progressFill) {
@@ -1840,7 +1669,6 @@ document.addEventListener('DOMContentLoaded', function() {
     updateSkillsCounter();
   })();
 
-
   // ==========================================
   // 2. SIGNATURE PORTFOLIO (50 CASE STUDIES) SLIDER CONTROLLER
   // ==========================================
@@ -1862,9 +1690,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const visible = Array.from(cards).filter(c => c.style.display !== 'none');
       const total = visible.length;
       counterText.textContent = 'Showing 1 - ' + Math.min(total, 3) + ' of ' + total + ' Case Studies';
-      if (noResults) {
-        noResults.style.display = (total === 0) ? 'block' : 'none';
-      }
+      if (noResults) noResults.style.display = (total === 0) ? 'block' : 'none';
     }
 
     function applyFilters() {
@@ -1877,12 +1703,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const titleData = (card.getAttribute('data-title') || '').toLowerCase();
         const matchesCat = (filter === 'all' || cat === filter);
         const matchesQuery = (!query || titleData.includes(query));
-
-        if (matchesCat && matchesQuery) {
-          card.style.display = '';
-        } else {
-          card.style.display = 'none';
-        }
+        card.style.display = (matchesCat && matchesQuery) ? '' : 'none';
       });
 
       updatePortCounter();
@@ -1900,18 +1721,11 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
 
-    if (searchInput) {
-      searchInput.addEventListener('input', applyFilters);
-    }
+    if (searchInput) searchInput.addEventListener('input', applyFilters);
 
     if (prevBtn && nextBtn && track) {
-      prevBtn.addEventListener('click', () => {
-        track.scrollBy({ left: -380, behavior: 'smooth' });
-      });
-      nextBtn.addEventListener('click', () => {
-        track.scrollBy({ left: 380, behavior: 'smooth' });
-      });
-
+      prevBtn.addEventListener('click', () => track.scrollBy({ left: -380, behavior: 'smooth' }));
+      nextBtn.addEventListener('click', () => track.scrollBy({ left: 380, behavior: 'smooth' }));
       track.addEventListener('scroll', () => {
         const maxScroll = track.scrollWidth - track.clientWidth;
         if (maxScroll > 0 && progressFill) {
@@ -1941,7 +1755,6 @@ document.addEventListener('DOMContentLoaded', function() {
     updatePortCounter();
   })();
 
-
   // ==========================================
   // 3. EXECUTIVE BLOG GUIDES SLIDER CONTROLLER
   // ==========================================
@@ -1963,13 +1776,8 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     if (prevBtn && nextBtn && track) {
-      prevBtn.addEventListener('click', () => {
-        track.scrollBy({ left: -380, behavior: 'smooth' });
-      });
-      nextBtn.addEventListener('click', () => {
-        track.scrollBy({ left: 380, behavior: 'smooth' });
-      });
-
+      prevBtn.addEventListener('click', () => track.scrollBy({ left: -380, behavior: 'smooth' }));
+      nextBtn.addEventListener('click', () => track.scrollBy({ left: 380, behavior: 'smooth' }));
       track.addEventListener('scroll', () => {
         const maxScroll = track.scrollWidth - track.clientWidth;
         if (maxScroll > 0 && progressFill) {

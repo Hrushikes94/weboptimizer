@@ -942,8 +942,99 @@ $bangalore_blog_seeds = [
             ['Rescuing & Upgrading Legacy Laravel 7/8/9/10 Applications Without Downtime', 'Running outdated PHP or unindexed Eloquent queries causes slow dashboards and security exposure. Our KR Puram Bangalore team refactors slow queries, adds Redis caching & Horizon queues, and upgrades smoothly to latest Laravel LTS.'],
             ['Realistic Bangalore Laravel Development & Maintenance Investment Tiers', 'Laravel Maintenance & API modules start at ₹15,999, Custom Laravel Admin & Business Portals start at ₹38,000, and Enterprise Multi-Tenant SaaS/ERP systems start at ₹74,999—with milestone billing, GST invoices, and 100% Git repository ownership.']
         ]
+    ],
+    [
+        'slug'         => 'nodejs-project-development-maintenance-bangalore-cost',
+        'pillar'       => 'website',
+        'category'     => 'Website & UI/UX',
+        'service_slug' => 'nodejs-application-development',
+        'focus_area'   => 'Whitefield, HSR Layout & Electronic City',
+        'read_time'    => '6 min read',
+        'date'         => '2026-12-12',
+        'title'        => 'Node.js Project Development & Maintenance Cost in Bangalore',
+        'keyword'      => 'Node.js development company in Bangalore',
+        'image'        => 'assets/images/banners/services/banner-custom-web-application.webp',
+        'excerpt'      => 'Bengaluru pricing & architecture guide for new Node.js/TypeScript projects, Express & NestJS REST APIs, Socket.io real-time apps, and Node 20/22 LTS maintenance from ₹16,999.',
+        'takeaway'     => 'Hiring a dedicated Bangalore Node.js engineering team for new Express/NestJS builds or monthly LTS maintenance eliminates crashes, scales API concurrency, and saves 60%+ vs full-time hiring.',
+        'points'       => [
+            ['New Node.js, Express.js & NestJS Backend Engineering for Bengaluru Startups', 'From SaaS platforms in HSR Layout and Whitefield to logistics and D2C apps across Electronic City, we build clean TypeScript Node.js backends with PostgreSQL/MongoDB, JWT/OAuth2, Redis queues, and Razorpay/WhatsApp webhooks.'],
+            ['Stabilizing Legacy Node.js Servers, Memory Leaks & Node 20/22 LTS Upgrades', 'Outdated Node 14/16/18 servers suffer from npm vulnerabilities and production memory crashes. Our KR Puram Bangalore engineers audit logs, fix bottlenecks, configure PM2/Docker clusters, and upgrade cleanly with zero downtime.'],
+            ['Transparent Bangalore Node.js Investment Tiers & Full Git Ownership', 'Node.js Maintenance & API Care starts at ₹16,999/month, Custom Node.js/MERN Web Apps start at ₹39,999, and Enterprise Real-Time SaaS/Microservices start at ₹79,999 with 100% source code ownership.']
+        ]
+    ],
+    [
+        'slug'         => 'custom-lms-application-development-cost-bangalore',
+        'pillar'       => 'website',
+        'category'     => 'Website & UI/UX',
+        'service_slug' => 'lms-application-development',
+        'focus_area'   => 'BTM Layout, Koramangala & Marathahalli',
+        'read_time'    => '6 min read',
+        'date'         => '2026-12-12',
+        'title'        => 'Custom LMS Application Development Cost in Bangalore for EdTech & Institutes',
+        'keyword'      => 'custom LMS development company in Bangalore',
+        'image'        => 'assets/images/banners/services/banner-school-website-maintenance.webp',
+        'excerpt'      => 'White-label LMS web & mobile app development in Bengaluru for IT bootcamps, coaching institutes, colleges & corporate L&D teams with DRM videos, CBT exams & ₹0 per-student fees from ₹26,999.',
+        'takeaway'     => 'Bengaluru institutes and EdTech founders save lakhs annually by launching a custom owned LMS with protected video courses, CBT exams, Razorpay UPI installments, and zero per-student SaaS charges.',
+        'points'       => [
+            ['Custom White-Label LMS Architecture for Bengaluru Bootcamps, Coaching & Corporate L&D', 'From IT training hubs in BTM Layout and Marathahalli to EdTech startups in Koramangala and HSR, our custom LMS platforms combine batch-wise courses, Zoom/Meet live classes, assignment grading, and QR-verified completion certificates.'],
+            ['Anti-Piracy Video DRM, CBT Mock Tests & Automated UPI Installment Tracking', 'Protect recorded lectures with signed HLS streams and dynamic student watermarks while automating timed mock tests, negative marking, instant rank lists, and WhatsApp fee reminders.'],
+            ['Transparent Bangalore LMS Development Investment With 100% Code Ownership', 'Coaching Starter LMS builds start at ₹26,999, Full Multi-Batch & CBT Exam LMS Pro builds start at ₹48,000, and Enterprise EdTech / Corporate LMS platforms with Mobile App APIs start at ₹89,999.']
+        ]
     ]
 ];
+
+// =============================================================================
+// COMPLETE 50/50 BANGALORE AREA-WISE BLOG COVERAGE
+// Ensures every Bangalore area hub (40 km belt) has a dedicated hyper-local guide
+// =============================================================================
+if (!isset($bangalore_locations) && file_exists(__DIR__ . '/bangalore-data.php')) {
+    require_once __DIR__ . '/bangalore-data.php';
+}
+if (!empty($bangalore_locations) && is_array($bangalore_locations)) {
+    $existing_blr_hits = [];
+    foreach ($bangalore_blog_seeds as $sItem) {
+        $hay = strtolower($sItem['slug'] . ' ' . $sItem['title']);
+        foreach ($bangalore_locations as $aSlug => $aData) {
+            if (strpos($hay, strtolower($aData['name'])) !== false || strpos($hay, $aSlug) !== false) {
+                $existing_blr_hits[$aSlug] = true;
+            }
+        }
+    }
+
+    foreach ($bangalore_locations as $aSlug => $aData) {
+        if (!empty($existing_blr_hits[$aSlug])) {
+            continue;
+        }
+        $aName = $aData['name'];
+        $aPin  = $aData['pincode'] ?? '560001';
+        $aReg  = $aData['region'] ?? 'Bengaluru';
+        $aTier = $aData['tier'] ?? 'Commercial & Business Hub';
+        $aLand = $aData['landmarks'] ?? $aName;
+        $aInd  = $aData['industries'] ?? 'local enterprises, clinics, retail showrooms, startups & service businesses';
+        $aProf = $aData['profile'] ?? "Key commercial belt in {$aReg}, Bengaluru.";
+
+        $bangalore_blog_seeds[] = [
+            'slug'          => "website-seo-digital-marketing-guide-{$aSlug}-bangalore",
+            'location_slug' => $aSlug,
+            'pillar'        => 'seo',
+            'category'      => 'SEO & Local Growth',
+            'service_slug'  => 'local-seo',
+            'focus_area'    => "{$aName} ({$aPin})",
+            'read_time'     => '5 min read',
+            'date'          => '2026-12-12',
+            'title'         => "Website Design, Local SEO & Lead Generation Guide for {$aName}, Bangalore ({$aPin})",
+            'keyword'       => "digital marketing and website design in {$aName} Bangalore",
+            'image'         => 'assets/images/banners/banner-bangalore.webp',
+            'excerpt'       => "Hyper-local growth playbook for businesses near {$aLand} in {$aName} ({$aPin}): fast custom websites, Google Maps Top-3 Local SEO, and ROI-tracked Google & Meta Ads.",
+            'takeaway'      => "Businesses around {$aName} ({$aPin}) capture high-intent local buyers fastest by pairing sub-second websites with pincode-targeted Local SEO and Click-to-WhatsApp Google/Meta Ads.",
+            'points'        => [
+                ["Understanding Digital Buyer Demand Around {$aName} ({$aPin})", "{$aName} is a key {$aTier} in {$aReg} centered around {$aLand}. Serving {$aInd}, {$aProf} Customers here compare providers on mobile Google Maps before calling."],
+                ["Winning Google Maps Top-3 &amp; AI Overviews in {$aName}", "Generic city-wide SEO gets drowned out in Bengaluru. We structure pincode-aware LocalBusiness schema, optimized Google Business categories, high-intent landing pages, and review velocity so your brand ranks first for 'near me' searches in {$aName} ({$aPin})."],
+                ["High-Speed Websites, Custom Apps &amp; Tracked Paid Ads for {$aName} Firms", "Whether you need a custom corporate website, Node.js/Laravel/React web app, doctor booking engine, or high-ROAS Google & Meta Ads, our KR Puram Bengaluru team deploys conversion-tracked funnels with transparent monthly ROI reporting."]
+            ]
+        ];
+    }
+}
 
 // Expand seeds into full rich article objects with structured sections and unique FAQs
 $bangalore_blogs_catalog = [];
@@ -961,20 +1052,21 @@ foreach ($bangalore_blog_seeds as $seed) {
     ];
 
     $bangalore_blogs_catalog[$seed['slug']] = [
-        'slug'         => $seed['slug'],
-        'pillar'       => $seed['pillar'],
-        'category'     => $seed['category'],
-        'service_slug' => $seed['service_slug'],
-        'focus_area'   => $seed['focus_area'],
-        'read_time'    => $seed['read_time'],
-        'date'         => $seed['date'],
-        'title'        => $seed['title'],
-        'keyword'      => $seed['keyword'],
-        'excerpt'      => $seed['excerpt'],
-        'takeaway'     => $seed['takeaway'],
-        'image'        => $seed['image'] ?? 'assets/images/banners/banner-bangalore.webp',
-        'sections'     => $sections,
-        'faqs'         => [
+        'slug'          => $seed['slug'],
+        'location_slug' => $seed['location_slug'] ?? '',
+        'pillar'        => $seed['pillar'],
+        'category'      => $seed['category'],
+        'service_slug'  => $seed['service_slug'],
+        'focus_area'    => $seed['focus_area'],
+        'read_time'     => $seed['read_time'],
+        'date'          => $seed['date'],
+        'title'         => $seed['title'],
+        'keyword'       => $seed['keyword'],
+        'excerpt'       => $seed['excerpt'],
+        'takeaway'      => $seed['takeaway'],
+        'image'         => $seed['image'] ?? 'assets/images/banners/banner-bangalore.webp',
+        'sections'      => $sections,
+        'faqs'          => [
             [
                 'q' => "How does Web Optimizer help Bangalore businesses with {$seed['keyword']}?",
                 'a' => "From our Bangalore office in Kodigehalli, Krishnarajapuram (560067), Web Optimizer delivers 100% custom {$seed['category']} strategies tailored to Bengaluru buyers, backed by GA4 conversion tracking, reCAPTCHA-verified lead funnels, and transparent ROI reporting."
@@ -989,4 +1081,37 @@ foreach ($bangalore_blog_seeds as $seed) {
             ]
         ]
     ];
+}
+
+if (!function_exists('wo_get_bangalore_blogs_for_area')) {
+    /**
+     * Return location-matched Bangalore blogs for an area hub page (exact area matches first, then top Bengaluru guides).
+     */
+    function wo_get_bangalore_blogs_for_area(string $area_slug, string $area_name, int $limit = 6): array {
+        global $bangalore_blogs_catalog;
+        if (empty($bangalore_blogs_catalog)) return [];
+        $exact = [];
+        $fallback = [];
+        $slugLow = strtolower($area_slug);
+        $nameLow = strtolower($area_name);
+
+        foreach ($bangalore_blogs_catalog as $bSlug => $b) {
+            if (($b['location_slug'] ?? '') === $area_slug) {
+                $exact[$bSlug] = $b;
+                continue;
+            }
+            $hay = strtolower($bSlug . ' ' . ($b['title'] ?? '') . ' ' . ($b['focus_area'] ?? '') . ' ' . ($b['excerpt'] ?? ''));
+            if (strpos($hay, $nameLow) !== false || strpos($hay, $slugLow) !== false) {
+                $exact[$bSlug] = $b;
+            } elseif (count($fallback) < $limit) {
+                $fallback[$bSlug] = $b;
+            }
+        }
+        $merged = $exact;
+        foreach ($fallback as $k => $v) {
+            if (count($merged) >= $limit) break;
+            if (!isset($merged[$k])) $merged[$k] = $v;
+        }
+        return array_slice($merged, 0, $limit, true);
+    }
 }

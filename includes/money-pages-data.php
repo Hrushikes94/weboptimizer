@@ -926,6 +926,108 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
                     ]
                 ]
             ]
+        ],
+        'nodejs-application-development' => [
+            'headline' => 'Transparent Node.js Development &amp; Maintenance Investment',
+            'sub'      => 'New Node.js/TypeScript projects, REST &amp; GraphQL APIs, real-time apps, and reliable LTS maintenance with 100% Git ownership.',
+            'tiers'    => [
+                [
+                    'name'     => 'Node.js Maintenance &amp; API Care',
+                    'price'    => '₹10,999',
+                    'unit'     => '/month or sprint',
+                    'badge'    => 'EXISTING APPS',
+                    'featured' => false,
+                    'desc'     => 'For live Node.js / Express / NestJS apps needing bug fixes, Node 20/22 LTS upgrades &amp; security patching.',
+                    'features' => [
+                        'Memory Leak, Crash &amp; Slow Query Debugging',
+                        'Safe Node.js 20/22 LTS &amp; NPM Security Upgrades',
+                        'PM2 / Docker Server &amp; Nginx Optimization',
+                        'Automated Daily Database Backups &amp; Alerts',
+                        'Priority WhatsApp &amp; Git PR Engineering Support'
+                    ]
+                ],
+                [
+                    'name'     => 'Custom Node.js Backend / MERN App',
+                    'price'    => '₹26,999',
+                    'unit'     => 'starting',
+                    'badge'    => 'MOST POPULAR',
+                    'featured' => true,
+                    'desc'     => 'New production Node.js + TypeScript web apps, dashboards &amp; mobile API backends built from scratch.',
+                    'features' => [
+                        'Express.js / NestJS + TypeScript Clean Architecture',
+                        'PostgreSQL / MongoDB Schema + JWT/OAuth2 Auth',
+                        'Razorpay / UPI, WhatsApp Cloud API &amp; Webhooks',
+                        'Swagger OpenAPI Docs + Staging Server UAT',
+                        '100% Git Source Code &amp; Cloud Ownership'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise Real-Time SaaS &amp; Scale',
+                    'price'    => '₹54,999',
+                    'unit'     => 'starting',
+                    'badge'    => 'HIGH SCALE',
+                    'featured' => false,
+                    'desc'     => 'High-concurrency SaaS platforms, Socket.io real-time apps, microservices &amp; multi-tenant architectures.',
+                    'features' => [
+                        'Multi-Tenant SaaS / Microservices Architecture',
+                        'Real-Time Socket.io Tracking, Chat &amp; Live Feeds',
+                        'Redis Caching, BullMQ Workers &amp; Load Profiling',
+                        'Zero-Downtime Docker + AWS / VPS CI/CD Pipeline',
+                        'Dedicated Senior Node.js Architect + Annual SLA'
+                    ]
+                ]
+            ]
+        ],
+        'lms-application-development' => [
+            'headline' => 'Transparent Custom LMS Application Investment',
+            'sub'      => '100% white-label Learning Management Systems with zero per-student commission, protected video courses, online exams &amp; UPI fee collection.',
+            'tiers'    => [
+                [
+                    'name'     => 'Coaching &amp; Creator Starter LMS',
+                    'price'    => '₹18,999',
+                    'unit'     => 'one-time build',
+                    'badge'    => 'COACHING &amp; CREATORS',
+                    'featured' => false,
+                    'desc'     => 'For educators &amp; coaching centers launching branded video courses, notes &amp; online UPI course enrollments.',
+                    'features' => [
+                        'Branded Web + Mobile-Responsive Student Portal',
+                        'Protected Video Courses, Chapters &amp; PDF Notes',
+                        'Razorpay / UPI Fee Checkout &amp; Auto GST Receipts',
+                        'Basic Quizzes, Progress Tracking &amp; Admin Panel',
+                        '100% Code Ownership &amp; Zero Per-Student Fees'
+                    ]
+                ],
+                [
+                    'name'     => 'Institute &amp; CBT Exam LMS Pro',
+                    'price'    => '₹34,999',
+                    'unit'     => 'one-time build',
+                    'badge'    => 'MOST POPULAR',
+                    'featured' => true,
+                    'desc'     => 'Complete multi-batch LMS with timed CBT mock tests, live Zoom/Meet classes, installments &amp; WhatsApp alerts.',
+                    'features' => [
+                        'Student, Instructor, Parent &amp; Admin Role Portals',
+                        'CBT Mock Test Engine (Timer, Negative Marking, Ranks)',
+                        'Zoom / Google Meet Live Class &amp; Attendance Sync',
+                        'EMI Fee Installments + QR-Verified Certificates',
+                        'WhatsApp Exam/Fee Reminders + 3 Months Support'
+                    ]
+                ],
+                [
+                    'name'     => 'Enterprise EdTech / Corporate LMS',
+                    'price'    => '₹64,999',
+                    'unit'     => 'starting',
+                    'badge'    => 'HIGH SCALE',
+                    'featured' => false,
+                    'desc'     => 'Multi-instructor EdTech platforms or corporate training portals with DRM video security &amp; mobile apps.',
+                    'features' => [
+                        'Multi-Tenant / Multi-Instructor Marketplace or Corporate L&amp;D',
+                        'Anti-Piracy HLS Video DRM &amp; Dynamic Watermarking',
+                        'Branded Android/iOS App API + SCORM/Custom Analytics',
+                        'High-Concurrency Cloud Architecture &amp; Load Testing',
+                        'Dedicated Senior Engineer + Annual Maintenance SLA'
+                    ]
+                ]
+            ]
         ]
     ];
 
@@ -944,6 +1046,8 @@ if (!defined('WO_MONEY_PAGES_DATA_LOADED')) {
         'cms-application-development'    => ['₹14,999', '₹28,999', '₹54,999'],
         'reactjs-application-maintenance' => ['₹12,999', '₹24,999', '₹45,000'],
         'laravel-application-development' => ['₹15,999', '₹38,000', '₹74,999'],
+        'nodejs-application-development' => ['₹16,999', '₹39,999', '₹79,999'],
+        'lms-application-development'    => ['₹26,999', '₹48,000', '₹89,999'],
         '_cat_web-development'           => ['₹9,999',  '₹18,999', '₹34,999'],
         '_cat_social-media-marketing'    => ['₹8,999',  '₹14,999', '₹26,999'],
         '_cat_performance-marketing'     => ['₹8,999',  '₹15,999', '₹27,999'],

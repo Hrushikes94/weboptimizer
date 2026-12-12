@@ -106,7 +106,7 @@ $priorityServices = [
     'website-development', 'digital-marketing', 'hospital-doctor-appointment-booking',
     'school-website-maintenance', 'quotation-billing-invoice-software', 'google-ads',
     'paid-social-media', 'mobile-application-development', 'custom-web-application',
-    'cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development',
+    'cms-application-development', 'reactjs-application-maintenance', 'laravel-application-development', 'nodejs-application-development', 'lms-application-development',
     'technical-seo', 'performance-marketing', 'social-media-marketing',
     'ecommerce-development', 'shopify-development', 'seo-audit', 'local-seo'
 ];

@@ -95,6 +95,8 @@ $base_path = $base_path ?? './';
             <li><a href="<?php echo $base_path; ?>service/cms-application-development"><i class="fa-solid fa-chevron-right link-arrow"></i> CMS App Dev &amp; Maintenance</a></li>
             <li><a href="<?php echo $base_path; ?>service/reactjs-application-maintenance"><i class="fa-solid fa-chevron-right link-arrow"></i> React.js Maintenance &amp; Support</a></li>
             <li><a href="<?php echo $base_path; ?>service/laravel-application-development"><i class="fa-solid fa-chevron-right link-arrow"></i> Laravel App Dev &amp; Maintenance</a></li>
+            <li><a href="<?php echo $base_path; ?>service/nodejs-application-development"><i class="fa-solid fa-chevron-right link-arrow"></i> Node.js Dev &amp; Maintenance</a></li>
+            <li><a href="<?php echo $base_path; ?>service/lms-application-development"><i class="fa-solid fa-chevron-right link-arrow"></i> Custom LMS Application</a></li>
             <li><a href="<?php echo $base_path; ?>service/website-maintenance"><i class="fa-solid fa-chevron-right link-arrow"></i> Website Maintenance AMC</a></li>
           </ul>
         </div>
@@ -266,23 +268,22 @@ $base_path = $base_path ?? './';
             </a>
           </div>
 
-          <!-- Digital Marketing (Complete Submenu) -->
+          <!-- Social Media & Digital Marketing -->
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingMobileDM">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileDM" aria-expanded="false" aria-controls="collapseMobileDM">
-                <i class="fa-solid fa-bullhorn me-2" style="color:var(--gold-primary);"></i> Digital Marketing
+                <i class="fa-solid fa-share-nodes me-2" style="color:var(--gold-primary);"></i> Social Media &amp; Growth
               </button>
             </h2>
             <div id="collapseMobileDM" class="accordion-collapse collapse" aria-labelledby="headingMobileDM" data-bs-parent="#mobileMenuAccordion">
               <div class="accordion-body">
-                <a href="<?php echo $base_path; ?>service/digital-marketing" class="offcanvas-sub-link fw-bold" style="color:var(--gold-light);">Digital Marketing Overview</a>
+                <a href="<?php echo $base_path; ?>service/digital-marketing" class="offcanvas-sub-link fw-bold" style="color:var(--gold-light);">Full-Suite Digital Marketing</a>
                 <a href="<?php echo $base_path; ?>service/social-media-marketing" class="offcanvas-sub-link">Social Media Marketing (SMM)</a>
-                <a href="<?php echo $base_path; ?>service/facebook-marketing" class="offcanvas-sub-link">Facebook Marketing &amp; Ads</a>
+                <a href="<?php echo $base_path; ?>service/facebook-marketing" class="offcanvas-sub-link">Facebook Marketing</a>
                 <a href="<?php echo $base_path; ?>service/instagram-marketing" class="offcanvas-sub-link">Instagram Marketing &amp; Reels</a>
                 <a href="<?php echo $base_path; ?>service/linkedin-marketing" class="offcanvas-sub-link">LinkedIn B2B Marketing</a>
                 <a href="<?php echo $base_path; ?>service/youtube-marketing" class="offcanvas-sub-link">YouTube Video Marketing</a>
                 <a href="<?php echo $base_path; ?>service/influencer-marketing" class="offcanvas-sub-link">Influencer Marketing &amp; UGC</a>
-                <a href="<?php echo $base_path; ?>services" class="offcanvas-sub-link fw-semibold" style="color:var(--gold-primary);">View All 40 Services &rarr;</a>
               </div>
             </div>
           </div>
@@ -308,6 +309,8 @@ $base_path = $base_path ?? './';
                 <a href="<?php echo $base_path; ?>service/cms-application-development" class="offcanvas-sub-link">CMS Application Development &amp; Maintenance</a>
                 <a href="<?php echo $base_path; ?>service/reactjs-application-maintenance" class="offcanvas-sub-link">React.js Application Maintenance &amp; Support</a>
                 <a href="<?php echo $base_path; ?>service/laravel-application-development" class="offcanvas-sub-link">Laravel Application Development &amp; Maintenance</a>
+                <a href="<?php echo $base_path; ?>service/nodejs-application-development" class="offcanvas-sub-link">Node.js Project Development &amp; Maintenance</a>
+                <a href="<?php echo $base_path; ?>service/lms-application-development" class="offcanvas-sub-link">Custom LMS Application Development</a>
                 <a href="<?php echo $base_path; ?>service/api-integrations" class="offcanvas-sub-link">API &amp; Webhooks</a>
                 <a href="<?php echo $base_path; ?>service/website-maintenance" class="offcanvas-sub-link">Website Maintenance AMC</a>
               </div>
@@ -402,10 +405,15 @@ $base_path = $base_path ?? './';
             </div>
           </div>
 
-          <!-- Direct Quick Links (Guides & Contact Us) -->
+          <!-- Direct Quick Links (About, Guides & Contact Us) -->
+          <div class="py-2 border-bottom border-secondary border-opacity-25">
+            <a href="<?php echo $base_path; ?>about" class="text-white text-decoration-none fw-semibold d-block" style="font-size:14px;">
+              <i class="fa-solid fa-building-user me-2" style="color:var(--gold-primary);"></i> About Web Optimizer
+            </a>
+          </div>
           <div class="py-2 border-bottom border-secondary border-opacity-25">
             <a href="<?php echo $base_path; ?>blog" class="text-white text-decoration-none fw-semibold d-block" style="font-size:14px;">
-              <i class="fa-solid fa-book-open me-2" style="color:var(--gold-primary);"></i> Business Guides (125)
+              <i class="fa-solid fa-book-open me-2" style="color:var(--gold-primary);"></i> Business Guides &amp; Blog
             </a>
           </div>
           <div class="py-2">
